@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T00:31:59+00:00",
+ "generated_at": "2026-11-29T11:49:18+00:00",
  "season": "2026",
  "week": 12,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -49,10 +49,10 @@
    "score": 2.3,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 322,
+   "dynasty": 332,
    "consensus_rank": "TE51",
-   "hot": 3,
-   "value": 80,
+   "hot": 5,
+   "value": 83,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -89,13 +89,63 @@
    }
   },
   {
+   "player_id": "13075",
+   "name": "Myles Price",
+   "pos": "WR",
+   "nfl_team": "MIN",
+   "age": 24,
+   "injury_status": null,
+   "proj": 2.2,
+   "score": 2.7,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 319,
+   "consensus_rank": "WR94",
+   "hot": null,
+   "value": 80,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 20,
+    "value_capped": false,
+    "contested_share": 0.25,
+    "teams_can_outbid": 6,
+    "examples": [
+     {
+      "name": "Calvin Ridley",
+      "week": 5,
+      "bid": 4,
+      "runner_up": null,
+      "proj": 2.2
+     },
+     {
+      "name": "Jacob Cowing",
+      "week": 3,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 2.3
+     },
+     {
+      "name": "Darius Cooper",
+      "week": 3,
+      "bid": 1,
+      "runner_up": null,
+      "proj": 1.9
+     }
+    ]
+   }
+  },
+  {
    "player_id": "2359",
    "name": "Ameer Abdullah",
    "pos": "RB",
    "nfl_team": "JAX",
    "age": 33,
    "injury_status": null,
-   "proj": 5.4,
+   "proj": 5.3,
    "score": 3.9,
    "week_gain": 0.0,
    "ros_gain": 0,
@@ -139,56 +189,6 @@
    }
   },
   {
-   "player_id": "13075",
-   "name": "Myles Price",
-   "pos": "WR",
-   "nfl_team": "MIN",
-   "age": 24,
-   "injury_status": null,
-   "proj": 2.2,
-   "score": 2.7,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 304,
-   "consensus_rank": "WR94",
-   "hot": null,
-   "value": 76,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 20,
-    "value_capped": false,
-    "contested_share": 0.25,
-    "teams_can_outbid": 6,
-    "examples": [
-     {
-      "name": "Calvin Ridley",
-      "week": 5,
-      "bid": 4,
-      "runner_up": null,
-      "proj": 2.2
-     },
-     {
-      "name": "Jacob Cowing",
-      "week": 3,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.3
-     },
-     {
-      "name": "Darius Cooper",
-      "week": 3,
-      "bid": 1,
-      "runner_up": null,
-      "proj": 1.9
-     }
-    ]
-   }
-  },
-  {
    "player_id": "8208",
    "name": "Tyler Badie",
    "pos": "RB",
@@ -199,10 +199,10 @@
    "score": 2.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 5,
-   "consensus_rank": "RB75",
+   "dynasty": 8,
+   "consensus_rank": "RB77",
    "hot": null,
-   "value": 1,
+   "value": 2,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -239,6 +239,56 @@
    }
   },
   {
+   "player_id": "11370",
+   "name": "Chris Brooks",
+   "pos": "RB",
+   "nfl_team": "GB",
+   "age": 26,
+   "injury_status": null,
+   "proj": 3.6,
+   "score": 3.8,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 57,
+   "consensus_rank": "RB59",
+   "hot": null,
+   "value": 14,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 20,
+    "value_capped": false,
+    "contested_share": 0.12,
+    "teams_can_outbid": 6,
+    "examples": [
+     {
+      "name": "Khalil Herbert",
+      "week": 9,
+      "bid": 0,
+      "runner_up": 0,
+      "proj": 3.6
+     },
+     {
+      "name": "Travis Homer",
+      "week": 4,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.3
+     },
+     {
+      "name": "Jashaun Corbin",
+      "week": 11,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 4.0
+     }
+    ]
+   }
+  },
+  {
    "player_id": "3202",
    "name": "Austin Hooper",
    "pos": "TE",
@@ -246,11 +296,11 @@
    "age": 32,
    "injury_status": null,
    "proj": 4.1,
-   "score": 2.6,
+   "score": 2.7,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 2,
-   "consensus_rank": "TE67",
+   "dynasty": 4,
+   "consensus_rank": "TE64",
    "hot": null,
    "value": 1,
    "tier": "depth",
@@ -289,56 +339,6 @@
    }
   },
   {
-   "player_id": "11370",
-   "name": "Chris Brooks",
-   "pos": "RB",
-   "nfl_team": "GB",
-   "age": 26,
-   "injury_status": null,
-   "proj": 3.6,
-   "score": 3.7,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 49,
-   "consensus_rank": "RB59",
-   "hot": null,
-   "value": 12,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 20,
-    "value_capped": false,
-    "contested_share": 0.12,
-    "teams_can_outbid": 6,
-    "examples": [
-     {
-      "name": "Khalil Herbert",
-      "week": 9,
-      "bid": 0,
-      "runner_up": 0,
-      "proj": 3.6
-     },
-     {
-      "name": "Travis Homer",
-      "week": 4,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.3
-     },
-     {
-      "name": "Jashaun Corbin",
-      "week": 11,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 4.0
-     }
-    ]
-   }
-  },
-  {
    "player_id": "6271",
    "name": "Olamide Zaccheaus",
    "pos": "WR",
@@ -349,10 +349,10 @@
    "score": 2.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 5,
+   "dynasty": 9,
    "consensus_rank": "WR107",
    "hot": null,
-   "value": 1,
+   "value": 2,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -396,11 +396,11 @@
    "age": 30,
    "injury_status": null,
    "proj": 3.2,
-   "score": 2.6,
+   "score": 2.7,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "TE52",
+   "consensus_rank": "TE50",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -439,5 +439,5 @@
    }
   }
  ],
- "free_agents_checked": 62
+ "free_agents_checked": 61
 }
