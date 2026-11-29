@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:46:10+00:00",
+ "generated_at": "2026-11-29T20:24:50+00:00",
  "season": "2026",
  "week": 12,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "4098",
   "name": "Kareem Hunt",
-  "value": 36
+  "value": 33
  },
  "adds": [],
  "streamers": [],
@@ -49,10 +49,10 @@
    "score": 2.2,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 339,
+   "dynasty": 322,
    "consensus_rank": "TE51",
    "hot": 6,
-   "value": 85,
+   "value": 81,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -99,10 +99,10 @@
    "score": 2.7,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 320,
+   "dynasty": 318,
    "consensus_rank": "WR94",
    "hot": null,
-   "value": 80,
+   "value": 79,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -199,10 +199,10 @@
    "score": 2.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 3,
+   "dynasty": 7,
    "consensus_rank": "RB77",
    "hot": null,
-   "value": 1,
+   "value": 2,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -249,10 +249,10 @@
    "score": 3.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 56,
+   "dynasty": 64,
    "consensus_rank": "RB59",
    "hot": null,
-   "value": 14,
+   "value": 16,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -299,10 +299,10 @@
    "score": 2.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 2,
+   "dynasty": 4,
    "consensus_rank": "TE64",
    "hot": null,
-   "value": 0,
+   "value": 1,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -339,6 +339,56 @@
    }
   },
   {
+   "player_id": "6001",
+   "name": "Drew Sample",
+   "pos": "TE",
+   "nfl_team": "CIN",
+   "age": 30,
+   "injury_status": null,
+   "proj": 3.4,
+   "score": 2.7,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 0,
+   "consensus_rank": "TE50",
+   "hot": null,
+   "value": 0,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 20,
+    "value_capped": false,
+    "contested_share": 0.12,
+    "teams_can_outbid": 6,
+    "examples": [
+     {
+      "name": "Foster Moreau",
+      "week": 4,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.3
+     },
+     {
+      "name": "Elijah Higgins",
+      "week": 8,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.5
+     },
+     {
+      "name": "Brevyn Spann-Ford",
+      "week": 9,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.6
+     }
+    ]
+   }
+  },
+  {
    "player_id": "6271",
    "name": "Olamide Zaccheaus",
    "pos": "WR",
@@ -349,10 +399,10 @@
    "score": 2.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 4,
+   "dynasty": 8,
    "consensus_rank": "WR107",
    "hot": null,
-   "value": 1,
+   "value": 2,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -384,56 +434,6 @@
       "bid": 3,
       "runner_up": 2,
       "proj": 2.9
-     }
-    ]
-   }
-  },
-  {
-   "player_id": "12700",
-   "name": "Gavin Bartholomew",
-   "pos": "TE",
-   "nfl_team": "MIN",
-   "age": 23,
-   "injury_status": null,
-   "proj": 1.5,
-   "score": 1.8,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 182,
-   "consensus_rank": "TE49",
-   "hot": null,
-   "value": 46,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 20,
-    "value_capped": false,
-    "contested_share": 0.25,
-    "teams_can_outbid": 6,
-    "examples": [
-     {
-      "name": "Josh Cuevas",
-      "week": 8,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 1.4
-     },
-     {
-      "name": "Tyler Higbee",
-      "week": 3,
-      "bid": 25,
-      "runner_up": 10,
-      "proj": 1.3
-     },
-     {
-      "name": "Sam Roush",
-      "week": 7,
-      "bid": 4,
-      "runner_up": null,
-      "proj": 1.8
      }
     ]
    }
