@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T07:20:18+00:00",
+ "generated_at": "2026-12-01T21:18:06+00:00",
  "season": "2026",
  "week": 12,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,63 +33,11 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 74
+  "value": 60
  },
  "adds": [],
  "streamers": [],
  "rest": [
-  {
-   "player_id": "7562",
-   "name": "Tutu Atwell",
-   "pos": "WR",
-   "nfl_team": "LAR",
-   "age": 27,
-   "injury_status": null,
-   "proj": 4.2,
-   "score": 4.5,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 166,
-   "consensus_rank": "WR76",
-   "hot": null,
-   "value": 42,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
-    "capped": false,
-    "cap": 20,
-    "value_capped": false,
-    "contested_share": 0.5,
-    "teams_can_outbid": 6,
-    "examples": [
-     {
-      "name": "Tai Felton",
-      "week": 4,
-      "bid": 2,
-      "runner_up": null,
-      "proj": 4.2
-     },
-     {
-      "name": "Simi Fehoko",
-      "week": 12,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 4.0
-     },
-     {
-      "name": "Devontez Walker",
-      "week": 2,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 4.0
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
   {
    "player_id": "13322",
    "name": "Sam Roush",
@@ -101,10 +49,10 @@
    "score": 2.1,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 340,
+   "dynasty": 360,
    "consensus_rank": "TE53",
    "hot": 1,
-   "value": 85,
+   "value": 90,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -143,6 +91,58 @@
    "handcuff_for": null
   },
   {
+   "player_id": "7562",
+   "name": "Tutu Atwell",
+   "pos": "WR",
+   "nfl_team": "LAR",
+   "age": 27,
+   "injury_status": null,
+   "proj": 4.2,
+   "score": 4.5,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 162,
+   "consensus_rank": "WR76",
+   "hot": null,
+   "value": 40,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
+    "capped": false,
+    "cap": 20,
+    "value_capped": false,
+    "contested_share": 0.5,
+    "teams_can_outbid": 6,
+    "examples": [
+     {
+      "name": "Tai Felton",
+      "week": 4,
+      "bid": 2,
+      "runner_up": null,
+      "proj": 4.2
+     },
+     {
+      "name": "Simi Fehoko",
+      "week": 12,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 4.0
+     },
+     {
+      "name": "Devontez Walker",
+      "week": 2,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 4.0
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
    "player_id": "13075",
    "name": "Myles Price",
    "pos": "WR",
@@ -153,10 +153,10 @@
    "score": 2.7,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 304,
+   "dynasty": 315,
    "consensus_rank": "WR94",
    "hot": null,
-   "value": 76,
+   "value": 79,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -257,10 +257,10 @@
    "score": 3.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 95,
+   "dynasty": 88,
    "consensus_rank": "RB60",
    "hot": null,
-   "value": 24,
+   "value": 22,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -309,7 +309,7 @@
    "score": 2.4,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 6,
+   "dynasty": 3,
    "consensus_rank": "RB80",
    "hot": null,
    "value": 1,
@@ -361,10 +361,10 @@
    "score": 2.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 3,
+   "dynasty": 2,
    "consensus_rank": "TE59",
    "hot": null,
-   "value": 1,
+   "value": 0,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -455,7 +455,7 @@
    "handcuff_for": null
   }
  ],
- "free_agents_checked": 59,
+ "free_agents_checked": 60,
  "playoff_weeks": [
   15,
   16,
@@ -469,10 +469,10 @@
  "handcuffs": [
   {
    "starter": "Kyren Williams",
-   "backup": "Blake Corum",
+   "backup": "Kyren Williams",
    "team": "LAR",
-   "owner": "simonyangpp",
-   "injury_status": null
+   "owner": "you",
+   "injury_status": "Questionable"
   },
   {
    "starter": "Saquon Barkley",
