@@ -73,7 +73,24 @@ def run_waivers(client, snap, args, ctx, consensus):
     return rep
 
 
-def run_trades(client, snap, args, consensus=None):
+def run_playoffs(client, snap, args, ctx, schedule):
+    """Playoff race odds. Never fails the run."""
+    try:
+        from .playoffs import build_playoff_report
+        rep = build_playoff_report(client, snap, ctx, schedule)
+    except Exception as e:
+        print(f"Warning: playoff odds not updated ({e})", file=sys.stderr)
+        return None
+    if rep:
+        out = Path(args.out) / "playoffs_latest.json"
+        out.write_text(json.dumps(rep, indent=2), encoding="utf-8")
+        m = rep["me"]
+        print(f"Playoff race: {m['wins']}-{m['losses']}, rank {m['rank']}; playoffs {m['playoff_pct']:.0%}, "
+              f"bye {m['bye_pct']:.0%} ({rep['sims']} sims of weeks {rep['weeks_simulated']})")
+    return rep
+
+
+def run_trades(client, snap, args, consensus=None, schedule=None):
     """v2 trade finder. Never fails the weekly run. Returns (trades report, waivers report), either may be None."""
     from .consensus import fetch
     from .market import FC_URL
@@ -93,7 +110,7 @@ def run_trades(client, snap, args, consensus=None):
                                    return_context=True)
     except Exception as e:
         print(f"Warning: trade targets not updated ({e})", file=sys.stderr)
-        return None, None
+        return None, None, None
     Path(args.out, "trades_latest.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
     out = Path(args.trades)
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -107,7 +124,8 @@ def run_trades(client, snap, args, consensus=None):
     waivers = run_waivers(client, snap, args, ctx, consensus) if getattr(args, "waivers", None) else None
     for t in report["targets"][:3]:
         print(f"  {t['name']} ({t['owner']}): offer " + ", ".join(a["label"] for a in t["offer"]["assets"]))
-    return report, waivers
+    playoffs = run_playoffs(client, snap, args, ctx, schedule)
+    return report, waivers, playoffs
 
 
 def main(argv=None) -> int:
@@ -187,9 +205,9 @@ def main(argv=None) -> int:
     print(format_summary(snap))
     print(f"\nSaved {path}")
 
-    trades_rep = waivers_rep = None
+    trades_rep = waivers_rep = playoffs_rep = None
     if args.trades:
-        trades_rep, waivers_rep = run_trades(client, snap, args, consensus)
+        trades_rep, waivers_rep, playoffs_rep = run_trades(client, snap, args, consensus, schedule)
 
     if args.html:
         # index.html is the Today page; the full lineup sits beside it as lineup.html
@@ -199,7 +217,7 @@ def main(argv=None) -> int:
         html_path.parent.mkdir(parents=True, exist_ok=True)
         lineup_path = html_path.parent / "lineup.html"
         lineup_path.write_text(render(snap.to_dict()), encoding="utf-8")
-        html_path.write_text(render_today(snap.to_dict(), trades_rep, waivers_rep), encoding="utf-8")
+        html_path.write_text(render_today(snap.to_dict(), trades_rep, waivers_rep, playoffs_rep), encoding="utf-8")
         write_static(html_path.parent)
         print(f"Wrote {html_path} and {lineup_path}")
 

@@ -248,6 +248,69 @@ def _trade_card(trades: dict | None) -> str:
             f'<span class="gain">See offer &rarr;</span></div></a>')
 
 
+def _pct(x) -> str:
+    if x is None:
+        return "&ndash;"
+    if x >= 0.995:
+        return ">99%" if x < 1 else "100%"
+    if x <= 0.005:
+        return "<1%" if x > 0 else "0%"
+    return f"{x:.0%}"
+
+
+def _playoff_card(po: dict | None) -> str:
+    if not po:
+        return ""
+    me = po["me"]
+    tied = [r for r in po["standings"] if r["wins"] == me["wins"] and not r["me"]]
+    pos = f'{me["rank"]}{"th" if 10 <= me["rank"] % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(me["rank"] % 10, "th")}'
+    tie_s = f' (tied on record with {len(tied)} other team{"s" if len(tied) != 1 else ""})' if tied else ""
+    nxt = po["remaining"][0] if po["remaining"] else None
+    nxt_s = ""
+    if nxt and nxt["opponent"]:
+        live = " (in progress)" if nxt.get("in_progress") else ""
+        nxt_s = (f' Week {nxt["week"]}{live} vs {escape(nxt["opponent"])}: {_pct(nxt["win_pct"])} to win, '
+                 f'{nxt["my_proj"]:.0f}&ndash;{nxt["opp_proj"]:.0f} projected.')
+    swing = ""
+    if po.get("if_win_all") is not None and po.get("if_lose_all") is not None and po["remaining"]:
+        n = len(po["weeks_simulated"])
+        swing = (f' Win {"out" if n > 1 else "this week"}: {_pct(po["if_win_all"])}. '
+                 f'Lose {"out" if n > 1 else "this week"}: {_pct(po["if_lose_all"])}.')
+    bye = f' Bye (top {po["byes"]}): {_pct(me["bye_pct"])}.' if po.get("byes") else ""
+    weeks = po["weeks_simulated"]
+    left = f'{len(weeks)} regular-season week{"s" if len(weeks) != 1 else ""} left'
+    rows = "".join(
+        f'<tr{" class=me" if r["me"] else ""}><td>{r["rank"]}</td><td>{"<b>" if r["me"] else ""}{escape(r["name"])}'
+        f'{"</b>" if r["me"] else ""}</td><td class="r">{r["wins"]}-{r["losses"]}</td><td class="r">{r["fpts"]:,.0f}</td>'
+        f'<td class="r">{_pct(r["playoff_pct"])}</td>' + (f'<td class="r">{_pct(r["bye_pct"])}</td>' if po.get("byes") else "")
+        + '</tr>' for r in po["standings"])
+    cut = po["playoff_teams"]
+    sched = "".join(
+        f'<div class="row small"><span>Wk {x["week"]} vs {escape(x["opponent"] or "?")} ({x["opp_rank"]})</span>'
+        f'<span class="num">{x["my_proj"]:.0f}&ndash;{x["opp_proj"]:.0f} · {_pct(x["win_pct"])}</span></div>'
+        for x in po["remaining"] if x["opponent"])
+    return (f'<div class="card"><div class="row"><span class="label blue">Playoff race</span>'
+            f'<span class="sub small">{left}</span></div>'
+            f'<div class="title">{_pct(me["playoff_pct"])} to make the playoffs</div>'
+            f'<div class="body">{me["wins"]}-{me["losses"]}, {pos}{tie_s}. Top {cut} get in.{bye}{nxt_s}{swing}</div>'
+            f'<details style="margin-top:8px"><summary class="sub small" style="cursor:pointer">Standings and odds</summary>'
+            f'<table class="plain" style="margin-top:6px"><tr class="h"><td></td><td>Team</td><td class="r">W-L</td>'
+            f'<td class="r">PF</td><td class="r">Playoffs</td>' + ('<td class="r">Bye</td>' if po.get("byes") else "")
+            + f'</tr>{rows}</table>'
+            + (f'<div class="lines" style="margin-top:8px">{sched}</div>' if sched else "")
+            + f'<p class="sub small">{po["sims"]:,} simulations of the remaining weeks from Sleeper projections '
+            f'(blended with each team\'s season average){" and the weekly median game" if po.get("median_game") else ""}. '
+            f'Ties go to points for.</p></details></div>')
+
+
+def _trade_window_open(trades: dict | None) -> bool:
+    """False between the trade deadline and the end of the season: no point showing trade ideas."""
+    if not trades:
+        return False
+    dl, wk = trades.get("deadline_week"), trades.get("week")
+    return not (dl and wk and int(dl) < int(wk) <= 18)
+
+
 def _waiver_card(w: dict | None) -> str:
     if not w:
         return ""
@@ -286,7 +349,8 @@ def _grade_card(grades: list[dict]) -> str:
             f'<div class="title">{title}</div><div class="body">{body}</div></a>')
 
 
-def render_today(snap: dict, trades: dict | None = None, waivers: dict | None = None) -> str:
+def render_today(snap: dict, trades: dict | None = None, waivers: dict | None = None,
+                 playoffs: dict | None = None) -> str:
     """The home page (index.html): what needs doing, one card each."""
     sug = snap.get("suggestion")
     if not sug:
@@ -302,7 +366,9 @@ def render_today(snap: dict, trades: dict | None = None, waivers: dict | None = 
     hero = (f'<a class="hero {cls}" href="lineup.html"><div class="h-top"><span style="display:flex;align-items:center;gap:8px">'
             f'{icon("check" if not cls else "alert", 18, 2.4)}{top}</span><span style="font-weight:500">View &rarr;</span></div>'
             f'<div class="h-msg">{msg}</div>{moves}{_scoreboard(snap, in_hero=True)}</a>')
-    cards = "".join(c for c in (_trade_card(trades), _waiver_card(waivers), _grade_card(snap.get("grades") or [])) if c)
+    trade = _trade_card(trades) if _trade_window_open(trades) else ""
+    cards = "".join(c for c in (_playoff_card(playoffs), trade, _waiver_card(waivers),
+                                _grade_card(snap.get("grades") or [])) if c)
     body = (f'<div class="stack">{hero}' + (f'<div class="section">Worth a look</div>{cards}' if cards else "")
             + ui.footer(f'Updated {pt(snap.get("generated_at"), "%a %b %-d, %-I:%M %p PT")}.') + '</div>')
     return ui.page(f"Today &middot; Week {snap['week']}", "today", f"Week {snap['week']}{_record(trades)}", "Today",

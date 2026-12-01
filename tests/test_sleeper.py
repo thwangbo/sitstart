@@ -1165,3 +1165,54 @@ class GradingFreezeTests(unittest.TestCase):
                 "bench": [card("b", "WR", 5)]}
         g = grade_week(snap, {"starters": ["a"], "players_points": {"a": 3, "b": 20}})
         self.assertEqual((g["you"], g["app"], g["best"]), (3, 3, 20))
+
+
+class PlayoffTests(unittest.TestCase):
+    def test_best_total_fills_strict_slots_first(self):
+        from sitstart.playoffs import best_total
+        pos = {"q1": "QB", "q2": "QB", "r1": "RB", "w1": "WR"}
+        pts = {"q1": 20, "q2": 15, "r1": 10, "w1": 8}
+        self.assertEqual(best_total(pos, ["QB", "RB", "SUPER_FLEX"], pts, pos), 45)
+
+    def test_simulation_odds(self):
+        from sitstart.playoffs import simulate
+        teams = {1: {"wins": 10, "fpts": 1000}, 2: {"wins": 9, "fpts": 900}, 3: {"wins": 2, "fpts": 700},
+                 4: {"wins": 1, "fpts": 600}}
+        wk = {"week": 13, "mean": {1: 100, 2: 100, 3: 100, 4: 100}, "sd": {1: 20, 2: 20, 3: 20, 4: 20},
+              "pairs": [(1, 3), (2, 4)]}
+        res = simulate(teams, [wk], playoff_teams=2, byes=0, median_game=False, me=2, sims=2000)
+        self.assertEqual(res["playoff_pct"][1], 1.0)         # 10 wins can't be caught with one week left
+        self.assertEqual(res["playoff_pct"][2], 1.0)
+        self.assertEqual(res["playoff_pct"][4], 0.0)
+        self.assertAlmostEqual(res["game_win"][13], 0.5, delta=0.05)
+
+    def test_median_game_adds_a_win_to_top_half(self):
+        from sitstart.playoffs import simulate
+        teams = {1: {"wins": 5, "fpts": 0}, 2: {"wins": 5, "fpts": 0}}
+        wk = {"week": 13, "mean": {1: 150, 2: 50}, "sd": {1: 1, 2: 1}, "pairs": [(1, 2)]}
+        res = simulate(teams, [wk], playoff_teams=1, byes=0, median_game=True, me=1, sims=200)
+        self.assertEqual(res["avg_wins"][1], 7.0)
+        self.assertEqual(res["if_win_all"], 1.0)
+
+
+class PlayoffCardTests(unittest.TestCase):
+    def test_card_and_trade_card_hidden_after_deadline(self):
+        from sitstart.page import _playoff_card, _trade_window_open
+        po = {"me": {"wins": 15, "losses": 7, "rank": 5, "playoff_pct": 0.62, "bye_pct": 0.08, "me": True},
+              "standings": [{"roster_id": 1, "name": "Leader", "wins": 18, "losses": 4, "fpts": 2100.0, "rank": 1,
+                             "playoff_pct": 1.0, "bye_pct": 0.9, "me": False},
+                            {"roster_id": 8, "name": "Tim", "wins": 15, "losses": 7, "fpts": 1900.0, "rank": 5,
+                             "playoff_pct": 0.62, "bye_pct": 0.08, "me": True},
+                            {"roster_id": 3, "name": "Rival", "wins": 15, "losses": 7, "fpts": 1880.0, "rank": 6,
+                             "playoff_pct": 0.5, "bye_pct": 0.05, "me": False}],
+              "remaining": [{"week": 13, "opponent": "Rival", "opp_rank": 6, "my_proj": 110.2, "opp_proj": 104.9,
+                             "win_pct": 0.58, "in_progress": False}],
+              "weeks_simulated": [13, 14], "playoff_teams": 6, "byes": 2, "sims": 10000, "median_game": True,
+              "if_win_all": 0.91, "if_lose_all": 0.18}
+        html = _playoff_card(po)
+        for s in ("62% to make the playoffs", "15-7, 5th (tied on record with 1 other team)", "Top 6 get in",
+                  "Bye (top 2): 8%", "Week 13 vs Rival: 58% to win", "Win out: 91%", "Lose out: 18%", "Standings and odds"):
+            self.assertIn(s, html)
+        self.assertFalse(_trade_window_open({"deadline_week": 12, "week": 13}))
+        self.assertTrue(_trade_window_open({"deadline_week": 12, "week": 12}))
+        self.assertTrue(_trade_window_open({"deadline_week": 12, "week": 1}))
