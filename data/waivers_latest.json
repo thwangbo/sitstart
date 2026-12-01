@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T07:15:18+00:00",
+ "generated_at": "2026-12-01T07:17:36+00:00",
  "season": "2026",
  "week": 12,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 86
+  "value": 74
  },
  "adds": [],
  "streamers": [],
@@ -49,10 +49,10 @@
    "score": 4.5,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 160,
+   "dynasty": 166,
    "consensus_rank": "WR76",
    "hot": null,
-   "value": 40,
+   "value": 42,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -86,7 +86,9 @@
       "proj": 4.0
      }
     ]
-   }
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
   },
   {
    "player_id": "13322",
@@ -99,10 +101,10 @@
    "score": 2.1,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 330,
+   "dynasty": 340,
    "consensus_rank": "TE53",
    "hot": 1,
-   "value": 82,
+   "value": 85,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -136,7 +138,61 @@
       "proj": 3.0
      }
     ]
-   }
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
+   "player_id": "13075",
+   "name": "Myles Price",
+   "pos": "WR",
+   "nfl_team": "MIN",
+   "age": 24,
+   "injury_status": null,
+   "proj": 2.2,
+   "score": 2.7,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 304,
+   "consensus_rank": "WR94",
+   "hot": null,
+   "value": 76,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 20,
+    "value_capped": false,
+    "contested_share": 0.25,
+    "teams_can_outbid": 6,
+    "examples": [
+     {
+      "name": "Calvin Ridley",
+      "week": 5,
+      "bid": 4,
+      "runner_up": null,
+      "proj": 2.2
+     },
+     {
+      "name": "Jacob Cowing",
+      "week": 3,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 2.3
+     },
+     {
+      "name": "Darius Cooper",
+      "week": 3,
+      "bid": 1,
+      "runner_up": null,
+      "proj": 1.9
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
   },
   {
    "player_id": "2359",
@@ -186,107 +242,9 @@
       "proj": 4.5
      }
     ]
-   }
-  },
-  {
-   "player_id": "13075",
-   "name": "Myles Price",
-   "pos": "WR",
-   "nfl_team": "MIN",
-   "age": 24,
-   "injury_status": null,
-   "proj": 2.2,
-   "score": 2.7,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 292,
-   "consensus_rank": "WR94",
-   "hot": null,
-   "value": 73,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 20,
-    "value_capped": false,
-    "contested_share": 0.25,
-    "teams_can_outbid": 6,
-    "examples": [
-     {
-      "name": "Calvin Ridley",
-      "week": 5,
-      "bid": 4,
-      "runner_up": null,
-      "proj": 2.2
-     },
-     {
-      "name": "Jacob Cowing",
-      "week": 3,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.3
-     },
-     {
-      "name": "Darius Cooper",
-      "week": 3,
-      "bid": 1,
-      "runner_up": null,
-      "proj": 1.9
-     }
-    ]
-   }
-  },
-  {
-   "player_id": "8208",
-   "name": "Tyler Badie",
-   "pos": "RB",
-   "nfl_team": "DEN",
-   "age": 26,
-   "injury_status": null,
-   "proj": 4.3,
-   "score": 2.4,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 10,
-   "consensus_rank": "RB80",
-   "hot": null,
-   "value": 3,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 20,
-    "value_capped": false,
-    "contested_share": 0.12,
-    "teams_can_outbid": 6,
-    "examples": [
-     {
-      "name": "Pierre Strong Jr.",
-      "week": 5,
-      "bid": 1,
-      "runner_up": null,
-      "proj": 4.3
-     },
-     {
-      "name": "Jaydn Ott",
-      "week": 11,
-      "bid": 5,
-      "runner_up": null,
-      "proj": 4.5
-     },
-     {
-      "name": "Jashaun Corbin",
-      "week": 11,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 4.0
-     }
-    ]
-   }
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
   },
   {
    "player_id": "11370",
@@ -299,10 +257,10 @@
    "score": 3.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 77,
+   "dynasty": 95,
    "consensus_rank": "RB60",
    "hot": null,
-   "value": 19,
+   "value": 24,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -336,7 +294,61 @@
       "proj": 4.0
      }
     ]
-   }
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
+   "player_id": "8208",
+   "name": "Tyler Badie",
+   "pos": "RB",
+   "nfl_team": "DEN",
+   "age": 26,
+   "injury_status": null,
+   "proj": 4.3,
+   "score": 2.4,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 6,
+   "consensus_rank": "RB80",
+   "hot": null,
+   "value": 1,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 20,
+    "value_capped": false,
+    "contested_share": 0.12,
+    "teams_can_outbid": 6,
+    "examples": [
+     {
+      "name": "Pierre Strong Jr.",
+      "week": 5,
+      "bid": 1,
+      "runner_up": null,
+      "proj": 4.3
+     },
+     {
+      "name": "Jaydn Ott",
+      "week": 11,
+      "bid": 5,
+      "runner_up": null,
+      "proj": 4.5
+     },
+     {
+      "name": "Jashaun Corbin",
+      "week": 11,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 4.0
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
   },
   {
    "player_id": "3202",
@@ -349,7 +361,7 @@
    "score": 2.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 4,
+   "dynasty": 3,
    "consensus_rank": "TE59",
    "hot": null,
    "value": 1,
@@ -386,7 +398,9 @@
       "proj": 3.5
      }
     ]
-   }
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
   },
   {
    "player_id": "6001",
@@ -436,8 +450,20 @@
       "proj": 3.6
      }
     ]
-   }
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
   }
  ],
- "free_agents_checked": 58
+ "free_agents_checked": 59,
+ "playoff_weeks": [
+  15,
+  16,
+  17
+ ],
+ "my_rbs": [
+  "Jaylen Warren",
+  "Kyren Williams",
+  "Saquon Barkley"
+ ]
 }
