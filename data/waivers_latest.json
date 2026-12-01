@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T22:52:27+00:00",
+ "generated_at": "2026-12-01T07:12:59+00:00",
  "season": "2026",
  "week": 12,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -31,13 +31,63 @@
   "max_bid": 86
  },
  "drop": {
-  "player_id": "4098",
-  "name": "Kareem Hunt",
-  "value": 25
+  "player_id": "7090",
+  "name": "Darnell Mooney",
+  "value": 86
  },
  "adds": [],
  "streamers": [],
  "rest": [
+  {
+   "player_id": "7562",
+   "name": "Tutu Atwell",
+   "pos": "WR",
+   "nfl_team": "LAR",
+   "age": 27,
+   "injury_status": null,
+   "proj": 4.2,
+   "score": 4.5,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 160,
+   "consensus_rank": "WR76",
+   "hot": null,
+   "value": 40,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
+    "capped": false,
+    "cap": 20,
+    "value_capped": false,
+    "contested_share": 0.5,
+    "teams_can_outbid": 6,
+    "examples": [
+     {
+      "name": "Tai Felton",
+      "week": 4,
+      "bid": 2,
+      "runner_up": null,
+      "proj": 4.2
+     },
+     {
+      "name": "Simi Fehoko",
+      "week": 12,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 4.0
+     },
+     {
+      "name": "Devontez Walker",
+      "week": 2,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 4.0
+     }
+    ]
+   }
+  },
   {
    "player_id": "13322",
    "name": "Sam Roush",
@@ -49,10 +99,10 @@
    "score": 2.1,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 339,
-   "consensus_rank": "TE54",
-   "hot": 7,
-   "value": 85,
+   "dynasty": 330,
+   "consensus_rank": "TE53",
+   "hot": 1,
+   "value": 82,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -89,56 +139,6 @@
    }
   },
   {
-   "player_id": "13075",
-   "name": "Myles Price",
-   "pos": "WR",
-   "nfl_team": "MIN",
-   "age": 24,
-   "injury_status": null,
-   "proj": 2.2,
-   "score": 2.7,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 306,
-   "consensus_rank": "WR95",
-   "hot": null,
-   "value": 76,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 20,
-    "value_capped": false,
-    "contested_share": 0.25,
-    "teams_can_outbid": 6,
-    "examples": [
-     {
-      "name": "Calvin Ridley",
-      "week": 5,
-      "bid": 4,
-      "runner_up": null,
-      "proj": 2.2
-     },
-     {
-      "name": "Jacob Cowing",
-      "week": 3,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.3
-     },
-     {
-      "name": "Darius Cooper",
-      "week": 3,
-      "bid": 1,
-      "runner_up": null,
-      "proj": 1.9
-     }
-    ]
-   }
-  },
-  {
    "player_id": "2359",
    "name": "Ameer Abdullah",
    "pos": "RB",
@@ -150,7 +150,7 @@
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "RB62",
+   "consensus_rank": "RB61",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -189,6 +189,56 @@
    }
   },
   {
+   "player_id": "13075",
+   "name": "Myles Price",
+   "pos": "WR",
+   "nfl_team": "MIN",
+   "age": 24,
+   "injury_status": null,
+   "proj": 2.2,
+   "score": 2.7,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 292,
+   "consensus_rank": "WR94",
+   "hot": null,
+   "value": 73,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 20,
+    "value_capped": false,
+    "contested_share": 0.25,
+    "teams_can_outbid": 6,
+    "examples": [
+     {
+      "name": "Calvin Ridley",
+      "week": 5,
+      "bid": 4,
+      "runner_up": null,
+      "proj": 2.2
+     },
+     {
+      "name": "Jacob Cowing",
+      "week": 3,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 2.3
+     },
+     {
+      "name": "Darius Cooper",
+      "week": 3,
+      "bid": 1,
+      "runner_up": null,
+      "proj": 1.9
+     }
+    ]
+   }
+  },
+  {
    "player_id": "8208",
    "name": "Tyler Badie",
    "pos": "RB",
@@ -196,13 +246,13 @@
    "age": 26,
    "injury_status": null,
    "proj": 4.3,
-   "score": 2.5,
+   "score": 2.4,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 9,
+   "dynasty": 10,
    "consensus_rank": "RB80",
    "hot": null,
-   "value": 2,
+   "value": 3,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -246,13 +296,13 @@
    "age": 26,
    "injury_status": null,
    "proj": 3.6,
-   "score": 3.7,
+   "score": 3.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 56,
+   "dynasty": 77,
    "consensus_rank": "RB60",
    "hot": null,
-   "value": 14,
+   "value": 19,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -299,8 +349,8 @@
    "score": 2.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 5,
-   "consensus_rank": "TE60",
+   "dynasty": 4,
+   "consensus_rank": "TE59",
    "hot": null,
    "value": 1,
    "tier": "depth",
@@ -339,56 +389,6 @@
    }
   },
   {
-   "player_id": "6271",
-   "name": "Olamide Zaccheaus",
-   "pos": "WR",
-   "nfl_team": "ATL",
-   "age": 29,
-   "injury_status": null,
-   "proj": 3.3,
-   "score": 3.0,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 10,
-   "consensus_rank": "WR104",
-   "hot": null,
-   "value": 2,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "He wouldn't start for you and has little trade value, so $1 at most. 4 of 8 similar claims drew competing bids; $2 or less was enough to beat 3 in 4 of the runners-up.",
-    "capped": false,
-    "cap": 20,
-    "value_capped": true,
-    "contested_share": 0.5,
-    "teams_can_outbid": 6,
-    "examples": [
-     {
-      "name": "Reggie Virgil",
-      "week": 9,
-      "bid": 0,
-      "runner_up": 0,
-      "proj": 3.4
-     },
-     {
-      "name": "Anthony Gould",
-      "week": 10,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.5
-     },
-     {
-      "name": "Jalen Brooks",
-      "week": 5,
-      "bid": 3,
-      "runner_up": 2,
-      "proj": 2.9
-     }
-    ]
-   }
-  },
-  {
    "player_id": "6001",
    "name": "Drew Sample",
    "pos": "TE",
@@ -400,7 +400,7 @@
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "TE49",
+   "consensus_rank": "TE48",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -439,5 +439,5 @@
    }
   }
  ],
- "free_agents_checked": 59
+ "free_agents_checked": 58
 }

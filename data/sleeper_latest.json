@@ -116,7 +116,7 @@
     "roster_id": 8,
     "owner_id": "323909730877583360",
     "display_name": "thwangbo",
-    "team_name": "thwangbo",
+    "team_name": "Welcome Home Josh",
     "user_id": "323909730877583360"
   },
   "lineup": [
@@ -171,8 +171,8 @@
         "proj_pts": 11.81,
         "proj_pts_sleeper_half": 11.79,
         "consensus_rank": "RB18",
-        "expert_pts": 12.78,
-        "score": 12.29,
+        "expert_pts": 12.8,
+        "score": 12.3,
         "bye": false,
         "opponent": "vs DEN",
         "kickoff_utc": "2026-11-27T20:00:00+00:00",
@@ -182,7 +182,7 @@
         "usage_trend": -5.9,
         "stat_pts": 8.83,
         "stat_adj": -0.15,
-        "score_with_stats": 10.45
+        "score_with_stats": 10.46
       },
       "empty": false,
       "locked": true,
@@ -200,7 +200,7 @@
         "team": "LAR",
         "age": 26,
         "years_exp": 4,
-        "injury_status": null,
+        "injury_status": "Questionable",
         "status": "Active",
         "proj_pts": 13.25,
         "proj_pts_sleeper_half": 13.27,
@@ -341,8 +341,8 @@
         "proj_pts": 7.87,
         "proj_pts_sleeper_half": 7.87,
         "consensus_rank": "TE7",
-        "expert_pts": 8.78,
-        "score": 8.32,
+        "expert_pts": 8.75,
+        "score": 8.31,
         "bye": false,
         "opponent": "@ BUF",
         "kickoff_utc": "2026-11-27T01:20:00+00:00",
@@ -351,7 +351,7 @@
         "xfp": 9.14,
         "usage_trend": -2.4,
         "stat_pts": 9.14,
-        "stat_adj": 0.099,
+        "stat_adj": 0.1,
         "score_with_stats": 9.14
       },
       "empty": false,
@@ -409,8 +409,8 @@
         "proj_pts": 13.14,
         "proj_pts_sleeper_half": 13.15,
         "consensus_rank": "QB18",
-        "expert_pts": 15.22,
-        "score": 14.18,
+        "expert_pts": 15.23,
+        "score": 14.19,
         "bye": false,
         "opponent": "@ HOU",
         "kickoff_utc": "2026-11-29T18:00:00+00:00",
@@ -420,7 +420,7 @@
         "usage_trend": -5.2,
         "stat_pts": 17.36,
         "stat_adj": 0.15,
-        "score_with_stats": 16.31
+        "score_with_stats": 16.32
       },
       "empty": false,
       "locked": true,
@@ -428,34 +428,6 @@
     }
   ],
   "bench": [
-    {
-      "player_id": "11564",
-      "name": "Drake Maye",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "team": "NE",
-      "age": 24,
-      "years_exp": 2,
-      "injury_status": "Out",
-      "status": "Active",
-      "proj_pts": 0.0,
-      "proj_pts_sleeper_half": null,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 0.0,
-      "bye": false,
-      "opponent": "@ LAC",
-      "kickoff_utc": "2026-11-29T21:05:00+00:00",
-      "implied_total": 19.8,
-      "locked": true,
-      "xfp": 9.7,
-      "usage_trend": -5.9,
-      "stat_pts": 9.25,
-      "stat_adj": null,
-      "score_with_stats": 0.0
-    },
     {
       "player_id": "13324",
       "name": "Matt Hibner",
@@ -470,16 +442,16 @@
       "status": "Active",
       "proj_pts": 1.88,
       "proj_pts_sleeper_half": 1.87,
-      "consensus_rank": "TE52",
-      "expert_pts": 1.88,
-      "score": 1.88,
+      "consensus_rank": "TE51",
+      "expert_pts": 2.0,
+      "score": 1.94,
       "bye": false,
       "opponent": "@ HOU",
       "kickoff_utc": "2026-11-29T18:00:00+00:00",
       "implied_total": 20.5,
       "locked": true,
       "stat_adj": null,
-      "score_with_stats": 1.88
+      "score_with_stats": 1.94
     },
     {
       "player_id": "9753",
@@ -531,34 +503,9 @@
       "kickoff_utc": "2026-11-26T01:00:00+00:00",
       "implied_total": 20.5,
       "locked": true,
-      "xfp": 14.21,
+      "xfp": 14.24,
       "usage_trend": null,
-      "stat_pts": 13.78,
-      "stat_adj": null,
-      "score_with_stats": 0.0
-    },
-    {
-      "player_id": "4098",
-      "name": "Kareem Hunt",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": null,
-      "age": 30,
-      "years_exp": 9,
-      "injury_status": null,
-      "status": "Active",
-      "proj_pts": 0.0,
-      "proj_pts_sleeper_half": null,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 0.0,
-      "bye": false,
-      "opponent": null,
-      "kickoff_utc": null,
-      "implied_total": null,
-      "locked": false,
+      "stat_pts": 13.81,
       "stat_adj": null,
       "score_with_stats": 0.0
     },
@@ -576,9 +523,9 @@
       "status": "Active",
       "proj_pts": 5.71,
       "proj_pts_sleeper_half": 5.74,
-      "consensus_rank": "WR54",
-      "expert_pts": 5.71,
-      "score": 5.71,
+      "consensus_rank": "WR53",
+      "expert_pts": 5.92,
+      "score": 5.81,
       "bye": false,
       "opponent": "@ PIT",
       "kickoff_utc": "2026-11-27T20:00:00+00:00",
@@ -588,7 +535,35 @@
       "usage_trend": 2.3,
       "stat_pts": 7.28,
       "stat_adj": 0.15,
-      "score_with_stats": 6.57
+      "score_with_stats": 6.68
+    },
+    {
+      "player_id": "4984",
+      "name": "Josh Allen",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "BUF",
+      "age": 30,
+      "years_exp": 8,
+      "injury_status": null,
+      "status": "Active",
+      "proj_pts": 20.18,
+      "proj_pts_sleeper_half": 20.19,
+      "consensus_rank": "QB3",
+      "expert_pts": 21.33,
+      "score": 20.75,
+      "bye": false,
+      "opponent": "vs KC",
+      "kickoff_utc": "2026-11-27T01:20:00+00:00",
+      "implied_total": 24.8,
+      "locked": true,
+      "xfp": 23.17,
+      "usage_trend": -6.4,
+      "stat_pts": 24.77,
+      "stat_adj": 0.15,
+      "score_with_stats": 23.86
     },
     {
       "player_id": "11625",
@@ -660,9 +635,9 @@
       "status": "Active",
       "proj_pts": 9.86,
       "proj_pts_sleeper_half": 9.82,
-      "consensus_rank": "RB28",
-      "expert_pts": 10.13,
-      "score": 10.0,
+      "consensus_rank": "RB29",
+      "expert_pts": 10.01,
+      "score": 9.93,
       "bye": false,
       "opponent": "vs BAL",
       "kickoff_utc": "2026-11-29T18:00:00+00:00",
@@ -671,7 +646,7 @@
       "xfp": 9.99,
       "usage_trend": 4.4,
       "stat_pts": 11.19,
-      "stat_adj": 0.119,
+      "stat_adj": 0.127,
       "score_with_stats": 11.19
     },
     {
@@ -717,8 +692,8 @@
       "proj_pts": 2.31,
       "proj_pts_sleeper_half": 2.26,
       "consensus_rank": "RB75",
-      "expert_pts": 1.0,
-      "score": 1.66,
+      "expert_pts": 0.94,
+      "score": 1.62,
       "bye": false,
       "opponent": "vs NYJ",
       "kickoff_utc": "2026-11-29T18:00:00+00:00",
@@ -727,7 +702,7 @@
       "xfp": 1.83,
       "usage_trend": -0.8,
       "stat_pts": 1.61,
-      "stat_adj": -0.03,
+      "stat_adj": -0.006,
       "score_with_stats": 1.61
     },
     {
@@ -745,8 +720,8 @@
       "proj_pts": 7.97,
       "proj_pts_sleeper_half": 7.93,
       "consensus_rank": "WR37",
-      "expert_pts": 7.32,
-      "score": 7.64,
+      "expert_pts": 7.2,
+      "score": 7.58,
       "bye": false,
       "opponent": "vs TEN",
       "kickoff_utc": "2026-11-29T18:00:00+00:00",
@@ -755,7 +730,7 @@
       "xfp": 6.78,
       "usage_trend": 7.2,
       "stat_pts": 8.14,
-      "stat_adj": 0.065,
+      "stat_adj": 0.074,
       "score_with_stats": 8.14
     },
     {
@@ -772,9 +747,9 @@
       "status": "Active",
       "proj_pts": 3.56,
       "proj_pts_sleeper_half": 3.6,
-      "consensus_rank": "WR88",
-      "expert_pts": 3.64,
-      "score": 3.6,
+      "consensus_rank": "WR87",
+      "expert_pts": 3.7,
+      "score": 3.63,
       "bye": false,
       "opponent": "@ IND",
       "kickoff_utc": "2026-11-29T18:00:00+00:00",
@@ -784,7 +759,7 @@
       "usage_trend": 3.4,
       "stat_pts": 7.86,
       "stat_adj": 0.15,
-      "score_with_stats": 4.14
+      "score_with_stats": 4.17
     },
     {
       "player_id": "11292",
@@ -857,8 +832,8 @@
       "proj_pts": 8.81,
       "proj_pts_sleeper_half": 8.78,
       "consensus_rank": "TE16",
-      "expert_pts": 6.88,
-      "score": 7.85,
+      "expert_pts": 6.92,
+      "score": 7.87,
       "bye": false,
       "opponent": "@ DAL",
       "kickoff_utc": "2026-11-26T21:30:00+00:00",
@@ -868,7 +843,7 @@
       "usage_trend": -2.1,
       "stat_pts": 4.03,
       "stat_adj": -0.15,
-      "score_with_stats": 6.67
+      "score_with_stats": 6.69
     },
     {
       "player_id": "13670",
@@ -880,13 +855,13 @@
       "team": "ARI",
       "age": 23,
       "years_exp": 0,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active",
       "proj_pts": 1.65,
       "proj_pts_sleeper_half": 1.67,
-      "consensus_rank": "WR83",
-      "expert_pts": 3.92,
-      "score": 2.79,
+      "consensus_rank": "WR82",
+      "expert_pts": 4.04,
+      "score": 2.84,
       "bye": false,
       "opponent": "vs WAS",
       "kickoff_utc": "2026-11-29T21:25:00+00:00",
@@ -896,7 +871,7 @@
       "usage_trend": null,
       "stat_pts": 3.68,
       "stat_adj": 0.15,
-      "score_with_stats": 3.21
+      "score_with_stats": 3.27
     },
     {
       "player_id": "4066",
@@ -912,9 +887,9 @@
       "status": "Active",
       "proj_pts": 4.04,
       "proj_pts_sleeper_half": 4.06,
-      "consensus_rank": "TE32",
-      "expert_pts": 4.26,
-      "score": 4.15,
+      "consensus_rank": "TE31",
+      "expert_pts": 4.44,
+      "score": 4.24,
       "bye": false,
       "opponent": "@ PIT",
       "kickoff_utc": "2026-11-27T20:00:00+00:00",
@@ -924,35 +899,35 @@
       "usage_trend": 5.1,
       "stat_pts": 6.92,
       "stat_adj": 0.15,
-      "score_with_stats": 4.77
+      "score_with_stats": 4.88
     },
     {
-      "player_id": "9493",
-      "name": "Puka Nacua",
-      "position": "WR",
+      "player_id": "5967",
+      "name": "Tony Pollard",
+      "position": "RB",
       "fantasy_positions": [
-        "WR"
+        "RB"
       ],
-      "team": "LAR",
-      "age": 25,
-      "years_exp": 3,
-      "injury_status": "IR",
-      "status": "Inactive",
-      "proj_pts": 0.0,
-      "proj_pts_sleeper_half": null,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 0.0,
+      "team": "TEN",
+      "age": 29,
+      "years_exp": 7,
+      "injury_status": null,
+      "status": "Active",
+      "proj_pts": 12.5,
+      "proj_pts_sleeper_half": 12.48,
+      "consensus_rank": "RB19",
+      "expert_pts": 12.5,
+      "score": 12.5,
       "bye": false,
-      "opponent": "vs GB",
-      "kickoff_utc": "2026-11-26T01:00:00+00:00",
-      "implied_total": 23.0,
+      "opponent": "@ JAX",
+      "kickoff_utc": "2026-11-29T18:00:00+00:00",
+      "implied_total": 17.0,
       "locked": true,
-      "xfp": 19.64,
-      "usage_trend": 8.5,
-      "stat_pts": 20.19,
-      "stat_adj": null,
-      "score_with_stats": 0.0
+      "xfp": 14.65,
+      "usage_trend": -6.6,
+      "stat_pts": 13.04,
+      "stat_adj": 0.043,
+      "score_with_stats": 13.04
     },
     {
       "player_id": "11630",
@@ -968,9 +943,9 @@
       "status": "Active",
       "proj_pts": 3.17,
       "proj_pts_sleeper_half": 3.13,
-      "consensus_rank": "WR81",
-      "expert_pts": 4.04,
-      "score": 3.6,
+      "consensus_rank": "WR80",
+      "expert_pts": 4.22,
+      "score": 3.69,
       "bye": false,
       "opponent": "vs DEN",
       "kickoff_utc": "2026-11-27T20:00:00+00:00",
@@ -980,7 +955,7 @@
       "usage_trend": -2.7,
       "stat_pts": 5.38,
       "stat_adj": 0.15,
-      "score_with_stats": 4.14
+      "score_with_stats": 4.24
     },
     {
       "player_id": "5872",
@@ -992,7 +967,7 @@
       "team": "SF",
       "age": 30,
       "years_exp": 7,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active",
       "proj_pts": 6.71,
       "proj_pts_sleeper_half": 6.77,
@@ -1039,6 +1014,34 @@
       "score_with_stats": 9.05
     },
     {
+      "player_id": "6801",
+      "name": "Tee Higgins",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "CIN",
+      "age": 27,
+      "years_exp": 6,
+      "injury_status": "Out",
+      "status": "Active",
+      "proj_pts": 0.0,
+      "proj_pts_sleeper_half": null,
+      "consensus_rank": null,
+      "expert_pts": null,
+      "score": 0.0,
+      "bye": false,
+      "opponent": "vs NO",
+      "kickoff_utc": "2026-11-29T18:00:00+00:00",
+      "implied_total": 28.5,
+      "locked": true,
+      "xfp": 8.32,
+      "usage_trend": -8.7,
+      "stat_pts": 9.6,
+      "stat_adj": null,
+      "score_with_stats": 0.0
+    },
+    {
       "player_id": "13270",
       "name": "CJ Daniels",
       "position": "WR",
@@ -1052,16 +1055,16 @@
       "status": "Active",
       "proj_pts": 4.36,
       "proj_pts_sleeper_half": 4.36,
-      "consensus_rank": "WR74",
-      "expert_pts": 4.7,
-      "score": 4.53,
+      "consensus_rank": "WR73",
+      "expert_pts": 4.86,
+      "score": 4.61,
       "bye": false,
       "opponent": "vs GB",
       "kickoff_utc": "2026-11-26T01:00:00+00:00",
       "implied_total": 23.0,
       "locked": true,
       "stat_adj": null,
-      "score_with_stats": 4.53
+      "score_with_stats": 4.61
     },
     {
       "player_id": "8136",
@@ -1078,8 +1081,8 @@
       "proj_pts": 4.19,
       "proj_pts_sleeper_half": 4.19,
       "consensus_rank": "RB51",
-      "expert_pts": 5.36,
-      "score": 4.78,
+      "expert_pts": 5.28,
+      "score": 4.74,
       "bye": false,
       "opponent": "@ ARI",
       "kickoff_utc": "2026-11-29T21:25:00+00:00",
@@ -1089,7 +1092,7 @@
       "usage_trend": -5.0,
       "stat_pts": 8.71,
       "stat_adj": 0.15,
-      "score_with_stats": 5.5
+      "score_with_stats": 5.45
     },
     {
       "player_id": "8119",
@@ -1168,24 +1171,24 @@
           "years_exp": 0,
           "injury_status": null,
           "status": "Active",
-          "proj_pts": 12.48,
-          "proj_pts_sleeper_half": 12.47,
+          "proj_pts": 12.19,
+          "proj_pts_sleeper_half": 12.2,
           "consensus_rank": "QB24",
           "expert_pts": 14.0,
-          "score": 13.24,
+          "score": 13.09,
           "bye": false,
           "opponent": "@ CLE",
           "kickoff_utc": "2026-11-30T01:20:00+00:00",
-          "implied_total": 15.8,
-          "locked": false,
+          "implied_total": 15.5,
+          "locked": true,
           "xfp": 12.24,
           "usage_trend": null,
-          "stat_pts": 10.56,
+          "stat_pts": 10.48,
           "stat_adj": -0.15,
-          "score_with_stats": 11.25
+          "score_with_stats": 11.13
         },
         "empty": false,
-        "locked": false,
+        "locked": true,
         "flag": null
       },
       {
@@ -1239,8 +1242,8 @@
           "proj_pts": 17.49,
           "proj_pts_sleeper_half": 17.46,
           "consensus_rank": "RB2",
-          "expert_pts": 19.19,
-          "score": 18.34,
+          "expert_pts": 19.23,
+          "score": 18.36,
           "bye": false,
           "opponent": "@ BUF",
           "kickoff_utc": "2026-11-27T01:20:00+00:00",
@@ -1250,7 +1253,7 @@
           "usage_trend": 15.2,
           "stat_pts": 14.57,
           "stat_adj": -0.15,
-          "score_with_stats": 15.59
+          "score_with_stats": 15.61
         },
         "empty": false,
         "locked": true,
@@ -1272,9 +1275,9 @@
           "status": "Active",
           "proj_pts": 5.19,
           "proj_pts_sleeper_half": 5.17,
-          "consensus_rank": "WR96",
-          "expert_pts": 2.99,
-          "score": 4.09,
+          "consensus_rank": "WR95",
+          "expert_pts": 3.17,
+          "score": 4.18,
           "bye": false,
           "opponent": "@ LAC",
           "kickoff_utc": "2026-11-29T21:05:00+00:00",
@@ -1283,7 +1286,7 @@
           "xfp": 3.8,
           "usage_trend": 0.4,
           "stat_pts": 3.63,
-          "stat_adj": -0.112,
+          "stat_adj": -0.132,
           "score_with_stats": 3.63
         },
         "empty": false,
@@ -1306,9 +1309,9 @@
           "status": "Active",
           "proj_pts": 6.67,
           "proj_pts_sleeper_half": 6.67,
-          "consensus_rank": "WR56",
-          "expert_pts": 5.69,
-          "score": 6.18,
+          "consensus_rank": "WR55",
+          "expert_pts": 5.68,
+          "score": 6.17,
           "bye": false,
           "opponent": "@ IND",
           "kickoff_utc": "2026-11-29T18:00:00+00:00",
@@ -1317,7 +1320,7 @@
           "xfp": 6.83,
           "usage_trend": -0.4,
           "stat_pts": 7.02,
-          "stat_adj": 0.136,
+          "stat_adj": 0.138,
           "score_with_stats": 7.02
         },
         "empty": false,
@@ -1409,8 +1412,8 @@
           "proj_pts": 6.02,
           "proj_pts_sleeper_half": 6.03,
           "consensus_rank": "RB48",
-          "expert_pts": 5.63,
-          "score": 5.82,
+          "expert_pts": 5.52,
+          "score": 5.77,
           "bye": false,
           "opponent": "@ ARI",
           "kickoff_utc": "2026-11-29T21:25:00+00:00",
@@ -1420,7 +1423,7 @@
           "usage_trend": 2.3,
           "stat_pts": 7.48,
           "stat_adj": 0.15,
-          "score_with_stats": 6.69
+          "score_with_stats": 6.64
         },
         "empty": false,
         "locked": true,
@@ -1442,9 +1445,9 @@
           "status": "Active",
           "proj_pts": 5.92,
           "proj_pts_sleeper_half": 5.89,
-          "consensus_rank": "WR76",
-          "expert_pts": 4.62,
-          "score": 5.27,
+          "consensus_rank": "WR75",
+          "expert_pts": 4.7,
+          "score": 5.31,
           "bye": false,
           "opponent": "vs ATL",
           "kickoff_utc": "2026-11-29T18:00:00+00:00",
@@ -1454,14 +1457,14 @@
           "usage_trend": 7.0,
           "stat_pts": 8.67,
           "stat_adj": 0.15,
-          "score_with_stats": 6.06
+          "score_with_stats": 6.11
         },
         "empty": false,
         "locked": true,
         "flag": null
       }
     ],
-    "proj_total": 85.6
+    "proj_total": 85.5
   },
   "league_rosters": [
     {
@@ -1510,7 +1513,7 @@
       "reserve": [
         "11638"
       ],
-      "wins": 18,
+      "wins": 20,
       "losses": 4
     },
     {
@@ -1556,8 +1559,8 @@
       ],
       "taxi": [],
       "reserve": [],
-      "wins": 6,
-      "losses": 16
+      "wins": 7,
+      "losses": 17
     },
     {
       "roster_id": 3,
@@ -1588,7 +1591,6 @@
         "11596",
         "12482",
         "11597",
-        "8137",
         "8408",
         "12897",
         "4137",
@@ -1606,7 +1608,7 @@
         "12508"
       ],
       "wins": 8,
-      "losses": 14
+      "losses": 16
     },
     {
       "roster_id": 4,
@@ -1655,7 +1657,7 @@
         "12484"
       ],
       "wins": 4,
-      "losses": 18
+      "losses": 20
     },
     {
       "roster_id": 5,
@@ -1697,8 +1699,8 @@
       ],
       "taxi": [],
       "reserve": [],
-      "wins": 5,
-      "losses": 17
+      "wins": 6,
+      "losses": 18
     },
     {
       "roster_id": 6,
@@ -1746,8 +1748,8 @@
       "reserve": [
         "5927"
       ],
-      "wins": 15,
-      "losses": 7
+      "wins": 16,
+      "losses": 8
     },
     {
       "roster_id": 7,
@@ -1795,24 +1797,23 @@
       "reserve": [
         "10222"
       ],
-      "wins": 16,
+      "wins": 18,
       "losses": 6
     },
     {
       "roster_id": 8,
       "owner_id": "323909730877583360",
       "display_name": "thwangbo",
-      "team_name": "thwangbo",
+      "team_name": "Welcome Home Josh",
       "player_ids": [
         "12501",
-        "11564",
         "13324",
         "9753",
         "5850",
         "1466",
         "3257",
-        "4098",
         "5045",
+        "4984",
         "11625",
         "8228",
         "8150",
@@ -1829,12 +1830,13 @@
         "5022",
         "13670",
         "4066",
+        "5967",
         "4866",
-        "9493",
         "11630",
         "7569",
         "5872",
         "10859",
+        "6801",
         "6804",
         "13270",
         "8136",
@@ -1844,8 +1846,8 @@
       "reserve": [
         "4950"
       ],
-      "wins": 15,
-      "losses": 7
+      "wins": 16,
+      "losses": 8
     },
     {
       "roster_id": 9,
@@ -1893,7 +1895,7 @@
         "13353"
       ],
       "wins": 1,
-      "losses": 21
+      "losses": 23
     },
     {
       "roster_id": 10,
@@ -1922,8 +1924,8 @@
         "7523",
         "10226",
         "8132",
-        "7562",
         "9484",
+        "8137",
         "12518",
         "6797",
         "11589",
@@ -1941,7 +1943,7 @@
       "reserve": [
         "11589"
       ],
-      "wins": 15,
+      "wins": 17,
       "losses": 7
     },
     {
@@ -1990,20 +1992,20 @@
       "reserve": [
         "4881"
       ],
-      "wins": 17,
+      "wins": 19,
       "losses": 5
     },
     {
       "roster_id": 12,
       "owner_id": "322888840605876224",
       "display_name": "jimmyGQ",
-      "team_name": "Hello My Lova",
+      "team_name": "Goodbye My Lova",
       "player_ids": [
+        "11564",
         "12510",
         "11588",
         "9227",
         "9500",
-        "4984",
         "11562",
         "12547",
         "11603",
@@ -2021,14 +2023,13 @@
         "10219",
         "12527",
         "11565",
-        "5967",
         "13307",
         "13417",
         "4981",
+        "9493",
         "12474",
         "13299",
         "12543",
-        "6801",
         "4046",
         "13418",
         "12517",
@@ -2040,7 +2041,7 @@
         "13417"
       ],
       "wins": 12,
-      "losses": 10
+      "losses": 12
     }
   ],
   "data_status": {
@@ -2048,10 +2049,11 @@
     "projections_count": 3118,
     "schedule_loaded": true,
     "bye_teams": [],
-    "consensus_players": 474,
-    "consensus_scrape_date": "2026-11-29",
+    "consensus_players": 468,
+    "consensus_scrape_date": "2026-12-01",
     "blend_weight": 0.5,
     "stats_players": 540,
+    "decision_cutoff_utc": "2026-11-29T18:00:00+00:00",
     "trades_page": true,
     "waivers_page": true
   },
@@ -2060,8 +2062,8 @@
     "start": [],
     "sit": [],
     "slot_moves": [],
-    "current_total": 115.5,
-    "best_total": 115.5,
+    "current_total": 113.4,
+    "best_total": 113.4,
     "gain": 0.0,
     "lineup": [
       {
@@ -2125,8 +2127,8 @@
     "start": [],
     "sit": [],
     "slot_moves": [],
-    "current_total": 115.8,
-    "best_total": 115.8,
+    "current_total": 113.9,
+    "best_total": 113.9,
     "gain": 0.0,
     "lineup": [
       {
@@ -2274,17 +2276,17 @@
       "app": 92.82,
       "sleeper": 92.82,
       "stats": 92.82,
-      "best": 92.82
+      "best": 112.6
     },
     {
       "week": 11,
       "source": "live",
       "you": 94.14,
-      "app": 94.14,
-      "sleeper": 94.14,
+      "app": 100.04,
+      "sleeper": 100.04,
       "stats": 94.14,
-      "best": 94.14
+      "best": 108.74
     }
   ],
-  "generated_at": "2026-11-29T22:52:17+00:00"
+  "generated_at": "2026-12-01T07:12:54+00:00"
 }
