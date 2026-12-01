@@ -103,6 +103,16 @@ class Schedule:
     def bye_teams(self) -> list[str]:
         return sorted(self.teams - set(self.games))
 
+    def main_slate_utc(self) -> str | None:
+        """Kickoff of Sunday's first afternoon-window game (1 PM ET), the last moment the
+        week's lineup decisions can still be made. Early London games don't count."""
+        sunday = sorted(g["kickoff_utc"] for g in self.games.values()
+                        if g.get("weekday") == "Sunday" and datetime.fromisoformat(g["kickoff_utc"]).hour >= 17)
+        if sunday:
+            return sunday[0]
+        late = sorted(g["kickoff_utc"] for g in self.games.values())
+        return late[-1] if late else None
+
     def is_locked(self, team: str | None, now: datetime) -> bool:
         g = self.game(team)
         return bool(g) and datetime.fromisoformat(g["kickoff_utc"]) <= now

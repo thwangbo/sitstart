@@ -34,10 +34,11 @@ def _with_value(card: dict | None, value, keep_injury: bool = True) -> dict | No
     return c
 
 
-def _pick(snap: dict, key, keep_injury: bool = True) -> list[str]:
-    """Player ids the optimizer starts when ranking on `key` (a field name or a function of the card)."""
+def _pick(snap: dict, key, keep_injury: bool = True, hindsight: bool = False) -> list[str]:
+    """Player ids the optimizer starts when ranking on `key` (a field name or a function of the card).
+    `hindsight`: ignore locks, so the best possible lineup isn't stuck with whoever was started."""
     get = key if callable(key) else (lambda c: c.get(key))
-    lineup = [{"slot": r["slot"], "locked": r.get("locked", False),
+    lineup = [{"slot": r["slot"], "locked": False if hindsight else r.get("locked", False),
                "player": _with_value(r["player"], get(r["player"]) if r["player"] else 0, keep_injury)}
               for r in snap["lineup"]]
     bench = [_with_value(c, get(c), keep_injury) for c in snap["bench"]]
@@ -65,7 +66,7 @@ def grade_week(snap: dict, my_matchup: dict) -> dict:
         "app": total(_pick(snap, score_or_proj)),
         "sleeper": total(_pick(snap, "proj_pts")),
         "stats": total(_pick(snap, with_stats)) if has_stats else None,
-        "best": total(_pick(snap, lambda c: pts.get(c["player_id"], 0.0), keep_injury=False)),
+        "best": total(_pick(snap, lambda c: pts.get(c["player_id"], 0.0), keep_injury=False, hindsight=True)),
     }
     return g
 

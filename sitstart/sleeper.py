@@ -588,11 +588,26 @@ def _bench_label(c: dict) -> str:
     return s
 
 
+def _frozen(path: Path, cutoff: str | None, now: str) -> bool:
+    """True if the saved weekly snapshot is the pre-kickoff one and must be kept for grading."""
+    if not cutoff or not path.exists() or now < cutoff:
+        return False
+    try:
+        saved_at = json.loads(path.read_text(encoding="utf-8")).get("generated_at") or ""
+    except Exception:
+        return False
+    return saved_at < cutoff
+
+
 def save_snapshot(snap: SleeperSnapshot, out_dir: str | Path = "data") -> Path:
+    """Write sleeper_latest.json every run. The weekly file is the report card's record of what the
+    lineup looked like when decisions were made, so once Sunday's main slate kicks off it stops
+    being overwritten (a later, fully locked snapshot would make every lineup grade the same)."""
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     path = out / f"sleeper_{snap.season}_wk{snap.week:02d}.json"
     text = json.dumps(snap.to_dict(), indent=2)
-    path.write_text(text, encoding="utf-8")
+    if not _frozen(path, snap.data_status.get("decision_cutoff_utc"), snap.generated_at):
+        path.write_text(text, encoding="utf-8")
     (out / "sleeper_latest.json").write_text(text, encoding="utf-8")
     return path

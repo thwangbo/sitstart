@@ -177,6 +177,8 @@ def main(argv=None) -> int:
     if snap.data_status.get("projections_source") == "none":
         print("Warning: Sleeper returned no projections from either endpoint.", file=sys.stderr)
 
+    if schedule is not None:
+        snap.data_status["decision_cutoff_utc"] = schedule.main_slate_utc()
     if args.trades:
         snap.data_status["trades_page"] = True
         if args.waivers:

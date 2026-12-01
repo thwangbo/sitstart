@@ -1133,3 +1133,35 @@ class KtcPoolTests(unittest.TestCase):
         self.assertEqual(out[1]["pick_label"], "2027 1st (Mid)")
         with self.assertRaises(ValueError):
             pool_url("<html>new layout</html>")
+
+
+class GradingFreezeTests(unittest.TestCase):
+    def test_main_slate_skips_thursday_and_london(self):
+        from sitstart.schedule import Schedule
+        g = lambda day, t: {"weekday": day, "kickoff_utc": t}
+        s = Schedule({"A": g("Thursday", "2026-11-27T01:15:00+00:00"), "B": g("Sunday", "2026-11-29T14:30:00+00:00"),
+                      "C": g("Sunday", "2026-11-29T18:00:00+00:00"), "D": g("Sunday", "2026-11-29T21:25:00+00:00")}, set("ABCD"))
+        self.assertEqual(s.main_slate_utc(), "2026-11-29T18:00:00+00:00")
+
+    def test_weekly_snapshot_frozen_after_cutoff(self):
+        import tempfile
+        from pathlib import Path
+        from sitstart.sleeper import _frozen
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "wk.json"
+            cut = "2026-11-29T18:00:00+00:00"
+            self.assertFalse(_frozen(p, cut, "2026-11-29T22:00:00+00:00"))          # nothing saved yet
+            p.write_text(json.dumps({"generated_at": "2026-11-29T17:46:00+00:00"}))
+            self.assertFalse(_frozen(p, cut, "2026-11-29T17:50:00+00:00"))          # still before kickoff
+            self.assertTrue(_frozen(p, cut, "2026-11-29T22:00:00+00:00"))           # keep the pre-kickoff copy
+            p.write_text(json.dumps({"generated_at": "2026-11-29T19:00:00+00:00"}))
+            self.assertFalse(_frozen(p, cut, "2026-11-29T22:00:00+00:00"))          # no pre-kickoff copy to protect
+
+    def test_hindsight_best_ignores_locks(self):
+        from sitstart.grades import grade_week
+        card = lambda pid, pos, s: {"player_id": pid, "name": pid, "position": pos, "fantasy_positions": [pos],
+                                    "team": "X", "score": s, "proj_pts": s, "injury_status": None, "bye": False}
+        snap = {"week": 5, "lineup": [{"slot": "WR", "locked": True, "player": card("a", "WR", 10)}],
+                "bench": [card("b", "WR", 5)]}
+        g = grade_week(snap, {"starters": ["a"], "players_points": {"a": 3, "b": 20}})
+        self.assertEqual((g["you"], g["app"], g["best"]), (3, 3, 20))
