@@ -234,6 +234,19 @@ def build_waiver_report(client, snap: dict, ctx: dict, consensus: dict | None, w
         c = r.get("player")
         if c and c.get("position") == "RB" and c.get("team"):
             my_rbs[c["team"]] = c["name"]
+    owner_of = {p: r["roster_id"] for r in rosters for p in (r.get("players") or [])}
+    team_names = {t.roster_id: t.name for t in ctx["teams"].values()} if isinstance(ctx.get("teams"), dict) else {}
+    handcuffs = []
+    for team, starter in sorted(my_rbs.items()):
+        backups = [(pid, sp) for pid, sp in sleeper_players.items()
+                   if sp.get("team") == team and sp.get("position") == "RB" and sp.get("depth_chart_order") == 2]
+        for pid, sp in backups[:1]:
+            owner = owner_of.get(pid)
+            handcuffs.append({"starter": starter, "backup": sp.get("full_name") or pid, "team": team,
+                              "owner": "you" if owner == my_rid else (team_names.get(owner) or "another team") if owner
+                              else None, "injury_status": sp.get("injury_status")})
+        if not backups:
+            handcuffs.append({"starter": starter, "backup": None, "team": team, "owner": None, "injury_status": None})
     free = []
     for pid, sp in sleeper_players.items():
         if pid in rostered or sp.get("position") not in POSITIONS or not sp.get("team"):
@@ -313,4 +326,5 @@ def build_waiver_report(client, snap: dict, ctx: dict, consensus: dict | None, w
         "drop": drop_candidate(snap, market, ctx.get("core") or set()),
         "adds": adds, "streamers": streamers, "rest": rest, "free_agents_checked": len(free),
         "playoff_weeks": playoff_weeks, "my_rbs": sorted(my_rbs.values()),
+        "handcuffs": handcuffs,
     }

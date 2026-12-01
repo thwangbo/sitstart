@@ -98,6 +98,20 @@ def render(rep: dict) -> str:
         rest_html = ('<div class="card flush"><div class="thead" style="display:grid;grid-template-columns:minmax(0,1fr) 54px 44px;'
                      'gap:8px"><span>DEPTH ONLY</span><span class="r">PROJ</span><span class="r">BID</span></div>'
                      f'{rows}</div>')
+    cuffs = rep.get("handcuffs") or []
+    cuff_html = ""
+    if cuffs:
+        lines = "".join(
+            f'<div class="row small"><span>{escape(c["starter"])} ({escape(c["team"])})</span><span>'
+            + (f'{escape(c["backup"])}: ' + ("yours" if c["owner"] == "you" else
+                                              f'on {escape(c["owner"])}' if c["owner"] else "<b>free agent</b>")
+               if c["backup"] else "no clear backup listed")
+            + '</span></div>' for c in cuffs)
+        cuff_html = (f'<details class="fold"><summary><div><h2>Your RB backups</h2><div class="sub small">Playoff insurance: '
+                     f'who steps in if one of your RBs goes down</div></div><span class="twisty"><span class="o">Show</span>'
+                     f'<span class="c">Hide</span></span></summary><div class="in"><div class="lines">{lines}</div>'
+                     f'<p class="sub small">From Sleeper\'s depth charts. Free-agent backups show up in the adds above.</p>'
+                     f'</div></details>')
     drop = rep.get("drop")
     drop_html = (f'<div class="body" style="padding:0 4px">If you need a roster spot, the cheapest drop is '
                  f'<b>{escape(drop["name"])}</b>.</div>') if drop else ""
@@ -111,6 +125,7 @@ def render(rep: dict) -> str:
 {str_html}
 {rest_html}
 {drop_html}
+{cuff_html}
 {ui.footer(econ + "Bids come from your league's own claims on players with a similar projection that week: $1 more "
            "than what beat 3 in 4 runners-up when similar claims drew competition, otherwise $1, which beats every $0 bid. "
            "Bids are capped by what the player is worth to you ($1 for depth, 10% of your budget for a stash) and by "
