@@ -1,0 +1,194 @@
+{
+  "generated_at": "2026-12-01T07:15:12+00:00",
+  "week": 12,
+  "playoff_week_start": 15,
+  "playoff_teams": 6,
+  "byes": 2,
+  "median_game": true,
+  "sims": 10000,
+  "weeks_simulated": [
+    13,
+    14
+  ],
+  "league_avg": 110.0,
+  "standings": [
+    {
+      "roster_id": 1,
+      "name": "simonyangpp",
+      "wins": 20,
+      "losses": 4,
+      "fpts": 1624.4,
+      "rank": 1,
+      "playoff_pct": 1.0,
+      "bye_pct": 0.99,
+      "avg_wins": 23.3,
+      "me": false
+    },
+    {
+      "roster_id": 11,
+      "name": "jaywah",
+      "wins": 19,
+      "losses": 5,
+      "fpts": 1439.0,
+      "rank": 2,
+      "playoff_pct": 1.0,
+      "bye_pct": 0.698,
+      "avg_wins": 21.8,
+      "me": false
+    },
+    {
+      "roster_id": 7,
+      "name": "Brock & Roll",
+      "wins": 18,
+      "losses": 6,
+      "fpts": 1557.4,
+      "rank": 3,
+      "playoff_pct": 1.0,
+      "bye_pct": 0.203,
+      "avg_wins": 20.1,
+      "me": false
+    },
+    {
+      "roster_id": 10,
+      "name": "KPop Travis Hunter",
+      "wins": 17,
+      "losses": 7,
+      "fpts": 1460.0,
+      "rank": 4,
+      "playoff_pct": 1.0,
+      "bye_pct": 0.08,
+      "avg_wins": 19.4,
+      "me": false
+    },
+    {
+      "roster_id": 6,
+      "name": "vipkraken",
+      "wins": 16,
+      "losses": 8,
+      "fpts": 1558.0,
+      "rank": 5,
+      "playoff_pct": 1.0,
+      "bye_pct": 0.022,
+      "avg_wins": 19.0,
+      "me": false
+    },
+    {
+      "roster_id": 8,
+      "name": "Welcome Home Josh",
+      "wins": 16,
+      "losses": 8,
+      "fpts": 1469.0,
+      "rank": 6,
+      "playoff_pct": 1.0,
+      "bye_pct": 0.006,
+      "avg_wins": 18.9,
+      "me": true
+    },
+    {
+      "roster_id": 12,
+      "name": "Goodbye My Lova",
+      "wins": 12,
+      "losses": 12,
+      "fpts": 1337.4,
+      "rank": 7,
+      "playoff_pct": 0.0,
+      "bye_pct": 0.0,
+      "avg_wins": 14.1,
+      "me": false
+    },
+    {
+      "roster_id": 3,
+      "name": "Honolulu Blues",
+      "wins": 8,
+      "losses": 16,
+      "fpts": 1262.1,
+      "rank": 8,
+      "playoff_pct": 0.0,
+      "bye_pct": 0.0,
+      "avg_wins": 9.5,
+      "me": false
+    },
+    {
+      "roster_id": 2,
+      "name": "WR U ",
+      "wins": 7,
+      "losses": 17,
+      "fpts": 1210.8,
+      "rank": 9,
+      "playoff_pct": 0.0,
+      "bye_pct": 0.0,
+      "avg_wins": 8.6,
+      "me": false
+    },
+    {
+      "roster_id": 5,
+      "name": "Coke Heads",
+      "wins": 6,
+      "losses": 18,
+      "fpts": 1145.8,
+      "rank": 10,
+      "playoff_pct": 0.0,
+      "bye_pct": 0.0,
+      "avg_wins": 7.1,
+      "me": false
+    },
+    {
+      "roster_id": 4,
+      "name": "Goodbye My Lova",
+      "wins": 4,
+      "losses": 20,
+      "fpts": 914.8,
+      "rank": 11,
+      "playoff_pct": 0.0,
+      "bye_pct": 0.0,
+      "avg_wins": 4.6,
+      "me": false
+    },
+    {
+      "roster_id": 9,
+      "name": "Moonster",
+      "wins": 1,
+      "losses": 23,
+      "fpts": 859.9,
+      "rank": 12,
+      "playoff_pct": 0.0,
+      "bye_pct": 0.0,
+      "avg_wins": 1.5,
+      "me": false
+    }
+  ],
+  "me": {
+    "roster_id": 8,
+    "name": "Welcome Home Josh",
+    "wins": 16,
+    "losses": 8,
+    "fpts": 1469.0,
+    "rank": 6,
+    "playoff_pct": 1.0,
+    "bye_pct": 0.006,
+    "avg_wins": 18.9,
+    "me": true
+  },
+  "remaining": [
+    {
+      "week": 13,
+      "opponent": "WR U ",
+      "opp_rank": 9,
+      "my_proj": 127.7,
+      "opp_proj": 94.1,
+      "win_pct": 0.837,
+      "in_progress": false
+    },
+    {
+      "week": 14,
+      "opponent": "jaywah",
+      "opp_rank": 2,
+      "my_proj": 127.5,
+      "opp_proj": 126.0,
+      "win_pct": 0.515,
+      "in_progress": false
+    }
+  ],
+  "if_win_all": 1.0,
+  "if_lose_all": 1.0
+}
