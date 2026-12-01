@@ -248,13 +248,18 @@ def _trade_card(trades: dict | None) -> str:
             f'<span class="gain">See offer &rarr;</span></div></a>')
 
 
-def _pct(x) -> str:
+def _pct(x, status: str | None = None) -> str:
+    """Simulated odds, never shown as 100% or 0% unless it's settled by math."""
     if x is None:
         return "&ndash;"
+    if status == "clinched":
+        return "In"
+    if status == "eliminated":
+        return "Out"
     if x >= 0.995:
-        return ">99%" if x < 1 else "100%"
+        return ">99%"
     if x <= 0.005:
-        return "<1%" if x > 0 else "0%"
+        return "<1%"
     return f"{x:.0%}"
 
 
@@ -276,13 +281,28 @@ def _playoff_card(po: dict | None) -> str:
         n = len(po["weeks_simulated"])
         swing = (f' Win {"out" if n > 1 else "this week"}: {_pct(po["if_win_all"])}. '
                  f'Lose {"out" if n > 1 else "this week"}: {_pct(po["if_lose_all"])}.')
-    bye = f' Bye (top {po["byes"]}): {_pct(me["bye_pct"])}.' if po.get("byes") else ""
+    bye = f' Bye (top {po["byes"]}): {_pct(me["bye_pct"], me.get("bye_status"))}.' if po.get("byes") else ""
+    seeds = sorted(((float(v), int(k)) for k, v in (po.get("my_seed") or {}).items()), reverse=True)
+    likely = [k for v, k in seeds[:2] if v >= 0.15]
+    seed_s = ""
+    if likely:
+        sfx = lambda n: f'{n}{"th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")}'
+        seed_s = " Most likely seed: " + " or ".join(sfx(k) for k in sorted(likely)) + "."
+    if me.get("status") == "clinched":
+        title, swing = "Playoff spot clinched", ""
+    elif me.get("status") == "eliminated":
+        title, swing = "Out of the playoff race", ""
+    elif me["playoff_pct"] >= 0.995:
+        title, swing = "Playoff spot all but clinched", ""
+    else:
+        title = f'{_pct(me["playoff_pct"])} to make the playoffs'
     weeks = po["weeks_simulated"]
     left = f'{len(weeks)} regular-season week{"s" if len(weeks) != 1 else ""} left'
     rows = "".join(
         f'<tr{" class=me" if r["me"] else ""}><td>{r["rank"]}</td><td>{"<b>" if r["me"] else ""}{escape(r["name"])}'
         f'{"</b>" if r["me"] else ""}</td><td class="r">{r["wins"]}-{r["losses"]}</td><td class="r">{r["fpts"]:,.0f}</td>'
-        f'<td class="r">{_pct(r["playoff_pct"])}</td>' + (f'<td class="r">{_pct(r["bye_pct"])}</td>' if po.get("byes") else "")
+        f'<td class="r">{_pct(r["playoff_pct"], r.get("status"))}</td>'
+        + (f'<td class="r">{_pct(r["bye_pct"], r.get("bye_status"))}</td>' if po.get("byes") else "")
         + '</tr>' for r in po["standings"])
     cut = po["playoff_teams"]
     sched = "".join(
@@ -291,8 +311,8 @@ def _playoff_card(po: dict | None) -> str:
         for x in po["remaining"] if x["opponent"])
     return (f'<div class="card"><div class="row"><span class="label blue">Playoff race</span>'
             f'<span class="sub small">{left}</span></div>'
-            f'<div class="title">{_pct(me["playoff_pct"])} to make the playoffs</div>'
-            f'<div class="body">{me["wins"]}-{me["losses"]}, {pos}{tie_s}. Top {cut} get in.{bye}{nxt_s}{swing}</div>'
+            f'<div class="title">{title}</div>'
+            f'<div class="body">{me["wins"]}-{me["losses"]}, {pos}{tie_s}. Top {cut} get in.{bye}{seed_s}{nxt_s}{swing}</div>'
             f'<details style="margin-top:8px"><summary class="sub small" style="cursor:pointer">Standings and odds</summary>'
             f'<table class="plain" style="margin-top:6px"><tr class="h"><td></td><td>Team</td><td class="r">W-L</td>'
             f'<td class="r">PF</td><td class="r">Playoffs</td>' + ('<td class="r">Bye</td>' if po.get("byes") else "")
@@ -321,6 +341,8 @@ def _waiver_card(w: dict | None) -> str:
         title = f'Bid ${r["bid"]["bid"]} on {escape(r["name"])}'
         body = (f'{escape(r["pos"] or "")}, {escape(r.get("nfl_team") or "FA")}. '
                 + (f'Improves your lineup by {fmt(r["ros_gain"])} for the rest of the season.' if r["ros_gain"] > 0
+                   else f'Adds {r["playoff_gain"]:.1f} pts/week to your playoff lineup.' if (r.get("playoff_gain") or 0) >= 1
+                   else f'Backup to your RB {escape(r["handcuff_for"])}.' if r.get("handcuff_for")
                    else f'Stash value {fmt(r["dynasty"])}.')
                 + (f' {len(adds) - 1} more worth a claim.' if len(adds) > 1 else ""))
     elif streams:

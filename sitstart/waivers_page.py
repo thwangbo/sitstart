@@ -35,6 +35,10 @@ def _items(rows: list[dict], kind: str) -> str:
             why = []
             if r["ros_gain"] > 0:
                 why.append(f'<span class="gain">+{_fmt(r["ros_gain"])}</span> rest of season')
+            if (r.get("playoff_gain") or 0) >= 1:
+                why.append(f'<span class="gain">+{r["playoff_gain"]:.1f} pts/week</span> in your playoff weeks')
+            if r.get("handcuff_for"):
+                why.append(f'backup to your RB {escape(r["handcuff_for"])}')
             if r["dynasty"] > 0:
                 why.append(f'stash value {_fmt(r["dynasty"])}')
             why_s = " · ".join(why) or "depth"
@@ -75,7 +79,12 @@ def render(rep: dict) -> str:
     if not adds and not streams:
         verdict = (f'<div class="note">{icon("alert", 18, 2.2)}<span><b>No bids recommended.</b> Nobody on the wire '
                    'would start for you or is worth stashing. Save the FAAB.</span></div>')
-    adds_html = (f'<div class="section">Season adds</div><div class="card flush">{_items(adds, "adds")}</div>') if adds else ""
+    pw = rep.get("playoff_weeks") or []
+    weeks_s = f"Weeks {pw[0]}&ndash;{pw[-1]}" if len(pw) > 1 else (f"Week {pw[0]}" if pw else "")
+    adds_html = (f'<div class="section">Season and playoff adds</div><div class="card flush">{_items(adds, "adds")}</div>'
+                 + (f'<p class="sub small" style="margin:0 4px">Ranked on rest-of-season value plus what each player adds '
+                    f'to your best lineup in your playoff weeks ({weeks_s}), and backups to the RBs you start.</p>' if pw else "")
+                 ) if adds else ""
     str_html = (f'<div class="section">This week\'s streamers</div><div class="card flush">{_items(streams, "streamers")}</div>'
                 ) if streams else ""
     rest_html = ""

@@ -34,6 +34,10 @@ K_COMPS = 8
 MIN_PROJ = 2.0
 MAX_ADDS = 10
 MAX_STREAMERS = 6
+PLAYOFF_MIN_GAIN = 1.0     # points per playoff week a free agent must add to your best lineup to count as help
+PLAYOFF_PT_VALUE = 300     # ranking weight: market-value units per point/week added in the playoffs
+HANDCUFF_VALUE = 200       # ranking bump for the backup to one of your starting RBs
+INJURED = ("IR", "Out", "PUP", "Sus", "Doubtful")
 STASH_VALUE = 500          # dynasty market value worth holding even if he won't start this year
 
 
@@ -214,6 +218,22 @@ def build_waiver_report(client, snap: dict, ctx: dict, consensus: dict | None, w
     hot_rank = {str(t["player_id"]): i + 1 for i, t in enumerate(trending)}
 
     me = ctx["me"]
+    # Playoff weeks: what each free agent would add to your best healthy lineup in Weeks 15-17
+    from .playoffs import best_total
+    p_start = int(st.get("playoff_week_start") or 15)
+    playoff_weeks = [w for w in range(p_start, p_start + 3) if w >= week]
+    healthy = [p for p in me.players if (sleeper_players.get(p) or {}).get("injury_status") not in INJURED]
+    PW, base = {}, {}
+    for w in playoff_weeks:
+        raw_w, _ = fetch_projections(client.get_url, season, w)
+        PW[w] = {pid: v["proj_pts"] for pid, v in league_points(raw_w, scoring, positions).items()}
+        base[w] = best_total(healthy, ctx["slots"], PW[w], positions)
+    # Handcuffs: the backup RB behind each RB you start
+    my_rbs = {}
+    for r in snap["lineup"]:
+        c = r.get("player")
+        if c and c.get("position") == "RB" and c.get("team"):
+            my_rbs[c["team"]] = c["name"]
     free = []
     for pid, sp in sleeper_players.items():
         if pid in rostered or sp.get("position") not in POSITIONS or not sp.get("team"):
@@ -221,7 +241,8 @@ def build_waiver_report(client, snap: dict, ctx: dict, consensus: dict | None, w
         if sp.get("injury_status") in ("IR", "Out", "PUP", "Sus"):
             continue
         proj = P.get(pid) or 0.0
-        if proj < MIN_PROJ and market.value(pid) <= 0 and pid not in hot_rank:
+        cuff = (sp.get("position") == "RB" and sp.get("team") in my_rbs and sp.get("depth_chart_order") == 2)
+        if proj < MIN_PROJ and market.value(pid) <= 0 and pid not in hot_rank and not cuff:
             continue
         free.append(pid)
 
@@ -237,13 +258,24 @@ def build_waiver_report(client, snap: dict, ctx: dict, consensus: dict | None, w
         gain_wk = week_gain(snap, _card(pid, sp, score), base_total)
         new = best_win_now(me.players + [pid], ctx["slots"], market, positions)
         ros_gain = max(0.0, sum(market.redraft(p) for p in new) - me.win_now)
-        value = ros_gain + lens_stash * market.value(pid)
+        pgain = (sum(max(0.0, best_total(healthy + [pid], ctx["slots"], PW[w], positions) - base[w])
+                     for w in playoff_weeks) / len(playoff_weeks)) if playoff_weeks else 0.0
+        cuff_for = my_rbs.get(sp.get("team")) if (sp.get("position") == "RB" and sp.get("depth_chart_order") == 2) else None
+        value = ros_gain + lens_stash * market.value(pid) + PLAYOFF_PT_VALUE * pgain + (HANDCUFF_VALUE if cuff_for else 0)
         if value <= 0 and gain_wk <= 0.2 and (P.get(pid) or 0) < MIN_PROJ:
             continue
         comps = comparables(P.get(pid) or 0.0, sp.get("position"), history)
         my_left = left.get(my_rid, 0)
         if ros_gain > 0 or gain_wk >= 0.5:
             tier, cap_by_value, cap_why = "add", None, None
+        elif pgain >= PLAYOFF_MIN_GAIN:
+            tier = "add"
+            cap_by_value = max(1, int(0.15 * my_left))
+            cap_why = "Helps your playoff lineup but not before then, so no more than 15% of your budget."
+        elif cuff_for:
+            tier = "add"
+            cap_by_value = max(1, int(0.05 * my_left))
+            cap_why = f"Insurance behind {cuff_for}, worth a small bid: no more than 5% of your budget."
         elif market.value(pid) >= STASH_VALUE:
             tier = "add"
             cap_by_value = max(1, int(0.10 * my_left))
@@ -256,12 +288,14 @@ def build_waiver_report(client, snap: dict, ctx: dict, consensus: dict | None, w
                      "nfl_team": sp.get("team"), "age": sp.get("age"), "injury_status": sp.get("injury_status"),
                      "proj": round(P.get(pid) or 0.0, 1), "score": round(score, 1), "week_gain": gain_wk,
                      "ros_gain": round(ros_gain), "dynasty": round(market.value(pid)),
-                     "consensus_rank": None, "hot": hot_rank.get(pid), "value": round(value), "tier": tier, "bid": bid})
+                     "consensus_rank": None, "hot": hot_rank.get(pid), "value": round(value), "tier": tier, "bid": bid,
+                     "playoff_gain": round(pgain, 1), "handcuff_for": cuff_for})
     for r in rows:
         c = (consensus or {}).get(r["player_id"])
         r["consensus_rank"] = f"{c['pos']}{c['rank']}" if c else None
 
-    adds = sorted([r for r in rows if r["tier"] == "add" and (r["ros_gain"] > 0 or r["dynasty"] >= STASH_VALUE)],
+    adds = sorted([r for r in rows if r["tier"] == "add" and (r["ros_gain"] > 0 or r["dynasty"] >= STASH_VALUE
+                                                              or r["playoff_gain"] >= PLAYOFF_MIN_GAIN or r["handcuff_for"])],
                   key=lambda r: -r["value"])[:MAX_ADDS]
     shown = {r["player_id"] for r in adds}
     streamers = sorted([r for r in rows if r["week_gain"] >= 0.5 and r["player_id"] not in shown],
@@ -278,4 +312,5 @@ def build_waiver_report(client, snap: dict, ctx: dict, consensus: dict | None, w
         "market": market_summary(claims),
         "drop": drop_candidate(snap, market, ctx.get("core") or set()),
         "adds": adds, "streamers": streamers, "rest": rest, "free_agents_checked": len(free),
+        "playoff_weeks": playoff_weeks, "my_rbs": sorted(my_rbs.values()),
     }

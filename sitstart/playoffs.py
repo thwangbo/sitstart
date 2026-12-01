@@ -51,6 +51,7 @@ def simulate(teams: dict, weeks: list[dict], playoff_teams: int, byes: int, medi
     made = {r: 0 for r in rids}
     bye = {r: 0 for r in rids}
     seed_sum = {r: 0 for r in rids}
+    my_seed = [0] * (len(rids) + 1)
     wins_sum = {r: 0.0 for r in rids}
     cond = {"win_all": [0, 0], "lose_all": [0, 0]}
     game = {(w["week"]): [0, 0] for w in weeks}          # my head-to-head wins per week
@@ -79,6 +80,8 @@ def simulate(teams: dict, weeks: list[dict], playoff_teams: int, byes: int, medi
         order = sorted(rids, key=lambda r: (-wins[r], -pf[r]))
         for i, r in enumerate(order):
             seed_sum[r] += i + 1
+            if r == me:
+                my_seed[i + 1] += 1
             wins_sum[r] += wins[r]
             if i < playoff_teams:
                 made[r] += 1
@@ -97,7 +100,20 @@ def simulate(teams: dict, weeks: list[dict], playoff_teams: int, byes: int, medi
         "if_win_all": cond["win_all"][0] / cond["win_all"][1] if cond["win_all"][1] else None,
         "if_lose_all": cond["lose_all"][0] / cond["lose_all"][1] if cond["lose_all"][1] else None,
         "game_win": {wk: (v[0] / v[1] if v[1] else None) for wk, v in game.items()},
+        "my_seed": {k: my_seed[k] / sims for k in range(1, len(rids) + 1) if my_seed[k]},
     }
+
+
+def clinch_status(teams: dict, rid: int, games_left: int, places: int) -> str | None:
+    """'clinched' / 'eliminated' by math alone (points-for tiebreaks count as still open), else None."""
+    mine = teams[rid]["wins"]
+    can_catch = sum(1 for r, t in teams.items() if r != rid and t["wins"] + games_left >= mine)
+    if can_catch < places:
+        return "clinched"
+    surely_ahead = sum(1 for r, t in teams.items() if r != rid and t["wins"] > mine + games_left)
+    if surely_ahead >= places:
+        return "eliminated"
+    return None
 
 
 def build_playoff_report(client, snap, ctx: dict, schedule=None, now: datetime | None = None,
@@ -187,7 +203,11 @@ def build_playoff_report(client, snap, ctx: dict, schedule=None, now: datetime |
     me = snap.me["roster_id"]
     res = simulate(teams, weeks, playoff_teams, byes, median_game, me, sims)
     standing = sorted(teams, key=lambda r: (-teams[r]["wins"], -teams[r]["fpts"]))
+    games_left = len(weeks) * per_week
     rows = [{"roster_id": r, "name": teams[r]["name"], "wins": teams[r]["wins"], "losses": teams[r]["losses"],
+             "status": clinch_status(teams, r, games_left, playoff_teams),
+             "bye_status": clinch_status(teams, r, games_left, byes) if byes else None,
+             "avg_seed": round(res["avg_seed"][r], 1),
              "fpts": round(teams[r]["fpts"], 1), "rank": i + 1, "playoff_pct": round(res["playoff_pct"][r], 3),
              "bye_pct": round(res["bye_pct"][r], 3), "avg_wins": round(res["avg_wins"][r], 1),
              "me": r == me} for i, r in enumerate(standing)]
@@ -208,4 +228,5 @@ def build_playoff_report(client, snap, ctx: dict, schedule=None, now: datetime |
         "standings": rows, "me": mine, "remaining": remaining,
         "if_win_all": round(res["if_win_all"], 3) if res["if_win_all"] is not None else None,
         "if_lose_all": round(res["if_lose_all"], 3) if res["if_lose_all"] is not None else None,
+        "my_seed": {str(k): round(v, 3) for k, v in res["my_seed"].items()},
     }
