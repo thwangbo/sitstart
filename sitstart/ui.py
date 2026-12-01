@@ -104,7 +104,7 @@ details.fold>summary::-webkit-details-marker{{display:none}}
 details.fold>.in{{padding:0 16px 14px}}
 table.plain{{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}}
 table.plain td{{padding:6px 4px;border-top:1px solid var(--rule)}}table.plain tr:first-child td{{border-top:none}}
-table.plain .h td{{color:var(--sub);font-size:11px;font-weight:600}}table.plain td.r{{text-align:right}}
+table.plain .h td{{color:var(--sub);font-size:11px;font-weight:600}}table.plain td.r{{text-align:right;white-space:nowrap}}
 table.plain tr.bt td{{color:var(--sub)}}table.plain tr.me td{{background:var(--okbg)}}table.plain tr.tot td{{font-weight:700;border-top:2px solid var(--line)}}
 .foot{{font-size:12px;color:var(--sub);line-height:1.5;margin-top:4px}}
 nav.tabs{{position:fixed;left:0;right:0;bottom:0;background:var(--nav);border-top:1px solid var(--line);z-index:5;

@@ -138,7 +138,7 @@ def build_playoff_report(client, snap, ctx: dict, schedule=None, now: datetime |
     for r in rosters:
         s = r.get("settings") or {}
         u = users.get(r.get("owner_id")) or {}
-        name = (u.get("metadata") or {}).get("team_name") or u.get("display_name") or f"Team {r['roster_id']}"
+        name = ((u.get("metadata") or {}).get("team_name") or u.get("display_name") or f"Team {r['roster_id']}").strip()
         out = set(r.get("reserve") or [])
         players = [p for p in (r.get("players") or []) if p not in out and
                    ((ctx["players"].get(p) or {}).get("injury_status") not in INJURED)]
