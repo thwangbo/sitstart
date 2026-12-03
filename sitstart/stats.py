@@ -133,3 +133,61 @@ def stat_adjustment(score: float | None, est: dict | None) -> float | None:
         return None
     adj = est["stat_pts"] / score - 1
     return round(max(-CAP, min(CAP, adj)), 3)
+
+
+def actual_points(row: dict, scoring: dict) -> float:
+    """The same plays scored by what actually happened, in league scoring (no fumbles on passes)."""
+    pts = sum(_f(row.get(col[:-4])) * float(scoring.get(key, 0) or 0) for col, key in EXP_TO_SCORING.items())
+    bonus = REC_BONUS.get(row.get("position") or "")
+    if bonus and scoring.get(bonus):
+        pts += _f(row.get("receptions")) * float(scoring[bonus])
+    pts += (_f(row.get("rec_fumble_lost")) + _f(row.get("rush_fumble_lost"))) * float(scoring.get("fum_lost", 0) or 0)
+    return pts
+
+
+def _opponent(game_id: str, team: str) -> str:
+    parts = (game_id or "").split("_")
+    if len(parts) < 4:
+        return ""
+    away, home = parts[2], parts[3]
+    return home if team == away else away
+
+
+def usage_profiles(csv_text: str, scoring: dict, gsis_to_sleeper: dict[str, str], wanted: set[str]) -> dict[str, dict]:
+    """Game-by-game usage for the Sleeper ids in `wanted`:
+    {sleeper_id: {"games": [{week, opp, team, xfp, pts, tgt, tgt_share, ay_share, car, car_share, att, rec, td, xtd}],
+                  "season": {xfp, pts, td, xtd, games}}}
+    Shares are of the player's team in that game."""
+    rows = [r for r in csv.DictReader(io.StringIO(csv_text)) if r.get("position") in POSITIONS]
+    team = {}
+    for r in rows:
+        t = team.setdefault((r.get("game_id"), r.get("posteam")), [0.0, 0.0, 0.0])
+        t[0] += _f(r.get("rec_attempt"))
+        t[1] += _f(r.get("rush_attempt"))
+        t[2] += max(0.0, _f(r.get("rec_air_yards")))
+    out: dict[str, dict] = {}
+    for r in rows:
+        sid = gsis_to_sleeper.get(r.get("player_id") or "")
+        if not sid or sid not in wanted:
+            continue
+        try:
+            wk = int(r["week"])
+        except (KeyError, ValueError):
+            continue
+        tg, ca, ay = team.get((r.get("game_id"), r.get("posteam")), [0.0, 0.0, 0.0])
+        share = lambda x, tot: round(100 * x / tot) if tot > 0 else None
+        out.setdefault(sid, {"games": []})["games"].append({
+            "week": wk, "team": r.get("posteam"), "opp": _opponent(r.get("game_id"), r.get("posteam")),
+            "xfp": round(expected_points(r, scoring), 1), "pts": round(actual_points(r, scoring), 1),
+            "tgt": int(_f(r.get("rec_attempt"))), "tgt_share": share(_f(r.get("rec_attempt")), tg),
+            "ay_share": share(max(0.0, _f(r.get("rec_air_yards"))), ay),
+            "car": int(_f(r.get("rush_attempt"))), "car_share": share(_f(r.get("rush_attempt")), ca),
+            "att": int(_f(r.get("pass_attempt"))), "rec": int(_f(r.get("receptions"))),
+            "td": int(_f(r.get("total_touchdown"))), "xtd": round(_f(r.get("total_touchdown_exp")), 1)})
+    for p in out.values():
+        p["games"].sort(key=lambda g: g["week"])
+        g = p["games"]
+        p["season"] = {"games": len(g), "xfp": round(sum(x["xfp"] for x in g) / len(g), 1),
+                       "pts": round(sum(x["pts"] for x in g) / len(g), 1),
+                       "td": sum(x["td"] for x in g), "xtd": round(sum(x["xtd"] for x in g), 1)}
+    return out

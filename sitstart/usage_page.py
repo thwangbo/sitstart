@@ -1,0 +1,213 @@
+"""Player usage detail pages (player-<id>.html) and the roster trends heatmap (trends.html).
+
+Usage = expected fantasy points from a player's targets, carries and pass attempts
+(ffopportunity), scored in league settings. It measures role and ignores touchdown luck.
+"""
+
+from __future__ import annotations
+
+from html import escape
+
+from . import ui
+from .sleeper import card_value
+from .ui import pt, pts
+
+EXTRA_CSS = """
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column}
+.tile .k{font-size:11px;font-weight:600;color:var(--sub);letter-spacing:.04em}
+.tile .v{font-family:'Space Grotesk',Inter,sans-serif;font-size:22px;font-weight:700}
+.tile .s{font-size:11px;color:var(--sub)}
+.chart{display:grid;gap:4px;align-items:end;height:150px;border-bottom:1px solid var(--line)}
+.col{position:relative;height:150px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.col .b{width:100%;border-radius:3px 3px 0 0;background:var(--xbar)}
+.col .d{position:absolute;left:50%;margin-left:-4px;width:8px;height:8px;border-radius:999px;background:var(--ink)}
+.col .o{font-size:9px;color:var(--sub);padding-bottom:4px}
+.axis{display:grid;gap:4px;margin-top:4px}.axis span{font-size:10px;color:var(--sub);text-align:center}
+.legend{display:flex;gap:10px;font-size:11px;color:var(--sub);align-items:center}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--xbar);margin-right:4px;vertical-align:-1px}
+.legend i.dot{width:8px;height:8px;border-radius:999px;background:var(--ink)}
+.log{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.log td{padding:6px 2px;border-top:1px solid var(--rule)}.log tr:first-child td{border-top:none}
+.log .h td{font-size:10px;font-weight:600;color:var(--sub)}.log td.r{text-align:right;white-space:nowrap}
+.heat{width:100%;border-collapse:separate;border-spacing:3px;font-variant-numeric:tabular-nums}
+.heat td{font-size:13px}.heat .h td{font-size:10px;font-weight:600;color:var(--sub);text-align:center}
+.heat td.c{width:30px;height:26px;border-radius:4px;text-align:center;font-size:10px;font-weight:600}
+.heat td.nm{max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.heat td.nm a{color:var(--ink);text-decoration:none}
+.heat tr.bn td{border-top:0}.heat tr.sep td{height:6px}
+.h0{background:var(--h0);color:var(--ink)}.h1{background:var(--h1);color:var(--ink)}.h2{background:var(--h2);color:var(--ink)}
+.h3{background:var(--h3);color:#fff}.h4{background:var(--h4);color:#fff}.hx{background:var(--rule);color:var(--sub)}
+.up{color:var(--good)}.down{color:var(--bad)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.duo>div{border-radius:12px;padding:10px 12px;font-size:13px}
+.duo .rise{background:var(--okbg);color:var(--okfg)}.duo .fall{background:var(--warnbg);color:var(--warnfg)}
+:root{--xbar:#9FD0B1;--h0:#EEF5F0;--h1:#CFE7D8;--h2:#9FD0B1;--h3:#5FAE81;--h4:#1F7A4D}
+@media (prefers-color-scheme:dark){:root{--xbar:#2F6B4B;--h0:#17251D;--h1:#1E3A2A;--h2:#2F6B4B;--h3:#3F9466;--h4:#5CC98E}
+.h4{color:#0E1116}}
+"""
+
+
+def player_href(pid: str) -> str:
+    return f"player-{escape(str(pid))}.html"
+
+
+def _bin(v: float) -> str:
+    return "h0" if v < 8 else "h1" if v < 12 else "h2" if v < 16 else "h3" if v < 20 else "h4"
+
+
+def _avg(xs):
+    xs = [x for x in xs if isinstance(x, (int, float))]
+    return sum(xs) / len(xs) if xs else None
+
+
+def role_line(pos: str, games: list[dict]) -> str:
+    """Last 2 games vs the games before, on the stat that defines the role."""
+    if len(games) < 3:
+        return ""
+    last, before = games[-2:], games[:-2]
+    if pos == "QB":
+        a, b, what = _avg([g["att"] for g in last]), _avg([g["att"] for g in before]), "pass attempts a game"
+        return f"{a:.0f} {what} in his last 2 games, vs {b:.0f} before." if a is not None and b is not None else ""
+    if pos == "RB":
+        a, b = _avg([g["car_share"] for g in last]), _avg([g["car_share"] for g in before])
+        ta, tb = _avg([g["tgt"] for g in last]), _avg([g["tgt"] for g in before])
+        if a is None or b is None:
+            return ""
+        return (f"{a:.0f}% of his team's carries in his last 2 games, vs {b:.0f}% before; "
+                f"{ta:.1f} targets a game, vs {tb:.1f}.")
+    a, b = _avg([g["tgt_share"] for g in last]), _avg([g["tgt_share"] for g in before])
+    if a is None or b is None:
+        return ""
+    return f"{a:.0f}% of his team's targets in his last 2 games, vs {b:.0f}% before."
+
+
+def luck_line(season: dict) -> str:
+    td, xtd = season.get("td", 0), season.get("xtd", 0.0)
+    diff = season["pts"] - season["xfp"]
+    if abs(diff) < 1 and abs(td - xtd) < 1:
+        return f"Scoring in line with his usage: {season['pts']:.1f} points a game on {season['xfp']:.1f} expected."
+    lean = "ahead of" if diff > 0 else "behind"
+    return (f"{td} touchdowns on {xtd:.1f} expected; he's scored {season['pts']:.1f} a game on {season['xfp']:.1f} "
+            f"expected, running {lean} his usage" + (" (expect some give-back)." if diff > 1.5 else
+                                                     " (room to bounce back)." if diff < -1.5 else "."))
+
+
+def _chart(games: list[dict], week: int) -> str:
+    by_wk = {g["week"]: g for g in games}
+    weeks = list(range(1, max(week, 2)))
+    top = max([g["xfp"] for g in games] + [g["pts"] for g in games] + [10.0]) * 1.08
+    cols, axis = [], []
+    for w in weeks:
+        g = by_wk.get(w)
+        if g:
+            bh = max(2, round(g["xfp"] / top * 150))
+            dh = max(0, round(max(0.0, g["pts"]) / top * 150) - 4)
+            cols.append(f'<div class="col" title="Week {w}: {g["xfp"]:.1f} expected, {g["pts"]:.1f} actual">'
+                        f'<div class="b" style="height:{bh}px"></div><div class="d" style="bottom:{dh}px"></div></div>')
+        else:
+            cols.append('<div class="col"><span class="o">&ndash;</span></div>')
+        axis.append(f"<span>{w}</span>")
+    n = len(weeks)
+    return (f'<div class="chart" style="grid-template-columns:repeat({n},minmax(0,1fr))">{"".join(cols)}</div>'
+            f'<div class="axis" style="grid-template-columns:repeat({n},minmax(0,1fr))">{"".join(axis)}</div>')
+
+
+def _log(pos: str, games: list[dict]) -> str:
+    if pos == "QB":
+        head = ["ATT", "CAR"]
+        cells = lambda g: [g["att"], g["car"]]
+    elif pos == "RB":
+        head = ["CAR", "CAR %", "TGT"]
+        cells = lambda g: [g["car"], f'{g["car_share"]}%' if g["car_share"] is not None else "&ndash;", g["tgt"]]
+    else:
+        head = ["TGT", "TGT %", "AIR YD %"]
+        cells = lambda g: [g["tgt"], f'{g["tgt_share"]}%' if g["tgt_share"] is not None else "&ndash;",
+                           f'{g["ay_share"]}%' if g["ay_share"] is not None else "&ndash;"]
+    rows = "".join(
+        f'<tr><td class="sub">{g["week"]}</td><td>{escape(g["opp"])}</td>'
+        + "".join(f'<td class="r">{c}</td>' for c in cells(g))
+        + f'<td class="r">{g["xfp"]:.1f} / {g["pts"]:.1f}</td></tr>' for g in reversed(games))
+    return ('<table class="log"><tr class="h"><td>WK</td><td>OPP</td>' + "".join(f'<td class="r">{h}</td>' for h in head)
+            + f'<td class="r">XFP / PTS</td></tr>{rows}</table>')
+
+
+def render_player(card: dict, profile: dict | None, week: int, generated_at: str | None, where: str) -> str:
+    pos = card.get("position") or ""
+    games = (profile or {}).get("games") or []
+    inj = card.get("injury_status")
+    tag = f' <span class="tag {"warn" if inj == "Questionable" else "bad"}">{escape(inj)}</span>' if inj else ""
+    game = " ".join(x for x in (card.get("team"), card.get("opponent")) if x)
+    when = "locked" if card.get("locked") else pt(card.get("kickoff_utc"), "%a %-I:%M %p")
+    meta = " · ".join(x for x in (escape(pos), escape(game), when, where) if x)
+    trend = card.get("usage_trend")
+    trend_s = (f'<span class="s {"up" if trend > 0 else "down"}">usage {"up" if trend > 0 else "down"} {trend:+.1f}</span>'
+               if isinstance(trend, (int, float)) and abs(trend) >= 1 else '<span class="s">last 4 games</span>')
+    m = card.get("matchup")
+    match_s = f'match {(m - 1) * 100:+.0f}%' if isinstance(m, (int, float)) else "usage × match"
+    tiles = (f'<div class="tiles"><div class="tile"><span class="k">USAGE</span><span class="v">{pts(card.get("xfp"))}</span>{trend_s}</div>'
+             f'<div class="tile"><span class="k">STATS</span><span class="v">{pts(card.get("stat_pts"))}</span><span class="s">{match_s}</span></div>'
+             f'<div class="tile"><span class="k">SCORE</span><span class="v">{pts(card_value(card))}</span><span class="s">Sleeper + experts</span></div></div>')
+    if not games:
+        body_usage = '<div class="card"><div class="body">No usage data for him this season yet.</div></div>'
+    else:
+        last = games[-1]
+        cap = (f'Week {last["week"]} vs {escape(last["opp"])}: {last["xfp"]:.1f} expected, {last["pts"]:.1f} actual'
+               + (f', {last["td"]} TD on {last["xtd"]:.1f} expected.' if last["td"] or last["xtd"] >= 0.5 else "."))
+        notes = "".join(f'<div class="body"><b>{k}:</b> {v}</div>' for k, v in
+                        (("Role", role_line(pos, games)), ("Luck", luck_line(profile["season"]))) if v)
+        body_usage = (f'<div class="card"><div class="row"><h2>Usage by game</h2><span class="legend"><span><i></i>expected</span>'
+                      f'<span><i class="dot"></i>actual</span></span></div><div style="margin-top:10px">{_chart(games, week)}</div>'
+                      f'<div class="sub small" style="margin-top:8px">{cap}</div></div>'
+                      f'<div class="card flush">{_log(pos, games)}</div>{notes}')
+    vegas = ""
+    if isinstance(card.get("implied_total"), (int, float)):
+        vegas = (f'<div class="body"><b>Matchup:</b> {escape(card.get("team") or "")} is expected to score '
+                 f'{card["implied_total"]:.1f} this week' + (f' (Match {(m - 1) * 100:+.0f}%).' if isinstance(m, (int, float)) else ".")
+                 + '</div>')
+    body = (f'<div class="stack"><div class="sub">{meta}</div>{tiles}{body_usage}{vegas}'
+            + ui.footer("Usage = expected fantasy points from his targets, carries and throws (ffopportunity), scored your "
+                        "league's way; it ignores touchdown luck. Stats = usage over his last 4 games, newest weighted most, "
+                        "times Match (his team's Vegas total vs this week's average, half weight). Score = Sleeper + experts. "
+                        "A dash means he didn't play that week.")
+            + '<p><a href="lineup.html">&larr; Lineup</a> &middot; <a href="trends.html">Roster trends</a></p></div>')
+    return ui.page(f"{escape(card['name'])} &middot; usage", "lineup", f'<a href="lineup.html">&larr; Lineup</a>',
+                   f'{escape(card["name"])}{tag}', generated_at, body, extra_css=EXTRA_CSS)
+
+
+def render_trends(snap: dict, profiles: dict) -> str:
+    week = int(snap["week"])
+    weeks = [w for w in range(max(1, week - 6), week)]
+    starters = [(r["slot"], r["player"]) for r in snap["lineup"] if r["player"]]
+    bench = sorted([c for c in snap["bench"] if c["player_id"] in profiles and (card_value(c) or 0) > 0],
+                   key=lambda c: -(card_value(c) or 0))[:6]
+    from .page import _slot
+    rows, movers = [], []
+    for i, (slot, c) in enumerate(starters + [("BN", b) for b in bench]):
+        prof = profiles.get(c["player_id"]) or {}
+        by_wk = {g["week"]: g["xfp"] for g in prof.get("games") or []}
+        cells = "".join(f'<td class="c {_bin(by_wk[w])}">{by_wk[w]:.0f}</td>' if w in by_wk else '<td class="c hx">&ndash;</td>'
+                        for w in weeks)
+        t = c.get("usage_trend")
+        if isinstance(t, (int, float)) and abs(t) >= 1:
+            movers.append((t, c["name"]))
+        ts = (f'<td class="r {"up" if t >= 1 else "down" if t <= -1 else "sub"}"><b>{t:+.1f}</b></td>'
+              if isinstance(t, (int, float)) else '<td class="r sub">&ndash;</td>')
+        sep = '<tr class="sep"><td></td></tr>' if slot == "BN" and i == len(starters) else ""
+        rows.append(f'{sep}<tr><td class="small sub">{escape(_slot(slot))}</td>'
+                    f'<td class="nm"><a href="{player_href(c["player_id"])}">{escape(c["name"])}</a></td>{cells}{ts}</tr>')
+    rise = sorted([m for m in movers if m[0] > 0], reverse=True)[:3]
+    fall = sorted([m for m in movers if m[0] < 0])[:3]
+    duo = ('<div class="duo">'
+           f'<div class="rise"><b class="small">RISING</b><br>{"<br>".join(f"{escape(n)} {t:+.1f}" for t, n in rise) or "Nobody"}</div>'
+           f'<div class="fall"><b class="small">FALLING</b><br>{"<br>".join(f"{escape(n)} {t:+.1f}" for t, n in fall) or "Nobody"}</div></div>')
+    head = '<tr class="h"><td></td><td style="text-align:left">PLAYER</td>' + "".join(f"<td>{w}</td>" for w in weeks) + '<td style="text-align:right">TREND</td></tr>'
+    legend = ('<div class="legend"><span>Less</span>' + "".join(f'<i class="{b}" style="width:16px;height:12px;background:var(--{b})"></i>'
+                                                             for b in ("h0", "h1", "h2", "h3", "h4")) + '<span>More</span></div>')
+    body = (f'<div class="stack">{duo}<div class="card flush" style="overflow-x:auto"><table class="heat">{head}{"".join(rows)}</table></div>'
+            f'{legend}' + ui.footer("Usage points per game: what each player's targets, carries and throws were worth, scored "
+                                    "your league's way. Trend: his last 2 games played vs the 2 before. A dash means he didn't "
+                                    "play. Tap a name for his game-by-game detail.") + '</div>')
+    return ui.page(f"Roster trends &middot; Week {week}", "lineup", f'<a href="lineup.html">&larr; Lineup</a> · Usage, Weeks '
+                   f'{weeks[0]}&ndash;{weeks[-1]}' if weeks else "Usage", "Roster trends", snap.get("generated_at"), body,
+                   extra_css=EXTRA_CSS)

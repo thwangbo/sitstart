@@ -197,6 +197,17 @@ def main(argv=None) -> int:
 
     if schedule is not None:
         snap.data_status["decision_cutoff_utc"] = schedule.main_slate_utc()
+    usage = {}
+    if stats_source:
+        try:
+            from .stats import usage_profiles
+            mine = [r["player"] for r in snap.lineup if r["player"]] + snap.bench + snap.taxi + snap.reserve
+            usage = usage_profiles(stats_source[0], snap.league.get("scoring_settings") or {}, stats_source[1],
+                                   {str(c["player_id"]) for c in mine})
+            (Path(args.out) / "usage_latest.json").write_text(json.dumps(usage), encoding="utf-8")
+            snap.data_status["usage_pages"] = bool(usage) and bool(args.html)
+        except Exception as e:
+            print(f"Warning: usage pages not built ({e})", file=sys.stderr)
     if args.trades:
         snap.data_status["trades_page"] = True
         if args.waivers:
@@ -218,6 +229,20 @@ def main(argv=None) -> int:
         lineup_path = html_path.parent / "lineup.html"
         lineup_path.write_text(render(snap.to_dict()), encoding="utf-8")
         html_path.write_text(render_today(snap.to_dict(), trades_rep, waivers_rep, playoffs_rep), encoding="utf-8")
+        if usage:
+            from .usage_page import player_href, render_player, render_trends
+            d = snap.to_dict()
+            for r in d["lineup"]:
+                if r["player"]:
+                    (html_path.parent / player_href(r["player"]["player_id"])).write_text(
+                        render_player(r["player"], usage.get(str(r["player"]["player_id"])), d["week"],
+                                      d.get("generated_at"), f"starting at {r['slot'].replace('SUPER_FLEX', 'SF')}"),
+                        encoding="utf-8")
+            for c in d["bench"] + d["taxi"] + d["reserve"]:
+                (html_path.parent / player_href(c["player_id"])).write_text(
+                    render_player(c, usage.get(str(c["player_id"])), d["week"], d.get("generated_at"), "on your bench"),
+                    encoding="utf-8")
+            (html_path.parent / "trends.html").write_text(render_trends(d, usage), encoding="utf-8")
         write_static(html_path.parent)
         print(f"Wrote {html_path} and {lineup_path}")
 

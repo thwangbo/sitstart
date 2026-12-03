@@ -58,6 +58,16 @@ def _meta(card: dict, slot: str = "", locked: bool = False) -> str:
     return " · ".join(p for p in parts if p)
 
 
+LINK_PLAYERS = {"on": False}   # set per render: player pages exist this run
+
+
+def _pname(card: dict) -> str:
+    name = escape(card["name"])
+    if LINK_PLAYERS["on"] and card.get("player_id"):
+        return f'<a href="player-{escape(str(card["player_id"]))}.html" style="color:inherit;text-decoration:none">{name}</a>'
+    return name
+
+
 def _row(slot: str, card: dict | None, flag: str | None = None, locked: bool = False, scale: float = 25.0) -> str:
     if not card:
         return (f'<div class="grid5 trow"><span class="slot">{escape(slot)}</span>'
@@ -67,7 +77,7 @@ def _row(slot: str, card: dict | None, flag: str | None = None, locked: bool = F
     width = 0 if not isinstance(v, (int, float)) or scale <= 0 else max(0, min(100, round(v / scale * 100)))
     tags = _status(card, flag, False)
     return (f'<div class="grid5 trow"><span class="slot">{escape(slot)}</span>'
-            f'<div style="min-width:0"><div class="pn">{escape(card["name"])}</div>'
+            f'<div style="min-width:0"><div class="pn">{_pname(card)}</div>'
             f'<div class="meta">{_meta(card, slot, locked)}{" " + tags if tags else ""}</div></div>'
             f'<span class="c3 r">{pts(card.get("proj_pts"))}</span><span class="c3 r">{pts(card.get("expert_pts"))}</span>'
             f'<div class="sc"><b>{pts(v)}</b><div class="bar"><i style="width:{width}%"></i></div></div></div>')
@@ -143,7 +153,7 @@ def _stats_row(slot: str, c: dict) -> str:
                                   trend_s, total) if x)
     color = f' style="color:var(--{cls})"' if cls else ""
     return (f'<div class="grid5 trow"><span class="slot">{escape(slot)}</span>'
-            f'<div style="min-width:0"><div class="pn">{escape(c["name"])}</div><div class="meta">{meta}</div></div>'
+            f'<div style="min-width:0"><div class="pn">{_pname(c)}</div><div class="meta">{meta}</div></div>'
             f'<span class="c3 r">{pts(c.get("xfp"))}</span><span class="c3 r">{match}</span>'
             f'<div class="sc"><b{color}>{pts(est)}</b><span class="meta">vs {pts(score)}</span></div></div>')
 
@@ -173,7 +183,9 @@ def _stats_view(snap: dict) -> str:
             f'<div class="sub small">{verdict}</div></div><span class="twisty"><span class="o">Usage &amp; matchups</span>'
             f'<span class="c">Hide</span></span></summary><div class="in"><div class="card flush" style="padding:4px 0;border:none">'
             f'{head}{rows}</div>'
-            '<p class="sub small"><b>Usage</b>: expected fantasy points from his targets, carries and pass attempts '
+            + ('<p style="margin:8px 0"><a href="trends.html"><b>Roster trends &rarr;</b></a> '
+               '<span class="sub small">Tap a player for his game-by-game usage.</span></p>' if LINK_PLAYERS["on"] else "")
+            + '<p class="sub small"><b>Usage</b>: expected fantasy points from his targets, carries and pass attempts '
             '(ffopportunity), averaged over his last 4 games with the newest weighted most and scored in your league\'s '
             'settings. It measures role and ignores touchdown luck. "Usage up/down" is the change, last 2 games vs the 2 '
             'before. <b>Match</b>: his team\'s Vegas implied total vs this week\'s average, at half '
@@ -215,6 +227,7 @@ def _blend_note(ds: dict) -> str:
 def render(snap: dict) -> str:
     """The Lineup page (lineup.html)."""
     ds = snap.get("data_status") or {}
+    LINK_PLAYERS["on"] = bool(ds.get("usage_pages"))
     starters = [r for r in snap["lineup"]]
     scale = max([card_value(r["player"]) or 0 for r in starters] + [1.0])
     rows = "".join(_row(_slot(r["slot"]), r["player"], r["flag"], r.get("locked"), scale) for r in starters)

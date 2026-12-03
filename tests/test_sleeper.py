@@ -1239,3 +1239,44 @@ class StatsViewPageTests(unittest.TestCase):
         from sitstart.page import _stats_view
         snap = {"lineup": [{"slot": "QB", "player": {"name": "A", "score": 10}}], "bench": []}
         self.assertEqual(_stats_view(snap), "")
+
+
+class UsagePageTests(unittest.TestCase):
+    CSV = ("season,posteam,week,game_id,player_id,full_name,position,pass_attempt,rec_attempt,rush_attempt,rec_air_yards,"
+           "receptions,receptions_exp,rec_yards_gained,rec_yards_gained_exp,rec_touchdown,rec_touchdown_exp,"
+           "total_touchdown,total_touchdown_exp,rec_fumble_lost,rush_fumble_lost\n"
+           "2026,PHI,11,2026_11_PIT_PHI,G1,DeVonta Smith,WR,0,12,0,132,5,8,60,90,0,0.2,0,0.2,0,0\n"
+           "2026,PHI,11,2026_11_PIT_PHI,G2,Other WR,WR,0,9,0,84,6,6,70,60,0,0.3,0,0.3,0,0\n"
+           "2026,PHI,12,2026_12_PHI_DAL,G1,DeVonta Smith,WR,0,14,0,260,11,10,155,150,2,0.9,2,0.9,0,0\n"
+           "2026,PHI,12,2026_12_PHI_DAL,G2,Other WR,WR,0,16,0,270,9,9,90,80,0,0.4,0,0.4,0,0\n")
+    SCORING = {"rec": 0.5, "rec_yd": 0.1, "rec_td": 6}
+
+    def test_profiles_shares_and_points(self):
+        from sitstart.stats import usage_profiles
+        prof = usage_profiles(self.CSV, self.SCORING, {"G1": "s1", "G2": "s2"}, {"s1"})
+        self.assertEqual(set(prof), {"s1"})
+        g11, g12 = prof["s1"]["games"]
+        self.assertEqual((g11["opp"], g11["tgt"], g11["tgt_share"], g11["ay_share"]), ("PIT", 12, 57, 61))
+        self.assertEqual(g12["opp"], "DAL")
+        self.assertEqual(g12["pts"], round(11 * 0.5 + 15.5 + 12, 1))      # 5.5 + 155 yd + 2 TD
+        self.assertEqual(g12["xfp"], round(10 * 0.5 + 15.0 + 0.9 * 6, 1))
+        self.assertEqual(prof["s1"]["season"]["td"], 2)
+
+    def test_lines_and_pages_render(self):
+        from sitstart.stats import usage_profiles
+        from sitstart.usage_page import luck_line, render_player, render_trends, role_line
+        prof = usage_profiles(self.CSV, self.SCORING, {"G1": "s1"}, {"s1"})["s1"]
+        games = [dict(g, week=w) for w, g in zip((1, 2, 3, 4), [prof["games"][0]] * 2 + prof["games"])]
+        self.assertIn("% of his team's targets in his last 2 games", role_line("WR", games))
+        self.assertIn("touchdowns", luck_line({"td": 4, "xtd": 2.8, "pts": 15.0, "xfp": 12.0}))
+        card = {"player_id": "s1", "name": "DeVonta Smith", "position": "WR", "team": "PHI", "opponent": "@ ARI",
+                "score": 13.7, "xfp": 17.8, "stat_pts": 17.6, "matchup": 0.99, "usage_trend": 5.9, "implied_total": 21.5,
+                "injury_status": "Questionable"}
+        html = render_player(card, prof, 13, None, "starting at WR")
+        for s in ("DeVonta Smith", "Usage by game", "usage up +5.9", "match -1%", "XFP / PTS", "PIT", "expected to score 21.5"):
+            self.assertIn(s, html)
+        snap = {"week": 13, "lineup": [{"slot": "WR", "player": card}], "bench": []}
+        t = render_trends(snap, {"s1": prof})
+        self.assertIn('href="player-s1.html"', t)
+        self.assertIn("RISING", t)
+        self.assertIn("DeVonta Smith +5.9", t)
