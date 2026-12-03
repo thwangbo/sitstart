@@ -1216,3 +1216,26 @@ class PlayoffCardTests(unittest.TestCase):
         self.assertFalse(_trade_window_open({"deadline_week": 12, "week": 13}))
         self.assertTrue(_trade_window_open({"deadline_week": 12, "week": 12}))
         self.assertTrue(_trade_window_open({"deadline_week": 12, "week": 1}))
+
+
+class StatsViewPageTests(unittest.TestCase):
+    def test_stats_view_shows_usage_and_matchup(self):
+        from sitstart.page import _stats_view
+        card = lambda pid, name, score, est, xfp, m, trend: {
+            "player_id": pid, "name": name, "position": "TE", "team": "KC", "score": score, "proj_pts": score,
+            "stat_pts": est, "xfp": xfp, "matchup": m, "usage_trend": trend, "implied_total": 26.5,
+            "xfp_recent": [[12, 11.0], [11, 9.5], [10, 8.0], [9, 7.5]], "score_with_stats": score}
+        snap = {"lineup": [{"slot": "TE", "player": card("1", "Sam LaPorta", 9.7, 8.9, 9.1, 0.98, None)}],
+                "bench": [card("2", "Travis Kelce", 9.5, 11.4, 10.6, 1.07, 2.5)],
+                "suggestion": {"actionable": False},
+                "stats_view": {"actionable": True, "start": [{"player_id": "2", "name": "Travis Kelce"}],
+                               "sit": [{"player_id": "1", "name": "Sam LaPorta"}], "gain": 0.4}}
+        html = _stats_view(snap)
+        for s in ("Stats view", "not applied", "Would start <b>Travis Kelce</b> over <b>Sam LaPorta</b> (+0.4)",
+                  "last 4: 11.0 · 9.5 · 8.0 · 7.5", "team total 26.5", "+7%", "-2%", "+2.5", "vs 9.5"):
+            self.assertIn(s, html)
+
+    def test_no_usage_data_hides_it(self):
+        from sitstart.page import _stats_view
+        snap = {"lineup": [{"slot": "QB", "player": {"name": "A", "score": 10}}], "bench": []}
+        self.assertEqual(_stats_view(snap), "")

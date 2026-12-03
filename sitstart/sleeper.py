@@ -217,6 +217,8 @@ def player_card(pid: str | None, players: dict[str, dict], ctx: WeekContext | No
             card["xfp"] = est.get("xfp")
             card["usage_trend"] = est.get("trend")
             card["stat_pts"] = est.get("stat_pts")
+            card["matchup"] = est.get("matchup")
+            card["xfp_recent"] = est.get("recent")
         adj = None if card.get("bye") else stat_adjustment(card.get("score"), est)
         card["stat_adj"] = adj
         if isinstance(card.get("score"), (int, float)):

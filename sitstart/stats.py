@@ -82,6 +82,11 @@ def parse_gsis_map(ids_csv_text: str) -> dict[str, str]:
     return out
 
 
+def recent_games(history: list[tuple[int, float]], before_week: int) -> list[list]:
+    """[[week, xfp], ...] for the games used, newest first."""
+    return [[wk, round(x, 1)] for wk, x in [h for h in history if h[0] < before_week][-len(RECENCY_WEIGHTS):][::-1]]
+
+
 def recent_xfp(history: list[tuple[int, float]], before_week: int) -> tuple[float | None, int, float | None]:
     """(weighted xFP, games used, trend). Trend = last 2 games' avg minus the 2 before, in points."""
     games = [x for wk, x in history if wk < before_week][-len(RECENCY_WEIGHTS):][::-1]  # newest first
@@ -117,7 +122,8 @@ def stat_estimates(ep: dict[str, list[tuple[int, float]]], gsis_to_sleeper: dict
             continue
         team = (players.get(sid) or {}).get("team")
         m = matchup_factor(team, games)
-        out[sid] = {"stat_pts": round(xfp * m, 2), "xfp": xfp, "games": n, "trend": trend, "matchup": m}
+        out[sid] = {"stat_pts": round(xfp * m, 2), "xfp": xfp, "games": n, "trend": trend, "matchup": m,
+                    "recent": recent_games(hist, before_week)}
     return out
 
 
