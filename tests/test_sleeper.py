@@ -1280,3 +1280,22 @@ class UsagePageTests(unittest.TestCase):
         self.assertIn('href="player-s1.html"', t)
         self.assertIn("RISING", t)
         self.assertIn("DeVonta Smith +5.9", t)
+
+
+class WeatherBacktestTests(unittest.TestCase):
+    def test_window_and_buckets(self):
+        from sitstart.weather_backtest import buckets, game_weather
+        hourly = {"time": ["2024-12-01T18:00", "2024-12-01T19:00", "2024-12-01T20:00", "2024-12-01T21:00"],
+                  "wind_speed_10m": [14, 16, 18, 40], "wind_gusts_10m": [20, 30, 26, 60], "temperature_2m": [30, 31, 32, 10],
+                  "rain": [0.0, 0.1, 0.25, 1.0], "snowfall": [0.0, 0.0, 0.0, 5.0], "precipitation": [0, 0.1, 0.25, 1]}
+        w = game_weather(hourly, "2024-12-01T18")
+        self.assertEqual((w["wind"], w["gust"], round(w["rain"], 2), w["snow"]), (16, 30, 0.35, 0.0))
+        b = buckets(w)
+        self.assertEqual((b["wind"], b["gust"], b["rain"], b["snow"], b["temp"]),
+                         ("15-19 mph", "25-34 mph", "heavy (0.3+ in)", "none", "32F or colder"))
+        self.assertIsNone(game_weather(hourly, "2024-12-02T18"))
+
+    def test_every_recent_outdoor_stadium_has_coordinates(self):
+        from sitstart.stadiums import STADIUMS
+        for sid in ("BOS00", "GNB00", "BUF00", "CHI98", "NYC01", "LON02", "MEX00", "GER00"):
+            self.assertIn(sid, STADIUMS)

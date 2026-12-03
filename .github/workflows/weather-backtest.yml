@@ -1,0 +1,33 @@
+# On-demand: Actions tab -> Weather backtest -> Run workflow.
+# Writes backtest/WEATHER.md and backtest/weather.json.
+
+name: Weather backtest
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  weather:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Backtest
+        run: python -m sitstart.weather_backtest
+
+      - name: Save results
+        run: |
+          cat backtest/WEATHER.md >> "$GITHUB_STEP_SUMMARY"
+          git config user.name "lineup-bot"
+          git config user.email "lineup-bot@users.noreply.github.com"
+          git add backtest
+          git commit -m "Weather backtest" || echo "No changes"
+          git pull --rebase -X theirs || true
+          git push || echo "Results not saved"
