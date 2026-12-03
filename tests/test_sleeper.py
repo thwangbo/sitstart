@@ -1328,7 +1328,7 @@ class WeatherFlagTests(unittest.TestCase):
         now = datetime(2026, 12, 4, 0, 0, tzinfo=timezone.utc)
         g = lambda gid, sid, roof: {"game_id": gid, "kickoff_utc": "2026-12-06T18:00:00+00:00", "stadium_id": sid, "roof": roof}
         games = {"BUF": g("g1", "BOS00", "outdoors"), "NE": g("g1", "BOS00", "outdoors"),
-                 "DET": g("g2", "DET00", "dome"), "XXX": g("g3", "ZZZ99", "outdoors")}
+                 "DET": g("g2", "DET00", "dome"), "ATL": g("g2", "DET00", "dome"), "XXX": g("g3", "ZZZ99", "outdoors")}
         calls = []
         def fetch(url):
             calls.append(url)
@@ -1337,6 +1337,7 @@ class WeatherFlagTests(unittest.TestCase):
         self.assertEqual(wx["BUF"]["flags"], ["High wind"])
         self.assertIs(wx["BUF"], wx["NE"])
         self.assertNotIn("DET", wx)
+        self.assertNotIn("ATL", wx)          # second team in a dome game isn't stored as None
         self.assertTrue(wx["XXX"]["unknown"])
         self.assertEqual(len(calls), 1)
 

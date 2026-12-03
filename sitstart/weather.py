@@ -92,7 +92,8 @@ def game_flags(games: dict[str, dict], now: datetime | None = None, fetch=_get) 
     for team, g in games.items():
         gid = g.get("game_id")
         if gid in seen:
-            out[team] = seen[gid]
+            if seen[gid]:
+                out[team] = seen[gid]
             continue
         ko = datetime.fromisoformat(g["kickoff_utc"])
         info = None
