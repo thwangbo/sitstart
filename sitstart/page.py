@@ -124,7 +124,7 @@ def _verdict(sug: dict | None) -> str:
             f'{_slot(r["slot"])} {r["name"]}' for r in sug["lineup"] if r["name"])) + "</div>")
     return (f'<div class="card"><div class="row"><span class="label warn">Make these changes</span>'
             f'<span class="gain">+{sug["gain"]:.1f} pts</span></div><div class="lines" style="margin-top:8px">{rows}</div>'
-            f'{slots}<div class="sub small" style="margin-top:6px">Questionable players are discounted 15%.</div></div>')
+            f'{slots}</div>')
 
 
 def _stats_view_note(snap: dict) -> str:

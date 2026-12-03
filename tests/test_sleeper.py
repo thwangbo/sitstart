@@ -274,12 +274,12 @@ class OptimizerTests(unittest.TestCase):
         best = self.best_lineup(lineup, [card("better", "WR", 8.6)])
         self.assertEqual([r["player"]["name"] for r in best], ["better", "star"])
 
-    def test_questionable_discount_can_flip_a_close_call(self):
+    def test_questionable_counts_at_full_value(self):
         def card(pid, pts, inj=None):
             return {"player_id": pid, "name": pid, "position": "WR", "fantasy_positions": ["WR"],
                     "team": "X", "proj_pts": pts, "injury_status": inj}
         lineup = [{"slot": "WR", "player": card("healthy", 7.5), "locked": False}]
-        self.assertEqual(self.best_lineup(lineup, [card("q", 8.6, "Questionable")])[0]["player"]["name"], "healthy")
+        self.assertEqual(self.best_lineup(lineup, [card("q", 8.6, "Questionable")])[0]["player"]["name"], "q")
 
     def test_later_kickoff_moves_into_flex_at_no_cost(self):
         def card(pid, pts, ko):

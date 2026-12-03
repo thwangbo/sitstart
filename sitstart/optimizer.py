@@ -16,7 +16,6 @@ from __future__ import annotations
 from .sleeper import OUT_STATUSES, SLOT_ELIGIBILITY, can_fill
 
 TIE_POINTS = 0.5
-QUESTIONABLE_FACTOR = 0.85  # haircut for Questionable players until Sunday inactives post
 
 
 def can_play(card: dict) -> bool:
@@ -24,14 +23,11 @@ def can_play(card: dict) -> bool:
 
 
 def _value(card: dict) -> float:
-    """Projected points, discounted if Questionable; anyone who can't play ranks below every active player."""
+    """Projected points (Questionable players at full value); anyone who can't play ranks below every active player."""
     if not can_play(card):
         return -1.0
     v = card.get("score") if isinstance(card.get("score"), (int, float)) else card.get("proj_pts")
-    v = float(v) if isinstance(v, (int, float)) else 0.0
-    if card.get("injury_status") == "Questionable":
-        v *= QUESTIONABLE_FACTOR
-    return v
+    return float(v) if isinstance(v, (int, float)) else 0.0
 
 
 def _swap_ok(rows: list[dict], i: int, j: int) -> bool:

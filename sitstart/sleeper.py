@@ -514,9 +514,7 @@ def format_summary(snap: SleeperSnapshot) -> str:
             for verb, group in (("START", sug["start"]), ("SIT  ", sug["sit"])):
                 for c in group:
                     note = ""
-                    if c.get("injury_status") == "Questionable":
-                        note = f"  [Questionable: counted as {c['value']:.1f}]"
-                    elif c.get("injury_status"):
+                    if c.get("injury_status"):
                         note = f"  [{c['injury_status']}]"
                     lines.append(f"  {verb}  {c['name']:<28}{c['proj_pts']:5.1f}{note}")
             if sug["slot_moves"]:
