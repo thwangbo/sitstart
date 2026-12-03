@@ -165,6 +165,11 @@ def render_player(card: dict, profile: dict | None, week: int, generated_at: str
         vegas = (f'<div class="body"><b>Matchup:</b> {escape(card.get("team") or "")} is expected to score '
                  f'{card["implied_total"]:.1f} this week' + (f' (Match {(m - 1) * 100:+.0f}%).' if isinstance(m, (int, float)) else ".")
                  + '</div>')
+    wx = card.get("weather") or {}
+    if wx.get("flags") or wx.get("detail"):
+        flags = f'<b>{escape(", ".join(wx["flags"]))}</b> · ' if wx.get("flags") else ""
+        roof = " Retractable roof: may close." if wx.get("roof") == "retractable" else ""
+        vegas += f'<div class="body"><b>Weather:</b> {flags}{escape(wx.get("detail") or "")} at {escape(wx.get("stadium") or "")}.{roof}</div>'
     body = (f'<div class="stack"><div class="sub">{meta}</div>{tiles}{body_usage}{vegas}'
             + ui.footer("Usage = expected fantasy points from his targets, carries and throws (ffopportunity), scored your "
                         "league's way; it ignores touchdown luck. Stats = usage over his last 4 games, newest weighted most, "

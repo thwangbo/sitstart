@@ -1299,3 +1299,54 @@ class WeatherBacktestTests(unittest.TestCase):
         from sitstart.stadiums import STADIUMS
         for sid in ("BOS00", "GNB00", "BUF00", "CHI98", "NYC01", "LON02", "MEX00", "GER00"):
             self.assertIn(sid, STADIUMS)
+
+
+class WeatherFlagTests(unittest.TestCase):
+    def hourly(self, wind, gust, rain=0.0, snow=0.0, prob=0):
+        t = ["2026-12-06T18:00", "2026-12-06T19:00", "2026-12-06T20:00", "2026-12-06T21:00"]
+        n = len(t)
+        return {"time": t, "wind_speed_10m": [wind] * n, "wind_gusts_10m": [gust] * n, "rain": [rain] * n,
+                "snowfall": [snow] * n, "precipitation_probability": [prob] * n, "temperature_2m": [30] * n}
+
+    def test_classify(self):
+        from sitstart.weather import classify, window
+        from datetime import datetime, timezone
+        ko = datetime(2026, 12, 6, 18, 0, tzinfo=timezone.utc)
+        self.assertEqual(classify(window(self.hourly(22, 35), ko)), ["High wind"])
+        self.assertEqual(classify(window(self.hourly(16, 22), ko)), ["Windy"])
+        self.assertEqual(classify(window(self.hourly(8, 26), ko)), ["Windy"])            # gusts alone
+        self.assertEqual(classify(window(self.hourly(8, 22), ko)), [])
+        self.assertEqual(classify(window(self.hourly(5, 10, snow=0.3), ko)), ["Snow"])       # 0.9 in over 3 hours
+        self.assertEqual(classify(window(self.hourly(5, 10, snow=0.5), ko)), ["Heavy snow"])
+        self.assertEqual(classify(window(self.hourly(5, 10, rain=0.05, prob=80), ko)), ["Rain"])
+        self.assertEqual(classify(window(self.hourly(5, 10, rain=0.05, prob=30), ko)), [])     # unlikely
+        self.assertEqual(classify(window(self.hourly(5, 10), ko)), [])
+
+    def test_game_flags_skip_domes_and_share_games(self):
+        from sitstart.weather import game_flags
+        from datetime import datetime, timezone
+        now = datetime(2026, 12, 4, 0, 0, tzinfo=timezone.utc)
+        g = lambda gid, sid, roof: {"game_id": gid, "kickoff_utc": "2026-12-06T18:00:00+00:00", "stadium_id": sid, "roof": roof}
+        games = {"BUF": g("g1", "BOS00", "outdoors"), "NE": g("g1", "BOS00", "outdoors"),
+                 "DET": g("g2", "DET00", "dome"), "XXX": g("g3", "ZZZ99", "outdoors")}
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            return {"hourly": self.hourly(22, 35)}
+        wx = game_flags(games, now, fetch)
+        self.assertEqual(wx["BUF"]["flags"], ["High wind"])
+        self.assertIs(wx["BUF"], wx["NE"])
+        self.assertNotIn("DET", wx)
+        self.assertTrue(wx["XXX"]["unknown"])
+        self.assertEqual(len(calls), 1)
+
+    def test_lineup_note(self):
+        from sitstart.page import _weather_note
+        wx = {"flags": ["High wind"], "detail": "22 mph wind (gusts 35), 30°F", "stadium": "Gillette Stadium",
+              "roof": "outdoor", "as_of": "2026-12-04T00:00+00:00"}
+        snap = {"lineup": [{"player": {"name": "Josh Allen", "team": "BUF", "opponent": "@ NE", "weather": wx}}],
+                "bench": [], "opponent": {"lineup": [{"player": {"name": "Drake Maye", "team": "NE", "opponent": "vs BUF",
+                                                                  "weather": wx}}]}}
+        html = _weather_note(snap)
+        for s in ("High wind", "Gillette Stadium", "22 mph wind", "yours: Josh Allen", "opponent's: Drake Maye"):
+            self.assertIn(s, html)

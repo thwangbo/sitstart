@@ -83,6 +83,8 @@ def parse_week(csv_text: str, season: int | str, week: int) -> dict:
                 "spread_line": spread,
                 "total_line": total,
                 "implied_total": implied,
+                "stadium_id": r.get("stadium_id") or None,
+                "roof": r.get("roof") or None,
             }
     return {"games": games, "teams": teams}
 

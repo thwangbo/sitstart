@@ -38,6 +38,10 @@ def _status(card: dict | None, flag: str | None = None, locked: bool = False) ->
         tags.append(f'<span class="tag {cls}">{escape(card["injury_status"])}</span>')
     elif card and not card.get("team"):
         tags.append('<span class="tag muted">No team</span>')
+    wx = (card or {}).get("weather") or {}
+    for f in wx.get("flags") or []:
+        tip = escape(wx.get("detail") or "") + (" · roof may close" if wx.get("roof") == "retractable" else "")
+        tags.append(f'<span class="tag blue" title="{tip}">{escape(f)}</span>')
     return " ".join(tags)   # "locked" is shown in the game line instead of a tag
 
 
@@ -194,6 +198,41 @@ def _stats_view(snap: dict) -> str:
             'the main Score in the Weeks 1&ndash;9 backtest; the report card tracks it each week.</p></div></details>')
 
 
+def _weather_note(snap: dict) -> str:
+    """One line per flagged game that involves your players or your opponent's starters."""
+    games = {}
+    mine = [r["player"] for r in snap["lineup"] if r.get("player")] + list(snap.get("bench") or [])
+    theirs = [r["player"] for r in (snap.get("opponent") or {}).get("lineup", []) if r.get("player")]
+    for who, cards in (("you", mine), ("opp", theirs)):
+        for c in cards:
+            wx = c.get("weather") or {}
+            if not wx.get("flags"):
+                continue
+            key = wx.get("stadium") or c.get("team")
+            g = games.setdefault(key, {"wx": wx, "game": " ".join(x for x in (c.get("team"), c.get("opponent")) if x),
+                                       "you": [], "opp": []})
+            g[who].append(c["name"])
+    if not games:
+        return ""
+    lines = []
+    for g in games.values():
+        wx = g["wx"]
+        who = []
+        if g["you"]:
+            who.append("yours: " + ", ".join(escape(n) for n in g["you"]))
+        if g["opp"]:
+            who.append("opponent's: " + ", ".join(escape(n) for n in g["opp"]))
+        roof = " Retractable roof: may close." if wx.get("roof") == "retractable" else ""
+        lines.append(f'<div class="body"><b>{escape(", ".join(wx["flags"]))}</b> · {escape(g["game"])} at '
+                     f'{escape(wx.get("stadium") or "")}: {escape(wx.get("detail") or "")}.{roof}'
+                     f'<div class="sub small">{"; ".join(who)}</div></div>')
+    as_of = pt(next(iter(games.values()))["wx"].get("as_of"), "%a %-I:%M %p")
+    return ('<div class="card"><div class="row"><span class="label blue">Weather</span>'
+            f'<span class="sub small">forecast {as_of}</span></div><div class="lines" style="margin-top:6px">{"".join(lines)}'
+            '</div><p class="sub small">Context only: Vegas totals already reflect most weather, so Score isn\'t changed. '
+            'Kickoff plus 3 hours at the stadium (Open-Meteo).</p></div>')
+
+
 def _report_card(grades: list[dict]) -> str:
     if not grades:
         return ""
@@ -265,6 +304,7 @@ def render(snap: dict) -> str:
 <div class="card">{_scoreboard(snap)}</div>
 {_verdict(snap.get("suggestion"))}
 {_table(rows)}
+{_weather_note(snap)}
 {bench_html}
 {_stats_view(snap)}
 {opp_html}

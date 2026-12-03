@@ -197,6 +197,17 @@ def main(argv=None) -> int:
 
     if schedule is not None:
         snap.data_status["decision_cutoff_utc"] = schedule.main_slate_utc()
+        try:
+            from .weather import game_flags
+            wx = game_flags(schedule.games)
+            cards = ([r["player"] for r in snap.lineup if r["player"]] + snap.bench + snap.taxi + snap.reserve
+                     + [r["player"] for r in (snap.opponent or {}).get("lineup", []) if r.get("player")])
+            for c in cards:
+                c["weather"] = wx.get(c.get("team"))
+            snap.data_status["weather_games"] = len({w["stadium"] for w in wx.values() if w.get("stadium")})
+            snap.data_status["weather_flagged"] = sorted({t for t, w in wx.items() if w.get("flags")})
+        except Exception as e:
+            print(f"Warning: weather flags not updated ({e})", file=sys.stderr)
     usage = {}
     if stats_source:
         try:
