@@ -167,7 +167,8 @@
           ]
         ],
         "stat_adj": -0.15,
-        "score_with_stats": 16.75
+        "score_with_stats": 16.75,
+        "weather": null
       },
       "empty": false,
       "locked": false,
@@ -220,7 +221,23 @@
           ]
         ],
         "stat_adj": -0.022,
-        "score_with_stats": 13.14
+        "score_with_stats": 13.14,
+        "weather": {
+          "flags": [
+            "Windy",
+            "Heavy rain"
+          ],
+          "detail": "16 mph wind (gusts 42), 69\u00b0F, 0.35 in rain (99% chance)",
+          "stadium": "Nissan Stadium",
+          "roof": "outdoor",
+          "as_of": "2026-12-03T22:10+00:00",
+          "wind": 15.6,
+          "gust": 41.8,
+          "rain": 0.35,
+          "snow": 0.0,
+          "precip_prob": 99,
+          "temp": 69
+        }
       },
       "empty": false,
       "locked": false,
@@ -269,7 +286,8 @@
           ]
         ],
         "stat_adj": 0.15,
-        "score_with_stats": 14.0
+        "score_with_stats": 14.0,
+        "weather": null
       },
       "empty": false,
       "locked": false,
@@ -322,7 +340,20 @@
           ]
         ],
         "stat_adj": 0.15,
-        "score_with_stats": 15.72
+        "score_with_stats": 15.72,
+        "weather": {
+          "flags": [],
+          "detail": "3 mph wind (gusts 4), 62\u00b0F",
+          "stadium": "State Farm Stadium",
+          "roof": "retractable",
+          "as_of": "2026-12-03T22:10+00:00",
+          "wind": 2.7,
+          "gust": 4.5,
+          "rain": 0.0,
+          "snow": 0.0,
+          "precip_prob": 0,
+          "temp": 62
+        }
       },
       "empty": false,
       "locked": false,
@@ -375,7 +406,23 @@
           ]
         ],
         "stat_adj": -0.091,
-        "score_with_stats": 11.33
+        "score_with_stats": 11.33,
+        "weather": {
+          "flags": [
+            "Windy",
+            "Heavy rain"
+          ],
+          "detail": "11 mph wind (gusts 37), 58\u00b0F, 0.49 in rain (97% chance)",
+          "stadium": "Acrisure Stadium",
+          "roof": "outdoor",
+          "as_of": "2026-12-03T22:10+00:00",
+          "wind": 11.3,
+          "gust": 36.9,
+          "rain": 0.49,
+          "snow": 0.0,
+          "precip_prob": 97,
+          "temp": 58
+        }
       },
       "empty": false,
       "locked": false,
@@ -428,7 +475,8 @@
           ]
         ],
         "stat_adj": 0.032,
-        "score_with_stats": 14.01
+        "score_with_stats": 14.01,
+        "weather": null
       },
       "empty": false,
       "locked": false,
@@ -481,7 +529,22 @@
           ]
         ],
         "stat_adj": 0.039,
-        "score_with_stats": 10.04
+        "score_with_stats": 10.04,
+        "weather": {
+          "flags": [
+            "Windy"
+          ],
+          "detail": "10 mph wind (gusts 26), 72\u00b0F",
+          "stadium": "Mercedes-Benz Stadium",
+          "roof": "retractable",
+          "as_of": "2026-12-03T22:10+00:00",
+          "wind": 10.0,
+          "gust": 25.7,
+          "rain": 0.0,
+          "snow": 0.0,
+          "precip_prob": 81,
+          "temp": 72
+        }
       },
       "empty": false,
       "locked": false,
@@ -534,7 +597,20 @@
           ]
         ],
         "stat_adj": -0.142,
-        "score_with_stats": 11.22
+        "score_with_stats": 11.22,
+        "weather": {
+          "flags": [],
+          "detail": "4 mph wind (gusts 6), 46\u00b0F",
+          "stadium": "Lumen Field",
+          "roof": "outdoor",
+          "as_of": "2026-12-03T22:10+00:00",
+          "wind": 4.0,
+          "gust": 6.3,
+          "rain": 0.0,
+          "snow": 0.0,
+          "precip_prob": 8,
+          "temp": 46
+        }
       },
       "empty": false,
       "locked": false,
@@ -587,7 +663,20 @@
           ]
         ],
         "stat_adj": -0.034,
-        "score_with_stats": 20.56
+        "score_with_stats": 20.56,
+        "weather": {
+          "flags": [],
+          "detail": "5 mph wind (gusts 14), 37\u00b0F",
+          "stadium": "Gillette Stadium",
+          "roof": "outdoor",
+          "as_of": "2026-12-03T22:10+00:00",
+          "wind": 5.2,
+          "gust": 13.9,
+          "rain": 0.0,
+          "snow": 0.0,
+          "precip_prob": 0,
+          "temp": 37
+        }
       },
       "empty": false,
       "locked": false,
@@ -618,7 +707,8 @@
       "implied_total": null,
       "locked": false,
       "stat_adj": null,
-      "score_with_stats": 0.0
+      "score_with_stats": 0.0,
+      "weather": null
     },
     {
       "player_id": "1466",
@@ -665,7 +755,8 @@
         ]
       ],
       "stat_adj": 0.094,
-      "score_with_stats": 10.39
+      "score_with_stats": 10.39,
+      "weather": null
     },
     {
       "player_id": "3257",
@@ -712,7 +803,8 @@
         ]
       ],
       "stat_adj": null,
-      "score_with_stats": 0.0
+      "score_with_stats": 0.0,
+      "weather": null
     },
     {
       "player_id": "5045",
@@ -726,8 +818,8 @@
       "years_exp": 8,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 5.08,
-      "proj_pts_sleeper_half": 5.08,
+      "proj_pts": 5.09,
+      "proj_pts_sleeper_half": 5.09,
       "consensus_rank": "WR52",
       "expert_pts": 6.13,
       "score": 5.61,
@@ -759,7 +851,20 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 6.45
+      "score_with_stats": 6.45,
+      "weather": {
+        "flags": [],
+        "detail": "11 mph wind (gusts 12), 37\u00b0F",
+        "stadium": "Empower Field at Mile High",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 10.8,
+        "gust": 12.5,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 46,
+        "temp": 37
+      }
     },
     {
       "player_id": "11625",
@@ -806,7 +911,8 @@
         ]
       ],
       "stat_adj": null,
-      "score_with_stats": 0.0
+      "score_with_stats": 0.0,
+      "weather": null
     },
     {
       "player_id": "8228",
@@ -853,7 +959,23 @@
         ]
       ],
       "stat_adj": -0.15,
-      "score_with_stats": 10.4
+      "score_with_stats": 10.4,
+      "weather": {
+        "flags": [
+          "Windy",
+          "Heavy rain"
+        ],
+        "detail": "11 mph wind (gusts 37), 58\u00b0F, 0.49 in rain (97% chance)",
+        "stadium": "Acrisure Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 11.3,
+        "gust": 36.9,
+        "rain": 0.49,
+        "snow": 0.0,
+        "precip_prob": 97,
+        "temp": 58
+      }
     },
     {
       "player_id": "8150",
@@ -900,7 +1022,8 @@
         ]
       ],
       "stat_adj": 0.064,
-      "score_with_stats": 11.95
+      "score_with_stats": 11.95,
+      "weather": null
     },
     {
       "player_id": "9225",
@@ -947,7 +1070,20 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 2.84
+      "score_with_stats": 2.84,
+      "weather": {
+        "flags": [],
+        "detail": "3 mph wind (gusts 4), 62\u00b0F",
+        "stadium": "State Farm Stadium",
+        "roof": "retractable",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 2.7,
+        "gust": 4.5,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 0,
+        "temp": 62
+      }
     },
     {
       "player_id": "5892",
@@ -964,8 +1100,8 @@
       "proj_pts": 8.05,
       "proj_pts_sleeper_half": 8.07,
       "consensus_rank": "RB29",
-      "expert_pts": 8.43,
-      "score": 8.24,
+      "expert_pts": 8.59,
+      "score": 8.32,
       "bye": false,
       "opponent": "@ PIT",
       "kickoff_utc": "2026-12-07T01:20:00+00:00",
@@ -994,7 +1130,23 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 9.48
+      "score_with_stats": 9.57,
+      "weather": {
+        "flags": [
+          "Windy",
+          "Heavy rain"
+        ],
+        "detail": "11 mph wind (gusts 37), 58\u00b0F, 0.49 in rain (97% chance)",
+        "stadium": "Acrisure Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 11.3,
+        "gust": 36.9,
+        "rain": 0.49,
+        "snow": 0.0,
+        "precip_prob": 97,
+        "temp": 58
+      }
     },
     {
       "player_id": "12534",
@@ -1011,8 +1163,8 @@
       "proj_pts": 6.49,
       "proj_pts_sleeper_half": 6.5,
       "consensus_rank": "RB32",
-      "expert_pts": 8.05,
-      "score": 7.27,
+      "expert_pts": 8.1,
+      "score": 7.29,
       "bye": false,
       "opponent": "vs JAX",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
@@ -1041,7 +1193,22 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 8.36
+      "score_with_stats": 8.38,
+      "weather": {
+        "flags": [
+          "Rain"
+        ],
+        "detail": "6 mph wind (gusts 9), 48\u00b0F, 0.13 in rain (100% chance)",
+        "stadium": "Soldier Field",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 5.7,
+        "gust": 8.9,
+        "rain": 0.13,
+        "snow": 0.0,
+        "precip_prob": 100,
+        "temp": 48
+      }
     },
     {
       "player_id": "13405",
@@ -1088,7 +1255,20 @@
         ]
       ],
       "stat_adj": null,
-      "score_with_stats": 0.91
+      "score_with_stats": 0.91,
+      "weather": {
+        "flags": [],
+        "detail": "11 mph wind (gusts 12), 37\u00b0F",
+        "stadium": "Empower Field at Mile High",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 10.8,
+        "gust": 12.5,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 46,
+        "temp": 37
+      }
     },
     {
       "player_id": "13394",
@@ -1135,7 +1315,22 @@
         ]
       ],
       "stat_adj": 0.111,
-      "score_with_stats": 8.88
+      "score_with_stats": 8.88,
+      "weather": {
+        "flags": [
+          "Rain"
+        ],
+        "detail": "6 mph wind (gusts 9), 48\u00b0F, 0.13 in rain (100% chance)",
+        "stadium": "Soldier Field",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 5.7,
+        "gust": 8.9,
+        "rain": 0.13,
+        "snow": 0.0,
+        "precip_prob": 100,
+        "temp": 48
+      }
     },
     {
       "player_id": "7090",
@@ -1182,7 +1377,20 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 3.05
+      "score_with_stats": 3.05,
+      "weather": {
+        "flags": [],
+        "detail": "10 mph wind (gusts 16), 50\u00b0F",
+        "stadium": "MetLife Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 10.1,
+        "gust": 15.9,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 7,
+        "temp": 50
+      }
     },
     {
       "player_id": "11292",
@@ -1229,7 +1437,20 @@
         ]
       ],
       "stat_adj": -0.15,
-      "score_with_stats": 11.02
+      "score_with_stats": 11.02,
+      "weather": {
+        "flags": [],
+        "detail": "5 mph wind (gusts 14), 37\u00b0F",
+        "stadium": "Gillette Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 5.2,
+        "gust": 13.9,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 0,
+        "temp": 37
+      }
     },
     {
       "player_id": "11655",
@@ -1276,7 +1497,20 @@
         ]
       ],
       "stat_adj": 0.118,
-      "score_with_stats": 5.03
+      "score_with_stats": 5.03,
+      "weather": {
+        "flags": [],
+        "detail": "10 mph wind (gusts 16), 50\u00b0F",
+        "stadium": "MetLife Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 10.1,
+        "gust": 15.9,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 7,
+        "temp": 50
+      }
     },
     {
       "player_id": "5022",
@@ -1323,7 +1557,20 @@
         ]
       ],
       "stat_adj": null,
-      "score_with_stats": 0.0
+      "score_with_stats": 0.0,
+      "weather": {
+        "flags": [],
+        "detail": "3 mph wind (gusts 4), 62\u00b0F",
+        "stadium": "State Farm Stadium",
+        "roof": "retractable",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 2.7,
+        "gust": 4.5,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 0,
+        "temp": 62
+      }
     },
     {
       "player_id": "13670",
@@ -1366,7 +1613,20 @@
         ]
       ],
       "stat_adj": -0.15,
-      "score_with_stats": 3.94
+      "score_with_stats": 3.94,
+      "weather": {
+        "flags": [],
+        "detail": "3 mph wind (gusts 4), 62\u00b0F",
+        "stadium": "State Farm Stadium",
+        "roof": "retractable",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 2.7,
+        "gust": 4.5,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 0,
+        "temp": 62
+      }
     },
     {
       "player_id": "4066",
@@ -1381,7 +1641,7 @@
       "injury_status": null,
       "status": "Active",
       "proj_pts": 4.59,
-      "proj_pts_sleeper_half": 4.57,
+      "proj_pts_sleeper_half": 4.58,
       "consensus_rank": "TE25",
       "expert_pts": 4.59,
       "score": 4.59,
@@ -1413,7 +1673,20 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 5.28
+      "score_with_stats": 5.28,
+      "weather": {
+        "flags": [],
+        "detail": "11 mph wind (gusts 12), 37\u00b0F",
+        "stadium": "Empower Field at Mile High",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 10.8,
+        "gust": 12.5,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 46,
+        "temp": 37
+      }
     },
     {
       "player_id": "4866",
@@ -1460,7 +1733,20 @@
         ]
       ],
       "stat_adj": -0.15,
-      "score_with_stats": 7.14
+      "score_with_stats": 7.14,
+      "weather": {
+        "flags": [],
+        "detail": "3 mph wind (gusts 4), 62\u00b0F",
+        "stadium": "State Farm Stadium",
+        "roof": "retractable",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 2.7,
+        "gust": 4.5,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 0,
+        "temp": 62
+      }
     },
     {
       "player_id": "11630",
@@ -1477,8 +1763,8 @@
       "proj_pts": 1.19,
       "proj_pts_sleeper_half": 1.22,
       "consensus_rank": "WR65",
-      "expert_pts": 5.08,
-      "score": 3.13,
+      "expert_pts": 5.09,
+      "score": 3.14,
       "bye": false,
       "opponent": "vs HOU",
       "kickoff_utc": "2026-12-07T01:20:00+00:00",
@@ -1507,7 +1793,23 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 3.6
+      "score_with_stats": 3.61,
+      "weather": {
+        "flags": [
+          "Windy",
+          "Heavy rain"
+        ],
+        "detail": "11 mph wind (gusts 37), 58\u00b0F, 0.49 in rain (97% chance)",
+        "stadium": "Acrisure Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 11.3,
+        "gust": 36.9,
+        "rain": 0.49,
+        "snow": 0.0,
+        "precip_prob": 97,
+        "temp": 58
+      }
     },
     {
       "player_id": "5872",
@@ -1554,7 +1856,20 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 6.7
+      "score_with_stats": 6.7,
+      "weather": {
+        "flags": [],
+        "detail": "10 mph wind (gusts 16), 50\u00b0F",
+        "stadium": "MetLife Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 10.1,
+        "gust": 15.9,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 7,
+        "temp": 50
+      }
     },
     {
       "player_id": "6801",
@@ -1601,7 +1916,23 @@
         ]
       ],
       "stat_adj": -0.002,
-      "score_with_stats": 8.87
+      "score_with_stats": 8.87,
+      "weather": {
+        "flags": [
+          "Windy",
+          "Rain"
+        ],
+        "detail": "16 mph wind (gusts 36), 53\u00b0F, 0.15 in rain (94% chance)",
+        "stadium": "Huntington Bank Field",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 15.9,
+        "gust": 36.0,
+        "rain": 0.15,
+        "snow": 0.0,
+        "precip_prob": 94,
+        "temp": 53
+      }
     },
     {
       "player_id": "13270",
@@ -1626,7 +1957,8 @@
       "implied_total": 21.0,
       "locked": false,
       "stat_adj": null,
-      "score_with_stats": 4.53
+      "score_with_stats": 4.53,
+      "weather": null
     },
     {
       "player_id": "8136",
@@ -1673,7 +2005,23 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 5.95
+      "score_with_stats": 5.95,
+      "weather": {
+        "flags": [
+          "Windy",
+          "Heavy rain"
+        ],
+        "detail": "16 mph wind (gusts 42), 69\u00b0F, 0.35 in rain (99% chance)",
+        "stadium": "Nissan Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 15.6,
+        "gust": 41.8,
+        "rain": 0.35,
+        "snow": 0.0,
+        "precip_prob": 99,
+        "temp": 69
+      }
     },
     {
       "player_id": "8119",
@@ -1720,7 +2068,22 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 5.07
+      "score_with_stats": 5.07,
+      "weather": {
+        "flags": [
+          "Windy"
+        ],
+        "detail": "10 mph wind (gusts 26), 72\u00b0F",
+        "stadium": "Mercedes-Benz Stadium",
+        "roof": "retractable",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 10.0,
+        "gust": 25.7,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 81,
+        "temp": 72
+      }
     }
   ],
   "taxi": [],
@@ -1748,7 +2111,20 @@
       "implied_total": 26.5,
       "locked": false,
       "stat_adj": null,
-      "score_with_stats": 0.0
+      "score_with_stats": 0.0,
+      "weather": {
+        "flags": [],
+        "detail": "10 mph wind (gusts 16), 50\u00b0F",
+        "stadium": "MetLife Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-03T22:10+00:00",
+        "wind": 10.1,
+        "gust": 15.9,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 7,
+        "temp": 50
+      }
     }
   ],
   "opponent": {
@@ -1804,7 +2180,23 @@
             ]
           ],
           "stat_adj": -0.019,
-          "score_with_stats": 17.33
+          "score_with_stats": 17.33,
+          "weather": {
+            "flags": [
+              "Windy",
+              "Heavy rain"
+            ],
+            "detail": "11 mph wind (gusts 37), 58\u00b0F, 0.49 in rain (97% chance)",
+            "stadium": "Acrisure Stadium",
+            "roof": "outdoor",
+            "as_of": "2026-12-03T22:10+00:00",
+            "wind": 11.3,
+            "gust": 36.9,
+            "rain": 0.49,
+            "snow": 0.0,
+            "precip_prob": 97,
+            "temp": 58
+          }
         },
         "empty": false,
         "locked": false,
@@ -1857,7 +2249,20 @@
             ]
           ],
           "stat_adj": -0.15,
-          "score_with_stats": 16.04
+          "score_with_stats": 16.04,
+          "weather": {
+            "flags": [],
+            "detail": "11 mph wind (gusts 13), 86\u00b0F",
+            "stadium": "Raymond James Stadium",
+            "roof": "outdoor",
+            "as_of": "2026-12-03T22:10+00:00",
+            "wind": 10.8,
+            "gust": 13.4,
+            "rain": 0.0,
+            "snow": 0.0,
+            "precip_prob": 0,
+            "temp": 86
+          }
         },
         "empty": false,
         "locked": false,
@@ -1888,7 +2293,20 @@
           "implied_total": 20.0,
           "locked": false,
           "stat_adj": null,
-          "score_with_stats": 0.01
+          "score_with_stats": 0.01,
+          "weather": {
+            "flags": [],
+            "detail": "10 mph wind (gusts 16), 50\u00b0F",
+            "stadium": "MetLife Stadium",
+            "roof": "outdoor",
+            "as_of": "2026-12-03T22:10+00:00",
+            "wind": 10.1,
+            "gust": 15.9,
+            "rain": 0.0,
+            "snow": 0.0,
+            "precip_prob": 7,
+            "temp": 50
+          }
         },
         "empty": false,
         "locked": false,
@@ -1941,7 +2359,8 @@
             ]
           ],
           "stat_adj": -0.066,
-          "score_with_stats": 10.26
+          "score_with_stats": 10.26,
+          "weather": null
         },
         "empty": false,
         "locked": false,
@@ -1994,7 +2413,23 @@
             ]
           ],
           "stat_adj": 0.049,
-          "score_with_stats": 7.65
+          "score_with_stats": 7.65,
+          "weather": {
+            "flags": [
+              "Windy",
+              "Rain"
+            ],
+            "detail": "16 mph wind (gusts 36), 53\u00b0F, 0.15 in rain (94% chance)",
+            "stadium": "Huntington Bank Field",
+            "roof": "outdoor",
+            "as_of": "2026-12-03T22:10+00:00",
+            "wind": 15.9,
+            "gust": 36.0,
+            "rain": 0.15,
+            "snow": 0.0,
+            "precip_prob": 94,
+            "temp": 53
+          }
         },
         "empty": false,
         "locked": false,
@@ -2047,7 +2482,23 @@
             ]
           ],
           "stat_adj": -0.122,
-          "score_with_stats": 8.51
+          "score_with_stats": 8.51,
+          "weather": {
+            "flags": [
+              "Windy",
+              "Rain"
+            ],
+            "detail": "16 mph wind (gusts 36), 53\u00b0F, 0.15 in rain (94% chance)",
+            "stadium": "Huntington Bank Field",
+            "roof": "outdoor",
+            "as_of": "2026-12-03T22:10+00:00",
+            "wind": 15.9,
+            "gust": 36.0,
+            "rain": 0.15,
+            "snow": 0.0,
+            "precip_prob": 94,
+            "temp": 53
+          }
         },
         "empty": false,
         "locked": false,
@@ -2100,7 +2551,22 @@
             ]
           ],
           "stat_adj": -0.013,
-          "score_with_stats": 5.15
+          "score_with_stats": 5.15,
+          "weather": {
+            "flags": [
+              "Rain"
+            ],
+            "detail": "6 mph wind (gusts 9), 48\u00b0F, 0.13 in rain (100% chance)",
+            "stadium": "Soldier Field",
+            "roof": "outdoor",
+            "as_of": "2026-12-03T22:10+00:00",
+            "wind": 5.7,
+            "gust": 8.9,
+            "rain": 0.13,
+            "snow": 0.0,
+            "precip_prob": 100,
+            "temp": 48
+          }
         },
         "empty": false,
         "locked": false,
@@ -2153,7 +2619,8 @@
             ]
           ],
           "stat_adj": 0.15,
-          "score_with_stats": 6.72
+          "score_with_stats": 6.72,
+          "weather": null
         },
         "empty": false,
         "locked": false,
@@ -2206,7 +2673,22 @@
             ]
           ],
           "stat_adj": 0.15,
-          "score_with_stats": 21.65
+          "score_with_stats": 21.65,
+          "weather": {
+            "flags": [
+              "Rain"
+            ],
+            "detail": "6 mph wind (gusts 9), 48\u00b0F, 0.13 in rain (100% chance)",
+            "stadium": "Soldier Field",
+            "roof": "outdoor",
+            "as_of": "2026-12-03T22:10+00:00",
+            "wind": 5.7,
+            "gust": 8.9,
+            "rain": 0.13,
+            "snow": 0.0,
+            "precip_prob": 100,
+            "temp": 48
+          }
         },
         "empty": false,
         "locked": false,
@@ -3105,5 +3587,5 @@
       "best": 140.86
     }
   ],
-  "generated_at": "2026-12-03T21:40:46+00:00"
+  "generated_at": "2026-12-03T22:10:01+00:00"
 }
