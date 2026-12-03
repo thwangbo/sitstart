@@ -136,12 +136,14 @@ def _stats_row(slot: str, c: dict) -> str:
     match = f'{(m - 1) * 100:+.0f}%' if isinstance(m, (int, float)) else "&ndash;"
     recent = " · ".join(f'{x:.1f}' for _, x in (c.get("xfp_recent") or []))
     trend = c.get("usage_trend")
-    trend_s = f' <span style="color:var(--{"good" if trend > 0 else "bad"})">{trend:+.1f}</span>' if isinstance(trend, (int, float)) and abs(trend) >= 1 else ""
+    trend_s = (f'<span style="color:var(--{"good" if trend > 0 else "bad"})">usage {"up" if trend > 0 else "down"} '
+               f'{trend:+.1f}</span>') if isinstance(trend, (int, float)) and abs(trend) >= 1 else ""
     total = f'team total {c["implied_total"]:.1f}' if isinstance(c.get("implied_total"), (int, float)) else ""
-    meta = " · ".join(x for x in (f"last {len(c.get('xfp_recent') or [])}: {recent}" if recent else "no usage data", total) if x)
+    meta = " · ".join(x for x in (f"last {len(c.get('xfp_recent') or [])}: {recent}" if recent else "no usage data",
+                                  trend_s, total) if x)
     color = f' style="color:var(--{cls})"' if cls else ""
     return (f'<div class="grid5 trow"><span class="slot">{escape(slot)}</span>'
-            f'<div style="min-width:0"><div class="pn">{escape(c["name"])}{trend_s}</div><div class="meta">{meta}</div></div>'
+            f'<div style="min-width:0"><div class="pn">{escape(c["name"])}</div><div class="meta">{meta}</div></div>'
             f'<span class="c3 r">{pts(c.get("xfp"))}</span><span class="c3 r">{match}</span>'
             f'<div class="sc"><b{color}>{pts(est)}</b><span class="meta">vs {pts(score)}</span></div></div>')
 
@@ -173,8 +175,8 @@ def _stats_view(snap: dict) -> str:
             f'{head}{rows}</div>'
             '<p class="sub small"><b>Usage</b>: expected fantasy points from his targets, carries and pass attempts '
             '(ffopportunity), averaged over his last 4 games with the newest weighted most and scored in your league\'s '
-            'settings. It measures role and ignores touchdown luck. The small +/&minus; after a name is the change in usage, '
-            'last 2 games vs the 2 before. <b>Match</b>: his team\'s Vegas implied total vs this week\'s average, at half '
+            'settings. It measures role and ignores touchdown luck. "Usage up/down" is the change, last 2 games vs the 2 '
+            'before. <b>Match</b>: his team\'s Vegas implied total vs this week\'s average, at half '
             'weight. <b>Stats</b> = Usage &times; Match, shown against his Score (green: stats like him more, red: less). '
             'The stats view moves Score toward Stats by at most 15%. It isn\'t used for recommendations because it lost to '
             'the main Score in the Weeks 1&ndash;9 backtest; the report card tracks it each week.</p></div></details>')
