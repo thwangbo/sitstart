@@ -1363,3 +1363,119 @@ class WeatherIconTests(unittest.TestCase):
         self.assertIn("Retractable roof: may close", html)
         self.assertEqual(weather_icons({"flags": []}), "")
         self.assertEqual(weather_icons(None), "")
+
+
+class AdvStatsTests(unittest.TestCase):
+    INJ = ("season,game_type,team,week,gsis_id,position,full_name,report_primary_injury,report_status,"
+           "practice_primary_injury,practice_status\n"
+           "2026,REG,TEN,13,G1,RB,A,,,Hamstring,Did Not Participate In Practice\n"
+           "2026,REG,TEN,13,G2,RB,B,,,Not injury related - resting player,Did Not Participate In Practice\n"
+           "2026,REG,GB,13,G3,WR,C,Ankle,Questionable,Ankle,Limited Participation in Practice\n"
+           "2026,REG,GB,12,G4,WR,D,,,Knee,Did Not Participate In Practice\n")
+    GSIS = {"G1": "1", "G2": "2", "G3": "3", "G4": "4"}
+    NOW = datetime(2026, 12, 4, 20, tzinfo=timezone.utc)   # Friday
+
+    def test_practice_parse_rest_and_week(self):
+        from sitstart.advstats import parse_practice
+        p = parse_practice(self.INJ, 13, self.GSIS)
+        self.assertEqual(set(p), {"1", "2", "3"})
+        self.assertEqual(p["1"], {"status": "DNP", "injury": "Hamstring", "rest": False})
+        self.assertTrue(p["2"]["rest"])
+        self.assertEqual(p["3"]["status"], "Limited")
+
+    def test_trail_collapses_repeats_and_resets_each_week(self):
+        from sitstart.advstats import update_trail
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "practice.json"
+            update_trail(path, 2026, 13, {"1": {"status": "DNP"}})
+            update_trail(path, 2026, 13, {"1": {"status": "DNP"}})
+            t = update_trail(path, 2026, 13, {"1": {"status": "Limited"}})
+            self.assertEqual(t["1"], ["DNP", "Limited"])
+            t = update_trail(path, 2026, 14, {"1": {"status": "Full"}})
+            self.assertEqual(t["1"], ["Full"])
+
+    def test_flag_only_injury_dnp_close_to_kickoff(self):
+        from sitstart.advstats import parse_practice, practice_card, practice_words
+        p = parse_practice(self.INJ, 13, self.GSIS)
+        sunday = "2026-12-06T18:00:00+00:00"
+        self.assertTrue(practice_card(p["1"], None, sunday, self.NOW)["flag"])
+        self.assertFalse(practice_card(p["2"], None, sunday, self.NOW)["flag"])         # rest day
+        self.assertFalse(practice_card(p["1"], None, "2026-12-10T18:00:00+00:00", self.NOW)["flag"])  # too early
+        self.assertFalse(practice_card(p["3"], None, sunday, self.NOW)["flag"])         # limited
+        self.assertEqual(practice_words(practice_card(p["2"], None, sunday, self.NOW)),
+                         "Did not practice: rest day, not an injury")
+        self.assertEqual(practice_words(practice_card(p["3"], ["DNP", "Limited"], sunday, self.NOW)),
+                         "Limited in practice (ankle), after DNP earlier this week")
+
+    def test_snap_summary(self):
+        from sitstart.advstats import snap_shares, snap_summary
+        csv_text = "game_type,week,pfr_player_id,offense_pct\n" + "".join(
+            f"REG,{w},P1,{p}\n" for w, p in ((8, 0.5), (9, 0.55), (10, 0.7), (11, 0.8), (13, 0.9)))
+        h = snap_shares(csv_text, {"P1": "1"})
+        self.assertEqual(h["1"][0], [8, 50])
+        s = snap_summary(h["1"], 13)        # week 13 not yet played as of week 13
+        self.assertEqual(s["last"], 80)
+        self.assertEqual(s["avg"], 64)
+        self.assertEqual(s["trend"], 22)    # (80+70)/2 - (55+50)/2 = 22.5 -> 22
+        self.assertIsNone(snap_summary([], 13))
+
+    def test_red_zone_shares(self):
+        from sitstart.advstats import red_zone
+        head = "season_type,posteam,yardline_100,rush_attempt,pass_attempt,qb_scramble,two_point_attempt,rusher_player_id,receiver_player_id,passer_player_id\n"
+        plays = ["REG,TEN,4,1,0,0,0,G1,,", "REG,TEN,15,1,0,0,0,G2,,", "REG,TEN,18,0,1,0,0,,G1,Q",
+                 "REG,TEN,30,1,0,0,0,G1,,", "REG,TEN,3,1,0,0,1,G1,,"]   # 30 yd out and the 2-pt try don't count
+        rz = red_zone(head + "\n".join(plays) + "\n", {"G1": "1", "G2": "2"}, {"1"})
+        self.assertEqual(rz["1"]["rz_car"], 1)
+        self.assertEqual(rz["1"]["rz_tgt"], 1)
+        self.assertEqual(rz["1"]["rz_share"], 67)
+        self.assertEqual(rz["1"]["gl_share"], 100)
+
+    def test_context_lines_by_position(self):
+        from sitstart.advstats import context_lines
+        qb = context_lines("QB", {"pressured": 25, "cpoe": -0.04}, {"opponent": "@ NO"},
+                           {"NO": (19, 2), "DAL": (30, 1)}, {"QB:pressured": 22})
+        labels = [r[0] for r in qb]
+        self.assertIn("Opponent pass rush (NO)", labels)
+        self.assertIn("1st least of 2", dict((r[0], r[2]) for r in qb)["Opponent pass rush (NO)"])
+        self.assertEqual(dict((r[0], r[1]) for r in qb)["Completion vs expected"], "0.0%")   # no "-0.0%"
+        wr = context_lines("WR", {"sep": 2.3, "rz_tgt": 3, "rz_tgt_share": 15}, {}, {}, {"WR:sep": 2.84})
+        self.assertEqual(wr[0][0], "Red-zone targets")
+        self.assertIn("NFL WR avg 2.8 yd", wr[1][2])
+        self.assertEqual(context_lines("K", {"sep": 1}, {}, {}), [])
+
+    def test_lineup_tags_and_practice_note(self):
+        from sitstart.page import _practice_note, _status
+        dnp = {"name": "A", "team": "TEN", "practice": {"status": "DNP", "injury": "Hamstring", "rest": False,
+                                                        "trail": ["DNP"], "flag": True}}
+        rest = {"name": "B", "team": "TEN", "practice": {"status": "DNP", "injury": "Not injury related - resting player",
+                                                         "rest": True, "trail": ["DNP"], "flag": False}}
+        full = {"name": "C", "team": "GB", "injury_status": "Questionable",
+                "practice": {"status": "Full", "injury": "", "rest": False, "trail": ["Full"], "flag": False}}
+        self.assertIn(">DNP<", _status(dnp))
+        self.assertIn(">Rest<", _status(rest))
+        self.assertIn(">Full<", _status(full))
+        self.assertNotIn(">Full<", _status({**full, "injury_status": None}))   # healthy + full: nothing to say
+        note = _practice_note({"lineup": [{"slot": "RB", "player": dnp}, {"slot": "RB", "player": rest}]})
+        self.assertIn("Did not practice (hamstring)", note)
+        self.assertNotIn(">B<", note)
+        self.assertEqual(_practice_note({"lineup": [{"slot": "RB", "player": rest}]}), "")
+
+    def test_player_page_practice_snaps_and_detail(self):
+        from sitstart.usage_page import render_player
+        card = {"player_id": "1", "name": "A", "position": "RB", "team": "TEN", "opponent": "vs WAS",
+                "snaps": {"last": 96, "avg": 82, "trend": 11, "recent": [[12, 96], [11, 80], [10, 72], [8, 82]]},
+                "practice": {"status": "Limited", "injury": "Ankle", "rest": False, "trail": ["Limited"], "flag": False}}
+        games = [{"week": w, "team": "TEN", "opp": "JAX", "xfp": 12.0, "pts": 10.0, "tgt": 2, "tgt_share": 10,
+                  "ay_share": 5, "car": 18, "car_share": 70, "att": 0, "rec": 2, "td": 0, "xtd": 0.4} for w in (9, 10, 11, 12)]
+        prof = {"games": games, "season": {"games": 4, "xfp": 12.0, "pts": 10.0, "td": 0, "xtd": 1.6},
+                "snaps": {"12": 96, "11": 80}}
+        adv = {"players": {"1": {"rz_share": 42, "rz_car": 35, "rz_tgt": 0, "gl_car": 11, "gl_share": 79}},
+               "defense_pressure": {}, "avg": {}}
+        html = render_player(card, prof, 13, None, "starting", adv)
+        self.assertIn("Practice:</b> Limited in practice (ankle).", html)
+        self.assertIn("On the field for 96%", html)
+        self.assertIn(">SNAP<", html)
+        self.assertIn("RB detail", html)
+        self.assertIn("Goal-line carries", html)
+        self.assertIn("Matchup", render_player({**card, "implied_total": 20.0}, prof, 13, None, "x", adv))
+        self.assertIn("Practice:", render_player({**card, "implied_total": 20.0}, prof, 13, None, "x", adv))

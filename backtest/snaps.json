@@ -1,0 +1,35 @@
+{
+ "best_k": 0.1,
+ "train_n": 3917,
+ "test_n": 1090,
+ "Usage (stats view today)|test": {
+  "mae": 5.844,
+  "pair_acc": 0.5529,
+  "pairs": 9715
+ },
+ "Usage (stats view today)|train": {
+  "mae": 5.786,
+  "pair_acc": 0.5422,
+  "pairs": 38277
+ },
+ "Usage x snap trend (k=0.10)|test": {
+  "mae": 5.848,
+  "pair_acc": 0.5474,
+  "pairs": 9715
+ },
+ "Usage x snap trend (k=0.10)|train": {
+  "mae": 5.784,
+  "pair_acc": 0.5426,
+  "pairs": 38277
+ },
+ "Usage per snap x last snap %|test": {
+  "mae": 5.935,
+  "pair_acc": 0.5444,
+  "pairs": 9715
+ },
+ "Usage per snap x last snap %|train": {
+  "mae": 5.844,
+  "pair_acc": 0.5411,
+  "pairs": 38277
+ }
+}

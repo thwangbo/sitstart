@@ -38,6 +38,16 @@ def _status(card: dict | None, flag: str | None = None, locked: bool = False) ->
         tags.append(f'<span class="tag {cls}">{escape(card["injury_status"])}</span>')
     elif card and not card.get("team"):
         tags.append('<span class="tag muted">No team</span>')
+    pr = (card or {}).get("practice")
+    if pr and not (card or {}).get("bye"):
+        if pr["rest"]:
+            tags.append('<span class="tag muted" title="Did not practice: not injury related">Rest</span>')
+        elif pr["status"] == "DNP":
+            tags.append(f'<span class="tag bad" title="Did not practice">DNP</span>')
+        elif pr["status"] == "Limited":
+            tags.append(f'<span class="tag warn" title="Limited in practice">Ltd</span>')
+        elif card.get("injury_status"):
+            tags.append('<span class="tag good" title="Full practice">Full</span>')
     icons = ui.weather_icons((card or {}).get("weather"))
     if icons:
         tags.append(icons)
@@ -152,8 +162,12 @@ def _stats_row(slot: str, c: dict) -> str:
     trend_s = (f'<span style="color:var(--{"good" if trend > 0 else "bad"})">usage {"up" if trend > 0 else "down"} '
                f'{trend:+.1f}</span>') if isinstance(trend, (int, float)) and abs(trend) >= 1 else ""
     total = f'team total {c["implied_total"]:.1f}' if isinstance(c.get("implied_total"), (int, float)) else ""
+    sn = c.get("snaps") or {}
+    snaps_s = f'snaps {sn["last"]}%' if sn.get("last") is not None and c.get("position") != "QB" else ""
+    if snaps_s and isinstance(sn.get("trend"), (int, float)) and abs(sn["trend"]) >= 10:
+        snaps_s += f' ({sn["trend"]:+d})'
     meta = " · ".join(x for x in (f"last {len(c.get('xfp_recent') or [])}: {recent}" if recent else "no usage data",
-                                  trend_s, total) if x)
+                                  snaps_s, trend_s, total) if x)
     color = f' style="color:var(--{cls})"' if cls else ""
     return (f'<div class="grid5 trow"><span class="slot">{escape(slot)}</span>'
             f'<div style="min-width:0"><div class="pn">{_pname(c)}</div><div class="meta">{meta}</div></div>'
@@ -191,10 +205,24 @@ def _stats_view(snap: dict) -> str:
             + '<p class="sub small"><b>Usage</b>: expected fantasy points from his targets, carries and pass attempts '
             '(ffopportunity), averaged over his last 4 games with the newest weighted most and scored in your league\'s '
             'settings. It measures role and ignores touchdown luck. "Usage up/down" is the change, last 2 games vs the 2 '
-            'before. <b>Match</b>: his team\'s Vegas implied total vs this week\'s average, at half '
+            'before. <b>Snaps</b>: share of his team\'s offensive plays last game, with the change (last 2 games vs the 2 before) '
+            'when it\'s 10+ points. Context only: it added nothing to Usage in a 2024&ndash;2026 backtest. <b>Match</b>: his team\'s Vegas implied total vs this week\'s average, at half '
             'weight. <b>Stats</b> = Usage &times; Match, shown against his Score (green: stats like him more, red: less). '
             'The stats view moves Score toward Stats by at most 15%. It isn\'t used for recommendations because it lost to '
             'the main Score in the Weeks 1&ndash;9 backtest; the report card tracks it each week.</p></div></details>')
+
+
+def _practice_note(snap: dict) -> str:
+    """Starters with an injury DNP close to kickoff (Thursday's or Friday's report for a Sunday game)."""
+    from .advstats import practice_words
+    flagged = [(r["slot"], r["player"]) for r in snap["lineup"] if r.get("player") and (r["player"].get("practice") or {}).get("flag")]
+    if not flagged:
+        return ""
+    lines = "".join(f'<div class="body"><b>{_pname(c)}</b> <span class="sub small">{escape(_slot(slot))}</span> · '
+                    f'{escape(practice_words(c["practice"]))}</div>' for slot, c in flagged)
+    return ('<div class="card"><div class="row"><span class="label warn">Didn\'t practice</span></div>'
+            f'<div class="lines" style="margin-top:6px">{lines}</div><p class="sub small">Game designations come out the day '
+            'before the game (Friday for Sunday); inactives 90 minutes before kickoff. Have a backup ready.</p></div>')
 
 
 def _weather_note(snap: dict) -> str:
@@ -305,6 +333,7 @@ def render(snap: dict) -> str:
 <div class="card">{_scoreboard(snap)}</div>
 {_verdict(snap.get("suggestion"))}
 {_table(rows)}
+{_practice_note(snap)}
 {_weather_note(snap)}
 {bench_html}
 {_stats_view(snap)}

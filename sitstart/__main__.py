@@ -36,6 +36,60 @@ def load_stats_source(season, ids_text):
         return None
 
 
+def run_advanced(snap, season, week, ids_text, gsis_map, out_dir, usage):
+    """Practice status (my players + opponent's starters), snap share and position context (my players).
+    Each source is optional; a missing file just leaves its rows off. Returns the context for player pages."""
+    from .advstats import (URLS, build_context, fetch_bytes, parse_practice, parse_pfr_map, practice_card,
+                           snap_shares, snap_summary, text, update_trail)
+    if not ids_text:
+        return {}
+    if not gsis_map:
+        from .stats import parse_gsis_map
+        gsis_map = parse_gsis_map(ids_text)
+    pfr_map = parse_pfr_map(ids_text)
+    mine = [r["player"] for r in snap.lineup if r["player"]] + snap.bench + snap.taxi + snap.reserve
+    theirs = [r["player"] for r in (snap.opponent or {}).get("lineup", []) if r.get("player")]
+    wanted = {str(c["player_id"]) for c in mine}
+    src, missing = {}, []
+    for key, url in URLS.items():
+        u = url.format(season=season)
+        try:
+            src[key] = text(fetch_bytes(u, timeout=180), u)
+        except Exception as e:
+            missing.append(key)
+            print(f"Warning: {key} unavailable ({e})", file=sys.stderr)
+    status = {"advanced_missing": missing}
+    if src.get("injuries"):
+        try:
+            current = parse_practice(src["injuries"], int(week), gsis_map)
+            trails = update_trail(Path(out_dir) / "practice_latest.json", int(season), int(week), current)
+            for c in mine + theirs:
+                sid = str(c["player_id"])
+                c["practice"] = None if c.get("locked") else practice_card(current.get(sid), trails.get(sid),
+                                                                          c.get("kickoff_utc"))
+            status["practice_players"] = len(current)
+        except Exception as e:
+            print(f"Warning: practice reports not added ({e})", file=sys.stderr)
+    if src.get("snaps"):
+        try:
+            hist = snap_shares(src["snaps"], pfr_map, wanted)
+            for c in mine:
+                c["snaps"] = snap_summary(hist.get(str(c["player_id"]), []), int(week))
+            for sid, h in hist.items():
+                if sid in usage:
+                    usage[sid]["snaps"] = {str(w): p for w, p in h}
+        except Exception as e:
+            print(f"Warning: snap share not added ({e})", file=sys.stderr)
+    ctx = {}
+    try:
+        ctx = build_context(src, int(season), gsis_map, pfr_map, wanted)
+        (Path(out_dir) / "advanced_latest.json").write_text(json.dumps(ctx), encoding="utf-8")
+    except Exception as e:
+        print(f"Warning: player context not built ({e})", file=sys.stderr)
+    snap.data_status.update(status)
+    return ctx
+
+
 def load_consensus(client, schedule, ids_text):
     """This week's expert consensus mapped to Sleeper ids, or None (with a warning) if unavailable or stale."""
     from .consensus import WEEKLY_URL, fetch, map_to_sleeper, matches_week, parse_ecr, parse_id_map
@@ -219,6 +273,11 @@ def main(argv=None) -> int:
             snap.data_status["usage_pages"] = bool(usage) and bool(args.html)
         except Exception as e:
             print(f"Warning: usage pages not built ({e})", file=sys.stderr)
+    adv_ctx = {}
+    if not args.no_stats:
+        adv_ctx = run_advanced(snap, season, week, ids_text, stats_source[1] if stats_source else None, args.out, usage)
+        if usage:
+            (Path(args.out) / "usage_latest.json").write_text(json.dumps(usage), encoding="utf-8")
     if args.trades:
         snap.data_status["trades_page"] = True
         if args.waivers:
@@ -247,11 +306,13 @@ def main(argv=None) -> int:
                 if r["player"]:
                     (html_path.parent / player_href(r["player"]["player_id"])).write_text(
                         render_player(r["player"], usage.get(str(r["player"]["player_id"])), d["week"],
-                                      d.get("generated_at"), f"starting at {r['slot'].replace('SUPER_FLEX', 'SF')}"),
+                                      d.get("generated_at"), f"starting at {r['slot'].replace('SUPER_FLEX', 'SF')}",
+                                      adv_ctx),
                         encoding="utf-8")
             for c in d["bench"] + d["taxi"] + d["reserve"]:
                 (html_path.parent / player_href(c["player_id"])).write_text(
-                    render_player(c, usage.get(str(c["player_id"])), d["week"], d.get("generated_at"), "on your bench"),
+                    render_player(c, usage.get(str(c["player_id"])), d["week"], d.get("generated_at"), "on your bench",
+                                  adv_ctx),
                     encoding="utf-8")
             (html_path.parent / "trends.html").write_text(render_trends(d, usage), encoding="utf-8")
         write_static(html_path.parent)

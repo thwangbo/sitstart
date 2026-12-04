@@ -113,17 +113,22 @@ def _chart(games: list[dict], week: int) -> str:
             f'<div class="axis" style="grid-template-columns:repeat({n},minmax(0,1fr))">{"".join(axis)}</div>')
 
 
-def _log(pos: str, games: list[dict]) -> str:
+def _log(pos: str, games: list[dict], snaps: dict | None = None) -> str:
+    snaps = snaps or {}
+    sn = lambda g: f'{snaps[str(g["week"])]}%' if str(g["week"]) in snaps else "&ndash;"
     if pos == "QB":
         head = ["ATT", "CAR"]
         cells = lambda g: [g["att"], g["car"]]
     elif pos == "RB":
-        head = ["CAR", "CAR %", "TGT"]
-        cells = lambda g: [g["car"], f'{g["car_share"]}%' if g["car_share"] is not None else "&ndash;", g["tgt"]]
+        head = ["SNAP", "CAR", "CAR %", "TGT"]
+        cells = lambda g: [sn(g), g["car"], f'{g["car_share"]}%' if g["car_share"] is not None else "&ndash;", g["tgt"]]
     else:
-        head = ["TGT", "TGT %", "AIR YD %"]
-        cells = lambda g: [g["tgt"], f'{g["tgt_share"]}%' if g["tgt_share"] is not None else "&ndash;",
+        head = ["SNAP", "TGT", "TGT %", "AIR %"]
+        cells = lambda g: [sn(g), g["tgt"], f'{g["tgt_share"]}%' if g["tgt_share"] is not None else "&ndash;",
                            f'{g["ay_share"]}%' if g["ay_share"] is not None else "&ndash;"]
+    if not snaps and pos != "QB":
+        head, cells0 = head[1:], cells
+        cells = lambda g: cells0(g)[1:]
     rows = "".join(
         f'<tr><td class="sub">{g["week"]}</td><td>{escape(g["opp"])}</td>'
         + "".join(f'<td class="r">{c}</td>' for c in cells(g))
@@ -132,7 +137,31 @@ def _log(pos: str, games: list[dict]) -> str:
             + f'<td class="r">XFP / PTS</td></tr>{rows}</table>')
 
 
-def render_player(card: dict, profile: dict | None, week: int, generated_at: str | None, where: str) -> str:
+def snap_line(sn: dict | None) -> str:
+    if not sn or sn.get("last") is None:
+        return ""
+    out = f"On the field for {sn['last']}% of his team's plays last game ({sn['avg']}% over his last {len(sn['recent'])})"
+    t = sn.get("trend")
+    if isinstance(t, (int, float)) and abs(t) >= 10:
+        out += f"; {'up' if t > 0 else 'down'} {abs(t)} points, last 2 games vs the 2 before"
+    return out + "."
+
+
+def advanced_card(pos: str, card: dict, adv: dict | None) -> str:
+    from .advstats import context_lines
+    adv = adv or {}
+    rows = context_lines(pos, (adv.get("players") or {}).get(str(card.get("player_id"))), card,
+                         adv.get("defense_pressure") or {}, adv.get("avg") or {})
+    if not rows:
+        return ""
+    body = "".join(f'<tr><td>{escape(k)}<div class="sub small">{escape(n)}</div></td><td class="r"><b>{escape(v)}</b></td></tr>'
+                   for k, v, n in rows)
+    return (f'<div class="card"><div class="row"><h2>{escape(pos)} detail</h2><span class="sub small">season to date</span></div>'
+            f'<table class="plain" style="margin-top:6px">{body}</table></div>')
+
+
+def render_player(card: dict, profile: dict | None, week: int, generated_at: str | None, where: str,
+                  adv: dict | None = None) -> str:
     pos = card.get("position") or ""
     games = (profile or {}).get("games") or []
     inj = card.get("injury_status")
@@ -154,15 +183,19 @@ def render_player(card: dict, profile: dict | None, week: int, generated_at: str
         last = games[-1]
         cap = (f'Week {last["week"]} vs {escape(last["opp"])}: {last["xfp"]:.1f} expected, {last["pts"]:.1f} actual'
                + (f', {last["td"]} TD on {last["xtd"]:.1f} expected.' if last["td"] or last["xtd"] >= 0.5 else "."))
+        role = " ".join(x for x in (role_line(pos, games), snap_line(card.get("snaps")) if pos != "QB" else "") if x)
         notes = "".join(f'<div class="body"><b>{k}:</b> {v}</div>' for k, v in
-                        (("Role", role_line(pos, games)), ("Luck", luck_line(profile["season"]))) if v)
+                        (("Role", role), ("Luck", luck_line(profile["season"]))) if v)
         body_usage = (f'<div class="card"><div class="row"><h2>Usage by game</h2><span class="legend"><span><i></i>expected</span>'
                       f'<span><i class="dot"></i>actual</span></span></div><div style="margin-top:10px">{_chart(games, week)}</div>'
                       f'<div class="sub small" style="margin-top:8px">{cap}</div></div>'
-                      f'<div class="card flush">{_log(pos, games)}</div>{notes}')
+                      f'<div class="card flush">{_log(pos, games, profile.get("snaps"))}</div>{notes}')
     vegas = ""
+    from .advstats import practice_words
+    if card.get("practice"):
+        vegas += f'<div class="body"><b>Practice:</b> {escape(practice_words(card["practice"]))}.</div>'
     if isinstance(card.get("implied_total"), (int, float)):
-        vegas = (f'<div class="body"><b>Matchup:</b> {escape(card.get("team") or "")} is expected to score '
+        vegas += (f'<div class="body"><b>Matchup:</b> {escape(card.get("team") or "")} is expected to score '
                  f'{card["implied_total"]:.1f} this week' + (f' (Match {(m - 1) * 100:+.0f}%).' if isinstance(m, (int, float)) else ".")
                  + '</div>')
     wx = card.get("weather") or {}
@@ -170,11 +203,13 @@ def render_player(card: dict, profile: dict | None, week: int, generated_at: str
         flags = f'<b>{escape(", ".join(wx["flags"]))}</b> · ' if wx.get("flags") else ""
         roof = " Retractable roof: may close." if wx.get("roof") == "retractable" else ""
         vegas += f'<div class="body"><b>Weather:</b> {flags}{escape(wx.get("detail") or "")} at {escape(wx.get("stadium") or "")}.{roof}</div>'
-    body = (f'<div class="stack"><div class="sub">{meta}</div>{tiles}{body_usage}{vegas}'
+    body = (f'<div class="stack"><div class="sub">{meta}</div>{tiles}{body_usage}{vegas}{advanced_card(pos, card, adv)}'
             + ui.footer("Usage = expected fantasy points from his targets, carries and throws (ffopportunity), scored your "
                         "league's way; it ignores touchdown luck. Stats = usage over his last 4 games, newest weighted most, "
                         "times Match (his team's Vegas total vs this week's average, half weight). Score = Sleeper + experts. "
-                        "A dash means he didn't play that week.")
+                        "A dash means he didn't play that week. Snap = share of his team's offensive plays. Detail: Next Gen Stats, "
+                        "Pro Football Reference and play-by-play via nflverse, season to date; NFL averages are for "
+                        "qualifying players at his position. Practice: the NFL injury report via nflverse.")
             + '<p><a href="lineup.html">&larr; Lineup</a> &middot; <a href="trends.html">Roster trends</a></p></div>')
     return ui.page(f"{escape(card['name'])} &middot; usage", "lineup", f'<a href="lineup.html">&larr; Lineup</a>',
                    f'{escape(card["name"])}{tag}', generated_at, body, extra_css=EXTRA_CSS)
