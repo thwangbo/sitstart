@@ -106,6 +106,9 @@ table.plain{{width:100%;border-collapse:collapse;font-size:13px;font-variant-num
 table.plain td{{padding:6px 4px;border-top:1px solid var(--rule)}}table.plain tr:first-child td{{border-top:none}}
 table.plain .h td{{color:var(--sub);font-size:11px;font-weight:600}}table.plain td.r{{text-align:right;white-space:nowrap}}
 table.plain tr.bt td{{color:var(--sub)}}table.plain tr.me td{{background:var(--okbg)}}table.plain tr.tot td{{font-weight:700;border-top:2px solid var(--line)}}
+.wx{{display:inline-flex;align-items:center;justify-content:center;width:22px;height:18px;border-radius:999px;
+border:1px solid var(--blue);color:var(--blue);vertical-align:-4px;box-sizing:border-box}}
+.wx.strong{{background:var(--blue);color:var(--card)}}.wx.roof{{border-color:transparent;color:var(--sub);width:16px}}
 .foot{{font-size:12px;color:var(--sub);line-height:1.5;margin-top:4px}}
 nav.tabs{{position:fixed;left:0;right:0;bottom:0;background:var(--nav);border-top:1px solid var(--line);z-index:5;
 padding:6px 4px calc(8px + env(safe-area-inset-bottom))}}
@@ -124,6 +127,10 @@ ICONS = {
     "check": '<path d="M20 6 9 17l-5-5"></path>',
     "alert": '<circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16.5v.01"></path>',
     "reload": '<path d="M21 12a9 9 0 1 1-2.6-6.4"></path><path d="M21 4v5h-5"></path>',
+    "wind": '<path d="M3 8h11a3 3 0 1 0-3-3"></path><path d="M3 12h15a3 3 0 1 1-3 3"></path><path d="M3 16h7"></path>',
+    "rain": '<path d="M17 14a4 4 0 0 0-.8-7.9A6 6 0 0 0 4.6 8.4 3.5 3.5 0 0 0 5.5 14z"></path><path d="M8 17l-1 3M12 17l-1 3M16 17l-1 3"></path>',
+    "snow": '<path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"></path><path d="M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"></path>',
+    "roof": '<path d="M3 18a9 9 0 0 1 18 0z"></path><path d="M3 18h18"></path>',
 }
 TABS = [("today", "Today", "./"), ("lineup", "Lineup", "lineup.html"),
         ("trades", "Trades", "trades.html"), ("waivers", "Waivers", "waivers.html")]
@@ -151,6 +158,27 @@ def fmt(v) -> str:
 
 def pts(v) -> str:
     return f"{v:.1f}" if isinstance(v, (int, float)) else "&ndash;"
+
+
+WX_ICON = {"Windy": ("wind", False), "High wind": ("wind", True), "Rain": ("rain", False),
+           "Heavy rain": ("rain", True), "Snow": ("snow", False), "Heavy snow": ("snow", True)}
+
+
+def weather_icons(wx: dict | None) -> str:
+    """Icon-only weather flags: outline = flag, filled = strong. The label and forecast are in
+    the tooltip and screen-reader text; the Weather card on Lineup spells them out."""
+    if not wx or not wx.get("flags"):
+        return ""
+    out = []
+    for f in wx["flags"]:
+        name, strong = WX_ICON.get(f, ("wind", False))
+        label = escape(f"{f}: {wx.get('detail') or ''}".strip(": "))
+        out.append(f'<span class="wx{" strong" if strong else ""}" role="img" aria-label="{label}" title="{label}">'
+                   f'{icon(name, 12, 2.4)}</span>')
+    if wx.get("roof") == "retractable":
+        out.append(f'<span class="wx roof" role="img" aria-label="Retractable roof: may close" '
+                   f'title="Retractable roof: may close">{icon("roof", 12, 2.2)}</span>')
+    return " ".join(out)
 
 
 def tabs(active: str) -> str:

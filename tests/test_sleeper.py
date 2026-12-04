@@ -1351,3 +1351,15 @@ class WeatherFlagTests(unittest.TestCase):
         html = _weather_note(snap)
         for s in ("High wind", "Gillette Stadium", "22 mph wind", "yours: Josh Allen", "opponent's: Drake Maye"):
             self.assertIn(s, html)
+
+
+class WeatherIconTests(unittest.TestCase):
+    def test_icons_outline_and_filled(self):
+        from sitstart.ui import weather_icons
+        html = weather_icons({"flags": ["Windy", "Heavy rain"], "detail": "16 mph wind (gusts 42)", "roof": "retractable"})
+        self.assertEqual(html.count('class="wx"'), 1)                 # Windy: outline
+        self.assertEqual(html.count('class="wx strong"'), 1)          # Heavy rain: filled
+        self.assertIn('aria-label="Heavy rain: 16 mph wind (gusts 42)"', html)
+        self.assertIn("Retractable roof: may close", html)
+        self.assertEqual(weather_icons({"flags": []}), "")
+        self.assertEqual(weather_icons(None), "")

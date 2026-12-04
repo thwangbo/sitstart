@@ -38,10 +38,9 @@ def _status(card: dict | None, flag: str | None = None, locked: bool = False) ->
         tags.append(f'<span class="tag {cls}">{escape(card["injury_status"])}</span>')
     elif card and not card.get("team"):
         tags.append('<span class="tag muted">No team</span>')
-    wx = (card or {}).get("weather") or {}
-    for f in wx.get("flags") or []:
-        tip = escape(wx.get("detail") or "") + (" · roof may close" if wx.get("roof") == "retractable" else "")
-        tags.append(f'<span class="tag blue" title="{tip}">{escape(f)}</span>')
+    icons = ui.weather_icons((card or {}).get("weather"))
+    if icons:
+        tags.append(icons)
     return " ".join(tags)   # "locked" is shown in the game line instead of a tag
 
 
@@ -223,12 +222,14 @@ def _weather_note(snap: dict) -> str:
         if g["opp"]:
             who.append("opponent's: " + ", ".join(escape(n) for n in g["opp"]))
         roof = " Retractable roof: may close." if wx.get("roof") == "retractable" else ""
-        lines.append(f'<div class="body"><b>{escape(", ".join(wx["flags"]))}</b> · {escape(g["game"])} at '
+        lines.append(f'<div class="body">{ui.weather_icons(wx)} <b>{escape(", ".join(wx["flags"]))}</b> · {escape(g["game"])} at '
                      f'{escape(wx.get("stadium") or "")}: {escape(wx.get("detail") or "")}.{roof}'
                      f'<div class="sub small">{"; ".join(who)}</div></div>')
     as_of = pt(next(iter(games.values()))["wx"].get("as_of"), "%a %-I:%M %p")
+    legend = (f'<div class="sub small" style="margin-top:6px">{ui.icon("wind", 12, 2.4)} wind &nbsp;{ui.icon("rain", 12, 2.4)} rain '
+              f'&nbsp;{ui.icon("snow", 12, 2.4)} snow &nbsp;·&nbsp; outline = flag, filled = strong</div>')
     return ('<div class="card"><div class="row"><span class="label blue">Weather</span>'
-            f'<span class="sub small">forecast {as_of}</span></div><div class="lines" style="margin-top:6px">{"".join(lines)}'
+            f'<span class="sub small">forecast {as_of}</span></div>{legend}<div class="lines" style="margin-top:6px">{"".join(lines)}'
             '</div><p class="sub small">Context only: Vegas totals already reflect most weather, so Score isn\'t changed. '
             'Kickoff plus 3 hours at the stadium (Open-Meteo).</p></div>')
 
