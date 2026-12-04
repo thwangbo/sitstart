@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T00:49:55+00:00",
+ "generated_at": "2026-12-04T01:50:08+00:00",
  "season": "2026",
  "week": 13,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 71
+  "value": 64
  },
  "adds": [],
  "streamers": [],
@@ -97,7 +97,7 @@
    "nfl_team": "LAR",
    "age": 29,
    "injury_status": null,
-   "proj": 5.4,
+   "proj": 5.3,
    "score": 3.4,
    "week_gain": 0.0,
    "ros_gain": 0,
@@ -117,16 +117,16 @@
     "teams_can_outbid": 5,
     "examples": [
      {
-      "name": "Ashton Dulin",
+      "name": "Myles Price",
       "week": 10,
-      "bid": 2,
+      "bid": 0,
       "runner_up": 0,
       "proj": 5.3
      },
      {
-      "name": "Myles Price",
+      "name": "Ashton Dulin",
       "week": 10,
-      "bid": 0,
+      "bid": 2,
       "runner_up": 0,
       "proj": 5.3
      },
@@ -153,10 +153,10 @@
    "score": 2.4,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 320,
+   "dynasty": 297,
    "consensus_rank": "WR82",
    "hot": null,
-   "value": 80,
+   "value": 74,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -202,7 +202,7 @@
    "age": 30,
    "injury_status": null,
    "proj": 4.2,
-   "score": 4.2,
+   "score": 4.1,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
@@ -309,10 +309,10 @@
    "score": 3.3,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 45,
+   "dynasty": 40,
    "consensus_rank": "RB51",
    "hot": null,
-   "value": 11,
+   "value": 10,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -344,6 +344,58 @@
       "bid": 0,
       "runner_up": null,
       "proj": 2.2
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
+   "player_id": "13282",
+   "name": "Jack Endries",
+   "pos": "TE",
+   "nfl_team": "CIN",
+   "age": 22,
+   "injury_status": null,
+   "proj": 1.1,
+   "score": 2.0,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 194,
+   "consensus_rank": "TE38",
+   "hot": null,
+   "value": 48,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "He wouldn't start for you and has little trade value, so $1 at most. 3 of 8 similar claims drew competing bids; $16 or less was enough to beat 3 in 4 of the runners-up.",
+    "capped": false,
+    "cap": 20,
+    "value_capped": true,
+    "contested_share": 0.38,
+    "teams_can_outbid": 5,
+    "examples": [
+     {
+      "name": "Nate Boerkircher",
+      "week": 6,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 1.1
+     },
+     {
+      "name": "Tyler Higbee",
+      "week": 3,
+      "bid": 25,
+      "runner_up": 10,
+      "proj": 1.3
+     },
+     {
+      "name": "Josh Cuevas",
+      "week": 8,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 1.4
      }
     ]
    },
@@ -396,58 +448,6 @@
       "bid": 0,
       "runner_up": null,
       "proj": 3.3
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
-   "player_id": "13282",
-   "name": "Jack Endries",
-   "pos": "TE",
-   "nfl_team": "CIN",
-   "age": 22,
-   "injury_status": null,
-   "proj": 1.1,
-   "score": 2.0,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 176,
-   "consensus_rank": "TE38",
-   "hot": null,
-   "value": 44,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "He wouldn't start for you and has little trade value, so $1 at most. 3 of 8 similar claims drew competing bids; $16 or less was enough to beat 3 in 4 of the runners-up.",
-    "capped": false,
-    "cap": 20,
-    "value_capped": true,
-    "contested_share": 0.38,
-    "teams_can_outbid": 5,
-    "examples": [
-     {
-      "name": "Nate Boerkircher",
-      "week": 6,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 1.1
-     },
-     {
-      "name": "Tyler Higbee",
-      "week": 3,
-      "bid": 25,
-      "runner_up": 10,
-      "proj": 1.3
-     },
-     {
-      "name": "Josh Cuevas",
-      "week": 8,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 1.4
      }
     ]
    },
