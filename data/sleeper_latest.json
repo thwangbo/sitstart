@@ -168,7 +168,31 @@
         ],
         "stat_adj": -0.15,
         "score_with_stats": 16.75,
-        "weather": null
+        "weather": null,
+        "practice": null,
+        "snaps": {
+          "last": 100,
+          "avg": 96,
+          "trend": 4,
+          "recent": [
+            [
+              12,
+              100
+            ],
+            [
+              10,
+              95
+            ],
+            [
+              9,
+              88
+            ],
+            [
+              8,
+              100
+            ]
+          ]
+        }
       },
       "empty": false,
       "locked": false,
@@ -227,16 +251,48 @@
             "Windy",
             "Heavy rain"
           ],
-          "detail": "16 mph wind (gusts 50), 69\u00b0F, 0.58 in rain (98% chance)",
+          "detail": "16 mph wind (gusts 50), 69\u00b0F, 0.58 in rain (99% chance)",
           "stadium": "Nissan Stadium",
           "roof": "outdoor",
-          "as_of": "2026-12-04T08:33+00:00",
+          "as_of": "2026-12-04T08:54+00:00",
           "wind": 16.0,
           "gust": 49.9,
           "rain": 0.58,
           "snow": 0.0,
-          "precip_prob": 98,
+          "precip_prob": 99,
           "temp": 69
+        },
+        "practice": {
+          "status": "DNP",
+          "injury": "Not injury related - resting player",
+          "rest": true,
+          "trail": [
+            "DNP"
+          ],
+          "flag": false
+        },
+        "snaps": {
+          "last": 96,
+          "avg": 82,
+          "trend": 11,
+          "recent": [
+            [
+              12,
+              96
+            ],
+            [
+              11,
+              80
+            ],
+            [
+              10,
+              72
+            ],
+            [
+              8,
+              82
+            ]
+          ]
         }
       },
       "empty": false,
@@ -287,7 +343,35 @@
         ],
         "stat_adj": 0.15,
         "score_with_stats": 13.95,
-        "weather": null
+        "weather": null,
+        "practice": {
+          "status": "Limited",
+          "injury": "Finger",
+          "rest": false,
+          "trail": [
+            "Limited"
+          ],
+          "flag": false
+        },
+        "snaps": {
+          "last": 15,
+          "avg": 46,
+          "trend": null,
+          "recent": [
+            [
+              9,
+              15
+            ],
+            [
+              8,
+              71
+            ],
+            [
+              7,
+              52
+            ]
+          ]
+        }
       },
       "empty": false,
       "locked": false,
@@ -346,13 +430,45 @@
           "detail": "3 mph wind (gusts 5), 62\u00b0F",
           "stadium": "State Farm Stadium",
           "roof": "retractable",
-          "as_of": "2026-12-04T08:33+00:00",
+          "as_of": "2026-12-04T08:54+00:00",
           "wind": 3.2,
           "gust": 5.1,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 0,
           "temp": 62
+        },
+        "practice": {
+          "status": "Limited",
+          "injury": "Glute",
+          "rest": false,
+          "trail": [
+            "Limited"
+          ],
+          "flag": false
+        },
+        "snaps": {
+          "last": 73,
+          "avg": 80,
+          "trend": -6,
+          "recent": [
+            [
+              12,
+              73
+            ],
+            [
+              11,
+              81
+            ],
+            [
+              6,
+              66
+            ],
+            [
+              3,
+              100
+            ]
+          ]
         }
       },
       "empty": false,
@@ -412,16 +528,40 @@
             "Windy",
             "Heavy rain"
           ],
-          "detail": "16 mph wind (gusts 46), 63\u00b0F, 0.44 in rain (99% chance)",
+          "detail": "16 mph wind (gusts 46), 63\u00b0F, 0.44 in rain (95% chance)",
           "stadium": "Acrisure Stadium",
           "roof": "outdoor",
-          "as_of": "2026-12-04T08:33+00:00",
+          "as_of": "2026-12-04T08:54+00:00",
           "wind": 15.7,
           "gust": 46.3,
           "rain": 0.44,
           "snow": 0.0,
-          "precip_prob": 99,
+          "precip_prob": 95,
           "temp": 63
+        },
+        "practice": null,
+        "snaps": {
+          "last": 91,
+          "avg": 84,
+          "trend": 11,
+          "recent": [
+            [
+              12,
+              91
+            ],
+            [
+              11,
+              89
+            ],
+            [
+              10,
+              85
+            ],
+            [
+              9,
+              73
+            ]
+          ]
         }
       },
       "empty": false,
@@ -476,7 +616,39 @@
         ],
         "stat_adj": 0.032,
         "score_with_stats": 14.01,
-        "weather": null
+        "weather": null,
+        "practice": {
+          "status": "Limited",
+          "injury": "Ankle",
+          "rest": false,
+          "trail": [
+            "Limited"
+          ],
+          "flag": false
+        },
+        "snaps": {
+          "last": 83,
+          "avg": 82,
+          "trend": 4,
+          "recent": [
+            [
+              12,
+              83
+            ],
+            [
+              10,
+              84
+            ],
+            [
+              9,
+              74
+            ],
+            [
+              8,
+              86
+            ]
+          ]
+        }
       },
       "empty": false,
       "locked": false,
@@ -537,13 +709,37 @@
           "detail": "12 mph wind (gusts 28), 74\u00b0F",
           "stadium": "Mercedes-Benz Stadium",
           "roof": "retractable",
-          "as_of": "2026-12-04T08:33+00:00",
+          "as_of": "2026-12-04T08:54+00:00",
           "wind": 11.6,
           "gust": 28.4,
           "rain": 0.0,
           "snow": 0.0,
-          "precip_prob": 80,
+          "precip_prob": 70,
           "temp": 74
+        },
+        "practice": null,
+        "snaps": {
+          "last": 94,
+          "avg": 88,
+          "trend": 8,
+          "recent": [
+            [
+              12,
+              94
+            ],
+            [
+              11,
+              91
+            ],
+            [
+              10,
+              79
+            ],
+            [
+              9,
+              90
+            ]
+          ]
         }
       },
       "empty": false,
@@ -603,13 +799,37 @@
           "detail": "5 mph wind (gusts 14), 48\u00b0F",
           "stadium": "Lumen Field",
           "roof": "outdoor",
-          "as_of": "2026-12-04T08:33+00:00",
+          "as_of": "2026-12-04T08:54+00:00",
           "wind": 5.3,
           "gust": 14.3,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 7,
           "temp": 48
+        },
+        "practice": null,
+        "snaps": {
+          "last": 63,
+          "avg": 57,
+          "trend": 20,
+          "recent": [
+            [
+              12,
+              63
+            ],
+            [
+              10,
+              72
+            ],
+            [
+              9,
+              57
+            ],
+            [
+              8,
+              37
+            ]
+          ]
         }
       },
       "empty": false,
@@ -669,13 +889,37 @@
           "detail": "5 mph wind (gusts 13), 39\u00b0F",
           "stadium": "Gillette Stadium",
           "roof": "outdoor",
-          "as_of": "2026-12-04T08:33+00:00",
+          "as_of": "2026-12-04T08:54+00:00",
           "wind": 5.0,
           "gust": 13.4,
           "rain": 0.0,
           "snow": 0.0,
-          "precip_prob": 0,
+          "precip_prob": 1,
           "temp": 39
+        },
+        "practice": null,
+        "snaps": {
+          "last": 100,
+          "avg": 98,
+          "trend": 4,
+          "recent": [
+            [
+              12,
+              100
+            ],
+            [
+              11,
+              99
+            ],
+            [
+              10,
+              95
+            ],
+            [
+              9,
+              96
+            ]
+          ]
         }
       },
       "empty": false,
@@ -708,7 +952,9 @@
       "locked": false,
       "stat_adj": null,
       "score_with_stats": 0.0,
-      "weather": null
+      "weather": null,
+      "practice": null,
+      "snaps": null
     },
     {
       "player_id": "1466",
@@ -756,7 +1002,31 @@
       ],
       "stat_adj": 0.061,
       "score_with_stats": 10.03,
-      "weather": null
+      "weather": null,
+      "practice": null,
+      "snaps": {
+        "last": 79,
+        "avg": 63,
+        "trend": 25,
+        "recent": [
+          [
+            12,
+            79
+          ],
+          [
+            11,
+            72
+          ],
+          [
+            10,
+            31
+          ],
+          [
+            9,
+            70
+          ]
+        ]
+      }
     },
     {
       "player_id": "3257",
@@ -804,7 +1074,31 @@
       ],
       "stat_adj": null,
       "score_with_stats": 0.0,
-      "weather": null
+      "weather": null,
+      "practice": null,
+      "snaps": {
+        "last": 100,
+        "avg": 90,
+        "trend": 21,
+        "recent": [
+          [
+            12,
+            100
+          ],
+          [
+            11,
+            100
+          ],
+          [
+            10,
+            100
+          ],
+          [
+            8,
+            58
+          ]
+        ]
+      }
     },
     {
       "player_id": "5045",
@@ -857,13 +1151,45 @@
         "detail": "7 mph wind (gusts 10), 35\u00b0F",
         "stadium": "Empower Field at Mile High",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 6.6,
         "gust": 10.1,
         "rain": 0.0,
         "snow": 0.0,
-        "precip_prob": 51,
+        "precip_prob": 38,
         "temp": 35
+      },
+      "practice": {
+        "status": "Full",
+        "injury": "Not injury related - resting player",
+        "rest": true,
+        "trail": [
+          "Full"
+        ],
+        "flag": false
+      },
+      "snaps": {
+        "last": 70,
+        "avg": 76,
+        "trend": -14,
+        "recent": [
+          [
+            12,
+            70
+          ],
+          [
+            11,
+            67
+          ],
+          [
+            9,
+            85
+          ],
+          [
+            8,
+            81
+          ]
+        ]
       }
     },
     {
@@ -912,7 +1238,31 @@
       ],
       "stat_adj": null,
       "score_with_stats": 0.0,
-      "weather": null
+      "weather": null,
+      "practice": null,
+      "snaps": {
+        "last": 65,
+        "avg": 76,
+        "trend": -24,
+        "recent": [
+          [
+            12,
+            65
+          ],
+          [
+            11,
+            62
+          ],
+          [
+            10,
+            87
+          ],
+          [
+            9,
+            89
+          ]
+        ]
+      }
     },
     {
       "player_id": "8228",
@@ -965,16 +1315,48 @@
           "Windy",
           "Heavy rain"
         ],
-        "detail": "16 mph wind (gusts 46), 63\u00b0F, 0.44 in rain (99% chance)",
+        "detail": "16 mph wind (gusts 46), 63\u00b0F, 0.44 in rain (95% chance)",
         "stadium": "Acrisure Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 15.7,
         "gust": 46.3,
         "rain": 0.44,
         "snow": 0.0,
-        "precip_prob": 99,
+        "precip_prob": 95,
         "temp": 63
+      },
+      "practice": {
+        "status": "DNP",
+        "injury": "Not injury related - personal matter",
+        "rest": true,
+        "trail": [
+          "DNP"
+        ],
+        "flag": false
+      },
+      "snaps": {
+        "last": 67,
+        "avg": 58,
+        "trend": 20,
+        "recent": [
+          [
+            12,
+            67
+          ],
+          [
+            11,
+            68
+          ],
+          [
+            10,
+            38
+          ],
+          [
+            8,
+            58
+          ]
+        ]
       }
     },
     {
@@ -1023,7 +1405,31 @@
       ],
       "stat_adj": 0.108,
       "score_with_stats": 12.38,
-      "weather": null
+      "weather": null,
+      "practice": null,
+      "snaps": {
+        "last": 49,
+        "avg": 58,
+        "trend": -16,
+        "recent": [
+          [
+            12,
+            49
+          ],
+          [
+            10,
+            51
+          ],
+          [
+            9,
+            64
+          ],
+          [
+            8,
+            69
+          ]
+        ]
+      }
     },
     {
       "player_id": "9225",
@@ -1076,13 +1482,45 @@
         "detail": "3 mph wind (gusts 5), 62\u00b0F",
         "stadium": "State Farm Stadium",
         "roof": "retractable",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 3.2,
         "gust": 5.1,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 62
+      },
+      "practice": {
+        "status": "Limited",
+        "injury": "Abdomen",
+        "rest": false,
+        "trail": [
+          "Limited"
+        ],
+        "flag": false
+      },
+      "snaps": {
+        "last": 48,
+        "avg": 24,
+        "trend": 4,
+        "recent": [
+          [
+            4,
+            48
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            34
+          ],
+          [
+            1,
+            11
+          ]
+        ]
       }
     },
     {
@@ -1136,16 +1574,48 @@
           "Windy",
           "Heavy rain"
         ],
-        "detail": "16 mph wind (gusts 46), 63\u00b0F, 0.44 in rain (99% chance)",
+        "detail": "16 mph wind (gusts 46), 63\u00b0F, 0.44 in rain (95% chance)",
         "stadium": "Acrisure Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 15.7,
         "gust": 46.3,
         "rain": 0.44,
         "snow": 0.0,
-        "precip_prob": 99,
+        "precip_prob": 95,
         "temp": 63
+      },
+      "practice": {
+        "status": "Limited",
+        "injury": "Foot",
+        "rest": false,
+        "trail": [
+          "Limited"
+        ],
+        "flag": false
+      },
+      "snaps": {
+        "last": 57,
+        "avg": 50,
+        "trend": 30,
+        "recent": [
+          [
+            12,
+            57
+          ],
+          [
+            11,
+            73
+          ],
+          [
+            5,
+            14
+          ],
+          [
+            4,
+            56
+          ]
+        ]
       }
     },
     {
@@ -1201,13 +1671,37 @@
         "detail": "10 mph wind (gusts 26), 49\u00b0F, 0.04 in rain (100% chance)",
         "stadium": "Soldier Field",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 10.2,
         "gust": 25.9,
         "rain": 0.04,
         "snow": 0.0,
         "precip_prob": 100,
         "temp": 49
+      },
+      "practice": null,
+      "snaps": {
+        "last": 36,
+        "avg": 40,
+        "trend": -6,
+        "recent": [
+          [
+            12,
+            36
+          ],
+          [
+            11,
+            38
+          ],
+          [
+            4,
+            54
+          ],
+          [
+            3,
+            31
+          ]
+        ]
       }
     },
     {
@@ -1261,13 +1755,37 @@
         "detail": "7 mph wind (gusts 10), 35\u00b0F",
         "stadium": "Empower Field at Mile High",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 6.6,
         "gust": 10.1,
         "rain": 0.0,
         "snow": 0.0,
-        "precip_prob": 51,
+        "precip_prob": 38,
         "temp": 35
+      },
+      "practice": null,
+      "snaps": {
+        "last": 3,
+        "avg": 10,
+        "trend": -6,
+        "recent": [
+          [
+            10,
+            3
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            4,
+            19
+          ],
+          [
+            2,
+            8
+          ]
+        ]
       }
     },
     {
@@ -1323,13 +1841,37 @@
         "detail": "10 mph wind (gusts 26), 49\u00b0F, 0.04 in rain (100% chance)",
         "stadium": "Soldier Field",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 10.2,
         "gust": 25.9,
         "rain": 0.04,
         "snow": 0.0,
         "precip_prob": 100,
         "temp": 49
+      },
+      "practice": null,
+      "snaps": {
+        "last": 68,
+        "avg": 46,
+        "trend": 14,
+        "recent": [
+          [
+            12,
+            68
+          ],
+          [
+            11,
+            39
+          ],
+          [
+            10,
+            33
+          ],
+          [
+            9,
+            45
+          ]
+        ]
       }
     },
     {
@@ -1383,13 +1925,37 @@
         "detail": "10 mph wind (gusts 19), 49\u00b0F",
         "stadium": "MetLife Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 9.7,
         "gust": 18.6,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 4,
         "temp": 49
+      },
+      "practice": null,
+      "snaps": {
+        "last": 50,
+        "avg": 61,
+        "trend": -4,
+        "recent": [
+          [
+            12,
+            50
+          ],
+          [
+            11,
+            69
+          ],
+          [
+            10,
+            71
+          ],
+          [
+            9,
+            55
+          ]
+        ]
       }
     },
     {
@@ -1443,13 +2009,37 @@
         "detail": "5 mph wind (gusts 13), 39\u00b0F",
         "stadium": "Gillette Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 5.0,
         "gust": 13.4,
         "rain": 0.0,
         "snow": 0.0,
-        "precip_prob": 0,
+        "precip_prob": 1,
         "temp": 39
+      },
+      "practice": null,
+      "snaps": {
+        "last": 95,
+        "avg": 54,
+        "trend": 70,
+        "recent": [
+          [
+            12,
+            95
+          ],
+          [
+            10,
+            83
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            3,
+            19
+          ]
+        ]
       }
     },
     {
@@ -1503,13 +2093,45 @@
         "detail": "10 mph wind (gusts 19), 49\u00b0F",
         "stadium": "MetLife Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 9.7,
         "gust": 18.6,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 4,
         "temp": 49
+      },
+      "practice": {
+        "status": "Limited",
+        "injury": "Hamstring",
+        "rest": false,
+        "trail": [
+          "Limited"
+        ],
+        "flag": false
+      },
+      "snaps": {
+        "last": 15,
+        "avg": 22,
+        "trend": 8,
+        "recent": [
+          [
+            7,
+            15
+          ],
+          [
+            6,
+            38
+          ],
+          [
+            5,
+            19
+          ],
+          [
+            4,
+            18
+          ]
+        ]
       }
     },
     {
@@ -1563,13 +2185,45 @@
         "detail": "3 mph wind (gusts 5), 62\u00b0F",
         "stadium": "State Farm Stadium",
         "roof": "retractable",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 3.2,
         "gust": 5.1,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 62
+      },
+      "practice": {
+        "status": "DNP",
+        "injury": "Shoulder",
+        "rest": false,
+        "trail": [
+          "DNP"
+        ],
+        "flag": true
+      },
+      "snaps": {
+        "last": 15,
+        "avg": 66,
+        "trend": -28,
+        "recent": [
+          [
+            12,
+            15
+          ],
+          [
+            11,
+            89
+          ],
+          [
+            9,
+            81
+          ],
+          [
+            8,
+            80
+          ]
+        ]
       }
     },
     {
@@ -1619,13 +2273,45 @@
         "detail": "3 mph wind (gusts 5), 62\u00b0F",
         "stadium": "State Farm Stadium",
         "roof": "retractable",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 3.2,
         "gust": 5.1,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 62
+      },
+      "practice": {
+        "status": "Full",
+        "injury": "Quadricep",
+        "rest": false,
+        "trail": [
+          "Full"
+        ],
+        "flag": false
+      },
+      "snaps": {
+        "last": 33,
+        "avg": 29,
+        "trend": 40,
+        "recent": [
+          [
+            12,
+            33
+          ],
+          [
+            11,
+            64
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            9,
+            4
+          ]
+        ]
       }
     },
     {
@@ -1679,13 +2365,37 @@
         "detail": "7 mph wind (gusts 10), 35\u00b0F",
         "stadium": "Empower Field at Mile High",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 6.6,
         "gust": 10.1,
         "rain": 0.0,
         "snow": 0.0,
-        "precip_prob": 51,
+        "precip_prob": 38,
         "temp": 35
+      },
+      "practice": null,
+      "snaps": {
+        "last": 54,
+        "avg": 50,
+        "trend": 0,
+        "recent": [
+          [
+            12,
+            54
+          ],
+          [
+            11,
+            45
+          ],
+          [
+            9,
+            51
+          ],
+          [
+            8,
+            48
+          ]
+        ]
       }
     },
     {
@@ -1739,13 +2449,45 @@
         "detail": "3 mph wind (gusts 5), 62\u00b0F",
         "stadium": "State Farm Stadium",
         "roof": "retractable",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 3.2,
         "gust": 5.1,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 62
+      },
+      "practice": {
+        "status": "Limited",
+        "injury": "Neck",
+        "rest": false,
+        "trail": [
+          "Limited"
+        ],
+        "flag": false
+      },
+      "snaps": {
+        "last": 17,
+        "avg": 43,
+        "trend": -5,
+        "recent": [
+          [
+            12,
+            17
+          ],
+          [
+            11,
+            64
+          ],
+          [
+            9,
+            59
+          ],
+          [
+            8,
+            32
+          ]
+        ]
       }
     },
     {
@@ -1799,16 +2541,40 @@
           "Windy",
           "Heavy rain"
         ],
-        "detail": "16 mph wind (gusts 46), 63\u00b0F, 0.44 in rain (99% chance)",
+        "detail": "16 mph wind (gusts 46), 63\u00b0F, 0.44 in rain (95% chance)",
         "stadium": "Acrisure Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 15.7,
         "gust": 46.3,
         "rain": 0.44,
         "snow": 0.0,
-        "precip_prob": 99,
+        "precip_prob": 95,
         "temp": 63
+      },
+      "practice": null,
+      "snaps": {
+        "last": 10,
+        "avg": 36,
+        "trend": 8,
+        "recent": [
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            69
+          ],
+          [
+            5,
+            33
+          ],
+          [
+            4,
+            31
+          ]
+        ]
       }
     },
     {
@@ -1862,13 +2628,45 @@
         "detail": "10 mph wind (gusts 19), 49\u00b0F",
         "stadium": "MetLife Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 9.7,
         "gust": 18.6,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 4,
         "temp": 49
+      },
+      "practice": {
+        "status": "DNP",
+        "injury": "Shoulder",
+        "rest": false,
+        "trail": [
+          "DNP"
+        ],
+        "flag": true
+      },
+      "snaps": {
+        "last": 66,
+        "avg": 57,
+        "trend": 4,
+        "recent": [
+          [
+            12,
+            66
+          ],
+          [
+            11,
+            52
+          ],
+          [
+            10,
+            68
+          ],
+          [
+            5,
+            43
+          ]
+        ]
       }
     },
     {
@@ -1925,13 +2723,45 @@
         "detail": "16 mph wind (gusts 41), 57\u00b0F, 0.35 in rain (96% chance)",
         "stadium": "Huntington Bank Field",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 16.0,
         "gust": 40.7,
         "rain": 0.35,
         "snow": 0.0,
         "precip_prob": 96,
         "temp": 57
+      },
+      "practice": {
+        "status": "Limited",
+        "injury": "Hamstring",
+        "rest": false,
+        "trail": [
+          "Limited"
+        ],
+        "flag": false
+      },
+      "snaps": {
+        "last": 97,
+        "avg": 82,
+        "trend": 9,
+        "recent": [
+          [
+            11,
+            97
+          ],
+          [
+            10,
+            77
+          ],
+          [
+            9,
+            68
+          ],
+          [
+            8,
+            88
+          ]
+        ]
       }
     },
     {
@@ -1958,7 +2788,9 @@
       "locked": true,
       "stat_adj": null,
       "score_with_stats": 4.48,
-      "weather": null
+      "weather": null,
+      "practice": null,
+      "snaps": null
     },
     {
       "player_id": "8136",
@@ -2011,16 +2843,40 @@
           "Windy",
           "Heavy rain"
         ],
-        "detail": "16 mph wind (gusts 50), 69\u00b0F, 0.58 in rain (98% chance)",
+        "detail": "16 mph wind (gusts 50), 69\u00b0F, 0.58 in rain (99% chance)",
         "stadium": "Nissan Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 16.0,
         "gust": 49.9,
         "rain": 0.58,
         "snow": 0.0,
-        "precip_prob": 98,
+        "precip_prob": 99,
         "temp": 69
+      },
+      "practice": null,
+      "snaps": {
+        "last": 26,
+        "avg": 39,
+        "trend": -30,
+        "recent": [
+          [
+            12,
+            26
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            10,
+            52
+          ],
+          [
+            9,
+            56
+          ]
+        ]
       }
     },
     {
@@ -2076,13 +2932,45 @@
         "detail": "12 mph wind (gusts 28), 74\u00b0F",
         "stadium": "Mercedes-Benz Stadium",
         "roof": "retractable",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 11.6,
         "gust": 28.4,
         "rain": 0.0,
         "snow": 0.0,
-        "precip_prob": 80,
+        "precip_prob": 70,
         "temp": 74
+      },
+      "practice": {
+        "status": "DNP",
+        "injury": "Hamstring",
+        "rest": false,
+        "trail": [
+          "DNP"
+        ],
+        "flag": true
+      },
+      "snaps": {
+        "last": 72,
+        "avg": 71,
+        "trend": 14,
+        "recent": [
+          [
+            10,
+            72
+          ],
+          [
+            9,
+            84
+          ],
+          [
+            8,
+            72
+          ],
+          [
+            7,
+            56
+          ]
+        ]
       }
     }
   ],
@@ -2117,13 +3005,25 @@
         "detail": "10 mph wind (gusts 19), 49\u00b0F",
         "stadium": "MetLife Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-04T08:33+00:00",
+        "as_of": "2026-12-04T08:54+00:00",
         "wind": 9.7,
         "gust": 18.6,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 4,
         "temp": 49
+      },
+      "practice": null,
+      "snaps": {
+        "last": 30,
+        "avg": 30,
+        "trend": null,
+        "recent": [
+          [
+            7,
+            30
+          ]
+        ]
       }
     }
   ],
@@ -2186,16 +3086,25 @@
               "Windy",
               "Heavy rain"
             ],
-            "detail": "16 mph wind (gusts 46), 63\u00b0F, 0.44 in rain (99% chance)",
+            "detail": "16 mph wind (gusts 46), 63\u00b0F, 0.44 in rain (95% chance)",
             "stadium": "Acrisure Stadium",
             "roof": "outdoor",
-            "as_of": "2026-12-04T08:33+00:00",
+            "as_of": "2026-12-04T08:54+00:00",
             "wind": 15.7,
             "gust": 46.3,
             "rain": 0.44,
             "snow": 0.0,
-            "precip_prob": 99,
+            "precip_prob": 95,
             "temp": 63
+          },
+          "practice": {
+            "status": "Full",
+            "injury": "Ankle",
+            "rest": false,
+            "trail": [
+              "Full"
+            ],
+            "flag": false
           }
         },
         "empty": false,
@@ -2255,14 +3164,15 @@
             "detail": "10 mph wind (gusts 12), 86\u00b0F",
             "stadium": "Raymond James Stadium",
             "roof": "outdoor",
-            "as_of": "2026-12-04T08:33+00:00",
+            "as_of": "2026-12-04T08:54+00:00",
             "wind": 9.7,
             "gust": 12.3,
             "rain": 0.0,
             "snow": 0.0,
             "precip_prob": 0,
             "temp": 86
-          }
+          },
+          "practice": null
         },
         "empty": false,
         "locked": false,
@@ -2321,13 +3231,22 @@
             "detail": "7 mph wind (gusts 10), 35\u00b0F",
             "stadium": "Empower Field at Mile High",
             "roof": "outdoor",
-            "as_of": "2026-12-04T08:33+00:00",
+            "as_of": "2026-12-04T08:54+00:00",
             "wind": 6.6,
             "gust": 10.1,
             "rain": 0.0,
             "snow": 0.0,
-            "precip_prob": 51,
+            "precip_prob": 38,
             "temp": 35
+          },
+          "practice": {
+            "status": "Full",
+            "injury": "Knee",
+            "rest": false,
+            "trail": [
+              "Full"
+            ],
+            "flag": false
           }
         },
         "empty": false,
@@ -2382,7 +3301,8 @@
           ],
           "stat_adj": -0.066,
           "score_with_stats": 10.26,
-          "weather": null
+          "weather": null,
+          "practice": null
         },
         "empty": false,
         "locked": false,
@@ -2444,13 +3364,22 @@
             "detail": "16 mph wind (gusts 41), 57\u00b0F, 0.35 in rain (96% chance)",
             "stadium": "Huntington Bank Field",
             "roof": "outdoor",
-            "as_of": "2026-12-04T08:33+00:00",
+            "as_of": "2026-12-04T08:54+00:00",
             "wind": 16.0,
             "gust": 40.7,
             "rain": 0.35,
             "snow": 0.0,
             "precip_prob": 96,
             "temp": 57
+          },
+          "practice": {
+            "status": "DNP",
+            "injury": "Quadricep",
+            "rest": false,
+            "trail": [
+              "DNP"
+            ],
+            "flag": true
           }
         },
         "empty": false,
@@ -2513,13 +3442,22 @@
             "detail": "16 mph wind (gusts 41), 57\u00b0F, 0.35 in rain (96% chance)",
             "stadium": "Huntington Bank Field",
             "roof": "outdoor",
-            "as_of": "2026-12-04T08:33+00:00",
+            "as_of": "2026-12-04T08:54+00:00",
             "wind": 16.0,
             "gust": 40.7,
             "rain": 0.35,
             "snow": 0.0,
             "precip_prob": 96,
             "temp": 57
+          },
+          "practice": {
+            "status": "Limited",
+            "injury": "Hamstring",
+            "rest": false,
+            "trail": [
+              "Limited"
+            ],
+            "flag": false
           }
         },
         "empty": false,
@@ -2581,13 +3519,22 @@
             "detail": "10 mph wind (gusts 26), 49\u00b0F, 0.04 in rain (100% chance)",
             "stadium": "Soldier Field",
             "roof": "outdoor",
-            "as_of": "2026-12-04T08:33+00:00",
+            "as_of": "2026-12-04T08:54+00:00",
             "wind": 10.2,
             "gust": 25.9,
             "rain": 0.04,
             "snow": 0.0,
             "precip_prob": 100,
             "temp": 49
+          },
+          "practice": {
+            "status": "DNP",
+            "injury": "Concussion",
+            "rest": false,
+            "trail": [
+              "DNP"
+            ],
+            "flag": true
           }
         },
         "empty": false,
@@ -2642,7 +3589,16 @@
           ],
           "stat_adj": 0.15,
           "score_with_stats": 6.67,
-          "weather": null
+          "weather": null,
+          "practice": {
+            "status": "Limited",
+            "injury": "Thumb",
+            "rest": false,
+            "trail": [
+              "Limited"
+            ],
+            "flag": false
+          }
         },
         "empty": false,
         "locked": false,
@@ -2703,13 +3659,22 @@
             "detail": "10 mph wind (gusts 26), 49\u00b0F, 0.04 in rain (100% chance)",
             "stadium": "Soldier Field",
             "roof": "outdoor",
-            "as_of": "2026-12-04T08:33+00:00",
+            "as_of": "2026-12-04T08:54+00:00",
             "wind": 10.2,
             "gust": 25.9,
             "rain": 0.04,
             "snow": 0.0,
             "precip_prob": 100,
             "temp": 49
+          },
+          "practice": {
+            "status": "Full",
+            "injury": "Finger",
+            "rest": false,
+            "trail": [
+              "Full"
+            ],
+            "flag": false
           }
         },
         "empty": false,
@@ -3328,6 +4293,8 @@
       "WAS"
     ],
     "usage_pages": true,
+    "advanced_missing": [],
+    "practice_players": 256,
     "trades_page": true,
     "waivers_page": true
   },
@@ -3587,5 +4554,5 @@
       "best": 140.86
     }
   ],
-  "generated_at": "2026-12-04T08:33:03+00:00"
+  "generated_at": "2026-12-04T08:54:52+00:00"
 }
