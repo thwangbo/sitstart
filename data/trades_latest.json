@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:11:29+00:00",
+ "generated_at": "2026-12-04T00:49:49+00:00",
  "season": 2026,
  "week": 13,
  "deadline_week": 12,
@@ -92,7 +92,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2824,
+      "value": 2814,
       "age": 26.3,
       "pos": "RB",
       "core": false,
@@ -100,39 +100,34 @@
       "injury_status": null
      },
      {
-      "id": "2029-1-8",
-      "label": "2029 1st",
+      "id": "2028-2-8",
+      "label": "2028 2nd",
       "kind": "pick",
-      "value": 2245,
+      "value": 1614,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "11292",
-      "label": "Tommy DeVito",
-      "kind": "player",
-      "value": 508,
-      "age": 28.3,
-      "pos": "QB",
+      "id": "2027-3-6",
+      "label": "2027 3rd (Mid) (from vipkraken)",
+      "kind": "pick",
+      "value": 1168,
+      "age": null,
+      "pos": null,
       "core": false,
-      "injured": false,
-      "injury_status": null
+      "injured": false
      }
     ],
-    "total": 5577,
-    "ratio": 1.16,
-    "fit": 0.67
+    "total": 5596,
+    "ratio": 1.164,
+    "fit": 0.7
    },
    "shared": [
     {
      "label": "Kyren Williams",
      "offers": 9
-    },
-    {
-     "label": "2029 1st",
-     "offers": 4
     }
    ],
    "alt_offer": null,
@@ -170,7 +165,7 @@
       "id": "2029-1-8",
       "label": "2029 1st",
       "kind": "pick",
-      "value": 2245,
+      "value": 2237,
       "age": null,
       "pos": null,
       "core": false,
@@ -180,7 +175,7 @@
       "id": "2029-2-8",
       "label": "2029 2nd",
       "kind": "pick",
-      "value": 1420,
+      "value": 1423,
       "age": null,
       "pos": null,
       "core": false,
@@ -197,14 +192,14 @@
       "injured": false
      }
     ],
-    "total": 4694,
-    "ratio": 1.168,
+    "total": 4688,
+    "ratio": 1.166,
     "fit": 1.0
    },
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 4
+     "offers": 3
     },
     {
      "label": "2029 2nd",
@@ -238,15 +233,15 @@
       "id": "2027-3-6",
       "label": "2027 3rd (Mid) (from vipkraken)",
       "kind": "pick",
-      "value": 1177,
+      "value": 1168,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 5208,
-    "ratio": 1.295,
+    "total": 5198,
+    "ratio": 1.293,
     "fit": 0.76
    },
    "injury_status": null
@@ -283,7 +278,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2824,
+      "value": 2814,
       "age": 26.3,
       "pos": "RB",
       "core": false,
@@ -294,7 +289,7 @@
       "id": "3257",
       "label": "Jacoby Brissett",
       "kind": "player",
-      "value": 1166,
+      "value": 1164,
       "age": 34.0,
       "pos": "QB",
       "core": false,
@@ -313,8 +308,8 @@
       "injury_status": null
      }
     ],
-    "total": 4978,
-    "ratio": 1.183,
+    "total": 4966,
+    "ratio": 1.18,
     "fit": 0.85
    },
    "shared": [
@@ -355,7 +350,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1326,
+      "value": 1328,
       "age": 30.9,
       "pos": "WR",
       "core": false,
@@ -363,7 +358,7 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 5381,
+    "total": 5384,
     "ratio": 1.279,
     "fit": 0.85
    },
@@ -401,7 +396,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2824,
+      "value": 2814,
       "age": 26.3,
       "pos": "RB",
       "core": false,
@@ -409,35 +404,40 @@
       "injury_status": null
      },
      {
-      "id": "4866",
-      "label": "Saquon Barkley",
+      "id": "12534",
+      "label": "Kyle Monangai",
       "kind": "player",
-      "value": 2122,
-      "age": 29.8,
+      "value": 1934,
+      "age": 24.5,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "5892",
+      "label": "David Montgomery",
+      "kind": "player",
+      "value": 1415,
+      "age": 29.5,
       "pos": "RB",
       "core": false,
       "injured": false,
       "injury_status": "Questionable"
-     },
-     {
-      "id": "2027-3-6",
-      "label": "2027 3rd (Mid) (from vipkraken)",
-      "kind": "pick",
-      "value": 1177,
-      "age": null,
-      "pos": null,
-      "core": false,
-      "injured": false
      }
     ],
-    "total": 6123,
-    "ratio": 1.16,
-    "fit": 0.85
+    "total": 6164,
+    "ratio": 1.168,
+    "fit": 0.87
    },
    "shared": [
     {
      "label": "Kyren Williams",
      "offers": 9
+    },
+    {
+     "label": "David Montgomery",
+     "offers": 2
     }
    ],
    "alt_offer": null,
@@ -475,7 +475,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2824,
+      "value": 2814,
       "age": 26.3,
       "pos": "RB",
       "core": false,
@@ -486,7 +486,7 @@
       "id": "3257",
       "label": "Jacoby Brissett",
       "kind": "player",
-      "value": 1166,
+      "value": 1164,
       "age": 34.0,
       "pos": "QB",
       "core": false,
@@ -494,9 +494,9 @@
       "injury_status": null
      }
     ],
-    "total": 3990,
-    "ratio": 1.095,
-    "fit": 0.91
+    "total": 3979,
+    "ratio": 1.092,
+    "fit": 0.92
    },
    "shared": [
     {
@@ -536,7 +536,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1326,
+      "value": 1328,
       "age": 30.9,
       "pos": "WR",
       "core": false,
@@ -544,8 +544,8 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 4862,
-    "ratio": 1.335,
+    "total": 4865,
+    "ratio": 1.336,
     "fit": 0.88
    },
    "injury_status": null
@@ -582,7 +582,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2824,
+      "value": 2814,
       "age": 26.3,
       "pos": "RB",
       "core": false,
@@ -593,7 +593,7 @@
       "id": "2029-1-8",
       "label": "2029 1st",
       "kind": "pick",
-      "value": 2245,
+      "value": 2237,
       "age": null,
       "pos": null,
       "core": false,
@@ -603,15 +603,15 @@
       "id": "2029-2-8",
       "label": "2029 2nd",
       "kind": "pick",
-      "value": 1420,
+      "value": 1423,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 6490,
-    "ratio": 1.173,
+    "total": 6474,
+    "ratio": 1.17,
     "fit": 0.8
    },
    "shared": [
@@ -621,7 +621,7 @@
     },
     {
      "label": "2029 1st",
-     "offers": 4
+     "offers": 3
     },
     {
      "label": "2029 2nd",
@@ -663,7 +663,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2824,
+      "value": 2814,
       "age": 26.3,
       "pos": "RB",
       "core": false,
@@ -682,8 +682,8 @@
       "injury_status": null
      }
     ],
-    "total": 4331,
-    "ratio": 1.163,
+    "total": 4321,
+    "ratio": 1.161,
     "fit": 0.86
    },
    "shared": [
@@ -709,7 +709,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1326,
+      "value": 1328,
       "age": 30.9,
       "pos": "WR",
       "core": false,
@@ -720,7 +720,7 @@
       "id": "3257",
       "label": "Jacoby Brissett",
       "kind": "player",
-      "value": 1166,
+      "value": 1164,
       "age": 34.0,
       "pos": "QB",
       "core": false,
@@ -728,7 +728,7 @@
       "injury_status": null
      }
     ],
-    "total": 4612,
+    "total": 4614,
     "ratio": 1.239,
     "fit": 0.88
    },
@@ -766,7 +766,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2824,
+      "value": 2814,
       "age": 26.3,
       "pos": "RB",
       "core": false,
@@ -777,7 +777,7 @@
       "id": "3257",
       "label": "Jacoby Brissett",
       "kind": "player",
-      "value": 1166,
+      "value": 1164,
       "age": 34.0,
       "pos": "QB",
       "core": false,
@@ -788,7 +788,7 @@
       "id": "5045",
       "label": "Courtland Sutton",
       "kind": "player",
-      "value": 786,
+      "value": 788,
       "age": 31.1,
       "pos": "WR",
       "core": false,
@@ -796,8 +796,8 @@
       "injury_status": null
      }
     ],
-    "total": 4776,
-    "ratio": 1.174,
+    "total": 4767,
+    "ratio": 1.171,
     "fit": 0.87
    },
    "shared": [
@@ -808,10 +808,6 @@
     {
      "label": "Jacoby Brissett",
      "offers": 3
-    },
-    {
-     "label": "Courtland Sutton",
-     "offers": 2
     }
    ],
    "alt_offer": {
@@ -842,7 +838,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1326,
+      "value": 1328,
       "age": 30.9,
       "pos": "WR",
       "core": false,
@@ -850,7 +846,7 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 4862,
+    "total": 4865,
     "ratio": 1.195,
     "fit": 0.88
    },
@@ -865,11 +861,11 @@
    "owner": "Goodbye My Lova",
    "owner_label": "middle",
    "owner_roster_id": 12,
-   "value": 4743,
+   "value": 4766,
    "redraft": 3647,
    "trend": 200,
    "fc_value": 5005,
-   "ktc_value": 4481,
+   "ktc_value": 4528,
    "disagree": false,
    "gain": 1140,
    "motive": 0.35,
@@ -888,7 +884,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2824,
+      "value": 2814,
       "age": 26.3,
       "pos": "RB",
       "core": false,
@@ -906,29 +902,25 @@
       "injured": false
      },
      {
-      "id": "5045",
-      "label": "Courtland Sutton",
+      "id": "8136",
+      "label": "Rachaad White",
       "kind": "player",
-      "value": 786,
-      "age": 31.1,
-      "pos": "WR",
+      "value": 809,
+      "age": 27.9,
+      "pos": "RB",
       "core": false,
       "injured": false,
       "injury_status": null
      }
     ],
-    "total": 5520,
-    "ratio": 1.164,
+    "total": 5532,
+    "ratio": 1.161,
     "fit": 0.8
    },
    "shared": [
     {
      "label": "Kyren Williams",
      "offers": 9
-    },
-    {
-     "label": "Courtland Sutton",
-     "offers": 2
     }
    ],
    "alt_offer": null,
@@ -966,7 +958,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2824,
+      "value": 2814,
       "age": 26.3,
       "pos": "RB",
       "core": false,
@@ -974,19 +966,20 @@
       "injury_status": null
      },
      {
-      "id": "2029-4-8",
-      "label": "2029 4th",
-      "kind": "pick",
-      "value": 470,
-      "age": null,
-      "pos": null,
+      "id": "11292",
+      "label": "Tommy DeVito",
+      "kind": "player",
+      "value": 508,
+      "age": 28.3,
+      "pos": "QB",
       "core": false,
-      "injured": false
+      "injured": false,
+      "injury_status": null
      }
     ],
-    "total": 3294,
-    "ratio": 1.081,
-    "fit": 0.89
+    "total": 3322,
+    "ratio": 1.09,
+    "fit": 0.9
    },
    "shared": [
     {
@@ -1011,7 +1004,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1326,
+      "value": 1328,
       "age": 30.9,
       "pos": "WR",
       "core": false,
@@ -1019,8 +1012,8 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 3447,
-    "ratio": 1.131,
+    "total": 3450,
+    "ratio": 1.132,
     "fit": 0.89
    },
    "injury_status": null
@@ -1068,7 +1061,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1326,
+      "value": 1328,
       "age": 30.9,
       "pos": "WR",
       "core": false,
@@ -1076,12 +1069,34 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 2740,
-    "ratio": 1.109,
+    "total": 2744,
+    "ratio": 1.11,
     "fit": 0.85
    },
-   "shared": [],
-   "alt_offer": null,
+   "shared": [
+    {
+     "label": "David Montgomery",
+     "offers": 2
+    }
+   ],
+   "alt_offer": {
+    "assets": [
+     {
+      "id": "8150",
+      "label": "Kyren Williams",
+      "kind": "player",
+      "value": 2814,
+      "age": 26.3,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     }
+    ],
+    "total": 2814,
+    "ratio": 1.139,
+    "fit": 0.95
+   },
    "injury_status": null
   },
   {
@@ -1116,7 +1131,7 @@
       "id": "2029-1-8",
       "label": "2029 1st",
       "kind": "pick",
-      "value": 2245,
+      "value": 2237,
       "age": null,
       "pos": null,
       "core": false,
@@ -1126,21 +1141,21 @@
       "id": "2029-2-8",
       "label": "2029 2nd",
       "kind": "pick",
-      "value": 1420,
+      "value": 1423,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 3666,
-    "ratio": 1.104,
+    "total": 3660,
+    "ratio": 1.102,
     "fit": 1.0
    },
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 4
+     "offers": 3
     },
     {
      "label": "2029 2nd",
@@ -1180,7 +1195,7 @@
       "injured": false
      }
     ],
-    "total": 3966,
+    "total": 3965,
     "ratio": 1.194,
     "fit": 1.0
    },
@@ -1226,11 +1241,11 @@
    "owner": "jaywah",
    "owner_label": "contender",
    "owner_roster_id": 11,
-   "value": 10948,
+   "value": 10663,
    "redraft": 10584,
    "trend": 752,
    "fc_value": 10948,
-   "ktc_value": 10948,
+   "ktc_value": 10378,
    "disagree": false,
    "gain": 8077,
    "motive": 0.2,
@@ -1377,7 +1392,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2824,
+      "value": 2814,
       "age": 26.3,
       "pos": "RB",
       "core": false,
@@ -1396,8 +1411,8 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 8344,
-    "ratio": 1.251,
+    "total": 8334,
+    "ratio": 1.249,
     "fit": 0.96
    }
   },
@@ -1443,7 +1458,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2824,
+      "value": 2814,
       "age": 26.3,
       "pos": "RB",
       "core": false,
@@ -1454,7 +1469,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1326,
+      "value": 1328,
       "age": 30.9,
       "pos": "WR",
       "core": false,
@@ -1462,8 +1477,8 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 9328,
-    "ratio": 1.18,
+    "total": 9322,
+    "ratio": 1.179,
     "fit": 0.96
    }
   },
@@ -1575,7 +1590,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2824,
+      "value": 2814,
       "age": 26.3,
       "pos": "RB",
       "core": false,
@@ -1586,7 +1601,7 @@
       "id": "3257",
       "label": "Jacoby Brissett",
       "kind": "player",
-      "value": 1166,
+      "value": 1164,
       "age": 34.0,
       "pos": "QB",
       "core": false,
@@ -1594,8 +1609,8 @@
       "injury_status": null
      }
     ],
-    "total": 7388,
-    "ratio": 1.247,
+    "total": 7376,
+    "ratio": 1.245,
     "fit": 0.95
    }
   },
@@ -1641,7 +1656,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2824,
+      "value": 2814,
       "age": 26.3,
       "pos": "RB",
       "core": false,
@@ -1652,7 +1667,7 @@
       "id": "3257",
       "label": "Jacoby Brissett",
       "kind": "player",
-      "value": 1166,
+      "value": 1164,
       "age": 34.0,
       "pos": "QB",
       "core": false,
@@ -1660,8 +1675,8 @@
       "injury_status": null
      }
     ],
-    "total": 7388,
-    "ratio": 1.209,
+    "total": 7376,
+    "ratio": 1.208,
     "fit": 0.95
    }
   }
@@ -1701,14 +1716,14 @@
   {
    "label": "Kyren Williams",
    "kind": "player",
-   "value": 2824.5,
+   "value": 2814.5,
    "age": 26.3,
    "pos": "RB"
   },
   {
    "label": "2029 1st",
    "kind": "pick",
-   "value": 2245.0,
+   "value": 2237.0,
    "age": null,
    "pos": null
   },
@@ -1736,7 +1751,7 @@
   {
    "label": "2028 2nd",
    "kind": "pick",
-   "value": 1629.0,
+   "value": 1614.5,
    "age": null,
    "pos": null
   },
@@ -1750,7 +1765,7 @@
   {
    "label": "2029 2nd",
    "kind": "pick",
-   "value": 1420.5,
+   "value": 1423.0,
    "age": null,
    "pos": null
   },
@@ -1764,21 +1779,21 @@
   {
    "label": "Deebo Samuel Sr.",
    "kind": "player",
-   "value": 1325.5,
+   "value": 1328.5,
    "age": 30.9,
    "pos": "WR"
   },
   {
    "label": "2027 3rd (Mid) (from vipkraken)",
    "kind": "pick",
-   "value": 1177.0,
+   "value": 1167.5,
    "age": null,
    "pos": null
   },
   {
    "label": "Jacoby Brissett",
    "kind": "player",
-   "value": 1165.5,
+   "value": 1164.5,
    "age": 34.0,
    "pos": "QB"
   }
@@ -1820,7 +1835,7 @@
    "win_now_rank": 2,
    "dynasty_rank": 12,
    "age": 27.2,
-   "youth": 0.027,
+   "youth": 0.028,
    "label": "contender",
    "reasons": [
     "19-5, 2nd in standings",
@@ -1933,7 +1948,7 @@
    "win_now_rank": 7,
    "dynasty_rank": 5,
    "age": 24.8,
-   "youth": 0.526,
+   "youth": 0.527,
    "label": "middle",
    "reasons": [
     "12-12, 7th in standings",
