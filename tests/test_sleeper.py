@@ -1479,3 +1479,30 @@ class AdvStatsTests(unittest.TestCase):
         self.assertIn("Goal-line carries", html)
         self.assertIn("Matchup", render_player({**card, "implied_total": 20.0}, prof, 13, None, "x", adv))
         self.assertIn("Practice:", render_player({**card, "implied_total": 20.0}, prof, 13, None, "x", adv))
+
+
+class MatchupRankTests(unittest.TestCase):
+    def test_points_allowed_ranks_like_sleeper(self):
+        from sitstart.advstats import matchup_rank, points_allowed
+        head = "game_id,posteam,week,position,player_id,rush_yards_gained\n"
+        rows = ["2026_01_AAA_BBB,AAA,1,RB,p1,100", "2026_01_AAA_BBB,BBB,1,RB,p2,40",
+                "2026_02_CCC_AAA,CCC,2,RB,p3,70", "2026_02_CCC_AAA,AAA,2,RB,p1,50",
+                "2026_03_AAA_BBB,AAA,3,RB,p1,999"]   # week 3 is in the future: ignored
+        al = points_allowed(head + "\n".join(rows) + "\n", {"rush_yd": 0.1}, 2)
+        # allowed per game: BBB 10.0, AAA (4.0 + 7.0)/2 = 5.5, CCC 5.0 -> fewest first
+        self.assertEqual(al["RB"]["CCC"], [5.0, 1])
+        self.assertEqual(al["RB"]["AAA"], [5.5, 2])
+        self.assertEqual(al["RB"]["BBB"], [10.0, 3])
+        m = matchup_rank({"position": "RB", "opponent": "@ BBB"}, al)
+        self.assertEqual((m["opp"], m["rank"], m["of"], m["tier"]), ("BBB", 3, 3, "bad"))
+        self.assertIsNone(matchup_rank({"position": "RB", "opponent": "vs ZZZ"}, al))
+
+    def test_tiers_and_render(self):
+        from sitstart.page import matchup_html
+        card = {"team": "GB", "opponent": "@ NO", "dvp": {"opp": "NO", "rank": 30, "of": 32, "ppg": 24.2,
+                                                         "avg": 20.1, "tier": "good", "pos": "RB"}}
+        html = matchup_html(card)
+        self.assertIn('class="mu good"', html)
+        self.assertIn("@ NO (30th)", html)
+        self.assertEqual(matchup_html({"team": "GB", "opponent": "@ NO"}), "GB @ NO")
+        self.assertIn("(22nd)", matchup_html({**card, "dvp": {**card["dvp"], "rank": 22}}))

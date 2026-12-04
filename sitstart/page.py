@@ -54,20 +54,38 @@ def _status(card: dict | None, flag: str | None = None, locked: bool = False) ->
     return " ".join(tags)   # "locked" is shown in the game line instead of a tag
 
 
+def matchup_html(card: dict) -> str:
+    """'TEN vs WAS (13th)' with the opponent colored by how many points his defense allows to this position:
+    32nd = most allowed (easiest, green), 1st = fewest (toughest, red), as Sleeper shows it."""
+    team, opp = card.get("team"), card.get("opponent")
+    if not opp:
+        return escape(team or "")
+    d = card.get("dvp")
+    if not d:
+        return escape(" ".join(x for x in (team, opp) if x))
+    title = f'{d["opp"]} allows {d["ppg"]:.1f} {d["pos"]} pts a game (NFL avg {d["avg"]:.1f})'
+    return (f'{escape(team or "")} <span class="mu {d["tier"]}" title="{escape(title)}">{escape(opp)} '
+            f'({_ordinal(d["rank"])})</span>')
+
+
+def _ordinal(n: int) -> str:
+    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
 def _meta(card: dict, slot: str = "", locked: bool = False) -> str:
     """Short game line: position only where the slot doesn't say it, then game, then kickoff or 'locked'."""
     parts = []
     if slot not in ("QB", "RB", "WR", "TE", "K", "DEF"):
         parts.append(escape(card.get("position") or ""))
-    game = " ".join(x for x in (card.get("team"), card.get("opponent")) if x)
+    game = matchup_html(card)
     if game:
-        parts.append(escape(game))
+        parts.append(game)
     if locked or card.get("locked"):
         parts.append("locked")
     else:
         when = pt(card.get("kickoff_utc"), "%a %-I:%M%p").replace("AM", "a").replace("PM", "p")
         if when:
-            parts.append(when)
+            parts.append(f'<span style="white-space:nowrap">{when}</span>')
     return " · ".join(p for p in parts if p)
 
 
@@ -339,7 +357,10 @@ def render(snap: dict) -> str:
 {_stats_view(snap)}
 {opp_html}
 {_report_card(snap.get("grades") or [])}
-{ui.footer(escape(_blend_note(ds)) + f' Projections: Sleeper ({escape(str(ds.get("projections_source")))}, '
+{ui.footer(escape(_blend_note(ds)) + ' Matchup rank (e.g. "@ NO (30th)"): fantasy points the defense '
+           'has allowed to his position per game this season, scored your way; 32nd allows the most. Green 17th&ndash;32nd, '
+           'amber 9th&ndash;16th, red 1st&ndash;8th. Context only: it didn\'t improve predictions beyond Vegas in a '
+           '2024&ndash;2026 backtest, so Score isn\'t changed.' + f' Projections: Sleeper ({escape(str(ds.get("projections_source")))}, '
            f'{ds.get("projections_count")} players). Byes: {escape(byes)}. Times are Pacific.')}
 </div>"""
     return ui.page(f"Lineup &middot; Week {snap['week']}", "lineup",

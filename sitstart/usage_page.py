@@ -166,9 +166,10 @@ def render_player(card: dict, profile: dict | None, week: int, generated_at: str
     games = (profile or {}).get("games") or []
     inj = card.get("injury_status")
     tag = f' <span class="tag {"warn" if inj == "Questionable" else "bad"}">{escape(inj)}</span>' if inj else ""
-    game = " ".join(x for x in (card.get("team"), card.get("opponent")) if x)
+    from .page import matchup_html
+    game = matchup_html(card)
     when = "locked" if card.get("locked") else pt(card.get("kickoff_utc"), "%a %-I:%M %p")
-    meta = " · ".join(x for x in (escape(pos), escape(game), when, where) if x)
+    meta = " · ".join(x for x in (escape(pos), game, when, where) if x)
     trend = card.get("usage_trend")
     trend_s = (f'<span class="s {"up" if trend > 0 else "down"}">usage {"up" if trend > 0 else "down"} {trend:+.1f}</span>'
                if isinstance(trend, (int, float)) and abs(trend) >= 1 else '<span class="s">last 4 games</span>')
@@ -194,10 +195,18 @@ def render_player(card: dict, profile: dict | None, week: int, generated_at: str
     from .advstats import practice_words
     if card.get("practice"):
         vegas += f'<div class="body"><b>Practice:</b> {escape(practice_words(card["practice"]))}.</div>'
+    d = card.get("dvp")
+    dvp = ""
+    if d:
+        from .page import _ordinal
+        dvp = (f' <span class="mu {d["tier"]}">{escape(d["opp"])}</span> allows {d["ppg"]:.1f} {escape(d["pos"])} points a '
+               f'game, {_ordinal(d["rank"])} of {d["of"]} (32nd allows the most; NFL avg {d["avg"]:.1f}).')
     if isinstance(card.get("implied_total"), (int, float)):
         vegas += (f'<div class="body"><b>Matchup:</b> {escape(card.get("team") or "")} is expected to score '
                  f'{card["implied_total"]:.1f} this week' + (f' (Match {(m - 1) * 100:+.0f}%).' if isinstance(m, (int, float)) else ".")
-                 + '</div>')
+                 + dvp + '</div>')
+    elif dvp:
+        vegas += f'<div class="body"><b>Matchup:</b>{dvp}</div>'
     wx = card.get("weather") or {}
     if wx.get("flags") or wx.get("detail"):
         flags = f'<b>{escape(", ".join(wx["flags"]))}</b> · ' if wx.get("flags") else ""

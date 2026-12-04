@@ -375,3 +375,48 @@ def context_lines(pos: str, ctx: dict | None, card: dict, defense: dict, avg: di
 
 def _ordinal(n: int) -> str:
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
+# ---------------------------------------------------------------- matchup rank (defense vs position)
+
+def points_allowed(ep_csv_text: str, scoring: dict, before_week: int) -> dict[str, dict[str, list]]:
+    """Fantasy points each defense has allowed to each position per game, in league scoring, through this week.
+    {pos: {team: [points per game, rank]}} where rank 1 = fewest allowed (toughest), 32 = most (easiest),
+    the same way Sleeper ranks it."""
+    from .stats import POSITIONS, _opponent, actual_points
+    games: dict[tuple, float] = {}
+    for r in csv.DictReader(io.StringIO(ep_csv_text)):
+        pos = r.get("position")
+        try:
+            wk = int(r.get("week") or 0)
+        except ValueError:
+            continue
+        if pos not in POSITIONS or not 0 < wk <= before_week:   # this week's games already played count too
+            continue
+        opp = _opponent(r.get("game_id") or "", r.get("posteam") or "")
+        if opp:
+            key = (pos, opp, wk)
+            games[key] = games.get(key, 0.0) + actual_points(r, scoring)
+    totals: dict[str, dict[str, list[float]]] = {}
+    for (pos, team, _), pts in games.items():
+        totals.setdefault(pos, {}).setdefault(team, []).append(pts)
+    out: dict[str, dict[str, list]] = {}
+    for pos, teams in totals.items():
+        ppg = {t: sum(v) / len(v) for t, v in teams.items()}
+        order = sorted(ppg, key=lambda t: ppg[t])          # fewest allowed first
+        out[pos] = {t: [round(ppg[t], 1), order.index(t) + 1] for t in ppg}
+        out[pos]["_avg"] = [round(sum(ppg.values()) / len(ppg), 1), 0]
+    return out
+
+
+def matchup_rank(card: dict, allowed: dict) -> dict | None:
+    """{"opp", "rank", "of", "ppg", "avg", "tier"} for the card's opponent vs his position; tier good/ok/bad."""
+    pos, opp = card.get("position"), opponent_team(card)
+    table = allowed.get(pos or "") or {}
+    if not opp or opp not in table:
+        return None
+    ppg, rank = table[opp]
+    n = len([t for t in table if t != "_avg"])
+    tier = "bad" if rank <= 8 else "ok" if rank <= 16 else "good"
+    return {"opp": opp, "rank": rank, "of": n, "ppg": ppg, "avg": (table.get("_avg") or [None])[0], "tier": tier,
+            "pos": pos}

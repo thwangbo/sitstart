@@ -71,6 +71,7 @@ a.card{{display:block;text-decoration:none;color:var(--ink)}}
 .note{{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:var(--warnbg);color:var(--warnfg);font-size:14px;line-height:1.4}}
 .tag{{display:inline-block;font-size:11px;font-weight:600;padding:1px 7px;border-radius:999px;border:1px solid currentColor;
 white-space:nowrap;vertical-align:1px}}
+.mu{{font-weight:600;white-space:nowrap}}.mu.good{{color:var(--good)}}.mu.ok{{color:var(--warn)}}.mu.bad{{color:var(--bad)}}
 .tag.bad{{color:var(--bad)}}.tag.warn{{color:var(--warn)}}.tag.muted{{color:var(--sub)}}.tag.good{{color:var(--good)}}.tag.blue{{color:var(--blue)}}
 .lbl-rebuilder{{color:var(--warn);font-weight:600}}.lbl-middle{{color:var(--blue);font-weight:600}}.lbl-contender{{color:var(--sub);font-weight:600}}
 .grid5{{display:grid;grid-template-columns:34px minmax(0,1fr) 40px 40px 50px;gap:6px;align-items:center}}

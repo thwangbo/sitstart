@@ -36,7 +36,7 @@ def load_stats_source(season, ids_text):
         return None
 
 
-def run_advanced(snap, season, week, ids_text, gsis_map, out_dir, usage):
+def run_advanced(snap, season, week, ids_text, gsis_map, out_dir, usage, usage_csv=None):
     """Practice status (my players + opponent's starters), snap share and position context (my players).
     Each source is optional; a missing file just leaves its rows off. Returns the context for player pages."""
     from .advstats import (URLS, build_context, fetch_bytes, parse_practice, parse_pfr_map, practice_card,
@@ -80,6 +80,14 @@ def run_advanced(snap, season, week, ids_text, gsis_map, out_dir, usage):
                     usage[sid]["snaps"] = {str(w): p for w, p in h}
         except Exception as e:
             print(f"Warning: snap share not added ({e})", file=sys.stderr)
+    if usage_csv:
+        try:
+            from .advstats import matchup_rank, points_allowed
+            allowed = points_allowed(usage_csv, snap.league.get("scoring_settings") or {}, int(week))
+            for c in mine + theirs:
+                c["dvp"] = None if c.get("bye") else matchup_rank(c, allowed)
+        except Exception as e:
+            print(f"Warning: matchup ranks not added ({e})", file=sys.stderr)
     ctx = {}
     try:
         ctx = build_context(src, int(season), gsis_map, pfr_map, wanted)
@@ -275,7 +283,8 @@ def main(argv=None) -> int:
             print(f"Warning: usage pages not built ({e})", file=sys.stderr)
     adv_ctx = {}
     if not args.no_stats:
-        adv_ctx = run_advanced(snap, season, week, ids_text, stats_source[1] if stats_source else None, args.out, usage)
+        adv_ctx = run_advanced(snap, season, week, ids_text, stats_source[1] if stats_source else None, args.out, usage,
+                               stats_source[0] if stats_source else None)
         if usage:
             (Path(args.out) / "usage_latest.json").write_text(json.dumps(usage), encoding="utf-8")
     if args.trades:
