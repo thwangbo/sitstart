@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:46:23+00:00",
+ "generated_at": "2026-12-06T17:51:18+00:00",
  "season": "2026",
  "week": 13,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 66
+  "value": 68
  },
  "adds": [],
  "streamers": [],
@@ -46,10 +46,10 @@
    "age": 27,
    "injury_status": null,
    "proj": 4.2,
-   "score": 3.3,
+   "score": 3.4,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 126,
+   "dynasty": 130,
    "consensus_rank": "WR86",
    "hot": null,
    "value": 32,
@@ -98,7 +98,7 @@
    "age": 29,
    "injury_status": null,
    "proj": 5.3,
-   "score": 3.5,
+   "score": 3.6,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
@@ -205,10 +205,10 @@
    "score": 2.5,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 262,
+   "dynasty": 260,
    "consensus_rank": "WR78",
    "hot": null,
-   "value": 66,
+   "value": 65,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -247,19 +247,71 @@
    "handcuff_for": null
   },
   {
+   "player_id": "11370",
+   "name": "Chris Brooks",
+   "pos": "RB",
+   "nfl_team": "GB",
+   "age": 26,
+   "injury_status": null,
+   "proj": 3.3,
+   "score": 3.5,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 55,
+   "consensus_rank": "RB51",
+   "hot": null,
+   "value": 14,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 20,
+    "value_capped": false,
+    "contested_share": 0.12,
+    "teams_can_outbid": 5,
+    "examples": [
+     {
+      "name": "Tyler Goodson",
+      "week": 3,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.2
+     },
+     {
+      "name": "Travis Homer",
+      "week": 4,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.3
+     },
+     {
+      "name": "Khalil Herbert",
+      "week": 9,
+      "bid": 0,
+      "runner_up": 0,
+      "proj": 3.6
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
    "player_id": "13603",
    "name": "Gregory Desrosiers Jr.",
    "pos": "RB",
    "nfl_team": "NYG",
    "age": 25,
    "injury_status": null,
-   "proj": 3.7,
-   "score": 2.3,
+   "proj": 3.8,
+   "score": 2.4,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
    "consensus_rank": "RB68",
-   "hot": 43,
+   "hot": 45,
    "value": 0,
    "tier": "depth",
    "bid": {
@@ -273,18 +325,18 @@
     "teams_can_outbid": 5,
     "examples": [
      {
-      "name": "Khalil Herbert",
-      "week": 9,
-      "bid": 0,
-      "runner_up": 0,
-      "proj": 3.6
-     },
-     {
       "name": "Jashaun Corbin",
       "week": 11,
       "bid": 0,
       "runner_up": null,
       "proj": 4.0
+     },
+     {
+      "name": "Khalil Herbert",
+      "week": 9,
+      "bid": 0,
+      "runner_up": 0,
+      "proj": 3.6
      },
      {
       "name": "Travis Homer",
@@ -396,58 +448,6 @@
       "bid": 21,
       "runner_up": 4,
       "proj": 4.0
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
-   "player_id": "11370",
-   "name": "Chris Brooks",
-   "pos": "RB",
-   "nfl_team": "GB",
-   "age": 26,
-   "injury_status": null,
-   "proj": 2.7,
-   "score": 3.2,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 55,
-   "consensus_rank": "RB51",
-   "hot": null,
-   "value": 14,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 20,
-    "value_capped": false,
-    "contested_share": 0.25,
-    "teams_can_outbid": 5,
-    "examples": [
-     {
-      "name": "George Holani",
-      "week": 9,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.8
-     },
-     {
-      "name": "Tyler Goodson",
-      "week": 3,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.2
-     },
-     {
-      "name": "Israel Abanikanda",
-      "week": 10,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.2
      }
     ]
    },

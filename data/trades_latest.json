@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:46:17+00:00",
+ "generated_at": "2026-12-06T17:51:14+00:00",
  "season": 2026,
  "week": 13,
  "deadline_week": 12,
@@ -69,11 +69,11 @@
    "owner": "vipkraken",
    "owner_label": "contender",
    "owner_roster_id": 6,
-   "value": 4124,
+   "value": 4100,
    "redraft": 8431,
    "trend": 191,
    "fc_value": 4416,
-   "ktc_value": 3833,
+   "ktc_value": 3784,
    "disagree": false,
    "gain": 5918,
    "motive": 0.2,
@@ -89,11 +89,11 @@
    "offer": {
     "assets": [
      {
-      "id": "8228",
-      "label": "Jaylen Warren",
+      "id": "4866",
+      "label": "Saquon Barkley",
       "kind": "player",
-      "value": 2193,
-      "age": 28.1,
+      "value": 2060,
+      "age": 29.8,
       "pos": "RB",
       "core": false,
       "injured": false,
@@ -111,33 +111,33 @@
       "injury_status": null
      },
      {
-      "id": "5045",
-      "label": "Courtland Sutton",
+      "id": "3257",
+      "label": "Jacoby Brissett",
       "kind": "player",
-      "value": 766,
-      "age": 31.1,
-      "pos": "WR",
+      "value": 1104,
+      "age": 34.0,
+      "pos": "QB",
       "core": false,
       "injured": false,
       "injury_status": null
      }
     ],
-    "total": 4872,
-    "ratio": 1.181,
-    "fit": 0.85
+    "total": 5077,
+    "ratio": 1.238,
+    "fit": 0.86
    },
    "shared": [
     {
-     "label": "Jaylen Warren",
-     "offers": 9
+     "label": "Saquon Barkley",
+     "offers": 8
     },
     {
      "label": "Kyle Monangai",
-     "offers": 4
+     "offers": 3
     },
     {
-     "label": "Courtland Sutton",
-     "offers": 4
+     "label": "Jacoby Brissett",
+     "offers": 8
     }
    ],
    "alt_offer": {
@@ -153,31 +153,31 @@
       "injured": false
      },
      {
-      "id": "4866",
-      "label": "Saquon Barkley",
+      "id": "11625",
+      "label": "Adonai Mitchell",
       "kind": "player",
-      "value": 2060,
-      "age": 29.8,
-      "pos": "RB",
+      "value": 1466,
+      "age": 24.1,
+      "pos": "WR",
       "core": false,
       "injured": false,
       "injury_status": null
      },
      {
-      "id": "3257",
-      "label": "Jacoby Brissett",
+      "id": "5892",
+      "label": "David Montgomery",
       "kind": "player",
-      "value": 1104,
-      "age": 34.0,
-      "pos": "QB",
+      "value": 1364,
+      "age": 29.5,
+      "pos": "RB",
       "core": false,
       "injured": false,
       "injury_status": null
      }
     ],
-    "total": 5368,
-    "ratio": 1.302,
-    "fit": 0.77
+    "total": 5034,
+    "ratio": 1.228,
+    "fit": 0.66
    },
    "injury_status": null
   },
@@ -247,7 +247,7 @@
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 3
+     "offers": 4
     },
     {
      "label": "2029 2nd",
@@ -323,17 +323,6 @@
    "offer": {
     "assets": [
      {
-      "id": "8228",
-      "label": "Jaylen Warren",
-      "kind": "player",
-      "value": 2193,
-      "age": 28.1,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
       "id": "4866",
       "label": "Saquon Barkley",
       "kind": "player",
@@ -343,20 +332,46 @@
       "core": false,
       "injured": false,
       "injury_status": null
+     },
+     {
+      "id": "13394",
+      "label": "Josh Cameron",
+      "kind": "player",
+      "value": 1122,
+      "age": 23.7,
+      "pos": "WR",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "3257",
+      "label": "Jacoby Brissett",
+      "kind": "player",
+      "value": 1104,
+      "age": 34.0,
+      "pos": "QB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
      }
     ],
-    "total": 4253,
-    "ratio": 1.179,
-    "fit": 0.97
+    "total": 4286,
+    "ratio": 1.188,
+    "fit": 0.86
    },
    "shared": [
     {
-     "label": "Jaylen Warren",
-     "offers": 9
+     "label": "Saquon Barkley",
+     "offers": 8
     },
     {
-     "label": "Saquon Barkley",
+     "label": "Josh Cameron",
      "offers": 2
+    },
+    {
+     "label": "Jacoby Brissett",
+     "offers": 8
     }
    ],
    "alt_offer": {
@@ -373,6 +388,17 @@
       "injury_status": null
      },
      {
+      "id": "11625",
+      "label": "Adonai Mitchell",
+      "kind": "player",
+      "value": 1466,
+      "age": 24.1,
+      "pos": "WR",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
       "id": "5892",
       "label": "David Montgomery",
       "kind": "player",
@@ -382,22 +408,11 @@
       "core": false,
       "injured": false,
       "injury_status": null
-     },
-     {
-      "id": "13394",
-      "label": "Josh Cameron",
-      "kind": "player",
-      "value": 1120,
-      "age": 23.7,
-      "pos": "WR",
-      "core": false,
-      "injured": false,
-      "injury_status": null
      }
     ],
-    "total": 4398,
-    "ratio": 1.219,
-    "fit": 0.77
+    "total": 4743,
+    "ratio": 1.315,
+    "fit": 0.75
    },
    "injury_status": null
   },
@@ -430,11 +445,11 @@
    "offer": {
     "assets": [
      {
-      "id": "8228",
-      "label": "Jaylen Warren",
+      "id": "4866",
+      "label": "Saquon Barkley",
       "kind": "player",
-      "value": 2193,
-      "age": 28.1,
+      "value": 2060,
+      "age": 29.8,
       "pos": "RB",
       "core": false,
       "injured": false,
@@ -452,73 +467,73 @@
       "injury_status": null
      },
      {
-      "id": "5045",
-      "label": "Courtland Sutton",
+      "id": "3257",
+      "label": "Jacoby Brissett",
       "kind": "player",
-      "value": 766,
-      "age": 31.1,
-      "pos": "WR",
+      "value": 1104,
+      "age": 34.0,
+      "pos": "QB",
       "core": false,
       "injured": false,
       "injury_status": null
      }
     ],
-    "total": 4872,
-    "ratio": 1.21,
-    "fit": 0.85
+    "total": 5077,
+    "ratio": 1.261,
+    "fit": 0.86
    },
    "shared": [
     {
-     "label": "Jaylen Warren",
-     "offers": 9
+     "label": "Saquon Barkley",
+     "offers": 8
     },
     {
      "label": "Kyle Monangai",
-     "offers": 4
+     "offers": 3
     },
     {
-     "label": "Courtland Sutton",
-     "offers": 4
+     "label": "Jacoby Brissett",
+     "offers": 8
     }
    ],
    "alt_offer": {
     "assets": [
      {
-      "id": "4866",
-      "label": "Saquon Barkley",
+      "id": "2029-1-8",
+      "label": "2029 1st",
+      "kind": "pick",
+      "value": 2204,
+      "age": null,
+      "pos": null,
+      "core": false,
+      "injured": false
+     },
+     {
+      "id": "5892",
+      "label": "David Montgomery",
       "kind": "player",
-      "value": 2060,
-      "age": 29.8,
+      "value": 1364,
+      "age": 29.5,
       "pos": "RB",
       "core": false,
       "injured": false,
       "injury_status": null
      },
      {
-      "id": "11625",
-      "label": "Adonai Mitchell",
+      "id": "13394",
+      "label": "Josh Cameron",
       "kind": "player",
-      "value": 1462,
-      "age": 24.1,
+      "value": 1122,
+      "age": 23.7,
       "pos": "WR",
       "core": false,
       "injured": false,
       "injury_status": null
-     },
-     {
-      "id": "2027-3-6",
-      "label": "2027 3rd (Mid) (from vipkraken)",
-      "kind": "pick",
-      "value": 1150,
-      "age": null,
-      "pos": null,
-      "core": false,
-      "injured": false
      }
     ],
-    "total": 4673,
-    "ratio": 1.16,
-    "fit": 0.76
+    "total": 4691,
+    "ratio": 1.165,
+    "fit": 0.67
    },
    "injury_status": null
   },
@@ -551,17 +566,6 @@
    "offer": {
     "assets": [
      {
-      "id": "8228",
-      "label": "Jaylen Warren",
-      "kind": "player",
-      "value": 2193,
-      "age": 28.1,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
       "id": "4866",
       "label": "Saquon Barkley",
       "kind": "player",
@@ -571,40 +575,12 @@
       "core": false,
       "injured": false,
       "injury_status": null
-     }
-    ],
-    "total": 4253,
-    "ratio": 1.195,
-    "fit": 0.97
-   },
-   "shared": [
-    {
-     "label": "Jaylen Warren",
-     "offers": 9
-    },
-    {
-     "label": "Saquon Barkley",
-     "offers": 2
-    }
-   ],
-   "alt_offer": {
-    "assets": [
-     {
-      "id": "12534",
-      "label": "Kyle Monangai",
-      "kind": "player",
-      "value": 1913,
-      "age": 24.5,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
      },
      {
       "id": "13394",
       "label": "Josh Cameron",
       "kind": "player",
-      "value": 1120,
+      "value": 1122,
       "age": 23.7,
       "pos": "WR",
       "core": false,
@@ -623,9 +599,63 @@
       "injury_status": null
      }
     ],
-    "total": 4138,
-    "ratio": 1.163,
-    "fit": 0.78
+    "total": 4286,
+    "ratio": 1.204,
+    "fit": 0.86
+   },
+   "shared": [
+    {
+     "label": "Saquon Barkley",
+     "offers": 8
+    },
+    {
+     "label": "Josh Cameron",
+     "offers": 2
+    },
+    {
+     "label": "Jacoby Brissett",
+     "offers": 8
+    }
+   ],
+   "alt_offer": {
+    "assets": [
+     {
+      "id": "12534",
+      "label": "Kyle Monangai",
+      "kind": "player",
+      "value": 1913,
+      "age": 24.5,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "11625",
+      "label": "Adonai Mitchell",
+      "kind": "player",
+      "value": 1466,
+      "age": 24.1,
+      "pos": "WR",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "5892",
+      "label": "David Montgomery",
+      "kind": "player",
+      "value": 1364,
+      "age": 29.5,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     }
+    ],
+    "total": 4743,
+    "ratio": 1.333,
+    "fit": 0.75
    },
    "injury_status": null
   },
@@ -658,41 +688,6 @@
    "offer": {
     "assets": [
      {
-      "id": "8228",
-      "label": "Jaylen Warren",
-      "kind": "player",
-      "value": 2193,
-      "age": 28.1,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "3257",
-      "label": "Jacoby Brissett",
-      "kind": "player",
-      "value": 1104,
-      "age": 34.0,
-      "pos": "QB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     }
-    ],
-    "total": 3297,
-    "ratio": 1.109,
-    "fit": 0.96
-   },
-   "shared": [
-    {
-     "label": "Jaylen Warren",
-     "offers": 9
-    }
-   ],
-   "alt_offer": {
-    "assets": [
-     {
       "id": "4866",
       "label": "Saquon Barkley",
       "kind": "player",
@@ -716,8 +711,57 @@
      }
     ],
     "total": 3424,
-    "ratio": 1.151,
+    "ratio": 1.152,
     "fit": 0.89
+   },
+   "shared": [
+    {
+     "label": "Saquon Barkley",
+     "offers": 8
+    },
+    {
+     "label": "David Montgomery",
+     "offers": 2
+    }
+   ],
+   "alt_offer": {
+    "assets": [
+     {
+      "id": "12534",
+      "label": "Kyle Monangai",
+      "kind": "player",
+      "value": 1913,
+      "age": 24.5,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "3257",
+      "label": "Jacoby Brissett",
+      "kind": "player",
+      "value": 1104,
+      "age": 34.0,
+      "pos": "QB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "2029-4-8",
+      "label": "2029 4th",
+      "kind": "pick",
+      "value": 458,
+      "age": null,
+      "pos": null,
+      "core": false,
+      "injured": false
+     }
+    ],
+    "total": 3476,
+    "ratio": 1.169,
+    "fit": 0.78
    },
    "injury_status": null
   },
@@ -777,7 +821,7 @@
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 3
+     "offers": 4
     },
     {
      "label": "2029 2nd",
@@ -800,7 +844,7 @@
       "id": "2027-3-6",
       "label": "2027 3rd (Mid) (from vipkraken)",
       "kind": "pick",
-      "value": 1150,
+      "value": 1148,
       "age": null,
       "pos": null,
       "core": false,
@@ -817,8 +861,8 @@
       "injured": false
      }
     ],
-    "total": 3896,
-    "ratio": 1.196,
+    "total": 3892,
+    "ratio": 1.195,
     "fit": 1.0
    },
    "injury_status": null
@@ -852,41 +896,6 @@
    "offer": {
     "assets": [
      {
-      "id": "8228",
-      "label": "Jaylen Warren",
-      "kind": "player",
-      "value": 2193,
-      "age": 28.1,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "11292",
-      "label": "Tommy DeVito",
-      "kind": "player",
-      "value": 498,
-      "age": 28.3,
-      "pos": "QB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     }
-    ],
-    "total": 2691,
-    "ratio": 1.093,
-    "fit": 0.95
-   },
-   "shared": [
-    {
-     "label": "Jaylen Warren",
-     "offers": 9
-    }
-   ],
-   "alt_offer": {
-    "assets": [
-     {
       "id": "4866",
       "label": "Saquon Barkley",
       "kind": "player",
@@ -912,6 +921,56 @@
     "total": 3164,
     "ratio": 1.285,
     "fit": 0.92
+   },
+   "shared": [
+    {
+     "label": "Saquon Barkley",
+     "offers": 8
+    },
+    {
+     "label": "Jacoby Brissett",
+     "offers": 8
+    }
+   ],
+   "alt_offer": {
+    "assets": [
+     {
+      "id": "5892",
+      "label": "David Montgomery",
+      "kind": "player",
+      "value": 1364,
+      "age": 29.5,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "13394",
+      "label": "Josh Cameron",
+      "kind": "player",
+      "value": 1122,
+      "age": 23.7,
+      "pos": "WR",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "11292",
+      "label": "Tommy DeVito",
+      "kind": "player",
+      "value": 498,
+      "age": 28.3,
+      "pos": "QB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     }
+    ],
+    "total": 2985,
+    "ratio": 1.212,
+    "fit": 0.76
    },
    "injury_status": null
   },
@@ -942,60 +1001,6 @@
    ],
    "score": 267,
    "offer": {
-    "assets": [
-     {
-      "id": "8228",
-      "label": "Jaylen Warren",
-      "kind": "player",
-      "value": 2193,
-      "age": 28.1,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "12534",
-      "label": "Kyle Monangai",
-      "kind": "player",
-      "value": 1913,
-      "age": 24.5,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "5045",
-      "label": "Courtland Sutton",
-      "kind": "player",
-      "value": 766,
-      "age": 31.1,
-      "pos": "WR",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     }
-    ],
-    "total": 4872,
-    "ratio": 1.179,
-    "fit": 0.85
-   },
-   "shared": [
-    {
-     "label": "Jaylen Warren",
-     "offers": 9
-    },
-    {
-     "label": "Kyle Monangai",
-     "offers": 4
-    },
-    {
-     "label": "Courtland Sutton",
-     "offers": 4
-    }
-   ],
-   "alt_offer": {
     "assets": [
      {
       "id": "2029-1-8",
@@ -1034,6 +1039,21 @@
     "ratio": 1.299,
     "fit": 0.77
    },
+   "shared": [
+    {
+     "label": "2029 1st",
+     "offers": 4
+    },
+    {
+     "label": "Saquon Barkley",
+     "offers": 8
+    },
+    {
+     "label": "Jacoby Brissett",
+     "offers": 8
+    }
+   ],
+   "alt_offer": null,
    "injury_status": null
   },
   {
@@ -1065,11 +1085,11 @@
    "offer": {
     "assets": [
      {
-      "id": "8228",
-      "label": "Jaylen Warren",
+      "id": "4866",
+      "label": "Saquon Barkley",
       "kind": "player",
-      "value": 2193,
-      "age": 28.1,
+      "value": 2060,
+      "age": 29.8,
       "pos": "RB",
       "core": false,
       "injured": false,
@@ -1087,59 +1107,6 @@
       "injury_status": null
      },
      {
-      "id": "5045",
-      "label": "Courtland Sutton",
-      "kind": "player",
-      "value": 766,
-      "age": 31.1,
-      "pos": "WR",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     }
-    ],
-    "total": 4872,
-    "ratio": 1.19,
-    "fit": 0.85
-   },
-   "shared": [
-    {
-     "label": "Jaylen Warren",
-     "offers": 9
-    },
-    {
-     "label": "Kyle Monangai",
-     "offers": 4
-    },
-    {
-     "label": "Courtland Sutton",
-     "offers": 4
-    }
-   ],
-   "alt_offer": {
-    "assets": [
-     {
-      "id": "4866",
-      "label": "Saquon Barkley",
-      "kind": "player",
-      "value": 2060,
-      "age": 29.8,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "2028-2-8",
-      "label": "2028 2nd",
-      "kind": "pick",
-      "value": 1601,
-      "age": null,
-      "pos": null,
-      "core": false,
-      "injured": false
-     },
-     {
       "id": "3257",
       "label": "Jacoby Brissett",
       "kind": "player",
@@ -1151,9 +1118,62 @@
       "injury_status": null
      }
     ],
-    "total": 4765,
-    "ratio": 1.163,
-    "fit": 0.79
+    "total": 5077,
+    "ratio": 1.24,
+    "fit": 0.86
+   },
+   "shared": [
+    {
+     "label": "Saquon Barkley",
+     "offers": 8
+    },
+    {
+     "label": "Kyle Monangai",
+     "offers": 3
+    },
+    {
+     "label": "Jacoby Brissett",
+     "offers": 8
+    }
+   ],
+   "alt_offer": {
+    "assets": [
+     {
+      "id": "2029-1-8",
+      "label": "2029 1st",
+      "kind": "pick",
+      "value": 2204,
+      "age": null,
+      "pos": null,
+      "core": false,
+      "injured": false
+     },
+     {
+      "id": "11625",
+      "label": "Adonai Mitchell",
+      "kind": "player",
+      "value": 1466,
+      "age": 24.1,
+      "pos": "WR",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "5892",
+      "label": "David Montgomery",
+      "kind": "player",
+      "value": 1364,
+      "age": 29.5,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     }
+    ],
+    "total": 5034,
+    "ratio": 1.229,
+    "fit": 0.66
    },
    "injury_status": null
   },
@@ -1213,7 +1233,7 @@
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 3
+     "offers": 4
     }
    ],
    "alt_offer": {
@@ -1242,7 +1262,7 @@
       "id": "5022",
       "label": "Dallas Goedert",
       "kind": "player",
-      "value": 779,
+      "value": 778,
       "age": 31.9,
       "pos": "TE",
       "core": false,
@@ -1251,7 +1271,7 @@
      }
     ],
     "total": 4248,
-    "ratio": 1.163,
+    "ratio": 1.162,
     "fit": 0.8
    },
    "injury_status": "Out"
@@ -1285,30 +1305,6 @@
    "offer": {
     "assets": [
      {
-      "id": "8228",
-      "label": "Jaylen Warren",
-      "kind": "player",
-      "value": 2193,
-      "age": 28.1,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     }
-    ],
-    "total": 2193,
-    "ratio": 1.018,
-    "fit": 1.0
-   },
-   "shared": [
-    {
-     "label": "Jaylen Warren",
-     "offers": 9
-    }
-   ],
-   "alt_offer": {
-    "assets": [
-     {
       "id": "5892",
       "label": "David Montgomery",
       "kind": "player",
@@ -1334,6 +1330,44 @@
     "total": 2468,
     "ratio": 1.146,
     "fit": 0.85
+   },
+   "shared": [
+    {
+     "label": "David Montgomery",
+     "offers": 2
+    },
+    {
+     "label": "Jacoby Brissett",
+     "offers": 8
+    }
+   ],
+   "alt_offer": {
+    "assets": [
+     {
+      "id": "4866",
+      "label": "Saquon Barkley",
+      "kind": "player",
+      "value": 2060,
+      "age": 29.8,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "2029-4-8",
+      "label": "2029 4th",
+      "kind": "pick",
+      "value": 458,
+      "age": null,
+      "pos": null,
+      "core": false,
+      "injured": false
+     }
+    ],
+    "total": 2518,
+    "ratio": 1.169,
+    "fit": 0.86
    },
    "injury_status": null
   }
@@ -1538,14 +1572,14 @@
       "id": "2027-3-6",
       "label": "2027 3rd (Mid) (from vipkraken)",
       "kind": "pick",
-      "value": 1150,
+      "value": 1148,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 5740,
+    "total": 5737,
     "ratio": 1.161,
     "fit": 0.86
    }
@@ -1589,15 +1623,14 @@
       "injury_status": null
      },
      {
-      "id": "8228",
-      "label": "Jaylen Warren",
-      "kind": "player",
-      "value": 2193,
-      "age": 28.1,
-      "pos": "RB",
+      "id": "2029-1-8",
+      "label": "2029 1st",
+      "kind": "pick",
+      "value": 2204,
+      "age": null,
+      "pos": null,
       "core": false,
-      "injured": false,
-      "injury_status": null
+      "injured": false
      },
      {
       "id": "4866",
@@ -1611,9 +1644,9 @@
       "injury_status": null
      }
     ],
-    "total": 9319,
-    "ratio": 1.193,
-    "fit": 0.98
+    "total": 9330,
+    "ratio": 1.194,
+    "fit": 0.88
    }
   },
   {
@@ -1637,31 +1670,20 @@
    "score": 977,
    "gives_starter": [
     {
-     "name": "Kyren Williams",
-     "ppg": 13.5
+     "name": "Sam LaPorta",
+     "ppg": 8.9
     }
    ],
    "offer": {
     "assets": [
      {
-      "id": "8150",
-      "label": "Kyren Williams",
+      "id": "10859",
+      "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2589,
-      "age": 26.3,
-      "pos": "RB",
+      "value": 2722,
+      "age": 25.9,
+      "pos": "TE",
       "core": true,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "8228",
-      "label": "Jaylen Warren",
-      "kind": "player",
-      "value": 2193,
-      "age": 28.1,
-      "pos": "RB",
-      "core": false,
       "injured": false,
       "injury_status": null
      },
@@ -1675,11 +1697,22 @@
       "core": false,
       "injured": false,
       "injury_status": null
+     },
+     {
+      "id": "13394",
+      "label": "Josh Cameron",
+      "kind": "player",
+      "value": 1122,
+      "age": 23.7,
+      "pos": "WR",
+      "core": false,
+      "injured": false,
+      "injury_status": null
      }
     ],
-    "total": 6842,
-    "ratio": 1.345,
-    "fit": 0.97
+    "total": 5904,
+    "ratio": 1.161,
+    "fit": 0.87
    }
   },
   {
@@ -1718,14 +1751,14 @@
       "pos": "WR",
       "core": true,
       "injured": false,
-      "injury_status": "Questionable"
+      "injury_status": null
      },
      {
-      "id": "8228",
-      "label": "Jaylen Warren",
+      "id": "12534",
+      "label": "Kyle Monangai",
       "kind": "player",
-      "value": 2193,
-      "age": 28.1,
+      "value": 1913,
+      "age": 24.5,
       "pos": "RB",
       "core": false,
       "injured": false,
@@ -1743,9 +1776,9 @@
       "injury_status": null
      }
     ],
-    "total": 8110,
-    "ratio": 1.203,
-    "fit": 0.96
+    "total": 7830,
+    "ratio": 1.162,
+    "fit": 0.9
    }
   },
   {
@@ -1784,17 +1817,6 @@
       "pos": "WR",
       "core": true,
       "injured": false,
-      "injury_status": "Questionable"
-     },
-     {
-      "id": "8228",
-      "label": "Jaylen Warren",
-      "kind": "player",
-      "value": 2193,
-      "age": 28.1,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
       "injury_status": null
      },
      {
@@ -1807,11 +1829,22 @@
       "core": false,
       "injured": false,
       "injury_status": null
+     },
+     {
+      "id": "5892",
+      "label": "David Montgomery",
+      "kind": "player",
+      "value": 1364,
+      "age": 29.5,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
      }
     ],
-    "total": 9066,
-    "ratio": 1.282,
-    "fit": 0.96
+    "total": 8237,
+    "ratio": 1.165,
+    "fit": 0.93
    }
   }
  ],
@@ -1854,7 +1887,7 @@
   {
    "name": "Dallas Goedert",
    "status": "Out",
-   "value": 779,
+   "value": 778,
    "redraft": 194,
    "long_term": true
   },
@@ -1868,7 +1901,7 @@
   {
    "name": "Jahan Dotson",
    "status": "Out",
-   "value": 215,
+   "value": 212,
    "redraft": 0,
    "long_term": true
   },
@@ -1887,13 +1920,6 @@
    "value": 2204.5,
    "age": null,
    "pos": null
-  },
-  {
-   "label": "Jaylen Warren",
-   "kind": "player",
-   "value": 2193.0,
-   "age": 28.1,
-   "pos": "RB"
   },
   {
    "label": "Saquon Barkley",
@@ -1926,7 +1952,7 @@
   {
    "label": "Adonai Mitchell",
    "kind": "player",
-   "value": 1462.5,
+   "value": 1465.5,
    "age": 24.1,
    "pos": "WR"
   },
@@ -1947,14 +1973,14 @@
   {
    "label": "2027 3rd (Mid) (from vipkraken)",
    "kind": "pick",
-   "value": 1150.5,
+   "value": 1147.5,
    "age": null,
    "pos": null
   },
   {
    "label": "Josh Cameron",
    "kind": "player",
-   "value": 1120.5,
+   "value": 1122.0,
    "age": 23.7,
    "pos": "WR"
   },
@@ -1964,6 +1990,13 @@
    "value": 1104.0,
    "age": 34.0,
    "pos": "QB"
+  },
+  {
+   "label": "2028 3rd (from Coke Heads)",
+   "kind": "pick",
+   "value": 1027.0,
+   "age": null,
+   "pos": null
   }
  ],
  "teams": [
@@ -2044,16 +2077,16 @@
    "losses": 7,
    "record_rank": 4,
    "win_now_rank": 6,
-   "dynasty_rank": 5,
+   "dynasty_rank": 4,
    "age": 25.8,
-   "youth": 0.226,
+   "youth": 0.225,
    "label": "contender",
    "reasons": [
     "17-7, 4th in standings",
     "6th in win-now value",
     "has been trading for veterans",
     "value-weighted age 25.8",
-    "23% of value in picks and players 24 or under"
+    "22% of value in picks and players 24 or under"
    ],
    "picks": [
     "2027 1st (Late)",
@@ -2114,16 +2147,16 @@
    "losses": 12,
    "record_rank": 7,
    "win_now_rank": 7,
-   "dynasty_rank": 4,
+   "dynasty_rank": 5,
    "age": 24.8,
-   "youth": 0.525,
+   "youth": 0.526,
    "label": "middle",
    "reasons": [
     "12-12, 7th in standings",
     "7th in win-now value",
     "has been trading for veterans",
     "value-weighted age 24.8",
-    "52% of value in picks and players 24 or under"
+    "53% of value in picks and players 24 or under"
    ],
    "picks": [
     "2027 2nd (Early) (from Coke Heads)",
