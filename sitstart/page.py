@@ -68,6 +68,23 @@ def matchup_html(card: dict) -> str:
             f'({_ordinal(d["rank"])})</span>')
 
 
+def vegas_html(card: dict) -> str:
+    """'Vegas 24.5' = his team's implied points; green = top third of the week's slate, red = bottom third.
+    An arrow shows a big move since the line was first seen this week."""
+    vg = card.get("vegas")
+    if not vg:
+        return ""
+    from .lines import describe
+    arrow = ""
+    if vg.get("flag"):
+        from .lines import IMPLIED_MOVE
+        mv = vg["move_implied"] if abs(vg["move_implied"]) >= IMPLIED_MOVE else vg["move_total"]
+        arrow = f' {"&#9650;" if mv > 0 else "&#9660;"}{abs(mv):g}'
+    cls = {"good": "mu good", "bad": "mu bad"}.get(vg["tier"], "mu mid")
+    return (f'<span class="{cls}" title="{escape(describe(card.get("team") or "", vg))}">Vegas {vg["implied"]:.1f}'
+            f'{arrow}</span>')
+
+
 def _ordinal(n: int) -> str:
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
 
@@ -80,6 +97,9 @@ def _meta(card: dict, slot: str = "", locked: bool = False) -> str:
     game = matchup_html(card)
     if game:
         parts.append(game)
+    vg = vegas_html(card) if not (locked or card.get("locked")) else ""
+    if vg:
+        parts.append(vg)
     if locked or card.get("locked"):
         parts.append("locked")
     else:
@@ -363,7 +383,9 @@ def render(snap: dict) -> str:
 {ui.footer(escape(_blend_note(ds)) + ' Matchup rank (e.g. "@ NO (30th)"): fantasy points the defense '
            'has allowed to his position per game this season, scored your way; 32nd allows the most. Green 17th&ndash;32nd, '
            'amber 9th&ndash;16th, red 1st&ndash;8th. Context only: it didn\'t improve predictions beyond Vegas in a '
-           '2024&ndash;2026 backtest, so Score isn\'t changed.' + f' Projections: Sleeper ({escape(str(ds.get("projections_source")))}, '
+           '2024&ndash;2026 backtest, so Score isn\'t changed. Vegas 24.5: points his team is expected to score '
+           '(the over/under split by the spread); green = top third of the week, red = bottom third; an arrow marks '
+           'a move of 2.5+ points since the app first saw the line this week (usually news). Context only.' + f' Projections: Sleeper ({escape(str(ds.get("projections_source")))}, '
            f'{ds.get("projections_count")} players). Byes: {escape(byes)}. Times are Pacific.')}
 </div>"""
     return ui.page(f"Lineup &middot; Week {snap['week']}", "lineup",

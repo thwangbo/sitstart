@@ -1556,3 +1556,42 @@ class ScheduleFallbackTests(unittest.TestCase):
         sug = {"actionable": False, "blocked": "schedule", "start": [], "sit": [], "slot_moves": [], "gain": 1.0,
                "lineup": []}
         self.assertIn("No changes recommended", _verdict(sug))
+
+
+class VegasLineTests(unittest.TestCase):
+    def games(self, total_gb=44.5):
+        return {"GB": {"game_id": "g1", "home": False, "total_line": total_gb, "spread_line": -6.5,
+                       "implied_total": round(total_gb / 2 + 3.25, 1)},
+                "NO": {"game_id": "g1", "home": True, "total_line": total_gb, "spread_line": -6.5,
+                       "implied_total": round(total_gb / 2 - 3.25, 1)},
+                "DET": {"game_id": "g2", "home": False, "total_line": 50.5, "spread_line": -3.5, "implied_total": 27.0},
+                "ATL": {"game_id": "g2", "home": True, "total_line": 50.5, "spread_line": -3.5, "implied_total": 23.5}}
+
+    def test_first_line_kept_and_moves_flagged(self):
+        from sitstart.lines import describe, track
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "lines.json"
+            track(path, 2026, 13, self.games(48.0), datetime(2026, 12, 2, 18, tzinfo=timezone.utc))
+            v = track(path, 2026, 13, self.games(44.5), datetime(2026, 12, 6, 17, tzinfo=timezone.utc))
+            self.assertEqual(v["GB"]["first_total"], 48.0)
+            self.assertEqual(v["GB"]["move_total"], -3.5)
+            self.assertTrue(v["GB"]["flag"])
+            self.assertFalse(v["DET"]["flag"])
+            self.assertEqual(v["GB"]["margin"], 6.5)          # road favorite
+            self.assertEqual(v["DET"]["rank"], 1)
+            self.assertEqual(v["NO"]["tier"], "bad")
+            self.assertIn("favored by 6.5", describe("GB", v["GB"]))
+            self.assertIn("Line moved since Wed: total down 3.5 (was 48)", describe("GB", v["GB"]))
+            v = track(path, 2026, 14, self.games(44.5))        # new week starts fresh
+            self.assertFalse(v["GB"]["flag"])
+
+    def test_row_chip(self):
+        from sitstart.page import vegas_html
+        card = {"team": "GB", "vegas": {"implied": 25.5, "total": 44.5, "margin": 6.5, "rank": 7, "of": 28,
+                                        "tier": "good", "flag": True, "move_total": -3.5, "move_implied": -1.7,
+                                        "first_total": 48.0, "first_implied": 27.2, "first_seen": "2026-12-02T18:00+00:00"}}
+        html = vegas_html(card)
+        self.assertIn("Vegas 25.5", html)
+        self.assertIn("&#9660;3.5", html)
+        self.assertIn('class="mu good"', html)
+        self.assertEqual(vegas_html({"team": "GB"}), "")

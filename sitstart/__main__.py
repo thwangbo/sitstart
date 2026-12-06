@@ -283,6 +283,16 @@ def main(argv=None) -> int:
             snap.data_status["usage_pages"] = bool(usage) and bool(args.html)
         except Exception as e:
             print(f"Warning: usage pages not built ({e})", file=sys.stderr)
+    if schedule is not None:
+        try:
+            from .lines import track
+            vegas = track(Path(args.out) / "lines_latest.json", int(season), int(week), schedule.games)
+            for c in ([r["player"] for r in snap.lineup if r["player"]] + snap.bench + snap.taxi + snap.reserve
+                      + [r["player"] for r in (snap.opponent or {}).get("lineup", []) if r.get("player")]):
+                c["vegas"] = None if c.get("bye") else vegas.get(c.get("team"))
+            snap.data_status["lines_flagged"] = sorted({t for t, v in vegas.items() if v.get("flag")})
+        except Exception as e:
+            print(f"Warning: Vegas lines not tracked ({e})", file=sys.stderr)
     adv_ctx = {}
     if not args.no_stats:
         adv_ctx = run_advanced(snap, season, week, ids_text, stats_source[1] if stats_source else None, args.out, usage,

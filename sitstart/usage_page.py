@@ -201,7 +201,11 @@ def render_player(card: dict, profile: dict | None, week: int, generated_at: str
         from .page import _ordinal
         dvp = (f' <span class="mu {d["tier"]}">{escape(d["opp"])}</span> allows {d["ppg"]:.1f} {escape(d["pos"])} points a '
                f'game, {_ordinal(d["rank"])} of {d["of"]} (32nd allows the most; NFL avg {d["avg"]:.1f}).')
-    if isinstance(card.get("implied_total"), (int, float)):
+    if card.get("vegas"):
+        from .lines import describe
+        vegas += (f'<div class="body"><b>Matchup:</b> {escape(describe(card.get("team") or "", card["vegas"]))}'
+                  + (f' Match {(m - 1) * 100:+.0f}%.' if isinstance(m, (int, float)) else "") + dvp + '</div>')
+    elif isinstance(card.get("implied_total"), (int, float)):
         vegas += (f'<div class="body"><b>Matchup:</b> {escape(card.get("team") or "")} is expected to score '
                  f'{card["implied_total"]:.1f} this week' + (f' (Match {(m - 1) * 100:+.0f}%).' if isinstance(m, (int, float)) else ".")
                  + dvp + '</div>')
