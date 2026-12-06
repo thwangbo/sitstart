@@ -6,6 +6,7 @@
 import json
 import tempfile
 import unittest
+from unittest import mock
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -1506,3 +1507,52 @@ class MatchupRankTests(unittest.TestCase):
         self.assertIn("@ NO (30th)", html)
         self.assertEqual(matchup_html({"team": "GB", "opponent": "@ NO"}), "GB @ NO")
         self.assertIn("(22nd)", matchup_html({**card, "dvp": {**card["dvp"], "rank": 22}}))
+
+
+class ScheduleFallbackTests(unittest.TestCase):
+    CSV = ("game_id,season,game_type,week,gameday,weekday,gametime,away_team,home_team,spread_line,total_line,roof,stadium_id\n"
+           "2026_13_KC_LA,2026,REG,13,2026-12-03,Thursday,20:15,KC,LA,-1.5,47.5,dome,LAX01\n"
+           "2026_13_DET_ATL,2026,REG,13,2026-12-06,Sunday,13:00,DET,ATL,3.5,50.5,retractable,ATL97\n"
+           "2025_13_DET_ATL,2025,REG,13,2025-11-30,Sunday,13:00,DET,ATL,3.5,50.5,retractable,ATL97\n")
+
+    def test_uses_repo_backup_when_downloads_fail(self):
+        from sitstart import schedule as sch
+        with tempfile.TemporaryDirectory() as d:
+            backup = Path(d) / "data" / "schedule_2026.csv"
+            with mock.patch.object(sch, "_download", return_value=self.CSV.encode()):
+                s = sch.load_schedule(2026, 13, cache_dir=Path(d) / "c1", backup=backup)
+            self.assertEqual(s.source, "live")
+            self.assertNotIn("2025_13", backup.read_text())          # backup keeps this season only
+            with mock.patch.object(sch, "_download", side_effect=OSError("HTTP Error 404")):
+                s = sch.load_schedule(2026, 13, cache_dir=Path(d) / "c2", backup=backup)
+            self.assertEqual(s.source, "backup")
+            self.assertTrue(s.is_locked("KC", datetime(2026, 12, 6, 17, 51, tzinfo=timezone.utc)))
+            with mock.patch.object(sch, "_download", side_effect=OSError("HTTP Error 404")):
+                with self.assertRaises(OSError):
+                    sch.load_schedule(2026, 13, cache_dir=Path(d) / "c3", backup=Path(d) / "missing.csv")
+
+    def test_download_tries_mirror(self):
+        from sitstart import schedule as sch
+        calls = []
+
+        class Resp:
+            def __init__(self, body): self.body = body
+            def read(self): return self.body
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+
+        def fake(req, timeout=60):
+            calls.append(req.full_url)
+            if "releases" in req.full_url:
+                raise OSError("HTTP Error 404")
+            return Resp(self.CSV.encode())
+        with mock.patch.object(sch.urllib.request, "urlopen", side_effect=fake):
+            raw = sch._download((sch.GAMES_URL,) + sch.FALLBACK_URLS, wait=0)
+        self.assertTrue(raw.startswith(b"game_id"))
+        self.assertEqual(len(calls), 3)    # release twice, then the mirror
+
+    def test_no_schedule_withholds_changes(self):
+        from sitstart.page import _verdict, render_today
+        sug = {"actionable": False, "blocked": "schedule", "start": [], "sit": [], "slot_moves": [], "gain": 1.0,
+               "lineup": []}
+        self.assertIn("No changes recommended", _verdict(sug))

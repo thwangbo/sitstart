@@ -230,9 +230,11 @@ def main(argv=None) -> int:
 
         schedule = None
         try:
-            schedule = load_schedule(season, int(week))
-        except Exception as e:  # schedule is an enhancement; keep going without it
-            print(f"Warning: couldn't load the NFL schedule ({e}). Bye and lock checks are off.", file=sys.stderr)
+            schedule = load_schedule(season, int(week), backup=Path(args.out) / f"schedule_{season}.csv")
+            if schedule.source == "backup":
+                print("Warning: NFL schedule download failed; using the copy saved by the last good run.", file=sys.stderr)
+        except Exception as e:  # no schedule at all: lineup changes are withheld (locks unknown)
+            print(f"Warning: couldn't load the NFL schedule ({e}). Lineup changes withheld.", file=sys.stderr)
 
         ids_text = load_ids_text()
         consensus = None

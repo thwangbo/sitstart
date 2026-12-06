@@ -120,14 +120,56 @@ class Schedule:
         return bool(g) and datetime.fromisoformat(g["kickoff_utc"]) <= now
 
 
+FALLBACK_URLS = ("https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",)
+
+
+def _download(urls, attempts: int = 2, wait: float = 10.0) -> bytes:
+    """First URL that answers, retrying each once: nflverse briefly 404s while it re-uploads a release file."""
+    err = None
+    for url in urls:
+        for i in range(attempts):
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "sitstart/0.2"})
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    raw = resp.read()
+                if raw.startswith(b"game_id"):
+                    return raw
+                err = ValueError(f"unexpected content from {url}")
+            except Exception as e:
+                err = e
+            if i + 1 < attempts:
+                time.sleep(wait)
+    raise err or RuntimeError("no schedule URL")
+
+
+def _season_rows(raw: str, season) -> str:
+    lines = raw.splitlines()
+    return "\n".join([lines[0]] + [ln for ln in lines[1:] if ln.startswith(f"{season}_")]) + "\n"
+
+
 def load_schedule(season: int | str, week: int, cache_dir: str | Path = ".cache",
-                  url: str = GAMES_URL) -> Schedule:
+                  url: str = GAMES_URL, backup: str | Path | None = None, wait: float = 10.0) -> Schedule:
+    """Kickoff times for the week. Order: fresh cache, nflverse release, nfldata mirror, then the copy saved
+    in the repo by the last good run (`backup`) so locks never silently turn off."""
     cache = Path(cache_dir) / "nflverse_games.csv"
     cache.parent.mkdir(parents=True, exist_ok=True)
     fresh = cache.exists() and (time.time() - cache.stat().st_mtime) / 3600 < CACHE_MAX_AGE_HOURS
+    source = "cache"
     if not fresh:
-        req = urllib.request.Request(url, headers={"User-Agent": "sitstart/0.2"})
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            cache.write_bytes(resp.read())
+        try:
+            cache.write_bytes(_download((url,) + FALLBACK_URLS, wait=wait))
+            source = "live"
+            if backup:
+                Path(backup).parent.mkdir(parents=True, exist_ok=True)
+                Path(backup).write_text(_season_rows(cache.read_text(encoding="utf-8"), season), encoding="utf-8")
+        except Exception:
+            if not (backup and Path(backup).exists()):
+                raise
+            cache.write_text(Path(backup).read_text(encoding="utf-8"), encoding="utf-8")
+            source = "backup"
     parsed = parse_week(cache.read_text(encoding="utf-8"), season, week)
-    return Schedule(parsed["games"], parsed["teams"])
+    sched = Schedule(parsed["games"], parsed["teams"])
+    sched.source = source
+    if not parsed["games"]:
+        raise ValueError(f"no games for {season} week {week}")
+    return sched

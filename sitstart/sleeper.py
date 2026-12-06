@@ -407,6 +407,7 @@ def build_snapshot(client: SleeperClient, username: str, season: str | None = No
         "projections_source": proj_source,
         "projections_count": len(points),
         "schedule_loaded": schedule is not None,
+        "schedule_source": getattr(schedule, "source", None),
         "bye_teams": schedule.bye_teams() if schedule else None,
         "consensus_players": len(consensus),
         "consensus_scrape_date": next((r.get("scrape_date") for r in consensus.values()), None),
@@ -419,6 +420,10 @@ def build_snapshot(client: SleeperClient, username: str, season: str | None = No
     if points:
         from .optimizer import best_lineup, suggested_changes  # local import avoids a cycle
         suggestion = suggested_changes(lineup, best_lineup(lineup, bench))
+        if schedule is None and suggestion:
+            # Without kickoff times nothing is known to be locked, so a player who already played
+            # could be "moved in". Don't recommend changes on a guess.
+            suggestion = {**suggestion, "actionable": False, "blocked": "schedule"}
     stats_view = None
     if points and stats:
         from .optimizer import best_lineup, suggested_changes

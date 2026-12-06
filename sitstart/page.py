@@ -156,6 +156,9 @@ def _moves(sug: dict) -> list[str]:
 def _verdict(sug: dict | None) -> str:
     if not sug:
         return f'<div class="strip warn">{icon("alert", 16, 2.4)}Projections unavailable this run</div>'
+    if sug.get("blocked") == "schedule":
+        return (f'<div class="strip warn">{icon("alert", 16, 2.4)}Kickoff times didn\'t load, so locked players are '
+                'unknown. No changes recommended this run; tap refresh.</div>')
     if not sug.get("actionable"):
         return f'<div class="strip ok">{icon("check", 16, 2.6)}Best lineup · no changes</div>'
     rows = "".join(f'<div class="row"><span>{m}</span></div>' for m in _moves(sug))
@@ -521,6 +524,9 @@ def render_today(snap: dict, trades: dict | None = None, waivers: dict | None = 
     sug = snap.get("suggestion")
     if not sug:
         top, msg, cls, moves = "PROJECTIONS UNAVAILABLE", "Sleeper didn't return projections this run.", "act", ""
+    elif sug.get("blocked") == "schedule":
+        top, msg, cls, moves = ("CHECK BEFORE MOVING ANYONE", "Kickoff times didn't load, so the app can't tell who has "
+                                "already played. Refresh in a few minutes.", "act", "")
     elif sug.get("actionable"):
         mv = _moves(sug)
         top = f'{len(mv)} CHANGE{"S" if len(mv) != 1 else ""} TO MAKE'
