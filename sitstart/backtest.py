@@ -11,6 +11,8 @@ Approaches
 - blend w:     P + w(E - P) for w = 0.0, 0.1, ... 1.0
                w = 0 is Sleeper projections alone, w = 1 is expert consensus alone
 - stats:       the 50/50 blend x (1 + stats adjustment), using only games before that week
+- vegas k:     the 50/50 blend + k x (his team's implied points - the week's average), a Vegas
+               tiebreaker: k = 0.1 moves a player 0.5 pts for a team projected 5 points higher
 
 Run on GitHub (Sleeper isn't reachable from everywhere):
     python -m sitstart.backtest --username thwangbo --weeks 1-9
@@ -59,10 +61,27 @@ def score(pids: list[str], actual: dict[str, float]) -> float:
 
 
 STATS_KEY = "stats0.5"
+VEGAS_KS = (0.05, 0.1, 0.2, 0.3)
+
+
+def vegas_edge(games: dict[str, dict], players: dict, pool) -> dict[str, float]:
+    """{pid: his team's implied points minus the week's average} for players whose team plays."""
+    imp = {t: g["implied_total"] for t, g in games.items() if g.get("implied_total") is not None}
+    if not imp:
+        return {}
+    avg = sum(imp.values()) / len(imp)
+    out = {}
+    for pid in pool:
+        t = (players.get(pid) or {}).get("team")
+        t = {"LA": "LAR"}.get(t, t)
+        if t in imp:
+            out[pid] = imp[t] - avg
+    return out
 
 
 def run_week(week: int, slots: list[str], matchups: list[dict], players: dict, P: dict[str, float],
-             E: dict[str, float], excluded: set[str], S: dict[str, dict] | None = None) -> list[dict]:
+             E: dict[str, float], excluded: set[str], S: dict[str, dict] | None = None,
+             games: dict[str, dict] | None = None) -> list[dict]:
     rows = []
     for m in matchups:
         actual = {k: float(v or 0) for k, v in (m.get("players_points") or {}).items()}
@@ -83,6 +102,11 @@ def run_week(week: int, slots: list[str], matchups: list[dict], players: dict, P
                 adj = stat_adjustment(base, S.get(pid))
                 val[pid] = base * (1 + adj) if adj is not None else base
             res[STATS_KEY] = score(choose(slots, starters, pool, players, val), actual)
+        if games:
+            edge = vegas_edge(games, players, pool)
+            for k in VEGAS_KS:
+                val = {pid: blend(P.get(pid), E.get(pid), 0.5) + k * edge.get(pid, 0.0) for pid in pool}
+                res[f"vegas{k}"] = score(choose(slots, starters, pool, players, val), actual)
         rows.append(res)
     return rows
 
@@ -144,7 +168,21 @@ def summarize(rows: list[dict], my_roster_id) -> dict:
                      "hindsight_total": round(sum(r["hindsight"] for r in stats_rows), 1),
                      "mean_per_team_week": round(mean, 2), "se": round(sd / math.sqrt(len(d)), 2),
                      "wins": sum(x > 0.005 for x in d), "losses": sum(x < -0.005 for x in d)}
+    vegas_cmp = {}
+    for k in VEGAS_KS:
+        vr = [r for r in rows if f"vegas{k}" in r]
+        if not vr:
+            continue
+        d = [r[f"vegas{k}"] - r["w0.5"] for r in vr]
+        mean = sum(d) / len(d)
+        sd = math.sqrt(sum((x - mean) ** 2 for x in d) / (len(d) - 1)) if len(d) > 1 else 0.0
+        vegas_cmp[str(k)] = {"team_weeks": len(d), "total": round(sum(r[f"vegas{k}"] for r in vr), 1),
+                             "blend_total": round(sum(r["w0.5"] for r in vr), 1),
+                             "mean_per_team_week": round(mean, 2), "se": round(sd / math.sqrt(len(d)), 2),
+                             "changed": sum(abs(x) > 0.005 for x in d),
+                             "wins": sum(x > 0.005 for x in d), "losses": sum(x < -0.005 for x in d)}
     return {
+        "vegas_vs_blend": vegas_cmp,
         "team_weeks": n,
         "totals": tot,
         "per_team_week": {k: round(v / n, 2) for k, v in tot.items()} if n else {},
@@ -186,6 +224,17 @@ def report(s: dict, weeks: list[int]) -> str:
                   f"| Blend + stats | {sc['stats_total']:.1f} | {sc['mean_per_team_week']:+.2f} "
                   f"(SE {sc['se']:.2f}; {sc['wins']}W-{sc['losses']}L) |",
                   f"| Hindsight best | {sc['hindsight_total']:.1f} | |"]
+    vc = s.get("vegas_vs_blend") or {}
+    if vc:
+        first = next(iter(vc.values()))
+        lines += ["", "## Vegas tiebreaker", "",
+                  "50/50 blend + k x (his team's implied points - the week's average). k = 0.1 moves a player 0.5 pts "
+                  f"for a team projected 5 points higher. {first['team_weeks']} team-weeks.", "",
+                  "| k | Total pts | vs 50/50 blend, per team-week | Team-weeks where the lineup changed |",
+                  "| --- | --- | --- | --- |", f"| 0 (blend) | {first['blend_total']:.1f} | | |"]
+        for k, v in vc.items():
+            lines.append(f"| {k} | {v['total']:.1f} | {v['mean_per_team_week']:+.2f} (SE {v['se']:.2f}; "
+                         f"{v['wins']}W-{v['losses']}L) | {v['changed']} |")
     m = s["my_team"]
     lines += ["", f"## Your team ({m['team_weeks']} weeks)", "",
               "| Week | Actual | Sleeper only | Best blend | Experts only | Hindsight |", "| --- | --- | --- | --- | --- | --- |"]
@@ -250,7 +299,13 @@ def main(argv=None) -> int:
         if ep is not None and wk > 1:
             S = stat_estimates(ep, gsis_map, wk, parse_week(games_csv, args.season, wk)["games"], players)
             notes[wk]["stats_players"] = len(S)
-        rows += run_week(wk, slots, matchups, players, P, E, excluded, S)
+        G = None
+        if ep is not None:
+            try:
+                G = parse_week(games_csv, args.season, wk)["games"]
+            except Exception:
+                G = None
+        rows += run_week(wk, slots, matchups, players, P, E, excluded, S, G)
 
     s = summarize(rows, my_rid)
     s["weeks"] = weeks
