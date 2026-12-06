@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:44:08+00:00",
+  "generated_at": "2026-12-06T16:46:10+00:00",
   "week": 13,
   "playoff_week_start": 15,
   "playoff_teams": 6,
@@ -23,7 +23,7 @@
       "fpts": 1624.4,
       "rank": 1,
       "playoff_pct": 1.0,
-      "bye_pct": 0.985,
+      "bye_pct": 0.989,
       "avg_wins": 23.4,
       "me": false
     },
@@ -34,12 +34,12 @@
       "losses": 5,
       "status": "clinched",
       "bye_status": null,
-      "avg_seed": 2.2,
+      "avg_seed": 2.3,
       "fpts": 1439.0,
       "rank": 2,
       "playoff_pct": 1.0,
-      "bye_pct": 0.767,
-      "avg_wins": 22.2,
+      "bye_pct": 0.752,
+      "avg_wins": 22.1,
       "me": false
     },
     {
@@ -49,11 +49,11 @@
       "losses": 6,
       "status": "clinched",
       "bye_status": null,
-      "avg_seed": 3.4,
+      "avg_seed": 3.5,
       "fpts": 1557.4,
       "rank": 3,
       "playoff_pct": 1.0,
-      "bye_pct": 0.2,
+      "bye_pct": 0.202,
       "avg_wins": 20.4,
       "me": false
     },
@@ -68,8 +68,8 @@
       "fpts": 1460.0,
       "rank": 4,
       "playoff_pct": 1.0,
-      "bye_pct": 0.041,
-      "avg_wins": 19.5,
+      "bye_pct": 0.045,
+      "avg_wins": 19.4,
       "me": false
     },
     {
@@ -79,12 +79,12 @@
       "losses": 8,
       "status": null,
       "bye_status": null,
-      "avg_seed": 4.7,
+      "avg_seed": 4.5,
       "fpts": 1558.0,
       "rank": 5,
       "playoff_pct": 1.0,
-      "bye_pct": 0.005,
-      "avg_wins": 18.7,
+      "bye_pct": 0.008,
+      "avg_wins": 18.8,
       "me": false
     },
     {
@@ -94,12 +94,12 @@
       "losses": 8,
       "status": null,
       "bye_status": null,
-      "avg_seed": 5.0,
+      "avg_seed": 5.1,
       "fpts": 1469.0,
       "rank": 6,
       "playoff_pct": 1.0,
-      "bye_pct": 0.002,
-      "avg_wins": 18.8,
+      "bye_pct": 0.003,
+      "avg_wins": 18.7,
       "me": true
     },
     {
@@ -114,7 +114,7 @@
       "rank": 7,
       "playoff_pct": 0.0,
       "bye_pct": 0.0,
-      "avg_wins": 13.9,
+      "avg_wins": 14.1,
       "me": false
     },
     {
@@ -159,7 +159,7 @@
       "rank": 10,
       "playoff_pct": 0.0,
       "bye_pct": 0.0,
-      "avg_wins": 6.9,
+      "avg_wins": 6.8,
       "me": false
     },
     {
@@ -174,7 +174,7 @@
       "rank": 11,
       "playoff_pct": 0.0,
       "bye_pct": 0.0,
-      "avg_wins": 4.4,
+      "avg_wins": 4.5,
       "me": false
     },
     {
@@ -189,7 +189,7 @@
       "rank": 12,
       "playoff_pct": 0.0,
       "bye_pct": 0.0,
-      "avg_wins": 1.4,
+      "avg_wins": 1.5,
       "me": false
     }
   ],
@@ -200,12 +200,12 @@
     "losses": 8,
     "status": null,
     "bye_status": null,
-    "avg_seed": 5.0,
+    "avg_seed": 5.1,
     "fpts": 1469.0,
     "rank": 6,
     "playoff_pct": 1.0,
-    "bye_pct": 0.002,
-    "avg_wins": 18.8,
+    "bye_pct": 0.003,
+    "avg_wins": 18.7,
     "me": true
   },
   "remaining": [
@@ -213,28 +213,28 @@
       "week": 13,
       "opponent": "WR U",
       "opp_rank": 9,
-      "my_proj": 129.3,
-      "opp_proj": 100.5,
-      "win_pct": 0.801,
-      "in_progress": true
+      "my_proj": 129.4,
+      "opp_proj": 100.2,
+      "win_pct": 0.804,
+      "in_progress": false
     },
     {
       "week": 14,
       "opponent": "jaywah",
       "opp_rank": 2,
-      "my_proj": 126.5,
-      "opp_proj": 137.0,
-      "win_pct": 0.396,
+      "my_proj": 126.2,
+      "opp_proj": 137.8,
+      "win_pct": 0.382,
       "in_progress": false
     }
   ],
   "if_win_all": 1.0,
   "if_lose_all": 1.0,
   "my_seed": {
-    "2": 0.002,
-    "3": 0.036,
-    "4": 0.244,
-    "5": 0.346,
-    "6": 0.372
+    "2": 0.003,
+    "3": 0.041,
+    "4": 0.231,
+    "5": 0.341,
+    "6": 0.384
   }
 }
