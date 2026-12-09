@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:15:37+00:00",
+ "generated_at": "2026-12-09T04:41:31+00:00",
  "season": "2026",
  "week": 13,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,9 +33,62 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 74
+  "value": 92
  },
- "adds": [],
+ "adds": [
+  {
+   "player_id": "11370",
+   "name": "Chris Brooks",
+   "pos": "RB",
+   "nfl_team": "GB",
+   "age": 26,
+   "injury_status": null,
+   "proj": 3.3,
+   "score": 3.3,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 82,
+   "consensus_rank": null,
+   "hot": null,
+   "value": 220,
+   "tier": "add",
+   "bid": {
+    "bid": 1,
+    "aggressive": 2,
+    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 20,
+    "value_capped": false,
+    "contested_share": 0.12,
+    "teams_can_outbid": 5,
+    "examples": [
+     {
+      "name": "Tyler Goodson",
+      "week": 3,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.2
+     },
+     {
+      "name": "Travis Homer",
+      "week": 4,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.3
+     },
+     {
+      "name": "Khalil Herbert",
+      "week": 9,
+      "bid": 0,
+      "runner_up": 0,
+      "proj": 3.6
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": "Josh Jacobs"
+  }
+ ],
  "streamers": [],
  "rest": [
   {
@@ -46,13 +99,13 @@
    "age": 27,
    "injury_status": null,
    "proj": 4.2,
-   "score": 3.6,
+   "score": 4.2,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 124,
-   "consensus_rank": "WR83",
+   "dynasty": 118,
+   "consensus_rank": null,
    "hot": null,
-   "value": 31,
+   "value": 29,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -98,11 +151,11 @@
    "age": 29,
    "injury_status": null,
    "proj": 5.3,
-   "score": 3.7,
+   "score": 5.3,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "WR95",
+   "consensus_rank": null,
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -150,13 +203,13 @@
    "age": 29,
    "injury_status": null,
    "proj": 4.3,
-   "score": 4.0,
+   "score": 4.3,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 7,
-   "consensus_rank": "WR77",
+   "dynasty": 13,
+   "consensus_rank": null,
    "hot": null,
-   "value": 2,
+   "value": 3,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -202,13 +255,13 @@
    "age": 24,
    "injury_status": null,
    "proj": 3.6,
-   "score": 3.0,
+   "score": 3.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 41,
-   "consensus_rank": "WR90",
-   "hot": 32,
-   "value": 10,
+   "dynasty": 46,
+   "consensus_rank": null,
+   "hot": 19,
+   "value": 12,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -254,11 +307,11 @@
    "age": 25,
    "injury_status": null,
    "proj": 3.8,
-   "score": 2.4,
+   "score": 3.8,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "RB66",
+   "consensus_rank": null,
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -299,58 +352,6 @@
    "handcuff_for": null
   },
   {
-   "player_id": "11370",
-   "name": "Chris Brooks",
-   "pos": "RB",
-   "nfl_team": "GB",
-   "age": 26,
-   "injury_status": null,
-   "proj": 3.3,
-   "score": 3.4,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 46,
-   "consensus_rank": "RB52",
-   "hot": null,
-   "value": 12,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 20,
-    "value_capped": false,
-    "contested_share": 0.12,
-    "teams_can_outbid": 5,
-    "examples": [
-     {
-      "name": "Tyler Goodson",
-      "week": 3,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.2
-     },
-     {
-      "name": "Travis Homer",
-      "week": 4,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.3
-     },
-     {
-      "name": "Khalil Herbert",
-      "week": 9,
-      "bid": 0,
-      "runner_up": 0,
-      "proj": 3.6
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
    "player_id": "6853",
    "name": "Van Jefferson",
    "pos": "WR",
@@ -358,11 +359,11 @@
    "age": 30,
    "injury_status": null,
    "proj": 3.6,
-   "score": 3.5,
+   "score": 3.6,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "WR81",
+   "consensus_rank": null,
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -410,13 +411,13 @@
    "age": 22,
    "injury_status": null,
    "proj": 1.1,
-   "score": 2.1,
+   "score": 1.1,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 232,
-   "consensus_rank": "TE36",
+   "dynasty": 238,
+   "consensus_rank": null,
    "hot": null,
-   "value": 58,
+   "value": 59,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -453,9 +454,61 @@
    },
    "playoff_gain": 0.0,
    "handcuff_for": null
+  },
+  {
+   "player_id": "8208",
+   "name": "Tyler Badie",
+   "pos": "RB",
+   "nfl_team": "DEN",
+   "age": 26,
+   "injury_status": null,
+   "proj": 3.2,
+   "score": 3.2,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 13,
+   "consensus_rank": null,
+   "hot": null,
+   "value": 3,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 20,
+    "value_capped": false,
+    "contested_share": 0.12,
+    "teams_can_outbid": 5,
+    "examples": [
+     {
+      "name": "Tyler Goodson",
+      "week": 3,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.2
+     },
+     {
+      "name": "Travis Homer",
+      "week": 4,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.3
+     },
+     {
+      "name": "Khalil Herbert",
+      "week": 9,
+      "bid": 0,
+      "runner_up": 0,
+      "proj": 3.6
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
   }
  ],
- "free_agents_checked": 55,
+ "free_agents_checked": 56,
  "playoff_weeks": [
   15,
   16,
@@ -469,10 +522,10 @@
  "handcuffs": [
   {
    "starter": "Josh Jacobs",
-   "backup": "MarShawn Lloyd",
+   "backup": "Chris Brooks",
    "team": "GB",
-   "owner": "WR U ",
-   "injury_status": "Out"
+   "owner": null,
+   "injury_status": null
   },
   {
    "starter": "Zach Charbonnet",
