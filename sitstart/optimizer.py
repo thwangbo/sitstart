@@ -102,12 +102,27 @@ def best_lineup(lineup: list[dict], bench: list[dict]) -> list[dict]:
     return rows
 
 
+def _pair(ins: list[dict], outs: list[dict]) -> list[dict]:
+    """Order `outs` so outs[i] is the player ins[i] replaces: same position first (RB for RB, TE for TE),
+    otherwise the weakest one left. The lineup is the same either way; this only makes the advice read right."""
+    left, paired = list(outs), []
+    for c in ins:
+        same = [o for o in left if o.get("position") == c.get("position")]
+        pick = (same or left or [None])[0]
+        if pick is None:
+            break
+        paired.append(pick)
+        left.remove(pick)
+    return paired + left
+
+
 def suggested_changes(lineup: list[dict], best: list[dict]) -> dict:
     """Who comes in, who goes out, and the projected gain."""
     cur_ids = {r["player"]["player_id"]: r["player"] for r in lineup if r["player"]}
     new_ids = {r["player"]["player_id"]: r["player"] for r in best if r["player"]}
     ins = sorted((new_ids[k] for k in new_ids.keys() - cur_ids.keys()), key=lambda c: -_value(c))
     outs = sorted((cur_ids[k] for k in cur_ids.keys() - new_ids.keys()), key=lambda c: _value(c))
+    outs = _pair(ins, outs)
     cur_total = sum(max(_value(r["player"]), 0.0) for r in lineup if r["player"])
     new_total = sum(max(_value(r["player"]), 0.0) for r in best if r["player"])
     moved = [(r["slot"], r["player"]["name"]) for r, b in zip(lineup, best)

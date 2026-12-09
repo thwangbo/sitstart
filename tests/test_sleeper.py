@@ -1595,3 +1595,15 @@ class VegasLineTests(unittest.TestCase):
         self.assertIn("&#9660;3.5", html)
         self.assertIn('class="mu good"', html)
         self.assertEqual(vegas_html({"team": "GB"}), "")
+
+
+class SwapPairingTests(unittest.TestCase):
+    def test_swaps_pair_by_position(self):
+        from sitstart.optimizer import _pair
+        ins = [{"name": "Kelce", "position": "TE"}, {"name": "Warren", "position": "RB"}]
+        outs = [{"name": "LaPorta", "position": "TE"}, {"name": "Jacobs", "position": "RB"}]
+        self.assertEqual([o["name"] for o in _pair(ins, outs)], ["LaPorta", "Jacobs"])
+        ins2 = [{"name": "Warren", "position": "RB"}, {"name": "Kelce", "position": "TE"}]
+        self.assertEqual([o["name"] for o in _pair(ins2, outs)], ["Jacobs", "LaPorta"])
+        # no same-position match: weakest remaining (outs come sorted weakest first)
+        self.assertEqual([o["name"] for o in _pair([{"name": "X", "position": "WR"}], outs)], ["LaPorta", "Jacobs"])
