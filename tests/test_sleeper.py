@@ -6,6 +6,7 @@
 import json
 import tempfile
 import unittest
+import io
 from unittest import mock
 from datetime import datetime, timezone
 from pathlib import Path
@@ -1607,3 +1608,149 @@ class SwapPairingTests(unittest.TestCase):
         self.assertEqual([o["name"] for o in _pair(ins2, outs)], ["Jacobs", "LaPorta"])
         # no same-position match: weakest remaining (outs come sorted weakest first)
         self.assertEqual([o["name"] for o in _pair([{"name": "X", "position": "WR"}], outs)], ["LaPorta", "Jacobs"])
+
+
+class GateTests(unittest.TestCase):
+    SCHED = ("game_id,season,game_type,week,gameday,weekday,gametime,away_team,home_team\n"
+             "2026_14_A_B,2026,REG,14,2026-12-13,Sunday,13:00,A,B\n"
+             "2026_14_C_D,2026,REG,14,2026-12-13,Sunday,16:25,C,D\n"
+             "2026_14_E_F,2026,REG,14,2026-12-13,Sunday,20:20,E,F\n")
+
+    def at(self, h, m, day=13):
+        return datetime(2026, 12, day, h, m, tzinfo=timezone.utc)
+
+    def test_runs_after_each_slots_inactives_once(self):
+        from sitstart.gate import decide, kickoffs
+        now = self.at(16, 35)
+        ks = kickoffs(self.SCHED, now)
+        self.assertEqual(len(ks), 3)
+        self.assertTrue(decide(ks, self.at(15, 0), now)[0])           # 10:00a PT slot, inactives out
+        self.assertFalse(decide(ks, self.at(16, 33), self.at(16, 50))[0])   # already ran after inactives
+        self.assertTrue(decide(ks, self.at(19, 0), self.at(19, 58))[0])     # 1:25p PT slot
+
+    def test_live_every_half_hour_and_after_finals(self):
+        from sitstart.gate import decide, kickoffs
+        ks = kickoffs(self.SCHED, self.at(18, 0))
+        self.assertTrue(decide(ks, self.at(18, 30), self.at(19, 0))[0])
+        self.assertFalse(decide(ks, self.at(18, 50), self.at(19, 0))[0])
+        self.assertFalse(decide(ks, self.at(9, 0), self.at(12, 0))[0])      # Sunday morning: fixed crons cover it
+        late = datetime(2026, 12, 14, 5, 10, tzinfo=timezone.utc)          # after the night game
+        self.assertTrue(decide(kickoffs(self.SCHED, late), datetime(2026, 12, 14, 4, 50, tzinfo=timezone.utc), late)[0])
+
+    def test_main_prints_output_line(self):
+        from sitstart import gate
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "schedule_2026.csv").write_text(self.SCHED)
+            (Path(d) / "sleeper_latest.json").write_text(json.dumps({"generated_at": "2026-12-13T15:00:00+00:00"}))
+            buf = io.StringIO()
+            with mock.patch("sys.stdout", buf):
+                gate.main(d, self.at(16, 35))
+            self.assertEqual(buf.getvalue().strip(), "run=true")
+
+
+class LiveScoringTests(unittest.TestCase):
+    def test_attach_live_and_totals(self):
+        from sitstart.page import team_live, win_prob
+        from sitstart.sleeper import attach_live
+        now = datetime(2026, 12, 13, 19, 37, tzinfo=timezone.utc)
+        rows = [{"slot": "QB", "player": {"player_id": "1", "locked": True, "score": 20.0,
+                                          "kickoff_utc": "2026-12-13T18:00:00+00:00"}},          # 97 min in: half left
+                {"slot": "RB", "player": {"player_id": "2", "locked": True, "score": 12.0,
+                                          "kickoff_utc": "2026-12-11T01:15:00+00:00"}},          # Thursday: final
+                {"slot": "WR", "player": {"player_id": "3", "locked": False, "score": 14.0,
+                                          "kickoff_utc": "2026-12-14T01:20:00+00:00"}}]
+        attach_live(rows, {"1": 11.5, "2": 18.2}, now)
+        self.assertEqual(rows[0]["player"]["live"], {"pts": 11.5, "final": False, "left": 10.1})
+        self.assertEqual(rows[1]["player"]["live"]["left"], 0.0)
+        self.assertNotIn("live", rows[2]["player"])
+        t = team_live(rows)
+        self.assertAlmostEqual(t["proj"], 11.5 + 10.1 + 18.2 + 14.0)
+        self.assertTrue(t["started"])
+        self.assertFalse(t["final"])
+        done = {"proj": 120, "left": 0, "full": 1, "started": True, "final": True}
+        self.assertEqual(win_prob(done, {**done, "proj": 110}), 1.0)
+        self.assertAlmostEqual(win_prob({"proj": 100, "left": 100, "full": 100}, {"proj": 100, "left": 100, "full": 100}), 0.5)
+
+    def test_scoreboard_live_and_final(self):
+        from sitstart.page import _scoreboard
+        def lineup(pts, final):
+            return [{"slot": "QB", "player": {"name": "x", "score": 20.0, "live": {"pts": pts, "final": final, "left": 0 if final else 5.0}}}]
+        snap = {"me": {"team_name": "Me"}, "lineup": lineup(30.0, False),
+                "opponent": {"team_name": "Them", "lineup": lineup(20.0, False)}}
+        html = _scoreboard(snap)
+        self.assertIn("live ·", html)
+        self.assertIn("proj 35.0", html)
+        snap = {"me": {"team_name": "Me"}, "lineup": lineup(30.0, True),
+                "opponent": {"team_name": "Them", "lineup": lineup(20.0, True)}}
+        self.assertIn("Won", _scoreboard(snap))
+
+
+class BracketTests(unittest.TestCase):
+    BRACKET = [
+        {"r": 1, "m": 1, "t1": 3, "t2": 6, "w": None, "l": None},
+        {"r": 1, "m": 2, "t1": 4, "t2": 5, "w": None, "l": None},
+        {"r": 2, "m": 3, "t1": 1, "t2": None, "t2_from": {"w": 2}},
+        {"r": 2, "m": 4, "t1": 2, "t2": None, "t2_from": {"w": 1}},
+        {"r": 2, "m": 5, "t1": None, "t2": None, "t1_from": {"l": 1}, "t2_from": {"l": 2}, "p": 5},
+        {"r": 3, "m": 6, "t1": None, "t2": None, "t1_from": {"w": 3}, "t2_from": {"w": 4}, "p": 1},
+        {"r": 3, "m": 7, "t1": None, "t2": None, "t1_from": {"l": 3}, "t2_from": {"l": 4}, "p": 3},
+    ]
+    ROSTERS = [{"roster_id": rid, "settings": {"wins": w, "fpts": 1500 - rid}}
+               for rid, w in ((1, 22), (2, 21), (3, 19), (4, 18), (5, 18), (6, 17), (7, 10), (8, 9))]
+    NAMES = {i: f"T{i}" for i in range(1, 9)}
+
+    def test_round_one_path(self):
+        from sitstart.bracket import build
+        b = build(self.BRACKET, self.ROSTERS, self.NAMES, 4, 15, 15, 6)
+        self.assertEqual((b["status"], b["round_name"], b["my_seed"]), ("playing", "Quarterfinal", 4))
+        self.assertEqual(b["opponent"]["name"], "T5")
+        self.assertEqual(b["if_win"]["opponent"]["name"], "T1")
+        self.assertEqual(b["if_win"]["round_name"], "Semifinal")
+        self.assertEqual(b["if_lose"]["round_name"], "5th-place game")
+
+    def test_bye_and_elimination_and_title(self):
+        from sitstart.bracket import build
+        b = build(self.BRACKET, self.ROSTERS, self.NAMES, 1, 15, 15, 6)
+        self.assertEqual(b["status"], "bye")
+        self.assertEqual(b["next"]["opponent"]["name"], "Winner of T4 (4) vs T5 (5)")
+        played = [dict(m) for m in self.BRACKET]
+        played[1].update(w=5, l=4)
+        played[4].update(t2=4)
+        b = build(played, self.ROSTERS, self.NAMES, 4, 16, 15, 6)
+        self.assertEqual(b["status"], "consolation")
+        self.assertIsNone(build([], self.ROSTERS, self.NAMES, 4, 15, 15, 6).get("bracket"))
+        self.assertEqual(build(played, self.ROSTERS, self.NAMES, 8, 15, 15, 6)["status"], "out")
+        title = [dict(m) for m in self.BRACKET]
+        title[5].update(t1=1, t2=2, w=1, l=2)
+        self.assertEqual(build(title, self.ROSTERS, self.NAMES, 1, 17, 15, 6)["status"], "champion")
+
+    def test_card_renders(self):
+        from sitstart.bracket import build
+        from sitstart.page import _bracket_card
+        b = build(self.BRACKET, self.ROSTERS, self.NAMES, 4, 15, 15, 6)
+        snap = {"lineup": [{"player": {"score": 120.0}}], "opponent": {"lineup": [{"player": {"score": 110.0}}]}}
+        html = _bracket_card(b, snap)
+        self.assertIn("Quarterfinal vs T5 (5)", html)
+        self.assertIn("to win, 120&ndash;110 projected", html)
+        self.assertIn("Win: semifinal vs T1 (1) in Week 16", html)
+        self.assertIn("Lose: 5th-place game in Week 16", html)
+
+
+class DataCheckTests(unittest.TestCase):
+    def test_card(self):
+        from sitstart.page import _data_check
+        self.assertEqual(_data_check({"data_status": {}}), "")
+        html = _data_check({"data_status": {"warnings": [{"source": "Weather", "detail": "x"}]}})
+        self.assertIn("1 source didn't load", html)
+        self.assertIn("no weather flags", html)
+        html = _data_check({"data_status": {"warnings": [{"source": "Schedule", "detail": "x"}]}})
+        self.assertIn("Lineup advice is affected", html)
+
+    def test_warn_dedupes(self):
+        from sitstart import __main__ as m
+        m.WARNINGS.clear()
+        with mock.patch("sys.stderr", io.StringIO()):
+            m.warn("Weather", "a")
+            m.warn("Weather", "b")
+        self.assertEqual(len(m.WARNINGS), 1)
+        m.WARNINGS.clear()

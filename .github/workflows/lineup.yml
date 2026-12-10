@@ -28,6 +28,10 @@ on:
     - cron: "10 12 * * 0"
     - cron: "40 14 * * 0"
     - cron: "40 16 * * 0"
+    # Game days (Thu-Mon PT, incl. Saturday and Christmas games): a 15-minute check that refreshes
+    # after each kickoff slot's inactives, every ~30 minutes while games are live, and after finals.
+    # Most checks find nothing due and stop in seconds (see sitstart/gate.py).
+    - cron: "*/15 * * * 0,1,2,4,5,6"
   workflow_dispatch: {}
 
 permissions:
@@ -35,12 +39,33 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: lineup-check
-  cancel-in-progress: false
-
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.g.outputs.run }}
+    steps:
+      - uses: actions/checkout@v7
+        if: github.event.schedule == '*/15 * * * 0,1,2,4,5,6'
+        with:
+          sparse-checkout: |
+            data
+            sitstart
+      - id: g
+        run: |
+          if [ "${{ github.event.schedule }}" = "*/15 * * * 0,1,2,4,5,6" ]; then
+            python3 -m sitstart.gate data >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   check:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
+    # Job-level, so the 15-minute checks that skip never bump a queued refresh out of the line
+    concurrency:
+      group: lineup-check
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

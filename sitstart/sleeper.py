@@ -380,6 +380,11 @@ def build_snapshot(client: SleeperClient, username: str, season: str | None = No
             opponent = {**team_label(opp_roster), "lineup": opp_lineup,
                         "proj_total": _lineup_total(opp_lineup)}
 
+    # Live scores: players whose games have kicked off carry Sleeper's points so far
+    attach_live(lineup, (my_match or {}).get("players_points") or {}, ctx.now)
+    if opponent:
+        attach_live(opponent["lineup"], (opp or {}).get("players_points") or {}, ctx.now)
+
     settings = league.get("settings") or {}
     league_info = {
         "league_id": lid,
@@ -416,6 +421,7 @@ def build_snapshot(client: SleeperClient, username: str, season: str | None = No
     }
 
     bench = cards(bench_ids)
+    attach_live([{"player": c} for c in bench], (my_match or {}).get("players_points") or {}, ctx.now)
     suggestion = None
     if points:
         from .optimizer import best_lineup, suggested_changes  # local import avoids a cycle
@@ -459,6 +465,28 @@ def card_value(card: dict | None):
     if not card:
         return None
     return card["score"] if isinstance(card.get("score"), (int, float)) else card.get("proj_pts")
+
+
+GAME_MINUTES = 195          # a typical NFL game, kickoff to final whistle
+FINAL_AFTER_MINUTES = 225   # treat as final after this (covers most overtime)
+
+
+def attach_live(rows: list[dict], points: dict, now: datetime) -> None:
+    """For each started player: {"pts": points so far, "final": bool, "left": projection still to come}.
+    'left' assumes points arrive evenly through the game."""
+    for r in rows:
+        c = r.get("player") if "player" in r else r
+        if not c or not c.get("locked") or not c.get("kickoff_utc") or c.get("bye"):
+            continue
+        try:
+            mins = (now - datetime.fromisoformat(c["kickoff_utc"])).total_seconds() / 60
+        except ValueError:
+            continue
+        final = mins >= FINAL_AFTER_MINUTES
+        frac = 1.0 if final else min(max(mins, 0) / GAME_MINUTES, 0.97)
+        base = c.get("score") if isinstance(c.get("score"), (int, float)) else (c.get("proj_pts") or 0.0)
+        c["live"] = {"pts": round(float(points.get(str(c["player_id"])) or 0.0), 2), "final": final,
+                     "left": round(max(base, 0.0) * (1 - frac), 1)}
 
 
 def _lineup_total(lineup: list[dict]) -> float | None:

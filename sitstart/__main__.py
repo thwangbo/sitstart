@@ -14,12 +14,22 @@ from .schedule import load_schedule
 from .sleeper import SleeperClient, SleeperError, build_snapshot, format_summary, save_snapshot
 
 
+
+WARNINGS: list[dict] = []
+
+
+def warn(source: str, detail: str) -> None:
+    """Log a data problem and keep it for the Data check card on Today."""
+    print(f"Warning: {detail}", file=sys.stderr)
+    if not any(w["source"] == source for w in WARNINGS):
+        WARNINGS.append({"source": source, "detail": detail})
+
 def load_ids_text():
     from .consensus import IDS_URL, fetch
     try:
         return fetch(IDS_URL)
     except Exception as e:
-        print(f"Warning: player ID crosswalk unavailable ({e}). Experts and stats are off.", file=sys.stderr)
+        warn('Player IDs', f"player ID crosswalk unavailable ({e}). Experts and stats are off.")
         return None
 
 
@@ -32,7 +42,7 @@ def load_stats_source(season, ids_text):
     try:
         return fetch(EP_URL.format(season=season), timeout=120), parse_gsis_map(ids_text)
     except Exception as e:
-        print(f"Warning: usage stats unavailable ({e}). Stats view is off.", file=sys.stderr)
+        warn('Usage stats', f"usage stats unavailable ({e}). Stats view is off.")
         return None
 
 
@@ -57,7 +67,7 @@ def run_advanced(snap, season, week, ids_text, gsis_map, out_dir, usage, usage_c
             src[key] = text(fetch_bytes(u, timeout=180), u)
         except Exception as e:
             missing.append(key)
-            print(f"Warning: {key} unavailable ({e})", file=sys.stderr)
+            warn({"injuries": "Practice reports", "snaps": "Snap counts"}.get(key, "Player detail stats"), f"{key} unavailable ({e})")
     status = {"advanced_missing": missing}
     if src.get("injuries"):
         try:
@@ -69,7 +79,7 @@ def run_advanced(snap, season, week, ids_text, gsis_map, out_dir, usage, usage_c
                                                                           c.get("kickoff_utc"))
             status["practice_players"] = len(current)
         except Exception as e:
-            print(f"Warning: practice reports not added ({e})", file=sys.stderr)
+            warn('Practice reports', f"practice reports not added ({e})")
     if src.get("snaps"):
         try:
             hist = snap_shares(src["snaps"], pfr_map, wanted)
@@ -79,7 +89,7 @@ def run_advanced(snap, season, week, ids_text, gsis_map, out_dir, usage, usage_c
                 if sid in usage:
                     usage[sid]["snaps"] = {str(w): p for w, p in h}
         except Exception as e:
-            print(f"Warning: snap share not added ({e})", file=sys.stderr)
+            warn('Snap counts', f"snap share not added ({e})")
     if usage_csv:
         try:
             from .advstats import matchup_rank, points_allowed
@@ -87,13 +97,13 @@ def run_advanced(snap, season, week, ids_text, gsis_map, out_dir, usage, usage_c
             for c in mine + theirs:
                 c["dvp"] = None if c.get("bye") else matchup_rank(c, allowed)
         except Exception as e:
-            print(f"Warning: matchup ranks not added ({e})", file=sys.stderr)
+            warn('Matchup ranks', f"matchup ranks not added ({e})")
     ctx = {}
     try:
         ctx = build_context(src, int(season), gsis_map, pfr_map, wanted)
         (Path(out_dir) / "advanced_latest.json").write_text(json.dumps(ctx), encoding="utf-8")
     except Exception as e:
-        print(f"Warning: player context not built ({e})", file=sys.stderr)
+        warn('Player detail stats', f"player context not built ({e})")
     snap.data_status.update(status)
     return ctx
 
@@ -107,11 +117,11 @@ def load_consensus(client, schedule, ids_text):
         ecr = parse_ecr(fetch(WEEKLY_URL))
         ids = parse_id_map(ids_text)
     except Exception as e:
-        print(f"Warning: expert consensus unavailable ({e}). Using Sleeper projections only.", file=sys.stderr)
+        warn('Expert rankings', f"expert consensus unavailable ({e}). Using Sleeper projections only.")
         return None
     if schedule is not None and not matches_week(ecr, schedule.games):
-        print("Warning: expert consensus file is for a different week (not updated yet). "
-              "Using Sleeper projections only.", file=sys.stderr)
+        warn('Expert rankings', "expert consensus file is for a different week (not updated yet). "
+              "Using Sleeper projections only.")
         return None
     return map_to_sleeper(ecr, ids, client.players())
 
@@ -123,7 +133,7 @@ def run_waivers(client, snap, args, ctx, consensus):
     try:
         rep = build_waiver_report(client, snap.to_dict(), ctx, consensus, args.expert_weight)
     except Exception as e:
-        print(f"Warning: waiver targets not updated ({e})", file=sys.stderr)
+        warn('Waivers', f"waiver targets not updated ({e})")
         return None
     Path(args.out, "waivers_latest.json").write_text(json.dumps(rep, indent=1, default=str), encoding="utf-8")
     out = Path(args.waivers)
@@ -141,7 +151,7 @@ def run_playoffs(client, snap, args, ctx, schedule):
         from .playoffs import build_playoff_report
         rep = build_playoff_report(client, snap, ctx, schedule)
     except Exception as e:
-        print(f"Warning: playoff odds not updated ({e})", file=sys.stderr)
+        warn('Playoff odds', f"playoff odds not updated ({e})")
         return None
     if rep:
         out = Path(args.out) / "playoffs_latest.json"
@@ -149,6 +159,20 @@ def run_playoffs(client, snap, args, ctx, schedule):
         m = rep["me"]
         print(f"Playoff race: {m['wins']}-{m['losses']}, rank {m['rank']}; playoffs {m['playoff_pct']:.0%}, "
               f"bye {m['bye_pct']:.0%} ({rep['sims']} sims of weeks {rep['weeks_simulated']})")
+    return rep
+
+
+def run_bracket(client, snap, args):
+    """Playoff mode (from the first playoff week): your round, opponent, path. Never fails the run."""
+    try:
+        from .bracket import build_report
+        rep = build_report(client, snap)
+    except Exception as e:
+        warn("Playoff bracket", f"playoff bracket not updated ({e})")
+        return None
+    if rep:
+        (Path(args.out) / "bracket_latest.json").write_text(json.dumps(rep, indent=2), encoding="utf-8")
+        print(f"Playoffs: {rep.get('status')} ({rep.get('round_name', '')})")
     return rep
 
 
@@ -164,14 +188,14 @@ def run_trades(client, snap, args, consensus=None, schedule=None):
         from . import ktc
         ktc_rows = ktc.fetch_rows(lg["is_superflex"])
     except Exception as e:
-        print(f"Warning: KeepTradeCut values unavailable ({e}). Using FantasyCalc only.", file=sys.stderr)
+        warn('KeepTradeCut', f"KeepTradeCut values unavailable ({e}). Using FantasyCalc only.")
     try:
         url = FC_URL.format(qbs=2 if lg["is_superflex"] else 1, teams=lg["total_rosters"] or 12,
                             ppr=lg["scoring_summary"]["points_per_reception"])
         report, ctx = build_report(client, snap.to_dict(), json.loads(fetch(url)), ktc_rows, load_ids_text(),
                                    return_context=True)
     except Exception as e:
-        print(f"Warning: trade targets not updated ({e})", file=sys.stderr)
+        warn('Trade targets', f"trade targets not updated ({e})")
         return None, None, None
     Path(args.out, "trades_latest.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
     out = Path(args.trades)
@@ -186,7 +210,7 @@ def run_trades(client, snap, args, consensus=None, schedule=None):
     waivers = run_waivers(client, snap, args, ctx, consensus) if getattr(args, "waivers", None) else None
     for t in report["targets"][:3]:
         print(f"  {t['name']} ({t['owner']}): offer " + ", ".join(a["label"] for a in t["offer"]["assets"]))
-    playoffs = run_playoffs(client, snap, args, ctx, schedule)
+    playoffs = run_playoffs(client, snap, args, ctx, schedule) or run_bracket(client, snap, args)
     return report, waivers, playoffs
 
 
@@ -208,6 +232,7 @@ def main(argv=None) -> int:
     ap.add_argument("--notify", action="store_true",
                     help="Send a phone alert via ntfy when something changes (topic from NTFY_TOPIC)")
     args = ap.parse_args(argv)
+    WARNINGS.clear()
 
     try:
         sys.stdout.reconfigure(encoding="utf-8")  # Windows console: accented player names
@@ -232,9 +257,9 @@ def main(argv=None) -> int:
         try:
             schedule = load_schedule(season, int(week), backup=Path(args.out) / f"schedule_{season}.csv")
             if schedule.source == "backup":
-                print("Warning: NFL schedule download failed; using the copy saved by the last good run.", file=sys.stderr)
+                warn('Schedule (saved copy used)', "NFL schedule download failed; using the copy saved by the last good run.")
         except Exception as e:  # no schedule at all: lineup changes are withheld (locks unknown)
-            print(f"Warning: couldn't load the NFL schedule ({e}). Lineup changes withheld.", file=sys.stderr)
+            warn('Schedule', f"couldn't load the NFL schedule ({e}). Lineup changes withheld.")
 
         ids_text = load_ids_text()
         consensus = None
@@ -251,13 +276,13 @@ def main(argv=None) -> int:
             snap.grades = grades_mod.update(args.out, snap.season, snap.week, snap.league["league_id"],
                                             snap.me["roster_id"], client.get)
         except Exception as e:  # the report card is an extra; never fail the run over it
-            print(f"Warning: report card not updated ({e})", file=sys.stderr)
+            warn('Report card', f"report card not updated ({e})")
     except SleeperError as e:
         print(f"Error: {e}", file=sys.stderr)
         return 1
 
     if snap.data_status.get("projections_source") == "none":
-        print("Warning: Sleeper returned no projections from either endpoint.", file=sys.stderr)
+        warn('Sleeper projections', "Sleeper returned no projections from either endpoint.")
 
     if schedule is not None:
         snap.data_status["decision_cutoff_utc"] = schedule.main_slate_utc()
@@ -271,7 +296,7 @@ def main(argv=None) -> int:
             snap.data_status["weather_games"] = len({w["stadium"] for w in wx.values() if w.get("stadium")})
             snap.data_status["weather_flagged"] = sorted({t for t, w in wx.items() if w.get("flags")})
         except Exception as e:
-            print(f"Warning: weather flags not updated ({e})", file=sys.stderr)
+            warn('Weather', f"weather flags not updated ({e})")
     usage = {}
     if stats_source:
         try:
@@ -282,7 +307,7 @@ def main(argv=None) -> int:
             (Path(args.out) / "usage_latest.json").write_text(json.dumps(usage), encoding="utf-8")
             snap.data_status["usage_pages"] = bool(usage) and bool(args.html)
         except Exception as e:
-            print(f"Warning: usage pages not built ({e})", file=sys.stderr)
+            warn('Player pages', f"usage pages not built ({e})")
     if schedule is not None:
         try:
             from .lines import track
@@ -292,7 +317,7 @@ def main(argv=None) -> int:
                 c["vegas"] = None if c.get("bye") else vegas.get(c.get("team"))
             snap.data_status["lines_flagged"] = sorted({t for t, v in vegas.items() if v.get("flag")})
         except Exception as e:
-            print(f"Warning: Vegas lines not tracked ({e})", file=sys.stderr)
+            warn('Vegas lines', f"Vegas lines not tracked ({e})")
     adv_ctx = {}
     if not args.no_stats:
         adv_ctx = run_advanced(snap, season, week, ids_text, stats_source[1] if stats_source else None, args.out, usage,
@@ -303,6 +328,7 @@ def main(argv=None) -> int:
         snap.data_status["trades_page"] = True
         if args.waivers:
             snap.data_status["waivers_page"] = True
+    snap.data_status["warnings"] = WARNINGS   # same list: later warnings (trades, playoffs) still reach the pages
     path = save_snapshot(snap, args.out)
     print(format_summary(snap))
     print(f"\nSaved {path}")

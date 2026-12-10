@@ -127,11 +127,15 @@ def _row(slot: str, card: dict | None, flag: str | None = None, locked: bool = F
     v = card_value(card)
     width = 0 if not isinstance(v, (int, float)) or scale <= 0 else max(0, min(100, round(v / scale * 100)))
     tags = _status(card, flag, False)
+    lv = card.get("live")
+    score_cell = (f'<div class="sc"><b>{pts(v)}</b><div class="bar"><i style="width:{width}%"></i></div></div>' if not lv else
+                  f'<div class="sc"><b class="lv">{lv["pts"]:.1f}</b><div class="lvs">'
+                  f'{"final" if lv["final"] else "live"}</div></div>')
     return (f'<div class="grid5 trow"><span class="slot">{escape(slot)}</span>'
             f'<div style="min-width:0"><div class="pn">{_pname(card)}</div>'
             f'<div class="meta">{_meta(card, slot, locked)}{" " + tags if tags else ""}</div></div>'
             f'<span class="c3 r">{pts(card.get("proj_pts"))}</span><span class="c3 r">{pts(card.get("expert_pts"))}</span>'
-            f'<div class="sc"><b>{pts(v)}</b><div class="bar"><i style="width:{width}%"></i></div></div></div>')
+            f'{score_cell}</div>')
 
 
 def _table(rows: str, head_slot: str = "SLOT") -> str:
@@ -139,24 +143,82 @@ def _table(rows: str, head_slot: str = "SLOT") -> str:
             f'<span class="r">SLPR</span><span class="r">EXP</span><span class="r">SCORE</span></div>{rows}</div>')
 
 
+TEAM_SD = 25.0   # typical spread of a team's weekly score around its projection (league history ~24-27)
+
+
+def team_live(rows: list[dict]) -> dict:
+    """Projected final = points banked by started players + projection still to come."""
+    banked = left = full = 0.0
+    started, finals, n = False, True, 0
+    for r in rows:
+        c = r.get("player")
+        if not c:
+            continue
+        n += 1
+        val = max(card_value(c) or 0.0, 0.0)
+        full += val
+        lv = c.get("live")
+        if lv:
+            started = True
+            banked += lv["pts"]
+            left += lv["left"]
+            finals = finals and lv["final"]
+        else:
+            left += val
+            finals = False
+    return {"proj": banked + left, "banked": banked, "left": left, "full": full or 1.0,
+            "started": started, "final": started and finals and n > 0}
+
+
+def win_prob(me: dict, opp: dict) -> float:
+    """Normal approximation; each side's uncertainty shrinks with the share of its projection still to play."""
+    import math
+    sd2 = sum((TEAM_SD ** 2) * (t["left"] / t["full"]) for t in (me, opp))
+    diff = me["proj"] - opp["proj"]
+    if sd2 <= 1e-9:
+        return 1.0 if diff > 0 else 0.0 if diff < 0 else 0.5
+    return 0.5 * (1 + math.erf(diff / math.sqrt(2 * sd2)))
+
+
 def _totals(snap: dict) -> tuple[float, float | None]:
-    mine = sum(card_value(r["player"]) or 0 for r in snap["lineup"])
+    mine = team_live(snap["lineup"])["proj"]
     opp = snap.get("opponent") or {}
-    return mine, opp.get("proj_total")
+    return mine, (team_live(opp["lineup"])["proj"] if opp.get("lineup") else opp.get("proj_total"))
+
+
+def _wp(p: float) -> str:
+    return "&gt;99%" if p > 0.99 else "&lt;1%" if p < 0.01 else f"{p:.0%}"
 
 
 def _scoreboard(snap: dict, in_hero: bool = False) -> str:
-    mine, theirs = _totals(snap)
     me_name = escape(snap["me"].get("team_name") or snap["me"].get("display_name") or "You")
     opp = snap.get("opponent") or {}
-    if theirs is None:
-        return (f'<div class="score3"><div><div class="nm">{me_name}</div><div class="big me">{mine:.1f}</div></div>'
-                '<div class="mid"><span class="small">projected</span></div><div></div></div>')
-    diff = mine - theirs
+    me = team_live(snap["lineup"])
+    if not opp.get("lineup"):
+        label = "live" if me["started"] else "projected"
+        return (f'<div class="score3"><div><div class="nm">{me_name}</div><div class="big me">{me["proj"]:.1f}</div></div>'
+                f'<div class="mid"><span class="small">{label}</span></div><div></div></div>')
+    th = team_live(opp["lineup"])
     opp_name = escape(opp.get("team_name") or opp.get("display_name") or "Opponent")
-    return (f'<div class="score3"><div><div class="nm">{me_name}</div><div class="big me">{mine:.1f}</div></div>'
-            f'<div class="mid"><b class="{"" if diff >= 0 else "behind"}">{diff:+.1f}</b><span class="small sub">projected</span></div>'
-            f'<div class="r"><div class="nm">{opp_name}</div><div class="big">{theirs:.1f}</div></div></div>')
+    diff = me["proj"] - th["proj"]
+    p = win_prob(me, th)
+    if me["started"] or th["started"]:
+        if me["final"] and th["final"]:
+            mid = (f'<b class="{"" if diff >= 0 else "behind"}">{"Won" if diff > 0 else "Lost" if diff < 0 else "Tied"}'
+                   f'</b><span class="small sub">final, by {abs(diff):.1f}</span>')
+        else:
+            mid = (f'<b class="{"" if diff >= 0 else "behind"}">{diff:+.1f}</b>'
+                   f'<span class="small sub">live · {_wp(p)} to win</span>')
+
+        def side(t, cls, name, align=""):
+            sub = "" if t["final"] else f'<div class="small sub">proj {t["proj"]:.1f}</div>'
+            return (f'<div{align}><div class="nm">{name}</div><div class="big {cls}">{t["banked"]:.1f}</div>{sub}</div>')
+        return (f'<div class="score3">{side(me, "me", me_name)}<div class="mid">{mid}</div>'
+                f'{side(th, "", opp_name, " class=r")}</div>')
+    return (f'<div class="score3"><div><div class="nm">{me_name}</div><div class="big me">{me["proj"]:.1f}</div></div>'
+            f'<div class="mid"><b class="{"" if diff >= 0 else "behind"}">{diff:+.1f}</b>'
+            f'<span class="small sub">projected · {_wp(p)} to win</span></div>'
+            f'<div class="r"><div class="nm">{opp_name}</div><div class="big">{th["proj"]:.1f}</div></div></div>')
 
 
 def _moves(sug: dict) -> list[str]:
@@ -432,6 +494,114 @@ def _pct(x, status: str | None = None) -> str:
     return f"{x:.0%}"
 
 
+# What a failed source means for you, shown on Today when it happens.
+DATA_IMPACT = {
+    "Schedule": "kickoff times unknown, so no lineup changes are recommended",
+    "Schedule (saved copy used)": "kickoff times from the last good run; locks still work",
+    "Sleeper projections": "no projections, so no lineup advice",
+    "Expert rankings": "Score uses Sleeper projections only",
+    "Player IDs": "Score uses Sleeper projections only; usage stats off",
+    "Usage stats": "stats view and player pages not updated",
+    "Practice reports": "no practice tags this run",
+    "Weather": "no weather flags this run",
+    "Vegas lines": "no Vegas numbers this run",
+    "Matchup ranks": "no matchup ranks this run",
+    "Snap counts": "no snap share this run",
+    "Player detail stats": "player-page detail partly missing",
+    "Player pages": "player pages not updated",
+    "Report card": "report card not updated",
+    "Waivers": "Waivers tab not updated",
+    "Trade targets": "Trades tab not updated",
+    "KeepTradeCut": "trade values use FantasyCalc only",
+    "Playoff odds": "playoff card not updated",
+    "Playoff bracket": "playoff card not updated",
+}
+CRITICAL = {"Schedule", "Sleeper projections"}
+
+
+def _data_check(snap: dict) -> str:
+    """Today's first card when any data source failed this run; nothing when all loaded."""
+    ws = (snap.get("data_status") or {}).get("warnings") or []
+    if not ws:
+        return ""
+    bad = any(w["source"] in CRITICAL for w in ws)
+    items = "".join(f'<div class="body small"><b>{escape(w["source"])}</b>: '
+                    f'{escape(DATA_IMPACT.get(w["source"], "not updated this run"))}</div>' for w in ws)
+    head = ("Lineup advice is affected" if bad else
+            f'{len(ws)} source{"s" if len(ws) != 1 else ""} didn\'t load this run')
+    return (f'<div class="card"><div class="row"><span class="label {"bad" if bad else "warn"}">Data check</span>'
+            f'<span class="sub small">tap refresh to retry</span></div><div class="title">{head}</div>'
+            f'<div class="lines" style="margin-top:4px">{items}</div></div>')
+
+
+def _bracket_card(br: dict, snap: dict) -> str:
+    """Playoff mode: this round, the opponent, win chance, what a win or loss leads to, and the bracket."""
+    from .bracket import _label
+    st = br.get("status")
+    seed = f' as the {br["my_seed"]} seed' if br.get("my_seed") else ""
+    head, body = "", ""
+    if st == "pending":
+        head, body = "Playoffs start this week", f"Sleeper hasn't published the bracket yet. You're in{seed}."
+    elif st == "out":
+        head, body = "Missed the playoffs", "Lineup advice still runs for the rest of the season."
+    elif st == "champion":
+        head, body = "League champion", "You won the title."
+    elif st == "eliminated":
+        head, body = "Eliminated", "Season's over for the title. Dynasty mode: trades and waivers still update."
+    elif st == "bye":
+        nx = br.get("next") or {}
+        head = f'First-round bye{seed}'
+        body = (f'{escape(nx.get("round_name", "Next round"))} in Week {nx["weeks"][0]} vs '
+                f'{escape(_label(nx.get("opponent")))}.' if nx else "")
+    else:
+        opp = br.get("opponent") or {}
+        head = f'{escape(br["round_name"])} vs {escape(_label(opp))}'
+        parts = []
+        o = snap.get("opponent") or {}
+        if br.get("decided"):
+            parts.append("You won this round." if br.get("won") else "You lost this round.")
+        elif o.get("lineup"):
+            me, th = team_live(snap["lineup"]), team_live(o["lineup"])
+            parts.append(f'{_wp(win_prob(me, th))} to win, {me["proj"]:.0f}&ndash;{th["proj"]:.0f} '
+                         f'{"live projection" if me["started"] or th["started"] else "projected"}.')
+        if br.get("if_win") and not (br.get("decided") and not br.get("won")):
+            w = br["if_win"]
+            parts.append(f'Win: {escape(w["round_name"].lower())} vs {escape(_label(w.get("opponent")))} '
+                         f'in Week {w["weeks"][0]}.')
+        if br.get("if_lose") and not (br.get("decided") and br.get("won")):
+            parts.append(f'Lose: {escape(br["if_lose"]["round_name"].lower())} in Week {br["if_lose"]["weeks"][0]}.')
+        elif st == "playing" and not br.get("decided") and br["round"] < br["rounds"]:
+            parts.append("Lose: you're out of the title race.")
+        body = f'You\'re the {br["my_seed"]} seed. ' * bool(br.get("my_seed")) + " ".join(parts)
+    rows = ""
+    for rd in br.get("bracket") or []:
+        ms = "".join(
+            f'<div class="row small"><span>{"<b>" if m["mine"] else ""}{escape(_label(m["t1"]))} vs '
+            f'{escape(_label(m["t2"]))}{"</b>" if m["mine"] else ""}'
+            + (f' <span class="sub">({escape(_ord_place(m["p"]))})</span>' if m.get("p") and m["p"] != 1 else "")
+            + f'</span><span class="num">{"&#10003; " + escape(_winner(m)) if m.get("w") else ""}</span></div>'
+            for m in rd["matches"] if m["mine"] or not m.get("p") or m["p"] == 1)
+        rows += (f'<div class="sub small" style="margin-top:8px">{escape(rd["name"])} &middot; Week '
+                 f'{"&ndash;".join(str(w) for w in rd["weeks"])}</div>{ms}')
+    fold = (f'<details style="margin-top:8px"><summary class="sub small" style="cursor:pointer">Bracket</summary>'
+            f'{rows}</details>') if rows else ""
+    return (f'<div class="card"><div class="row"><span class="label blue">Playoffs</span>'
+            f'<span class="sub small">Week {br["week"]}</span></div><div class="title">{head}</div>'
+            f'<div class="body">{body}</div>{fold}</div>')
+
+
+def _winner(m: dict) -> str:
+    for k in ("t1", "t2"):
+        t = m.get(k) or {}
+        if t.get("roster_id") == m.get("w"):
+            return t["name"]
+    return ""
+
+
+def _ord_place(p: int) -> str:
+    return f"{p}{'th' if 10 <= p % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(p % 10, 'th')} place"
+
+
 def _playoff_card(po: dict | None) -> str:
     if not po:
         return ""
@@ -561,9 +731,10 @@ def render_today(snap: dict, trades: dict | None = None, waivers: dict | None = 
             f'{icon("check" if not cls else "alert", 18, 2.4)}{top}</span><span style="font-weight:500">View &rarr;</span></div>'
             f'<div class="h-msg">{msg}</div>{moves}{_scoreboard(snap, in_hero=True)}</a>')
     trade = _trade_card(trades) if _trade_window_open(trades) else ""
-    cards = "".join(c for c in (_playoff_card(playoffs), trade, _waiver_card(waivers),
+    po_card = _bracket_card(playoffs, snap) if playoffs and "status" in playoffs else _playoff_card(playoffs)
+    cards = "".join(c for c in (po_card, trade, _waiver_card(waivers),
                                 _grade_card(snap.get("grades") or [])) if c)
-    body = (f'<div class="stack">{hero}' + (f'<div class="section">Worth a look</div>{cards}' if cards else "")
+    body = (f'<div class="stack">{_data_check(snap)}{hero}' + (f'<div class="section">Worth a look</div>{cards}' if cards else "")
             + ui.footer(f'Updated {pt(snap.get("generated_at"), "%a %b %-d, %-I:%M %p PT")}.') + '</div>')
     return ui.page(f"Today &middot; Week {snap['week']}", "today", f"Week {snap['week']}{_record(trades)}", "Today",
                    snap.get("generated_at"), body)

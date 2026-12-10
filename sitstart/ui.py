@@ -71,6 +71,7 @@ a.card{{display:block;text-decoration:none;color:var(--ink)}}
 .note{{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:var(--warnbg);color:var(--warnfg);font-size:14px;line-height:1.4}}
 .tag{{display:inline-block;font-size:11px;font-weight:600;padding:1px 7px;border-radius:999px;border:1px solid currentColor;
 white-space:nowrap;vertical-align:1px}}
+.sc .lv{{color:var(--blue)}}.sc .lvs{{font-size:11px;color:var(--sub);text-align:right;letter-spacing:.04em;text-transform:uppercase}}
 .mu{{font-weight:600;white-space:nowrap}}.mu.good{{color:var(--good)}}.mu.ok{{color:var(--warn)}}.mu.bad{{color:var(--bad)}}.mu.mid{{color:var(--sub);font-weight:500}}
 .tag.bad{{color:var(--bad)}}.tag.warn{{color:var(--warn)}}.tag.muted{{color:var(--sub)}}.tag.good{{color:var(--good)}}.tag.blue{{color:var(--blue)}}
 .lbl-rebuilder{{color:var(--warn);font-weight:600}}.lbl-middle{{color:var(--blue);font-weight:600}}.lbl-contender{{color:var(--sub);font-weight:600}}
