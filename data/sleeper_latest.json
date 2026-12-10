@@ -146,8 +146,8 @@
         "locked": false,
         "xfp": 22.1,
         "usage_trend": -1.2,
-        "stat_pts": 24.24,
-        "matchup": 1.097,
+        "stat_pts": 24.27,
+        "matchup": 1.098,
         "xfp_recent": [
           [
             13,
@@ -170,12 +170,12 @@
         "score_with_stats": 23.48,
         "weather": {
           "flags": [],
-          "detail": "7 mph wind (gusts 17), 29\u00b0F",
+          "detail": "7 mph wind (gusts 16), 29\u00b0F",
           "stadium": "Lambeau Field",
           "roof": "outdoor",
-          "as_of": "2026-12-10T05:37+00:00",
-          "wind": 6.8,
-          "gust": 17.0,
+          "as_of": "2026-12-10T07:47+00:00",
+          "wind": 6.6,
+          "gust": 15.9,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 2,
@@ -259,8 +259,8 @@
         "locked": false,
         "xfp": 17.17,
         "usage_trend": 5.4,
-        "stat_pts": 17.44,
-        "matchup": 1.016,
+        "stat_pts": 17.46,
+        "matchup": 1.017,
         "xfp_recent": [
           [
             13,
@@ -360,8 +360,8 @@
         "locked": false,
         "xfp": 13.59,
         "usage_trend": -13.9,
-        "stat_pts": 14.12,
-        "matchup": 1.039,
+        "stat_pts": 14.13,
+        "matchup": 1.04,
         "xfp_recent": [
           [
             13,
@@ -384,12 +384,12 @@
         "score_with_stats": 14.1,
         "weather": {
           "flags": [],
-          "detail": "7 mph wind (gusts 17), 29\u00b0F",
+          "detail": "7 mph wind (gusts 16), 29\u00b0F",
           "stadium": "Lambeau Field",
           "roof": "outdoor",
-          "as_of": "2026-12-10T05:37+00:00",
-          "wind": 6.8,
-          "gust": 17.0,
+          "as_of": "2026-12-10T07:47+00:00",
+          "wind": 6.6,
+          "gust": 15.9,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 2,
@@ -409,7 +409,15 @@
           "move_implied": 0.0,
           "flag": false
         },
-        "practice": null,
+        "practice": {
+          "status": "Limited",
+          "injury": "Finger",
+          "rest": false,
+          "trail": [
+            "Limited"
+          ],
+          "flag": false
+        },
         "snaps": {
           "last": 65,
           "avg": 51,
@@ -473,8 +481,8 @@
         "locked": false,
         "xfp": 16.72,
         "usage_trend": 1.9,
-        "stat_pts": 16.8,
-        "matchup": 1.005,
+        "stat_pts": 16.82,
+        "matchup": 1.006,
         "xfp_recent": [
           [
             13,
@@ -497,22 +505,22 @@
         "score_with_stats": 15.34,
         "weather": {
           "flags": [],
-          "detail": "9 mph wind (gusts 21), 55\u00b0F",
+          "detail": "9 mph wind (gusts 17), 54\u00b0F",
           "stadium": "Lincoln Financial Field",
           "roof": "outdoor",
-          "as_of": "2026-12-10T05:37+00:00",
-          "wind": 9.4,
-          "gust": 20.6,
+          "as_of": "2026-12-10T07:47+00:00",
+          "wind": 8.9,
+          "gust": 17.2,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 1,
-          "temp": 55
+          "temp": 54
         },
         "vegas": {
           "implied": 22.0,
           "total": 41.5,
           "margin": 2.5,
-          "rank": 17,
+          "rank": 16,
           "of": 30,
           "tier": "mid",
           "first_total": 41.5,
@@ -522,7 +530,15 @@
           "move_implied": 0.0,
           "flag": false
         },
-        "practice": null,
+        "practice": {
+          "status": "Limited",
+          "injury": "Glute",
+          "rest": false,
+          "trail": [
+            "Limited"
+          ],
+          "flag": false
+        },
         "snaps": {
           "last": 87,
           "avg": 77,
@@ -586,8 +602,8 @@
         "locked": false,
         "xfp": 10.9,
         "usage_trend": -4.7,
-        "stat_pts": 11.4,
-        "matchup": 1.046,
+        "stat_pts": 11.41,
+        "matchup": 1.047,
         "xfp_recent": [
           [
             13,
@@ -610,16 +626,16 @@
         "score_with_stats": 11.4,
         "weather": {
           "flags": [],
-          "detail": "9 mph wind (gusts 21), 56\u00b0F",
+          "detail": "9 mph wind (gusts 20), 54\u00b0F",
           "stadium": "Northwest Stadium",
           "roof": "outdoor",
-          "as_of": "2026-12-10T05:37+00:00",
-          "wind": 9.2,
-          "gust": 20.6,
+          "as_of": "2026-12-10T07:47+00:00",
+          "wind": 9.4,
+          "gust": 19.7,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 1,
-          "temp": 56
+          "temp": 54
         },
         "vegas": {
           "implied": 23.8,
@@ -699,8 +715,8 @@
         "locked": false,
         "xfp": 14.35,
         "usage_trend": 1.5,
-        "stat_pts": 14.91,
-        "matchup": 1.039,
+        "stat_pts": 14.92,
+        "matchup": 1.04,
         "xfp_recent": [
           [
             13,
@@ -719,16 +735,16 @@
             16.3
           ]
         ],
-        "stat_adj": 0.103,
-        "score_with_stats": 14.91,
+        "stat_adj": 0.104,
+        "score_with_stats": 14.93,
         "weather": {
           "flags": [],
-          "detail": "7 mph wind (gusts 17), 29\u00b0F",
+          "detail": "7 mph wind (gusts 16), 29\u00b0F",
           "stadium": "Lambeau Field",
           "roof": "outdoor",
-          "as_of": "2026-12-10T05:37+00:00",
-          "wind": 6.8,
-          "gust": 17.0,
+          "as_of": "2026-12-10T07:47+00:00",
+          "wind": 6.6,
+          "gust": 15.9,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 2,
@@ -748,7 +764,15 @@
           "move_implied": 0.0,
           "flag": false
         },
-        "practice": null,
+        "practice": {
+          "status": "Limited",
+          "injury": "Ankle",
+          "rest": false,
+          "trail": [
+            "Limited"
+          ],
+          "flag": false
+        },
         "snaps": {
           "last": 73,
           "avg": 78,
@@ -813,7 +837,7 @@
         "xfp": 8.66,
         "usage_trend": -0.1,
         "stat_pts": 10.7,
-        "matchup": 1.235,
+        "matchup": 1.236,
         "xfp_recent": [
           [
             13,
@@ -913,8 +937,8 @@
         "locked": false,
         "xfp": 17.29,
         "usage_trend": 9.2,
-        "stat_pts": 18.17,
-        "matchup": 1.051,
+        "stat_pts": 18.19,
+        "matchup": 1.052,
         "xfp_recent": [
           [
             13,
@@ -936,19 +960,17 @@
         "stat_adj": 0.15,
         "score_with_stats": 16.21,
         "weather": {
-          "flags": [
-            "Windy"
-          ],
-          "detail": "10 mph wind (gusts 26), 43\u00b0F",
+          "flags": [],
+          "detail": "10 mph wind (gusts 23), 44\u00b0F",
           "stadium": "Lumen Field",
           "roof": "outdoor",
-          "as_of": "2026-12-10T05:37+00:00",
-          "wind": 9.6,
-          "gust": 25.5,
-          "rain": 0.01,
+          "as_of": "2026-12-10T07:47+00:00",
+          "wind": 9.9,
+          "gust": 22.6,
+          "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 41,
-          "temp": 43
+          "temp": 44
         },
         "vegas": {
           "implied": 24.0,
@@ -1028,8 +1050,8 @@
         "locked": false,
         "xfp": 16.98,
         "usage_trend": 2.9,
-        "stat_pts": 17.64,
-        "matchup": 1.039,
+        "stat_pts": 17.66,
+        "matchup": 1.04,
         "xfp_recent": [
           [
             13,
@@ -1048,16 +1070,16 @@
             19.9
           ]
         ],
-        "stat_adj": -0.063,
-        "score_with_stats": 17.63,
+        "stat_adj": -0.062,
+        "score_with_stats": 17.65,
         "weather": {
           "flags": [],
-          "detail": "7 mph wind (gusts 17), 29\u00b0F",
+          "detail": "7 mph wind (gusts 16), 29\u00b0F",
           "stadium": "Lambeau Field",
           "roof": "outdoor",
-          "as_of": "2026-12-10T05:37+00:00",
-          "wind": 6.8,
-          "gust": 17.0,
+          "as_of": "2026-12-10T07:47+00:00",
+          "wind": 6.6,
+          "gust": 15.9,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 2,
@@ -1143,16 +1165,16 @@
       "score_with_stats": 1.96,
       "weather": {
         "flags": [],
-        "detail": "9 mph wind (gusts 17), 56\u00b0F",
+        "detail": "9 mph wind (gusts 18), 55\u00b0F",
         "stadium": "M&T Bank Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 8.7,
-        "gust": 17.4,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 8.8,
+        "gust": 17.7,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 1,
-        "temp": 56
+        "temp": 55
       },
       "vegas": {
         "implied": 23.0,
@@ -1200,12 +1222,12 @@
       "bye": false,
       "opponent": "@ CIN",
       "kickoff_utc": "2026-12-13T18:00:00+00:00",
-      "implied_total": 25.0,
+      "implied_total": 24.5,
       "locked": false,
       "xfp": 10.0,
       "usage_trend": 2.7,
-      "stat_pts": 10.74,
-      "matchup": 1.074,
+      "stat_pts": 10.63,
+      "matchup": 1.063,
       "xfp_recent": [
         [
           13,
@@ -1224,27 +1246,24 @@
           3.0
         ]
       ],
-      "stat_adj": 0.087,
-      "score_with_stats": 10.74,
+      "stat_adj": 0.076,
+      "score_with_stats": 10.63,
       "weather": {
-        "flags": [
-          "Windy",
-          "Rain"
-        ],
-        "detail": "7 mph wind (gusts 30), 46\u00b0F, 0.11 in rain (84% chance)",
+        "flags": [],
+        "detail": "3 mph wind (gusts 12), 48\u00b0F",
         "stadium": "Paycor Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 6.9,
-        "gust": 30.0,
-        "rain": 0.11,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 3.1,
+        "gust": 11.6,
+        "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 84,
-        "temp": 46
+        "temp": 48
       },
       "vegas": {
-        "implied": 25.0,
-        "total": 47.5,
+        "implied": 24.5,
+        "total": 46.5,
         "margin": 2.5,
         "rank": 6,
         "of": 30,
@@ -1252,8 +1271,8 @@
         "first_total": 46.5,
         "first_implied": 24.5,
         "first_seen": "2026-12-09T16:25+00:00",
-        "move_total": 1.0,
-        "move_implied": 0.5,
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
@@ -1314,8 +1333,8 @@
       "locked": false,
       "xfp": 15.42,
       "usage_trend": -0.5,
-      "stat_pts": 15.85,
-      "matchup": 1.028,
+      "stat_pts": 15.87,
+      "matchup": 1.029,
       "xfp_recent": [
         [
           12,
@@ -1338,16 +1357,16 @@
       "score_with_stats": 15.05,
       "weather": {
         "flags": [],
-        "detail": "9 mph wind (gusts 17), 56\u00b0F",
+        "detail": "9 mph wind (gusts 18), 55\u00b0F",
         "stadium": "M&T Bank Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 8.7,
-        "gust": 17.4,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 8.8,
+        "gust": 17.7,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 1,
-        "temp": 56
+        "temp": 55
       },
       "vegas": {
         "implied": 23.0,
@@ -1421,8 +1440,8 @@
       "locked": false,
       "xfp": 8.2,
       "usage_trend": -4.2,
-      "stat_pts": 8.39,
-      "matchup": 1.023,
+      "stat_pts": 8.4,
+      "matchup": 1.024,
       "xfp_recent": [
         [
           12,
@@ -1445,12 +1464,12 @@
       "score_with_stats": 5.57,
       "weather": {
         "flags": [],
-        "detail": "7 mph wind (gusts 15), 52\u00b0F",
+        "detail": "7 mph wind (gusts 14), 52\u00b0F",
         "stadium": "MetLife Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 7.4,
-        "gust": 15.0,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 7.3,
+        "gust": 13.6,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
@@ -1528,8 +1547,8 @@
       "locked": false,
       "xfp": 7.38,
       "usage_trend": -7.6,
-      "stat_pts": 7.04,
-      "matchup": 0.954,
+      "stat_pts": 7.05,
+      "matchup": 0.955,
       "xfp_recent": [
         [
           12,
@@ -1548,16 +1567,16 @@
           15.1
         ]
       ],
-      "stat_adj": -0.017,
-      "score_with_stats": 7.04,
+      "stat_adj": -0.015,
+      "score_with_stats": 7.05,
       "weather": {
         "flags": [],
-        "detail": "7 mph wind (gusts 15), 52\u00b0F",
+        "detail": "7 mph wind (gusts 14), 52\u00b0F",
         "stadium": "MetLife Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 7.4,
-        "gust": 15.0,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 7.3,
+        "gust": 13.6,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
@@ -1635,8 +1654,8 @@
       "locked": false,
       "xfp": 10.55,
       "usage_trend": 3.3,
-      "stat_pts": 9.15,
-      "matchup": 0.867,
+      "stat_pts": 9.16,
+      "matchup": 0.868,
       "xfp_recent": [
         [
           13,
@@ -1658,19 +1677,17 @@
       "stat_adj": -0.15,
       "score_with_stats": 9.86,
       "weather": {
-        "flags": [
-          "Windy"
-        ],
-        "detail": "11 mph wind (gusts 28), 67\u00b0F",
+        "flags": [],
+        "detail": "7 mph wind (gusts 24), 63\u00b0F",
         "stadium": "EverBank Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 11.1,
-        "gust": 28.0,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 6.7,
+        "gust": 23.7,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 40,
-        "temp": 67
+        "temp": 63
       },
       "vegas": {
         "implied": 16.0,
@@ -1768,12 +1785,12 @@
       "score_with_stats": 8.44,
       "weather": {
         "flags": [],
-        "detail": "3 mph wind (gusts 6), 57\u00b0F",
+        "detail": "2 mph wind (gusts 4), 57\u00b0F",
         "stadium": "Levi's Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 3.4,
-        "gust": 5.6,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 2.5,
+        "gust": 4.5,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
@@ -1793,7 +1810,15 @@
         "move_implied": 0.0,
         "flag": false
       },
-      "practice": null,
+      "practice": {
+        "status": "DNP",
+        "injury": "Toe",
+        "rest": false,
+        "trail": [
+          "DNP"
+        ],
+        "flag": false
+      },
       "snaps": {
         "last": 57,
         "avg": 55,
@@ -1852,7 +1877,7 @@
       "xfp": 5.83,
       "usage_trend": -0.2,
       "stat_pts": 5.86,
-      "matchup": 1.005,
+      "matchup": 1.006,
       "xfp_recent": [
         [
           4,
@@ -1875,22 +1900,22 @@
       "score_with_stats": 3.14,
       "weather": {
         "flags": [],
-        "detail": "9 mph wind (gusts 21), 55\u00b0F",
+        "detail": "9 mph wind (gusts 17), 54\u00b0F",
         "stadium": "Lincoln Financial Field",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 9.4,
-        "gust": 20.6,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 8.9,
+        "gust": 17.2,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 1,
-        "temp": 55
+        "temp": 54
       },
       "vegas": {
         "implied": 22.0,
         "total": 41.5,
         "margin": 2.5,
-        "rank": 17,
+        "rank": 16,
         "of": 30,
         "tier": "mid",
         "first_total": 41.5,
@@ -1900,7 +1925,15 @@
         "move_implied": 0.0,
         "flag": false
       },
-      "practice": null,
+      "practice": {
+        "status": "Full",
+        "injury": "Abdomen",
+        "rest": false,
+        "trail": [
+          "Full"
+        ],
+        "flag": false
+      },
       "snaps": {
         "last": 48,
         "avg": 24,
@@ -1958,8 +1991,8 @@
       "locked": false,
       "xfp": 10.06,
       "usage_trend": -1.8,
-      "stat_pts": 10.52,
-      "matchup": 1.046,
+      "stat_pts": 10.53,
+      "matchup": 1.047,
       "xfp_recent": [
         [
           13,
@@ -1982,16 +2015,16 @@
       "score_with_stats": 4.48,
       "weather": {
         "flags": [],
-        "detail": "9 mph wind (gusts 21), 56\u00b0F",
+        "detail": "9 mph wind (gusts 20), 54\u00b0F",
         "stadium": "Northwest Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 9.2,
-        "gust": 20.6,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 9.4,
+        "gust": 19.7,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 1,
-        "temp": 56
+        "temp": 54
       },
       "vegas": {
         "implied": 23.8,
@@ -2065,8 +2098,8 @@
       "locked": false,
       "xfp": 10.15,
       "usage_trend": -7.1,
-      "stat_pts": 11.6,
-      "matchup": 1.143,
+      "stat_pts": 11.61,
+      "matchup": 1.144,
       "xfp_recent": [
         [
           13,
@@ -2091,16 +2124,16 @@
         "flags": [
           "Windy"
         ],
-        "detail": "20 mph wind (gusts 24), 81\u00b0F",
+        "detail": "19 mph wind (gusts 24), 80\u00b0F",
         "stadium": "Hard Rock Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 19.5,
-        "gust": 23.9,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 19.0,
+        "gust": 24.4,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 31,
-        "temp": 81
+        "temp": 80
       },
       "vegas": {
         "implied": 28.0,
@@ -2200,16 +2233,16 @@
         "flags": [
           "Windy"
         ],
-        "detail": "20 mph wind (gusts 24), 81\u00b0F",
+        "detail": "19 mph wind (gusts 24), 80\u00b0F",
         "stadium": "Hard Rock Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 19.5,
-        "gust": 23.9,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 19.0,
+        "gust": 24.4,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 31,
-        "temp": 81
+        "temp": 80
       },
       "vegas": {
         "implied": 12.5,
@@ -2283,8 +2316,8 @@
       "locked": false,
       "xfp": 8.41,
       "usage_trend": -0.4,
-      "stat_pts": 8.54,
-      "matchup": 1.016,
+      "stat_pts": 8.55,
+      "matchup": 1.017,
       "xfp_recent": [
         [
           13,
@@ -2306,25 +2339,23 @@
       "stat_adj": 0.15,
       "score_with_stats": 6.52,
       "weather": {
-        "flags": [
-          "Windy"
-        ],
-        "detail": "11 mph wind (gusts 28), 67\u00b0F",
+        "flags": [],
+        "detail": "7 mph wind (gusts 24), 63\u00b0F",
         "stadium": "EverBank Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 11.1,
-        "gust": 28.0,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 6.7,
+        "gust": 23.7,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 40,
-        "temp": 67
+        "temp": 63
       },
       "vegas": {
         "implied": 22.5,
         "total": 38.5,
         "margin": 6.5,
-        "rank": 15,
+        "rank": 14,
         "of": 30,
         "tier": "mid",
         "first_total": 39.5,
@@ -2415,19 +2446,17 @@
       "stat_adj": 0.15,
       "score_with_stats": 2.85,
       "weather": {
-        "flags": [
-          "Windy"
-        ],
-        "detail": "10 mph wind (gusts 26), 43\u00b0F",
+        "flags": [],
+        "detail": "10 mph wind (gusts 23), 44\u00b0F",
         "stadium": "Lumen Field",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 9.6,
-        "gust": 25.5,
-        "rain": 0.01,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 9.9,
+        "gust": 22.6,
+        "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 41,
-        "temp": 43
+        "temp": 44
       },
       "vegas": {
         "implied": 16.5,
@@ -2528,7 +2557,7 @@
         "detail": "5 mph wind (gusts 11), 39\u00b0F",
         "stadium": "Gillette Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
+        "as_of": "2026-12-10T07:47+00:00",
         "wind": 4.6,
         "gust": 10.7,
         "rain": 0.0,
@@ -2639,19 +2668,17 @@
       "stat_adj": -0.035,
       "score_with_stats": 4.62,
       "weather": {
-        "flags": [
-          "Windy"
-        ],
-        "detail": "10 mph wind (gusts 26), 43\u00b0F",
+        "flags": [],
+        "detail": "10 mph wind (gusts 23), 44\u00b0F",
         "stadium": "Lumen Field",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 9.6,
-        "gust": 25.5,
-        "rain": 0.01,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 9.9,
+        "gust": 22.6,
+        "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 41,
-        "temp": 43
+        "temp": 44
       },
       "vegas": {
         "implied": 16.5,
@@ -2667,7 +2694,15 @@
         "move_implied": -0.3,
         "flag": false
       },
-      "practice": null,
+      "practice": {
+        "status": "Limited",
+        "injury": "Hamstring",
+        "rest": false,
+        "trail": [
+          "Limited"
+        ],
+        "flag": false
+      },
       "snaps": {
         "last": 15,
         "avg": 22,
@@ -2726,7 +2761,7 @@
       "xfp": 3.07,
       "usage_trend": -3.7,
       "stat_pts": 3.09,
-      "matchup": 1.005,
+      "matchup": 1.006,
       "xfp_recent": [
         [
           12,
@@ -2749,22 +2784,22 @@
       "score_with_stats": 2.35,
       "weather": {
         "flags": [],
-        "detail": "9 mph wind (gusts 21), 55\u00b0F",
+        "detail": "9 mph wind (gusts 17), 54\u00b0F",
         "stadium": "Lincoln Financial Field",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 9.4,
-        "gust": 20.6,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 8.9,
+        "gust": 17.2,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 1,
-        "temp": 55
+        "temp": 54
       },
       "vegas": {
         "implied": 22.0,
         "total": 41.5,
         "margin": 2.5,
-        "rank": 17,
+        "rank": 16,
         "of": 30,
         "tier": "mid",
         "first_total": 41.5,
@@ -2774,7 +2809,15 @@
         "move_implied": 0.0,
         "flag": false
       },
-      "practice": null,
+      "practice": {
+        "status": "DNP",
+        "injury": "Shoulder",
+        "rest": false,
+        "trail": [
+          "DNP"
+        ],
+        "flag": true
+      },
       "snaps": {
         "last": 15,
         "avg": 66,
@@ -2906,8 +2949,8 @@
       "locked": false,
       "xfp": 4.91,
       "usage_trend": -5.6,
-      "stat_pts": 5.02,
-      "matchup": 1.023,
+      "stat_pts": 5.03,
+      "matchup": 1.024,
       "xfp_recent": [
         [
           13,
@@ -2930,12 +2973,12 @@
       "score_with_stats": 4.8,
       "weather": {
         "flags": [],
-        "detail": "7 mph wind (gusts 15), 52\u00b0F",
+        "detail": "7 mph wind (gusts 14), 52\u00b0F",
         "stadium": "MetLife Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 7.4,
-        "gust": 15.0,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 7.3,
+        "gust": 13.6,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
@@ -3014,7 +3057,7 @@
       "xfp": 7.38,
       "usage_trend": -3.7,
       "stat_pts": 7.42,
-      "matchup": 1.005,
+      "matchup": 1.006,
       "xfp_recent": [
         [
           13,
@@ -3037,22 +3080,22 @@
       "score_with_stats": 10.22,
       "weather": {
         "flags": [],
-        "detail": "9 mph wind (gusts 21), 55\u00b0F",
+        "detail": "9 mph wind (gusts 17), 54\u00b0F",
         "stadium": "Lincoln Financial Field",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 9.4,
-        "gust": 20.6,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 8.9,
+        "gust": 17.2,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 1,
-        "temp": 55
+        "temp": 54
       },
       "vegas": {
         "implied": 22.0,
         "total": 41.5,
         "margin": 2.5,
-        "rank": 17,
+        "rank": 16,
         "of": 30,
         "tier": "mid",
         "first_total": 41.5,
@@ -3062,7 +3105,15 @@
         "move_implied": 0.0,
         "flag": false
       },
-      "practice": null,
+      "practice": {
+        "status": "Full",
+        "injury": "Neck",
+        "rest": false,
+        "trail": [
+          "Full"
+        ],
+        "flag": false
+      },
       "snaps": {
         "last": 38,
         "avg": 44,
@@ -3121,7 +3172,7 @@
       "xfp": 3.1,
       "usage_trend": -3.2,
       "stat_pts": 2.69,
-      "matchup": 0.867,
+      "matchup": 0.868,
       "xfp_recent": [
         [
           13,
@@ -3143,19 +3194,17 @@
       "stat_adj": -0.146,
       "score_with_stats": 2.69,
       "weather": {
-        "flags": [
-          "Windy"
-        ],
-        "detail": "11 mph wind (gusts 28), 67\u00b0F",
+        "flags": [],
+        "detail": "7 mph wind (gusts 24), 63\u00b0F",
         "stadium": "EverBank Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 11.1,
-        "gust": 28.0,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 6.7,
+        "gust": 23.7,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 40,
-        "temp": 67
+        "temp": 63
       },
       "vegas": {
         "implied": 16.0,
@@ -3230,7 +3279,7 @@
       "xfp": 7.89,
       "usage_trend": 3.8,
       "stat_pts": 8.66,
-      "matchup": 1.097,
+      "matchup": 1.098,
       "xfp_recent": [
         [
           12,
@@ -3253,12 +3302,12 @@
       "score_with_stats": 7.04,
       "weather": {
         "flags": [],
-        "detail": "3 mph wind (gusts 6), 57\u00b0F",
+        "detail": "2 mph wind (gusts 4), 57\u00b0F",
         "stadium": "Levi's Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 3.4,
-        "gust": 5.6,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 2.5,
+        "gust": 4.5,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
@@ -3278,7 +3327,15 @@
         "move_implied": 0.0,
         "flag": false
       },
-      "practice": null,
+      "practice": {
+        "status": "DNP",
+        "injury": "Shoulder",
+        "rest": false,
+        "trail": [
+          "DNP"
+        ],
+        "flag": false
+      },
       "snaps": {
         "last": 66,
         "avg": 57,
@@ -3324,12 +3381,12 @@
       "bye": false,
       "opponent": "vs KC",
       "kickoff_utc": "2026-12-13T18:00:00+00:00",
-      "implied_total": 22.5,
+      "implied_total": 22.0,
       "locked": false,
       "xfp": 8.32,
       "usage_trend": -8.7,
-      "stat_pts": 8.45,
-      "matchup": 1.016,
+      "stat_pts": 8.37,
+      "matchup": 1.006,
       "xfp_recent": [
         [
           11,
@@ -3348,39 +3405,44 @@
           18.2
         ]
       ],
-      "stat_adj": -0.072,
-      "score_with_stats": 8.45,
+      "stat_adj": -0.081,
+      "score_with_stats": 8.37,
       "weather": {
-        "flags": [
-          "Windy",
-          "Rain"
-        ],
-        "detail": "7 mph wind (gusts 30), 46\u00b0F, 0.11 in rain (84% chance)",
+        "flags": [],
+        "detail": "3 mph wind (gusts 12), 48\u00b0F",
         "stadium": "Paycor Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 6.9,
-        "gust": 30.0,
-        "rain": 0.11,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 3.1,
+        "gust": 11.6,
+        "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 84,
-        "temp": 46
+        "temp": 48
       },
       "vegas": {
-        "implied": 22.5,
-        "total": 47.5,
+        "implied": 22.0,
+        "total": 46.5,
         "margin": -2.5,
-        "rank": 14,
+        "rank": 17,
         "of": 30,
         "tier": "mid",
         "first_total": 46.5,
         "first_implied": 22.0,
         "first_seen": "2026-12-09T16:25+00:00",
-        "move_total": 1.0,
-        "move_implied": 0.5,
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
-      "practice": null,
+      "practice": {
+        "status": "Limited",
+        "injury": "Hamstring",
+        "rest": false,
+        "trail": [
+          "Limited"
+        ],
+        "flag": false
+      },
       "snaps": {
         "last": 97,
         "avg": 82,
@@ -3440,12 +3502,12 @@
       "score_with_stats": 2.54,
       "weather": {
         "flags": [],
-        "detail": "3 mph wind (gusts 6), 57\u00b0F",
+        "detail": "2 mph wind (gusts 4), 57\u00b0F",
         "stadium": "Levi's Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 3.4,
-        "gust": 5.6,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 2.5,
+        "gust": 4.5,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
@@ -3501,8 +3563,8 @@
       "locked": false,
       "xfp": 6.0,
       "usage_trend": -4.4,
-      "stat_pts": 5.86,
-      "matchup": 0.977,
+      "stat_pts": 5.87,
+      "matchup": 0.978,
       "xfp_recent": [
         [
           12,
@@ -3525,16 +3587,16 @@
       "score_with_stats": 3.67,
       "weather": {
         "flags": [],
-        "detail": "9 mph wind (gusts 21), 56\u00b0F",
+        "detail": "9 mph wind (gusts 20), 54\u00b0F",
         "stadium": "Northwest Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 9.2,
-        "gust": 20.6,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 9.4,
+        "gust": 19.7,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 1,
-        "temp": 56
+        "temp": 54
       },
       "vegas": {
         "implied": 20.8,
@@ -3634,13 +3696,13 @@
         "flags": [
           "Windy"
         ],
-        "detail": "12 mph wind (gusts 25), 46\u00b0F, 0.09 in rain (73% chance)",
+        "detail": "12 mph wind (gusts 28), 46\u00b0F, 0.06 in rain (73% chance)",
         "stadium": "Huntington Bank Field",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 11.6,
-        "gust": 25.1,
-        "rain": 0.09,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 12.4,
+        "gust": 28.2,
+        "rain": 0.06,
         "snow": 0.0,
         "precip_prob": 73,
         "temp": 46
@@ -3659,7 +3721,15 @@
         "move_implied": -0.3,
         "flag": false
       },
-      "practice": null,
+      "practice": {
+        "status": "Limited",
+        "injury": "Hamstring",
+        "rest": false,
+        "trail": [
+          "Limited"
+        ],
+        "flag": false
+      },
       "snaps": {
         "last": 72,
         "avg": 71,
@@ -3722,12 +3792,12 @@
       "score_with_stats": 0.0,
       "weather": {
         "flags": [],
-        "detail": "3 mph wind (gusts 6), 57\u00b0F",
+        "detail": "2 mph wind (gusts 4), 57\u00b0F",
         "stadium": "Levi's Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-10T05:37+00:00",
-        "wind": 3.4,
-        "gust": 5.6,
+        "as_of": "2026-12-10T07:47+00:00",
+        "wind": 2.5,
+        "gust": 4.5,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
@@ -3794,8 +3864,8 @@
           "locked": false,
           "xfp": 16.87,
           "usage_trend": -10.7,
-          "stat_pts": 17.26,
-          "matchup": 1.023,
+          "stat_pts": 17.27,
+          "matchup": 1.024,
           "xfp_recent": [
             [
               13,
@@ -3814,16 +3884,16 @@
               22.4
             ]
           ],
-          "stat_adj": 0.093,
-          "score_with_stats": 17.26,
+          "stat_adj": 0.094,
+          "score_with_stats": 17.27,
           "weather": {
             "flags": [],
-            "detail": "7 mph wind (gusts 15), 52\u00b0F",
+            "detail": "7 mph wind (gusts 14), 52\u00b0F",
             "stadium": "MetLife Stadium",
             "roof": "outdoor",
-            "as_of": "2026-12-10T05:37+00:00",
-            "wind": 7.4,
-            "gust": 15.0,
+            "as_of": "2026-12-10T07:47+00:00",
+            "wind": 7.3,
+            "gust": 13.6,
             "rain": 0.0,
             "snow": 0.0,
             "precip_prob": 0,
@@ -3880,12 +3950,12 @@
           "bye": false,
           "opponent": "@ CIN",
           "kickoff_utc": "2026-12-13T18:00:00+00:00",
-          "implied_total": 25.0,
+          "implied_total": 24.5,
           "locked": false,
           "xfp": 16.2,
           "usage_trend": -0.2,
-          "stat_pts": 17.4,
-          "matchup": 1.074,
+          "stat_pts": 17.22,
+          "matchup": 1.063,
           "xfp_recent": [
             [
               13,
@@ -3904,27 +3974,24 @@
               12.0
             ]
           ],
-          "stat_adj": -0.104,
-          "score_with_stats": 17.41,
+          "stat_adj": -0.114,
+          "score_with_stats": 17.21,
           "weather": {
-            "flags": [
-              "Windy",
-              "Rain"
-            ],
-            "detail": "7 mph wind (gusts 30), 46\u00b0F, 0.11 in rain (84% chance)",
+            "flags": [],
+            "detail": "3 mph wind (gusts 12), 48\u00b0F",
             "stadium": "Paycor Stadium",
             "roof": "outdoor",
-            "as_of": "2026-12-10T05:37+00:00",
-            "wind": 6.9,
-            "gust": 30.0,
-            "rain": 0.11,
+            "as_of": "2026-12-10T07:47+00:00",
+            "wind": 3.1,
+            "gust": 11.6,
+            "rain": 0.0,
             "snow": 0.0,
             "precip_prob": 84,
-            "temp": 46
+            "temp": 48
           },
           "vegas": {
-            "implied": 25.0,
-            "total": 47.5,
+            "implied": 24.5,
+            "total": 46.5,
             "margin": 2.5,
             "rank": 6,
             "of": 30,
@@ -3932,8 +3999,8 @@
             "first_total": 46.5,
             "first_implied": 24.5,
             "first_seen": "2026-12-09T16:25+00:00",
-            "move_total": 1.0,
-            "move_implied": 0.5,
+            "move_total": 0.0,
+            "move_implied": 0.0,
             "flag": false
           },
           "practice": null,
@@ -3977,8 +4044,8 @@
           "locked": false,
           "xfp": 20.23,
           "usage_trend": -2.6,
-          "stat_pts": 24.98,
-          "matchup": 1.235,
+          "stat_pts": 25.0,
+          "matchup": 1.236,
           "xfp_recent": [
             [
               13,
@@ -3997,8 +4064,8 @@
               22.3
             ]
           ],
-          "stat_adj": 0.004,
-          "score_with_stats": 24.98,
+          "stat_adj": 0.005,
+          "score_with_stats": 25.0,
           "weather": null,
           "vegas": {
             "implied": 32.0,
@@ -4014,7 +4081,15 @@
             "move_implied": 1.0,
             "flag": false
           },
-          "practice": null,
+          "practice": {
+            "status": "DNP",
+            "injury": "Ankle",
+            "rest": false,
+            "trail": [
+              "DNP"
+            ],
+            "flag": true
+          },
           "dvp": {
             "opp": "TEN",
             "rank": 21,
@@ -4055,8 +4130,8 @@
           "locked": false,
           "xfp": 10.79,
           "usage_trend": 4.9,
-          "stat_pts": 11.09,
-          "matchup": 1.028,
+          "stat_pts": 11.1,
+          "matchup": 1.029,
           "xfp_recent": [
             [
               12,
@@ -4079,16 +4154,16 @@
           "score_with_stats": 11.23,
           "weather": {
             "flags": [],
-            "detail": "9 mph wind (gusts 17), 56\u00b0F",
+            "detail": "9 mph wind (gusts 18), 55\u00b0F",
             "stadium": "M&T Bank Stadium",
             "roof": "outdoor",
-            "as_of": "2026-12-10T05:37+00:00",
-            "wind": 8.7,
-            "gust": 17.4,
+            "as_of": "2026-12-10T07:47+00:00",
+            "wind": 8.8,
+            "gust": 17.7,
             "rain": 0.0,
             "snow": 0.0,
             "precip_prob": 1,
-            "temp": 56
+            "temp": 55
           },
           "vegas": {
             "implied": 23.0,
@@ -4145,8 +4220,8 @@
           "locked": false,
           "xfp": 23.39,
           "usage_trend": 8.4,
-          "stat_pts": 23.51,
-          "matchup": 1.005,
+          "stat_pts": 23.53,
+          "matchup": 1.006,
           "xfp_recent": [
             [
               13,
@@ -4172,7 +4247,7 @@
             "detail": "5 mph wind (gusts 11), 39\u00b0F",
             "stadium": "Gillette Stadium",
             "roof": "outdoor",
-            "as_of": "2026-12-10T05:37+00:00",
+            "as_of": "2026-12-10T07:47+00:00",
             "wind": 4.6,
             "gust": 10.7,
             "rain": 0.0,
@@ -4184,7 +4259,7 @@
             "implied": 22.0,
             "total": 39.5,
             "margin": 4.5,
-            "rank": 16,
+            "rank": 15,
             "of": 30,
             "tier": "mid",
             "first_total": 39.5,
@@ -4235,8 +4310,8 @@
           "locked": false,
           "xfp": 12.83,
           "usage_trend": 7.3,
-          "stat_pts": 15.85,
-          "matchup": 1.235,
+          "stat_pts": 15.86,
+          "matchup": 1.236,
           "xfp_recent": [
             [
               13,
@@ -4313,8 +4388,8 @@
           "locked": false,
           "xfp": 7.46,
           "usage_trend": 0.0,
-          "stat_pts": 7.29,
-          "matchup": 0.977,
+          "stat_pts": 7.3,
+          "matchup": 0.978,
           "xfp_recent": [
             [
               13,
@@ -4333,20 +4408,20 @@
               9.3
             ]
           ],
-          "stat_adj": 0.044,
-          "score_with_stats": 7.29,
+          "stat_adj": 0.046,
+          "score_with_stats": 7.3,
           "weather": {
             "flags": [],
-            "detail": "9 mph wind (gusts 21), 56\u00b0F",
+            "detail": "9 mph wind (gusts 20), 54\u00b0F",
             "stadium": "Northwest Stadium",
             "roof": "outdoor",
-            "as_of": "2026-12-10T05:37+00:00",
-            "wind": 9.2,
-            "gust": 20.6,
+            "as_of": "2026-12-10T07:47+00:00",
+            "wind": 9.4,
+            "gust": 19.7,
             "rain": 0.0,
             "snow": 0.0,
             "precip_prob": 1,
-            "temp": 56
+            "temp": 54
           },
           "vegas": {
             "implied": 20.8,
@@ -4403,8 +4478,8 @@
           "locked": false,
           "xfp": 13.2,
           "usage_trend": 7.5,
-          "stat_pts": 12.66,
-          "matchup": 0.959,
+          "stat_pts": 12.67,
+          "matchup": 0.96,
           "xfp_recent": [
             [
               13,
@@ -4427,16 +4502,16 @@
           "score_with_stats": 11.09,
           "weather": {
             "flags": [],
-            "detail": "4 mph wind (gusts 12), 56\u00b0F",
+            "detail": "5 mph wind (gusts 13), 55\u00b0F",
             "stadium": "Bank of America Stadium",
             "roof": "outdoor",
-            "as_of": "2026-12-10T05:37+00:00",
-            "wind": 4.5,
-            "gust": 12.1,
+            "as_of": "2026-12-10T07:47+00:00",
+            "wind": 5.2,
+            "gust": 13.2,
             "rain": 0.0,
             "snow": 0.0,
             "precip_prob": 52,
-            "temp": 56
+            "temp": 55
           },
           "vegas": {
             "implied": 20.0,
@@ -4493,8 +4568,8 @@
           "locked": false,
           "xfp": 8.89,
           "usage_trend": 10.8,
-          "stat_pts": 7.71,
-          "matchup": 0.867,
+          "stat_pts": 7.72,
+          "matchup": 0.868,
           "xfp_recent": [
             [
               13,
@@ -4516,19 +4591,17 @@
           "stat_adj": -0.15,
           "score_with_stats": 10.06,
           "weather": {
-            "flags": [
-              "Windy"
-            ],
-            "detail": "11 mph wind (gusts 28), 67\u00b0F",
+            "flags": [],
+            "detail": "7 mph wind (gusts 24), 63\u00b0F",
             "stadium": "EverBank Stadium",
             "roof": "outdoor",
-            "as_of": "2026-12-10T05:37+00:00",
-            "wind": 11.1,
-            "gust": 28.0,
+            "as_of": "2026-12-10T07:47+00:00",
+            "wind": 6.7,
+            "gust": 23.7,
             "rain": 0.0,
             "snow": 0.0,
             "precip_prob": 40,
-            "temp": 67
+            "temp": 63
           },
           "vegas": {
             "implied": 16.0,
@@ -5160,21 +5233,16 @@
     "weather_flagged": [
       "ATL",
       "CHI",
-      "CIN",
       "CLE",
-      "JAX",
-      "KC",
-      "MIA",
-      "NYG",
-      "PIT",
-      "SEA"
+      "MIA"
     ],
     "usage_pages": true,
     "lines_flagged": [],
     "advanced_missing": [],
-    "practice_players": 17,
+    "practice_players": 177,
     "trades_page": true,
-    "waivers_page": true
+    "waivers_page": true,
+    "warnings": []
   },
   "suggestion": {
     "actionable": true,
@@ -5272,8 +5340,8 @@
       {
         "player_id": "1466",
         "name": "Travis Kelce",
-        "proj_pts": 10.7,
-        "value": 10.7,
+        "proj_pts": 10.6,
+        "value": 10.6,
         "injury_status": null
       }
     ],
@@ -5297,8 +5365,8 @@
       ]
     ],
     "current_total": 140.6,
-    "best_total": 140.8,
-    "gain": 0.2,
+    "best_total": 140.7,
+    "gain": 0.1,
     "lineup": [
       {
         "slot": "QB",
@@ -5475,5 +5543,5 @@
       "best": 167.44
     }
   ],
-  "generated_at": "2026-12-10T05:37:22+00:00"
+  "generated_at": "2026-12-10T07:47:22+00:00"
 }
