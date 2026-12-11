@@ -28,41 +28,18 @@ on:
     - cron: "10 12 * * 0"
     - cron: "40 14 * * 0"
     - cron: "40 16 * * 0"
-    # Game days (Thu-Mon PT, incl. Saturday and Christmas games): a 15-minute check that refreshes
-    # after each kickoff slot's inactives, every ~30 minutes while games are live, and after finals.
-    # Most checks find nothing due and stop in seconds (see sitstart/gate.py).
-    - cron: "*/15 * * * 0,1,2,4,5,6"
+    # Game-day timing (inactives, live scores, finals) is handled by the game-day keeper
+    # (gameday.yml), which every run here starts when games are near.
   workflow_dispatch: {}
 
 permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write
 
 jobs:
-  gate:
-    runs-on: ubuntu-latest
-    outputs:
-      run: ${{ steps.g.outputs.run }}
-    steps:
-      - uses: actions/checkout@v7
-        if: github.event.schedule == '*/15 * * * 0,1,2,4,5,6'
-        with:
-          sparse-checkout: |
-            data
-            sitstart
-      - id: g
-        run: |
-          if [ "${{ github.event.schedule }}" = "*/15 * * * 0,1,2,4,5,6" ]; then
-            python3 -m sitstart.gate data >> "$GITHUB_OUTPUT"
-          else
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          fi
-
   check:
-    needs: gate
-    if: needs.gate.outputs.run == 'true'
-    # Job-level, so the 15-minute checks that skip never bump a queued refresh out of the line
     concurrency:
       group: lineup-check
       cancel-in-progress: false
@@ -87,6 +64,11 @@ jobs:
           --username "${{ vars.SLEEPER_USERNAME || 'thwangbo' }}"
           --out data --html site/index.html --trades site/trades.html --waivers site/waivers.html --notify
 
+      - name: Start the game-day keeper if games are near
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m sitstart.keeper --start
       - name: Save snapshot history
         run: |
           git config user.name "lineup-bot"

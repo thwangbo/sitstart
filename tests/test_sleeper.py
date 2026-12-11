@@ -1754,3 +1754,33 @@ class DataCheckTests(unittest.TestCase):
             m.warn("Weather", "b")
         self.assertEqual(len(m.WARNINGS), 1)
         m.WARNINGS.clear()
+
+
+class KeeperTests(unittest.TestCase):
+    SCHED = GateTests.SCHED
+
+    def test_games_near_and_start(self):
+        from sitstart import keeper
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "schedule_2026.csv").write_text(self.SCHED)
+            kicks = keeper.all_kickoffs(Path(d))
+            self.assertEqual(len(kicks), 3)
+            self.assertTrue(keeper.games_near(kicks, datetime(2026, 12, 11, 20, tzinfo=timezone.utc)))   # 41h before
+            self.assertFalse(keeper.games_near(kicks, datetime(2026, 12, 9, 12, tzinfo=timezone.utc)))
+            self.assertFalse(keeper.games_near(kicks, datetime(2026, 12, 14, 12, tzinfo=timezone.utc)))  # all over
+            with mock.patch.object(keeper, "keeper_running", return_value=False), \
+                    mock.patch.object(keeper, "gh") as gh:
+                self.assertEqual(keeper.start(Path(d), datetime(2026, 12, 13, 10, tzinfo=timezone.utc)), "keeper started")
+                gh.assert_called_once()
+            with mock.patch.object(keeper, "keeper_running", return_value=True), mock.patch.object(keeper, "gh") as gh:
+                self.assertEqual(keeper.start(Path(d), datetime(2026, 12, 13, 10, tzinfo=timezone.utc)), "keeper already up")
+                gh.assert_not_called()
+
+    def test_last_refresh_skips_failures(self):
+        from sitstart import keeper
+        runs = [{"created_at": "2026-12-13T17:00:00Z", "status": "completed", "conclusion": "failure"},
+                {"created_at": "2026-12-13T16:40:00Z", "status": "completed", "conclusion": "success"}]
+        with mock.patch.object(keeper, "gh", return_value=json.dumps(runs)):
+            last, busy = keeper.last_refresh()
+        self.assertEqual(last, datetime(2026, 12, 13, 16, 40, tzinfo=timezone.utc))
+        self.assertFalse(busy)

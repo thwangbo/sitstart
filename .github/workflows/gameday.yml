@@ -1,0 +1,33 @@
+# Game-day keeper: one job at a time stays up during game weeks and dispatches lineup refreshes
+# after each kickoff slot's inactives, every ~30 minutes while games are live, and after finals.
+# It replaces GitHub's cron for game-day timing (see sitstart/keeper.py for why).
+# Started by any lineup run when a kickoff is within 48 hours; hands over to a successor
+# before the 6-hour job limit; stops when no games are near.
+
+name: Game-day keeper
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: gameday
+  cancel-in-progress: false
+
+jobs:
+  keep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            data
+            sitstart
+      - name: Watch the game-day clock
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -m sitstart.keeper
