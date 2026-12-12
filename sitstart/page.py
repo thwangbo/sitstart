@@ -253,68 +253,6 @@ def _verdict(sug: dict | None) -> str:
             f'{slots}</div>')
 
 
-def _stats_row(slot: str, c: dict) -> str:
-    est, score = c.get("stat_pts"), card_value(c)
-    cls = ""
-    if isinstance(est, (int, float)) and isinstance(score, (int, float)) and score > 0:
-        cls = "good" if est > score * 1.05 else "bad" if est < score * 0.95 else ""
-    m = c.get("matchup")
-    match = f'{(m - 1) * 100:+.0f}%' if isinstance(m, (int, float)) else "&ndash;"
-    recent = " · ".join(f'{x:.1f}' for _, x in (c.get("xfp_recent") or []))
-    trend = c.get("usage_trend")
-    trend_s = (f'<span style="color:var(--{"good" if trend > 0 else "bad"})">usage {"up" if trend > 0 else "down"} '
-               f'{trend:+.1f}</span>') if isinstance(trend, (int, float)) and abs(trend) >= 1 else ""
-    total = f'team total {c["implied_total"]:.1f}' if isinstance(c.get("implied_total"), (int, float)) else ""
-    sn = c.get("snaps") or {}
-    snaps_s = f'snaps {sn["last"]}%' if sn.get("last") is not None and c.get("position") != "QB" else ""
-    if snaps_s and isinstance(sn.get("trend"), (int, float)) and abs(sn["trend"]) >= 10:
-        snaps_s += f' ({sn["trend"]:+d})'
-    meta = " · ".join(x for x in (f"last {len(c.get('xfp_recent') or [])}: {recent}" if recent else "no usage data",
-                                  snaps_s, trend_s, total) if x)
-    color = f' style="color:var(--{cls})"' if cls else ""
-    return (f'<div class="grid5 trow"><span class="slot">{escape(slot)}</span>'
-            f'<div style="min-width:0"><div class="pn">{_pname(c)}</div><div class="meta">{meta}</div></div>'
-            f'<span class="c3 r">{pts(c.get("xfp"))}</span><span class="c3 r">{match}</span>'
-            f'<div class="sc"><b{color}>{pts(est)}</b><span class="meta">vs {pts(score)}</span></div></div>')
-
-
-def _stats_view(snap: dict) -> str:
-    """Tap-to-open shadow view: each player's usage, matchup and what the stats view would do."""
-    starters = [(r["slot"], r["player"]) for r in snap["lineup"] if r["player"]]
-    if not any(c.get("xfp") is not None for _, c in starters):
-        return ""
-    sv, sug = snap.get("stats_view") or {}, snap.get("suggestion") or {}
-    main = {c["player_id"] for c in sug.get("start", [])} if sug.get("actionable") else set()
-    if sv.get("actionable") and {c["player_id"] for c in sv["start"]} != main:
-        starts = ", ".join(escape(c["name"]) for c in sv["start"])
-        sits = ", ".join(escape(c["name"]) for c in sv["sit"])
-        verdict = f'Would start <b>{starts}</b>' + (f' over <b>{sits}</b>' if sits else "")
-        if isinstance(sv.get("gain"), (int, float)):
-            verdict += f' (+{sv["gain"]:.1f})'
-    else:
-        verdict = "Agrees with the main lineup"
-    bench = sorted([c for c in snap["bench"] if c.get("xfp") is not None and (card_value(c) or 0) > 0],
-                   key=lambda c: -(c.get("score_with_stats") or 0))[:6]
-    rows = "".join(_stats_row(_slot(s), c) for s, c in starters)
-    rows += "".join(_stats_row("BN", c) for c in bench)
-    head = ('<div class="grid5 thead"><span></span><span>PLAYER</span><span class="r">USAGE</span>'
-            '<span class="r">MATCH</span><span class="r">STATS</span></div>')
-    return ('<details class="fold" id="stats"><summary><div><h2>Stats view <span class="tag muted">not applied</span></h2>'
-            f'<div class="sub small">{verdict}</div></div><span class="twisty"><span class="o">Usage &amp; matchups</span>'
-            f'<span class="c">Hide</span></span></summary><div class="in"><div class="card flush" style="padding:4px 0;border:none">'
-            f'{head}{rows}</div>'
-            + ('<p style="margin:8px 0"><a href="trends.html"><b>Roster trends &rarr;</b></a> '
-               '<span class="sub small">Tap a player for his game-by-game usage.</span></p>' if LINK_PLAYERS["on"] else "")
-            + '<p class="sub small"><b>Usage</b>: expected fantasy points from his targets, carries and pass attempts '
-            '(ffopportunity), averaged over his last 4 games with the newest weighted most and scored in your league\'s '
-            'settings. It measures role and ignores touchdown luck. "Usage up/down" is the change, last 2 games vs the 2 '
-            'before. <b>Snaps</b>: share of his team\'s offensive plays last game, with the change (last 2 games vs the 2 before) '
-            'when it\'s 10+ points. Context only: it added nothing to Usage in a 2024&ndash;2026 backtest. <b>Match</b>: his team\'s Vegas implied total vs this week\'s average, at half '
-            'weight. <b>Stats</b> = Usage &times; Match, shown against his Score (green: stats like him more, red: less). '
-            'The stats view moves Score toward Stats by at most 15%. It isn\'t used for recommendations because it lost to '
-            'the main Score in the Weeks 1&ndash;9 backtest; the report card tracks it each week.</p></div></details>')
-
-
 def _practice_note(snap: dict) -> str:
     """Starters with an injury DNP close to kickoff (Thursday's or Friday's report for a Sunday game)."""
     from .advstats import practice_words
@@ -368,23 +306,20 @@ def _weather_note(snap: dict) -> str:
 def _report_card(grades: list[dict]) -> str:
     if not grades:
         return ""
-    from .grades import stats_streak
     rows = "".join(
         f'<tr class="{"bt" if g.get("source") == "backtest" else ""}"><td>Wk {g["week"]}</td>'
         f'<td class="r">{pts(g.get("you"))}</td><td class="r">{pts(g.get("app"))}</td><td class="r">{pts(g.get("sleeper"))}</td>'
-        f'<td class="r">{pts(g.get("stats"))}</td><td class="r">{pts(g.get("best"))}</td></tr>'
+        f'<td class="r">{pts(g.get("best"))}</td></tr>'
         for g in sorted(grades, key=lambda g: -g["week"]))
     tot = lambda k: sum(g.get(k) or 0 for g in grades)
-    note = ("Stats view has beaten the app 3 weeks running. Consider switching it on."
-            if stats_streak(grades) else
-            "Gray rows are backtest weeks (before the app existed, no injury info). Stats view is shadow-only.")
     return ('<details class="fold"><summary><h2>Report card</h2><span class="twisty"><span class="o">Show</span>'
             '<span class="c">Hide</span></span></summary><div class="in">'
             '<table class="plain"><tr class="h"><td>Week</td><td class="r">You</td><td class="r">App</td>'
-            '<td class="r">Sleeper</td><td class="r">Stats</td><td class="r">Best</td></tr>'
+            '<td class="r">Sleeper</td><td class="r">Best</td></tr>'
             f'{rows}<tr class="tot"><td>Season</td><td class="r">{tot("you"):.1f}</td><td class="r">{tot("app"):.1f}</td>'
-            f'<td class="r">{tot("sleeper"):.1f}</td><td class="r">&ndash;</td><td class="r">{tot("best"):.1f}</td></tr></table>'
-            f'<p class="sub small">Points your lineup scored under each approach. {note}</p></div></details>')
+            f'<td class="r">{tot("sleeper"):.1f}</td><td class="r">{tot("best"):.1f}</td></tr></table>'
+            '<p class="sub small">Points your lineup scored under each approach. Gray rows are backtest weeks (before the '
+            'app existed, no injury info).</p></div></details>')
 
 
 def _blend_note(ds: dict) -> str:
@@ -439,7 +374,6 @@ def render(snap: dict) -> str:
 {_practice_note(snap)}
 {_weather_note(snap)}
 {bench_html}
-{_stats_view(snap)}
 {opp_html}
 {_report_card(snap.get("grades") or [])}
 {ui.footer(escape(_blend_note(ds)) + ' Matchup rank (e.g. "@ NO (30th)"): fantasy points the defense '
@@ -501,7 +435,7 @@ DATA_IMPACT = {
     "Sleeper projections": "no projections, so no lineup advice",
     "Expert rankings": "Score uses Sleeper projections only",
     "Player IDs": "Score uses Sleeper projections only; usage stats off",
-    "Usage stats": "stats view and player pages not updated",
+    "Usage stats": "player pages and roster trends not updated",
     "Practice reports": "no practice tags this run",
     "Weather": "no weather flags this run",
     "Vegas lines": "no Vegas numbers this run",

@@ -610,7 +610,16 @@ details.trends>summary svg{transition:transform .15s;color:var(--sub)}details.tr
 """
 
 
+def points_trend(games: list[dict]) -> float | None:
+    """Points a game, his last 2 games played vs the 2 before."""
+    if len(games) < 4:
+        return None
+    last, before = [g["pts"] for g in games[-2:]], [g["pts"] for g in games[-4:-2]]
+    return round(sum(last) / 2 - sum(before) / 2, 1)
+
+
 def render_trends(snap: dict, profiles: dict) -> str:
+    """Heatmap of each player's fantasy points by week (your scoring), with rising and falling players."""
     week = int(snap["week"])
     weeks = [w for w in range(max(1, week - 6), week)]
     starters = [(r["slot"], r["player"]) for r in snap["lineup"] if r["player"]]
@@ -619,14 +628,14 @@ def render_trends(snap: dict, profiles: dict) -> str:
     from .page import _slot
     rows, movers = [], []
     for i, (slot, c) in enumerate(starters + [("BN", b) for b in bench]):
-        prof = profiles.get(c["player_id"]) or {}
-        by_wk = {g["week"]: g["xfp"] for g in prof.get("games") or []}
+        games = (profiles.get(c["player_id"]) or {}).get("games") or []
+        by_wk = {g["week"]: g["pts"] for g in games}
         cells = "".join(f'<td class="c {_bin(by_wk[w])}">{by_wk[w]:.0f}</td>' if w in by_wk else '<td class="c hx">&ndash;</td>'
                         for w in weeks)
-        t = c.get("usage_trend")
-        if isinstance(t, (int, float)) and abs(t) >= 1:
+        t = points_trend(games)
+        if isinstance(t, (int, float)) and abs(t) >= 3:
             movers.append((t, c["name"]))
-        ts = (f'<td class="r {"up" if t >= 1 else "down" if t <= -1 else "sub"}"><b>{t:+.1f}</b></td>'
+        ts = (f'<td class="r {"up" if t >= 3 else "down" if t <= -3 else "sub"}"><b>{t:+.1f}</b></td>'
               if isinstance(t, (int, float)) else '<td class="r sub">&ndash;</td>')
         sep = '<tr class="sep"><td></td></tr>' if slot == "BN" and i == len(starters) else ""
         rows.append(f'{sep}<tr><td class="small sub">{escape(_slot(slot))}</td>'
@@ -637,12 +646,13 @@ def render_trends(snap: dict, profiles: dict) -> str:
            f'<div class="rise"><b class="small">RISING</b><br>{"<br>".join(f"{escape(n)} {t:+.1f}" for t, n in rise) or "Nobody"}</div>'
            f'<div class="fall"><b class="small">FALLING</b><br>{"<br>".join(f"{escape(n)} {t:+.1f}" for t, n in fall) or "Nobody"}</div></div>')
     head = '<tr class="h"><td></td><td style="text-align:left">PLAYER</td>' + "".join(f"<td>{w}</td>" for w in weeks) + '<td style="text-align:right">TREND</td></tr>'
-    legend = ('<div class="legend"><span>Less</span>' + "".join(f'<i class="{b}" style="width:16px;height:12px;background:var(--{b})"></i>'
+    legend = ('<div class="legend"><span>Fewer points</span>' + "".join(f'<i class="{b}" style="width:16px;height:12px;background:var(--{b})"></i>'
                                                              for b in ("h0", "h1", "h2", "h3", "h4")) + '<span>More</span></div>')
     body = (f'<div class="stack">{duo}<div class="card flush" style="overflow-x:auto"><table class="heat">{head}{"".join(rows)}</table></div>'
-            f'{legend}' + ui.footer("Usage points per game: what each player's targets, carries and throws were worth, scored "
-                                    "your league's way. Trend: his last 2 games played vs the 2 before. A dash means he didn't "
-                                    "play. Tap a name for his game-by-game detail.") + '</div>')
-    return ui.page(f"Roster trends &middot; Week {week}", "lineup", f'<a href="lineup.html">&larr; Lineup</a> · Usage, Weeks '
-                   f'{weeks[0]}&ndash;{weeks[-1]}' if weeks else "Usage", "Roster trends", snap.get("generated_at"), body,
+            f'{legend}' + ui.footer("Fantasy points per game in your league's scoring. Shades: under 8, 8&ndash;12, 12&ndash;16, "
+                                    "16&ndash;20, 20+. Trend: points a game, his last 2 games played vs the 2 before; rising or "
+                                    "falling at 3+ points. A dash means he didn't play. Tap a name for his scouting report.")
+            + '</div>')
+    return ui.page(f"Roster trends &middot; Week {week}", "lineup", f'<a href="lineup.html">&larr; Lineup</a> · Points, Weeks '
+                   f'{weeks[0]}&ndash;{weeks[-1]}' if weeks else "Points", "Roster trends", snap.get("generated_at"), body,
                    extra_css=EXTRA_CSS)

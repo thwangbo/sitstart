@@ -1220,27 +1220,13 @@ class PlayoffCardTests(unittest.TestCase):
         self.assertTrue(_trade_window_open({"deadline_week": 12, "week": 1}))
 
 
-class StatsViewPageTests(unittest.TestCase):
-    def test_stats_view_shows_usage_and_matchup(self):
-        from sitstart.page import _stats_view
-        card = lambda pid, name, score, est, xfp, m, trend: {
-            "player_id": pid, "name": name, "position": "TE", "team": "KC", "score": score, "proj_pts": score,
-            "stat_pts": est, "xfp": xfp, "matchup": m, "usage_trend": trend, "implied_total": 26.5,
-            "xfp_recent": [[12, 11.0], [11, 9.5], [10, 8.0], [9, 7.5]], "score_with_stats": score}
-        snap = {"lineup": [{"slot": "TE", "player": card("1", "Sam LaPorta", 9.7, 8.9, 9.1, 0.98, None)}],
-                "bench": [card("2", "Travis Kelce", 9.5, 11.4, 10.6, 1.07, 2.5)],
-                "suggestion": {"actionable": False},
-                "stats_view": {"actionable": True, "start": [{"player_id": "2", "name": "Travis Kelce"}],
-                               "sit": [{"player_id": "1", "name": "Sam LaPorta"}], "gain": 0.4}}
-        html = _stats_view(snap)
-        for s in ("Stats view", "not applied", "Would start <b>Travis Kelce</b> over <b>Sam LaPorta</b> (+0.4)",
-                  "last 4: 11.0 · 9.5 · 8.0 · 7.5", "team total 26.5", "+7%", "-2%", "+2.5", "vs 9.5"):
-            self.assertIn(s, html)
-
-    def test_no_usage_data_hides_it(self):
-        from sitstart.page import _stats_view
-        snap = {"lineup": [{"slot": "QB", "player": {"name": "A", "score": 10}}], "bench": []}
-        self.assertEqual(_stats_view(snap), "")
+class LineupWithoutStatsViewTests(unittest.TestCase):
+    def test_lineup_page_has_no_stats_view_and_report_card_has_no_stats_column(self):
+        from sitstart.page import _report_card
+        html = _report_card([{"week": 10, "you": 92.8, "app": 92.8, "sleeper": 90.1, "stats": 95.0, "best": 112.6}])
+        self.assertNotIn(">Stats<", html)
+        self.assertNotIn("95.0", html)
+        self.assertIn("112.6", html)
 
 
 class UsagePageTests(unittest.TestCase):
@@ -1279,10 +1265,14 @@ class UsagePageTests(unittest.TestCase):
         for s in ("XFP", "expected,", "Usage by game", "<details class=\"trends\" id=\"trends\" open"):
             self.assertNotIn(s, html)
         snap = {"week": 13, "lineup": [{"slot": "WR", "player": card}], "bench": []}
-        t = render_trends(snap, {"s1": prof})
+        pts_by_wk = {9: 6.0, 10: 8.0, 11: 15.0, 12: 21.0}
+        games = [{**prof["games"][0], "week": w, "pts": v} for w, v in pts_by_wk.items()]
+        t = render_trends(snap, {"s1": {"games": games}})
         self.assertIn('href="player-s1.html"', t)
         self.assertIn("RISING", t)
-        self.assertIn("DeVonta Smith +5.9", t)
+        self.assertIn("DeVonta Smith +11.0", t)       # (15 + 21) / 2 - (6 + 8) / 2
+        self.assertIn(">21<", t)                      # cells show actual points
+        self.assertNotIn("Usage", t)
 
 
 class WeatherBacktestTests(unittest.TestCase):
