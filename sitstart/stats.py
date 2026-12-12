@@ -182,6 +182,7 @@ def usage_profiles(csv_text: str, scoring: dict, gsis_to_sleeper: dict[str, str]
             "tgt": int(_f(r.get("rec_attempt"))), "tgt_share": share(_f(r.get("rec_attempt")), tg),
             "ay_share": share(max(0.0, _f(r.get("rec_air_yards"))), ay),
             "car": int(_f(r.get("rush_attempt"))), "car_share": share(_f(r.get("rush_attempt")), ca),
+            "opp_share": share(_f(r.get("rush_attempt")) + _f(r.get("rec_attempt")), ca + tg),
             "att": int(_f(r.get("pass_attempt"))), "rec": int(_f(r.get("receptions"))),
             "cmp": int(_f(r.get("pass_completions"))), "pass_yd": int(_f(r.get("pass_yards_gained"))),
             "pass_td": int(_f(r.get("pass_touchdown"))), "int": int(_f(r.get("pass_interception"))),

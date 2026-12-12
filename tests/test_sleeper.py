@@ -1825,3 +1825,19 @@ class ProductionLogTests(unittest.TestCase):
         self.assertIn(">2<", wr)
         self.assertIn("SZN", wr)
         self.assertEqual(_production("WR", [], {}), "")
+
+
+class OppShareTests(unittest.TestCase):
+    def test_opportunity_share_and_rb_columns(self):
+        from sitstart.stats import usage_profiles
+        from sitstart.usage_page import _log
+        csv_text = ("game_id,posteam,week,position,player_id,rush_attempt,rec_attempt,rec_air_yards\n"
+                    "2026_03_AAA_BBB,AAA,3,RB,g1,15,5,10\n2026_03_AAA_BBB,AAA,3,WR,g2,0,15,100\n"
+                    "2026_03_AAA_BBB,AAA,3,RB,g3,5,0,0\n")
+        u = usage_profiles(csv_text, {}, {"g1": "1"}, {"1"})
+        g = u["1"]["games"][0]
+        self.assertEqual((g["car_share"], g["tgt_share"], g["opp_share"]), (75, 25, 50))   # 20 of 40
+        html = _log("RB", u["1"]["games"], {"3": 70})
+        self.assertIn(">TGT %<", html)
+        self.assertIn(">OPP %<", html)
+        self.assertIn(">50%<", html)

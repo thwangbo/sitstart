@@ -120,8 +120,9 @@ def _log(pos: str, games: list[dict], snaps: dict | None = None) -> str:
         head = ["ATT", "CAR"]
         cells = lambda g: [g["att"], g["car"]]
     elif pos == "RB":
-        head = ["SNAP", "CAR", "CAR %", "TGT"]
-        cells = lambda g: [sn(g), g["car"], f'{g["car_share"]}%' if g["car_share"] is not None else "&ndash;", g["tgt"]]
+        pc = lambda v: f"{v}%" if v is not None else "&ndash;"
+        head = ["SNAP", "CAR", "CAR %", "TGT %", "OPP %"]
+        cells = lambda g: [sn(g), g["car"], pc(g["car_share"]), pc(g["tgt_share"]), pc(g.get("opp_share"))]
     else:
         head = ["SNAP", "TGT", "TGT %", "AIR %"]
         cells = lambda g: [sn(g), g["tgt"], f'{g["tgt_share"]}%' if g["tgt_share"] is not None else "&ndash;",
@@ -277,7 +278,7 @@ def render_player(card: dict, profile: dict | None, week: int, generated_at: str
             + ui.footer("Usage = expected fantasy points from his targets, carries and throws (ffopportunity), scored your "
                         "league's way; it ignores touchdown luck. Stats = usage over his last 4 games, newest weighted most, "
                         "times Match (his team's Vegas total vs this week's average, half weight). Score = Sleeper + experts. "
-                        "A dash means he didn't play that week. Snap = share of his team's offensive plays. Detail: Next Gen Stats, "
+                        "A dash means he didn't play that week. Snap = share of his team's offensive plays. Opp % = his carries plus targets as a share of his team's. Detail: Next Gen Stats, "
                         "Pro Football Reference and play-by-play via nflverse, season to date; NFL averages are for "
                         "qualifying players at his position. Practice: the NFL injury report via nflverse.")
             + '<p><a href="lineup.html">&larr; Lineup</a> &middot; <a href="trends.html">Roster trends</a></p></div>')
