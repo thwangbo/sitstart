@@ -5,7 +5,8 @@ none fired for 19 hours). workflow_dispatch is reliable, and a workflow may disp
 with its own token. So during game weeks one job stays up, checks the clock every 5 minutes,
 and dispatches lineup.yml when gate.decide() says a refresh is due (after inactives, every ~30
 minutes during games, after finals). Before its 6-hour job limit it starts its successor, as long
-as a kickoff is within KEEP_HOURS. Any lineup run starts the keeper if none is up.
+as a kickoff is within KEEP_HOURS. While up it also refreshes if nothing has run for STALE_HOURS.
+Any lineup run starts the keeper if none is up.
 
     python -m sitstart.keeper          run the watch loop (gameday.yml)
     python -m sitstart.keeper --start  start the keeper if games are near and none is running
@@ -24,7 +25,11 @@ from .gate import GAME_LENGTH, decide, kickoffs
 from .schedule import eastern_to_utc
 
 REPO = "thwangbo/sitstart"
-KEEP_HOURS = 48          # stay up while a kickoff is this close (covers Thu->Sat and Sun->Mon gaps)
+# Stay up while a kickoff is this close. 62h bridges Thursday night -> Sunday (59h once the Thursday
+# game's window closes). In season that keeps the keeper up all week except ~4 hours late Monday
+# night (Monday night -> Thursday is 66h); after the last regular-season game it rests.
+KEEP_HOURS = 62
+STALE_HOURS = 12         # while up, refresh if nothing has run for this long (at least twice a day)
 LOOP_MINUTES = 340       # job limit is 360
 CHECK_EVERY = 300        # seconds
 
@@ -70,7 +75,7 @@ def keeper_running() -> bool:
 def start(data_dir: Path, now: datetime | None = None) -> str:
     now = now or datetime.now(timezone.utc)
     if not games_near(all_kickoffs(data_dir), now):
-        return "no games within 48 hours"
+        return f"no games within {KEEP_HOURS} hours"
     if keeper_running():
         return "keeper already up"
     gh("workflow", "run", "gameday.yml", "--repo", REPO, "--ref", "main")
@@ -90,6 +95,8 @@ def watch(data_dir: Path) -> None:
         try:
             last, busy = last_refresh()
             run, why = decide([k for k in kicks if abs(k - now) <= timedelta(days=1)], last, now)
+            if not run and (last is None or now - last >= timedelta(hours=STALE_HOURS)):
+                run, why = True, f"no refresh for {STALE_HOURS}+ hours"
             if run and not busy:
                 gh("workflow", "run", "lineup.yml", "--repo", REPO, "--ref", "main")
                 print(f"{now:%a %H:%M} UTC: refresh dispatched ({why})", flush=True)

@@ -1,8 +1,8 @@
 # Game-day keeper: one job at a time stays up during game weeks and dispatches lineup refreshes
 # after each kickoff slot's inactives, every ~30 minutes while games are live, and after finals.
 # It replaces GitHub's cron for game-day timing (see sitstart/keeper.py for why).
-# Started by any lineup run when a kickoff is within 48 hours; hands over to a successor
-# before the 6-hour job limit; stops when no games are near.
+# Started by any lineup run when a kickoff is within 62 hours (in season: all week but late Monday
+# night); refreshes if nothing has run for 12 hours; hands over to a successor before the 6-hour limit.
 
 name: Game-day keeper
 

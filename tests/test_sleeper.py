@@ -1766,6 +1766,10 @@ class KeeperTests(unittest.TestCase):
             kicks = keeper.all_kickoffs(Path(d))
             self.assertEqual(len(kicks), 3)
             self.assertTrue(keeper.games_near(kicks, datetime(2026, 12, 11, 20, tzinfo=timezone.utc)))   # 41h before
+            # Thursday night game's window closes ~07:00 UTC Fri; Sunday 18:00 UTC is 59h later: stay up
+            self.assertTrue(keeper.games_near(kicks, datetime(2026, 12, 11, 7, tzinfo=timezone.utc)))
+            # Monday night -> Thursday (66h) rests
+            self.assertFalse(keeper.games_near(kicks, datetime(2026, 12, 10, 3, tzinfo=timezone.utc)))
             self.assertFalse(keeper.games_near(kicks, datetime(2026, 12, 9, 12, tzinfo=timezone.utc)))
             self.assertFalse(keeper.games_near(kicks, datetime(2026, 12, 14, 12, tzinfo=timezone.utc)))  # all over
             with mock.patch.object(keeper, "keeper_running", return_value=False), \

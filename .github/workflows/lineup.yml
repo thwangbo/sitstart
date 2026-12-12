@@ -11,6 +11,9 @@ name: Lineup check
 
 on:
   schedule:
+    # At least one fixed refresh every day: Mon 7:07 AM and Fri 7:07 AM PT fill the days below miss
+    - cron: "7 15 * * 1"
+    - cron: "7 15 * * 5"
     # Week rollover and report card: Tue 12:07 PM, Tue 7:07 PM, Wed 7:07 AM PT
     - cron: "7 20 * * 2"
     - cron: "7 3 * * 3"
@@ -29,7 +32,9 @@ on:
     - cron: "40 14 * * 0"
     - cron: "40 16 * * 0"
     # Game-day timing (inactives, live scores, finals) is handled by the game-day keeper
-    # (gameday.yml), which every run here starts when games are near.
+    # (gameday.yml), which every run here starts when a kickoff is within 62 hours. In season that
+    # keeps it up all week (except a few hours late Monday night), and it also refreshes whenever
+    # nothing has run for 12 hours, so every day gets refreshes even when GitHub's cron runs late.
   workflow_dispatch: {}
 
 permissions:
