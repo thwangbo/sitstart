@@ -1816,8 +1816,12 @@ class ProductionLogTests(unittest.TestCase):
         self.assertIn(">1.2<", rb)          # 15 / 12 per carry
         self.assertIn(">2.5<", rb)          # 30 after contact / 12
         self.assertIn(">3 (1)<", rb)
-        wr = _production("WR", [g], {"3": {"yac": 22, "rz_car": 0, "gl_car": 0}})
+        self.assertIn(">15<", rb.split("SZN")[1])   # receiving yards... season line shows rushing 15 and rec 60
+        self.assertIn(">60<", rb)
+        wr = _production("WR", [g], {"3": {"yac": 22, "rz_car": 0, "gl_car": 0, "ay": 57, "tgt_ay": 6, "rz_tgt": 2}})
         self.assertIn(">15.0<", wr)         # 60 / 4
         self.assertIn(">5.5<", wr)          # 22 / 4
+        self.assertIn(">9.5<", wr)          # 57 air yards / 6 targets
+        self.assertIn(">2<", wr)
         self.assertIn("SZN", wr)
         self.assertEqual(_production("WR", [], {}), "")

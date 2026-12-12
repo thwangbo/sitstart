@@ -159,11 +159,15 @@ def _production_cols(pos: str):
                 ("YAC", "yards after contact per carry (Pro Football Reference)",
                  lambda g, d: _div(d["yaco"], d["yaco_car"]) if d and d.get("yaco_car") else "&ndash;"),
                 ("RZ", "carries inside the 20 (inside the 5 in brackets)",
-                 lambda g, d: (f'{d["rz_car"]}' + (f' ({d["gl_car"]})' if d["gl_car"] else "")) if d else "&ndash;")]
+                 lambda g, d: (f'{d["rz_car"]}' + (f' ({d["gl_car"]})' if d["gl_car"] else "")) if d else "&ndash;"),
+                ("REC YD", "receiving yards", lambda g, d: g.get("rec_yd", 0))]
     return [("REC", "catches", lambda g, d: g["rec"]),
             ("YDS", "receiving yards", lambda g, d: g.get("rec_yd", 0)),
             ("Y/R", "yards per catch", lambda g, d: _div(g.get("rec_yd", 0), g["rec"])),
-            ("YAC", "yards after the catch per catch", lambda g, d: _div(d["yac"], g["rec"]) if d else "&ndash;")]
+            ("YAC", "yards after the catch per catch", lambda g, d: _div(d["yac"], g["rec"]) if d else "&ndash;"),
+            ("ADOT", "average depth of target (air yards per target)",
+             lambda g, d: _div(d["ay"], d["tgt_ay"]) if d and d.get("tgt_ay") else "&ndash;"),
+            ("RZ", "targets inside the 20", lambda g, d: d["rz_tgt"] if d else "&ndash;")]
 
 
 def _production(pos: str, games: list[dict], weekly: dict | None) -> str:
