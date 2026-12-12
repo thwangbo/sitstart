@@ -183,6 +183,9 @@ def usage_profiles(csv_text: str, scoring: dict, gsis_to_sleeper: dict[str, str]
             "ay_share": share(max(0.0, _f(r.get("rec_air_yards"))), ay),
             "car": int(_f(r.get("rush_attempt"))), "car_share": share(_f(r.get("rush_attempt")), ca),
             "att": int(_f(r.get("pass_attempt"))), "rec": int(_f(r.get("receptions"))),
+            "cmp": int(_f(r.get("pass_completions"))), "pass_yd": int(_f(r.get("pass_yards_gained"))),
+            "pass_td": int(_f(r.get("pass_touchdown"))), "int": int(_f(r.get("pass_interception"))),
+            "rush_yd": int(_f(r.get("rush_yards_gained"))), "rec_yd": int(_f(r.get("rec_yards_gained"))),
             "td": int(_f(r.get("total_touchdown"))), "xtd": round(_f(r.get("total_touchdown_exp")), 1)})
     for p in out.values():
         p["games"].sort(key=lambda g: g["week"])

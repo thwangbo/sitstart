@@ -98,6 +98,14 @@ def run_advanced(snap, season, week, ids_text, gsis_map, out_dir, usage, usage_c
                 c["dvp"] = None if c.get("bye") else matchup_rank(c, allowed)
         except Exception as e:
             warn('Matchup ranks', f"matchup ranks not added ({e})")
+    try:
+        from .advstats import weekly_detail
+        detail = weekly_detail(src.get("pbp"), src.get("pfr_rush"), gsis_map, pfr_map, wanted)
+        for sid, weeks in detail.items():
+            if sid in usage:
+                usage[sid]["weekly"] = weeks
+    except Exception as e:
+        warn("Player detail stats", f"weekly player detail not added ({e})")
     ctx = {}
     try:
         ctx = build_context(src, int(season), gsis_map, pfr_map, wanted)

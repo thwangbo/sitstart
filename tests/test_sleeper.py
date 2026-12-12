@@ -1788,3 +1788,36 @@ class KeeperTests(unittest.TestCase):
             last, busy = keeper.last_refresh()
         self.assertEqual(last, datetime(2026, 12, 13, 16, 40, tzinfo=timezone.utc))
         self.assertFalse(busy)
+
+
+class ProductionLogTests(unittest.TestCase):
+    def test_weekly_detail_from_pbp_and_pfr(self):
+        from sitstart.advstats import weekly_detail
+        head = ("season_type,week,yardline_100,rush_attempt,qb_scramble,two_point_attempt,rusher_player_id,"
+                "receiver_player_id,complete_pass,yards_after_catch,air_yards\n")
+        plays = ["REG,3,4,1,0,0,G1,,0,,", "REG,3,15,1,0,0,G1,,0,,", "REG,3,40,1,0,0,G1,,0,,",
+                 "REG,3,15,1,1,0,G1,,0,,",                        # scramble: not a carry
+                 "REG,3,30,0,0,0,,G2,1,7,12", "REG,3,18,0,0,0,,G2,0,,25", "REG,3,2,1,0,1,G1,,0,,"]  # 2-pt ignored
+        pfr = "game_type,week,pfr_player_id,carries,rushing_yards_after_contact\nREG,3,P1,12,30\n"
+        d = weekly_detail(head + "\n".join(plays) + "\n", pfr, {"G1": "1", "G2": "2"}, {"P1": "1"}, {"1", "2"})
+        self.assertEqual((d["1"]["3"]["rz_car"], d["1"]["3"]["gl_car"]), (2, 1))
+        self.assertEqual((d["1"]["3"]["yaco"], d["1"]["3"]["yaco_car"]), (30.0, 12.0))
+        self.assertEqual((d["2"]["3"]["yac"], d["2"]["3"]["rz_tgt"], d["2"]["3"]["ay"]), (7, 1, 37))
+
+    def test_tables_by_position(self):
+        from sitstart.usage_page import _production
+        g = {"week": 3, "opp": "NE", "att": 30, "cmp": 20, "pass_yd": 240, "pass_td": 2, "int": 1, "rush_yd": 15,
+             "car": 12, "rec": 4, "rec_yd": 60, "tgt": 6}
+        qb = _production("QB", [g], {})
+        self.assertIn(">67%<", qb)
+        self.assertIn(">8.0<", qb)
+        self.assertIn(">2-1<", qb)
+        rb = _production("RB", [g], {"3": {"rz_car": 3, "gl_car": 1, "yaco": 30.0, "yaco_car": 12.0, "yac": 0}})
+        self.assertIn(">1.2<", rb)          # 15 / 12 per carry
+        self.assertIn(">2.5<", rb)          # 30 after contact / 12
+        self.assertIn(">3 (1)<", rb)
+        wr = _production("WR", [g], {"3": {"yac": 22, "rz_car": 0, "gl_car": 0}})
+        self.assertIn(">15.0<", wr)         # 60 / 4
+        self.assertIn(">5.5<", wr)          # 22 / 4
+        self.assertIn("SZN", wr)
+        self.assertEqual(_production("WR", [], {}), "")

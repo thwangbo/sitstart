@@ -29,7 +29,7 @@ EXTRA_CSS = """
 .legend i.dot{width:8px;height:8px;border-radius:999px;background:var(--ink)}
 .log{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
 .log td{padding:6px 2px;border-top:1px solid var(--rule)}.log tr:first-child td{border-top:none}
-.log .h td{font-size:10px;font-weight:600;color:var(--sub)}.log td.r{text-align:right;white-space:nowrap}
+.log .h td{font-size:10px;font-weight:600;color:var(--sub)}.log tr.tot td{font-weight:600}.log td.r{text-align:right;white-space:nowrap}
 .heat{width:100%;border-collapse:separate;border-spacing:3px;font-variant-numeric:tabular-nums}
 .heat td{font-size:13px}.heat .h td{font-size:10px;font-weight:600;color:var(--sub);text-align:center}
 .heat td.c{width:30px;height:26px;border-radius:4px;text-align:center;font-size:10px;font-weight:600}
@@ -137,6 +137,58 @@ def _log(pos: str, games: list[dict], snaps: dict | None = None) -> str:
             + f'<td class="r">XFP / PTS</td></tr>{rows}</table>')
 
 
+def _div(a, b, nd=1):
+    return f"{a / b:.{nd}f}" if b else "&ndash;"
+
+
+def _pct(a, b):
+    return f"{100 * a / b:.0f}%" if b else "&ndash;"
+
+
+# Production by game: (header, footnote, cell(game, weekly detail)) per position
+def _production_cols(pos: str):
+    if pos == "QB":
+        return [("CMP%", "completion %", lambda g, d: _pct(g.get("cmp", 0), g["att"])),
+                ("Y/A", "passing yards per attempt", lambda g, d: _div(g.get("pass_yd", 0), g["att"])),
+                ("YDS", "passing yards", lambda g, d: g.get("pass_yd", 0)),
+                ("TD-INT", "passing touchdowns and interceptions", lambda g, d: f'{g.get("pass_td", 0)}-{g.get("int", 0)}'),
+                ("RUSH", "rushing yards", lambda g, d: g.get("rush_yd", 0))]
+    if pos == "RB":
+        return [("YDS", "rushing yards", lambda g, d: g.get("rush_yd", 0)),
+                ("YPC", "yards per carry", lambda g, d: _div(g.get("rush_yd", 0), g["car"])),
+                ("YAC", "yards after contact per carry (Pro Football Reference)",
+                 lambda g, d: _div(d["yaco"], d["yaco_car"]) if d and d.get("yaco_car") else "&ndash;"),
+                ("RZ", "carries inside the 20 (inside the 5 in brackets)",
+                 lambda g, d: (f'{d["rz_car"]}' + (f' ({d["gl_car"]})' if d["gl_car"] else "")) if d else "&ndash;")]
+    return [("REC", "catches", lambda g, d: g["rec"]),
+            ("YDS", "receiving yards", lambda g, d: g.get("rec_yd", 0)),
+            ("Y/R", "yards per catch", lambda g, d: _div(g.get("rec_yd", 0), g["rec"])),
+            ("YAC", "yards after the catch per catch", lambda g, d: _div(d["yac"], g["rec"]) if d else "&ndash;")]
+
+
+def _production(pos: str, games: list[dict], weekly: dict | None) -> str:
+    """Box-score efficiency by game, with a season line on top."""
+    weekly = weekly or {}
+    cols = _production_cols(pos)
+    if not games:
+        return ""
+    keys = ("att", "cmp", "pass_yd", "pass_td", "int", "rush_yd", "car", "rec", "rec_yd")
+    tot = {k: sum(g.get(k, 0) or 0 for g in games) for k in keys}
+    dsum = {}
+    for g in games:
+        for k, v in (weekly.get(str(g["week"])) or {}).items():
+            dsum[k] = dsum.get(k, 0) + v
+    season_g = {**tot, "week": "", "opp": ""}
+    row = lambda label, g, d, cls="": (f'<tr{cls}><td class="sub">{label}</td><td>{escape(str(g["opp"]))}</td>'
+                                       + "".join(f'<td class="r">{f(g, d)}</td>' for _, _, f in cols) + "</tr>")
+    body = row("SZN", season_g, dsum or None, ' class="tot"')
+    body += "".join(row(g["week"], g, weekly.get(str(g["week"]))) for g in reversed(games))
+    notes = " · ".join(f"{h} = {n}" for h, n, _ in cols)
+    return (f'<div class="card flush"><table class="log"><tr class="h"><td>WK</td><td>OPP</td>'
+            + "".join(f'<td class="r">{h}</td>' for h, _, _ in cols) + f'</tr>{body}</table>'
+            f'<div class="sub small" style="padding:6px 2px 0">{notes}. SZN = season.</div></div>')
+
+
 def snap_line(sn: dict | None) -> str:
     if not sn or sn.get("last") is None:
         return ""
@@ -190,7 +242,8 @@ def render_player(card: dict, profile: dict | None, week: int, generated_at: str
         body_usage = (f'<div class="card"><div class="row"><h2>Usage by game</h2><span class="legend"><span><i></i>expected</span>'
                       f'<span><i class="dot"></i>actual</span></span></div><div style="margin-top:10px">{_chart(games, week)}</div>'
                       f'<div class="sub small" style="margin-top:8px">{cap}</div></div>'
-                      f'<div class="card flush">{_log(pos, games, profile.get("snaps"))}</div>{notes}')
+                      f'<div class="card flush">{_log(pos, games, profile.get("snaps"))}</div>'
+                      f'{_production(pos, games, profile.get("weekly"))}{notes}')
     vegas = ""
     from .advstats import practice_words
     if card.get("practice"):

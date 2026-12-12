@@ -208,6 +208,56 @@ def red_zone(pbp_text: str, gsis_to_sleeper: dict[str, str], wanted: set[str]) -
     return out
 
 
+def weekly_detail(pbp_text: str | None, pfr_rush_text: str | None, gsis_to_sleeper: dict[str, str],
+                  pfr_to_sleeper: dict[str, str], wanted: set[str]) -> dict[str, dict[str, dict]]:
+    """Per game, for the game log: {sid: {week: {...}}}
+        rz_car     carries inside the 20 (play-by-play; scrambles and 2-pt tries excluded)
+        gl_car     of those, inside the 5
+        rz_tgt     targets inside the 20
+        yac        receiving yards after the catch (play-by-play)
+        adot_ay    air yards on his targets (for depth of target)
+        yaco/yaco_car  rushing yards after contact and the carries they came on (PFR)"""
+    out: dict[str, dict[str, dict]] = {}
+
+    def slot(sid, wk):
+        return out.setdefault(sid, {}).setdefault(str(wk), {"rz_car": 0, "gl_car": 0, "rz_tgt": 0, "yac": 0.0,
+                                                            "ay": 0.0, "tgt_ay": 0})
+    if pbp_text:
+        for r in csv.DictReader(io.StringIO(pbp_text)):
+            if r.get("season_type") != "REG" or r.get("two_point_attempt") == "1":
+                continue
+            wk = r.get("week")
+            yl = _f(r.get("yardline_100"))
+            rsid = gsis_to_sleeper.get(r.get("rusher_player_id") or "")
+            if rsid in wanted and r.get("rush_attempt") == "1" and r.get("qb_scramble") != "1" and yl is not None and yl <= 20:
+                d = slot(rsid, wk)
+                d["rz_car"] += 1
+                d["gl_car"] += yl <= 5
+            csid = gsis_to_sleeper.get(r.get("receiver_player_id") or "")
+            if csid in wanted:
+                d = slot(csid, wk)
+                if yl is not None and yl <= 20:
+                    d["rz_tgt"] += 1
+                ay = _f(r.get("air_yards"))
+                if ay is not None:
+                    d["ay"] += ay
+                    d["tgt_ay"] += 1
+                if r.get("complete_pass") == "1":
+                    d["yac"] += _f(r.get("yards_after_catch")) or 0.0
+    if pfr_rush_text:
+        for r in csv.DictReader(io.StringIO(pfr_rush_text)):
+            sid = pfr_to_sleeper.get(r.get("pfr_player_id") or "")
+            car, yaco = _f(r.get("carries")), _f(r.get("rushing_yards_after_contact"))
+            if sid in wanted and car and yaco is not None and r.get("game_type") in ("REG", None, ""):
+                d = slot(sid, r.get("week"))
+                d["yaco"], d["yaco_car"] = yaco, car
+    for weeks in out.values():
+        for d in weeks.values():
+            d["yac"] = round(d["yac"])
+            d["ay"] = round(d["ay"])
+    return out
+
+
 def _ngs_season(csv_text: str, season: int, gsis_to_sleeper: dict[str, str], wanted: set[str],
                 fields: dict[str, str], weight: str, avg: dict | None = None) -> dict[str, dict]:
     """Season-to-date NGS figures: the week-0 season row when NGS publishes one, else a weighted mean of weeks.
