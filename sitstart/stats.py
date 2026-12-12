@@ -195,3 +195,28 @@ def usage_profiles(csv_text: str, scoring: dict, gsis_to_sleeper: dict[str, str]
                        "pts": round(sum(x["pts"] for x in g) / len(g), 1),
                        "td": sum(x["td"] for x in g), "xtd": round(sum(x["xtd"] for x in g), 1)}
     return out
+
+
+def position_averages(csv_text: str) -> dict[str, dict[str, float]]:
+    """League-wide rates by position this season, volume-weighted (for 'vs NFL average' comparisons):
+    QB cmp% and yards per attempt; RB yards per carry; WR/TE yards per catch and per target."""
+    tot: dict[str, dict[str, float]] = {}
+    for r in csv.DictReader(io.StringIO(csv_text)):
+        pos = r.get("position")
+        if pos not in POSITIONS:
+            continue
+        t = tot.setdefault(pos, {})
+        for k in ("pass_attempt", "pass_completions", "pass_yards_gained", "rush_attempt", "rush_yards_gained",
+                  "rec_attempt", "receptions", "rec_yards_gained"):
+            t[k] = t.get(k, 0.0) + _f(r.get(k))
+    div = lambda a, b: round(a / b, 2) if b else None
+    out = {}
+    for pos, t in tot.items():
+        out[pos] = {k: v for k, v in {
+            "cmp": div(100 * t.get("pass_completions", 0), t.get("pass_attempt", 0)) if pos == "QB" else None,
+            "ypa": div(t.get("pass_yards_gained", 0), t.get("pass_attempt", 0)) if pos == "QB" else None,
+            "ypc": div(t.get("rush_yards_gained", 0), t.get("rush_attempt", 0)) if pos in ("RB", "QB") else None,
+            "ypr": div(t.get("rec_yards_gained", 0), t.get("receptions", 0)) if pos in ("WR", "TE", "RB") else None,
+            "ypt": div(t.get("rec_yards_gained", 0), t.get("rec_attempt", 0)) if pos in ("WR", "TE", "RB") else None,
+        }.items() if v is not None}
+    return out

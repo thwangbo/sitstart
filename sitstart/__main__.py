@@ -332,6 +332,12 @@ def main(argv=None) -> int:
                                stats_source[0] if stats_source else None)
         if usage:
             (Path(args.out) / "usage_latest.json").write_text(json.dumps(usage), encoding="utf-8")
+        if stats_source:
+            try:
+                from .stats import position_averages
+                adv_ctx = {**(adv_ctx or {}), "pos_avg": position_averages(stats_source[0])}
+            except Exception as e:
+                warn("Player detail stats", f"position averages not computed ({e})")
     if args.trades:
         snap.data_status["trades_page"] = True
         if args.waivers:
@@ -357,17 +363,20 @@ def main(argv=None) -> int:
         if usage:
             from .usage_page import player_href, render_player, render_trends
             d = snap.to_dict()
+            sug = d.get("suggestion") or {}
+            ins = {str(c["player_id"]) for c in sug.get("start") or []} if sug.get("actionable") else set()
+            outs = {str(c["player_id"]) for c in sug.get("sit") or []} if sug.get("actionable") else set()
             for r in d["lineup"]:
                 if r["player"]:
                     (html_path.parent / player_href(r["player"]["player_id"])).write_text(
                         render_player(r["player"], usage.get(str(r["player"]["player_id"])), d["week"],
                                       d.get("generated_at"), f"starting at {r['slot'].replace('SUPER_FLEX', 'SF')}",
-                                      adv_ctx),
+                                      adv_ctx, "SIT" if str(r["player"]["player_id"]) in outs else "START"),
                         encoding="utf-8")
             for c in d["bench"] + d["taxi"] + d["reserve"]:
                 (html_path.parent / player_href(c["player_id"])).write_text(
                     render_player(c, usage.get(str(c["player_id"])), d["week"], d.get("generated_at"), "on your bench",
-                                  adv_ctx),
+                                  adv_ctx, "START" if str(c["player_id"]) in ins else "BENCH"),
                     encoding="utf-8")
             (html_path.parent / "trends.html").write_text(render_trends(d, usage), encoding="utf-8")
         write_static(html_path.parent)

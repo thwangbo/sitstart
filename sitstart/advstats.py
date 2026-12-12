@@ -82,7 +82,10 @@ def parse_practice(csv_text: str, week: int, gsis_to_sleeper: dict[str, str]) ->
         if not sid or not status:
             continue
         injury = (r.get("practice_primary_injury") or r.get("report_primary_injury") or "").strip()
-        rest = injury.lower().startswith("not injury related")
+        # a rest or personal day only explains a missed practice, not a later Full or Limited one
+        rest = injury.lower().startswith("not injury related") and status == "DNP"
+        if injury.lower().startswith("not injury related") and status != "DNP":
+            injury = ""
         out[sid] = {"status": status, "injury": injury, "rest": rest}
     return out
 

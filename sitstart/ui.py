@@ -133,6 +133,11 @@ ICONS = {
     "rain": '<path d="M17 14a4 4 0 0 0-.8-7.9A6 6 0 0 0 4.6 8.4 3.5 3.5 0 0 0 5.5 14z"></path><path d="M8 17l-1 3M12 17l-1 3M16 17l-1 3"></path>',
     "snow": '<path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"></path><path d="M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"></path>',
     "roof": '<path d="M3 18a9 9 0 0 1 18 0z"></path><path d="M3 18h18"></path>',
+    "chev": '<path d="M6 9l6 6 6-6"></path>',
+    "okc": '<circle cx="12" cy="12" r="10"></circle><path d="M8 12.5l2.5 2.5L16 9.5"></path>',
+    "dash": '<circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path>',
+    "tri": '<path d="M12 3l10 18H2z"></path><path d="M12 10v4"></path><path d="M12 17.5v.5"></path>',
+    "xc": '<circle cx="12" cy="12" r="10"></circle><path d="M9 9l6 6M15 9l-6 6"></path>',
 }
 TABS = [("today", "Today", "./"), ("lineup", "Lineup", "lineup.html"),
         ("trades", "Trades", "trades.html"), ("waivers", "Waivers", "waivers.html")]

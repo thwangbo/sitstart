@@ -1266,17 +1266,18 @@ class UsagePageTests(unittest.TestCase):
 
     def test_lines_and_pages_render(self):
         from sitstart.stats import usage_profiles
-        from sitstart.usage_page import luck_line, render_player, render_trends, role_line
+        from sitstart.usage_page import render_player, render_trends
         prof = usage_profiles(self.CSV, self.SCORING, {"G1": "s1"}, {"s1"})["s1"]
-        games = [dict(g, week=w) for w, g in zip((1, 2, 3, 4), [prof["games"][0]] * 2 + prof["games"])]
-        self.assertIn("% of his team's targets in his last 2 games", role_line("WR", games))
-        self.assertIn("touchdowns", luck_line({"td": 4, "xtd": 2.8, "pts": 15.0, "xfp": 12.0}))
         card = {"player_id": "s1", "name": "DeVonta Smith", "position": "WR", "team": "PHI", "opponent": "@ ARI",
-                "score": 13.7, "xfp": 17.8, "stat_pts": 17.6, "matchup": 0.99, "usage_trend": 5.9, "implied_total": 21.5,
-                "injury_status": "Questionable"}
-        html = render_player(card, prof, 13, None, "starting at WR")
-        for s in ("DeVonta Smith", "Usage by game", "usage up +5.9", "match -1%", "XFP / PTS", "PIT", "expected to score 21.5"):
+                "score": 13.7, "proj_pts": 13.0, "expert_pts": 14.4, "usage_trend": 5.9, "injury_status": "Questionable",
+                "vegas": {"implied": 21.5, "total": 45.5, "margin": -3.5, "rank": 20, "of": 28, "tier": "mid"},
+                "dvp": {"opp": "ARI", "rank": 27, "of": 32, "ppg": 30.1, "avg": 26.0, "tier": "good", "pos": "WR"}}
+        html = render_player(card, prof, 13, None, "starting at WR", {}, "START")
+        for s in ("DeVonta Smith", ">START<", "Workload", "Scoring chances", "Efficiency", "Matchup", "Health",
+                  "Questionable", "expected to score 21.5", "Weekly trends", 'id="trends"', "Full game log", "PIT"):
             self.assertIn(s, html)
+        for s in ("XFP", "expected,", "Usage by game", "<details class=\"trends\" id=\"trends\" open"):
+            self.assertNotIn(s, html)
         snap = {"week": 13, "lineup": [{"slot": "WR", "player": card}], "bench": []}
         t = render_trends(snap, {"s1": prof})
         self.assertIn('href="player-s1.html"', t)
@@ -1473,14 +1474,15 @@ class AdvStatsTests(unittest.TestCase):
                 "snaps": {"12": 96, "11": 80}}
         adv = {"players": {"1": {"rz_share": 42, "rz_car": 35, "rz_tgt": 0, "gl_car": 11, "gl_share": 79}},
                "defense_pressure": {}, "avg": {}}
-        html = render_player(card, prof, 13, None, "starting", adv)
-        self.assertIn("Practice:</b> Limited in practice (ankle).", html)
-        self.assertIn("On the field for 96%", html)
+        html = render_player(card, prof, 13, None, "starting", adv, "START")
+        self.assertIn("Limited in practice (ankle)", html)
+        dnp = render_player({**card, "practice": {**card["practice"], "status": "DNP"}}, prof, 13, None, "x", adv, "START")
+        self.assertIn("Didn&#x27;t practice", dnp)
+        self.assertIn("and 96% of snaps", html)
         self.assertIn(">SNAP<", html)
         self.assertIn("RB detail", html)
         self.assertIn("Goal-line carries", html)
-        self.assertIn("Matchup", render_player({**card, "implied_total": 20.0}, prof, 13, None, "x", adv))
-        self.assertIn("Practice:", render_player({**card, "implied_total": 20.0}, prof, 13, None, "x", adv))
+        self.assertIn("Workload <span style=\"color:var(--good)\">· Heavy", html)   # 70% of carries
 
 
 class MatchupRankTests(unittest.TestCase):
@@ -1840,3 +1842,49 @@ class OppShareTests(unittest.TestCase):
         html = _log("RB", u["1"]["games"], {"3": 70})
         self.assertIn(">TGT %<", html)
         self.assertNotIn(">OPP %<", html)
+
+
+class ScoutingReportTests(unittest.TestCase):
+    def games(self, **kw):
+        base = {"opp": "NE", "pts": 15.0, "att": 30, "cmp": 20, "pass_yd": 230, "pass_td": 2, "int": 1, "car": 3,
+                "rush_yd": 20, "tgt": 0, "rec": 0, "rec_yd": 0, "td": 2, "car_share": None, "tgt_share": None, "ay_share": None}
+        return [{**base, "week": w, **kw} for w in (1, 2, 3, 4)]
+
+    def test_qb_volume_counts_runs_and_verdict_skips_health(self):
+        from sitstart.usage_page import findings, verdict
+        f = findings("QB", {"team": "BUF"}, self.games(att=26, car=8), {}, {}, None, {"QB": {"ypa": 7.2}})
+        work = next(x for x in f if x["key"] == "work")
+        self.assertEqual(work["tag"], "Normal")                     # 26 throws + 8 runs = 34 plays
+        label, cls, reason = verdict({}, "START", f)
+        self.assertEqual(label, "START")
+        self.assertNotIn("health", reason)
+        self.assertEqual(verdict({"bye": True}, "START", f)[0], "BYE")
+        self.assertEqual(verdict({"live": {"pts": 12.3, "final": True, "left": 0}}, "START", f)[2], "Scored 12.3.")
+
+    def test_matchup_weighs_vegas_against_defense(self):
+        from sitstart.usage_page import findings
+        m = lambda pos, vg, dv: next(x for x in findings(pos, {"team": "T", "vegas": vg, "dvp": dv}, [], {}, {}, None, None)
+                                     if x["key"] == "match")["tag"]
+        vg = lambda tier, margin=0: {"implied": 24, "total": 47, "margin": margin, "rank": 5, "of": 30, "tier": tier}
+        dv = lambda rank: {"opp": "X", "rank": rank, "of": 32, "ppg": 20, "avg": 20, "tier": "ok", "pos": "QB"}
+        self.assertEqual(m("QB", vg("good"), dv(5)), "Mixed")          # great Vegas total, tough defense
+        self.assertEqual(m("QB", vg("good"), dv(15)), "Favorable")
+        self.assertEqual(m("RB", vg("mid", -10), dv(15)), "Game script risk")
+        self.assertEqual(m("WR", vg("bad"), dv(4)), "Tough")
+        self.assertEqual(m("WR", vg("mid"), dv(15)), "Neutral")
+
+    def test_trends_collapsed_by_default_with_one_card_per_game(self):
+        from sitstart.usage_page import trends_section
+        html = trends_section("QB", self.games(), {}, {}, 5, "")
+        self.assertIn('<details class="trends" id="trends">', html)
+        self.assertEqual(html.count('class="card game"'), 4)
+        self.assertEqual(html.count(" hidden>"), 3)                 # only the latest game shows
+        self.assertEqual(html.count('class="mc"'), 8)
+
+    def test_full_practice_after_rest_day_is_not_rest(self):
+        from sitstart.advstats import parse_practice
+        csv_text = ("season,game_type,team,week,gsis_id,position,full_name,report_primary_injury,report_status,"
+                    "practice_primary_injury,practice_status\n"
+                    "2026,REG,TEN,14,G1,RB,A,,,Not injury related - resting player,Full Participation in Practice\n")
+        p = parse_practice(csv_text, 14, {"G1": "1"})["1"]
+        self.assertEqual((p["status"], p["rest"], p["injury"]), ("Full", False, ""))
