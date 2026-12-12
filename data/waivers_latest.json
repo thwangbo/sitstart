@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T11:45:34+00:00",
+ "generated_at": "2026-12-12T03:11:56+00:00",
  "season": "2026",
  "week": 14,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 50
+  "value": 66
  },
  "adds": [
   {
@@ -44,11 +44,11 @@
    "age": 26,
    "injury_status": null,
    "proj": 2.4,
-   "score": 2.5,
+   "score": 2.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 42,
-   "consensus_rank": "RB63",
+   "dynasty": 38,
+   "consensus_rank": "RB57",
    "hot": null,
    "value": 210,
    "tier": "add",
@@ -99,13 +99,13 @@
    "age": 27,
    "injury_status": null,
    "proj": 2.5,
-   "score": 2.6,
+   "score": 2.5,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 130,
-   "consensus_rank": "WR92",
+   "dynasty": 131,
+   "consensus_rank": "WR96",
    "hot": null,
-   "value": 32,
+   "value": 33,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -154,10 +154,10 @@
    "score": 2.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 46,
-   "consensus_rank": "TE44",
+   "dynasty": 58,
+   "consensus_rank": "TE46",
    "hot": null,
-   "value": 11,
+   "value": 14,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -203,13 +203,13 @@
    "age": 22,
    "injury_status": null,
    "proj": 1.1,
-   "score": 1.9,
+   "score": 2.1,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 216,
-   "consensus_rank": "TE42",
+   "dynasty": 218,
+   "consensus_rank": "TE39",
    "hot": null,
-   "value": 54,
+   "value": 55,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -359,11 +359,11 @@
    "age": 27,
    "injury_status": null,
    "proj": 2.9,
-   "score": 2.6,
+   "score": 2.9,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "RB64",
+   "consensus_rank": "RB59",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -404,58 +404,6 @@
    "handcuff_for": null
   },
   {
-   "player_id": "13770",
-   "name": "J. Michael Sturdivant",
-   "pos": "WR",
-   "nfl_team": "GB",
-   "age": 24,
-   "injury_status": null,
-   "proj": 0.9,
-   "score": 0.9,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 171,
-   "consensus_rank": null,
-   "hot": null,
-   "value": 43,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
-    "capped": false,
-    "cap": 20,
-    "value_capped": false,
-    "contested_share": 0.5,
-    "teams_can_outbid": 5,
-    "examples": [
-     {
-      "name": "Ashton Dulin",
-      "week": 9,
-      "bid": 2,
-      "runner_up": 0,
-      "proj": 0.9
-     },
-     {
-      "name": "Jordan Whittington",
-      "week": 6,
-      "bid": 0,
-      "runner_up": 0,
-      "proj": 0.8
-     },
-     {
-      "name": "Van Jefferson",
-      "week": 9,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 0.7
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
    "player_id": "12787",
    "name": "Josh Williams",
    "pos": "RB",
@@ -463,11 +411,11 @@
    "age": 25,
    "injury_status": null,
    "proj": 2.6,
-   "score": 1.5,
+   "score": 1.7,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "RB85",
+   "consensus_rank": "RB76",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -506,9 +454,61 @@
    },
    "playoff_gain": 0.0,
    "handcuff_for": null
+  },
+  {
+   "player_id": "6853",
+   "name": "Van Jefferson",
+   "pos": "WR",
+   "nfl_team": "WAS",
+   "age": 30,
+   "injury_status": null,
+   "proj": 2.6,
+   "score": 2.3,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 0,
+   "consensus_rank": "WR103",
+   "hot": null,
+   "value": 0,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "He wouldn't start for you and has little trade value, so $1 at most. 3 of 8 similar claims drew competing bids; $2 or less was enough to beat 3 in 4 of the runners-up.",
+    "capped": false,
+    "cap": 20,
+    "value_capped": true,
+    "contested_share": 0.38,
+    "teams_can_outbid": 5,
+    "examples": [
+     {
+      "name": "Cody White",
+      "week": 4,
+      "bid": 0,
+      "runner_up": 0,
+      "proj": 2.8
+     },
+     {
+      "name": "Treylon Burks",
+      "week": 4,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 2.8
+     },
+     {
+      "name": "Jalen Brooks",
+      "week": 5,
+      "bid": 3,
+      "runner_up": 2,
+      "proj": 2.9
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
   }
  ],
- "free_agents_checked": 67,
+ "free_agents_checked": 63,
  "playoff_weeks": [
   15,
   16,
@@ -532,7 +532,7 @@
    "backup": "Emanuel Wilson",
    "team": "SEA",
    "owner": "jaywah",
-   "injury_status": "Questionable"
+   "injury_status": null
   },
   {
    "starter": "Tony Pollard",
