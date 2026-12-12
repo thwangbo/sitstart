@@ -1839,5 +1839,4 @@ class OppShareTests(unittest.TestCase):
         self.assertEqual((g["car_share"], g["tgt_share"], g["opp_share"]), (75, 25, 50))   # 20 of 40
         html = _log("RB", u["1"]["games"], {"3": 70})
         self.assertIn(">TGT %<", html)
-        self.assertIn(">OPP %<", html)
-        self.assertIn(">50%<", html)
+        self.assertNotIn(">OPP %<", html)
