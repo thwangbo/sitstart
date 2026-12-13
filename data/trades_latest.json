@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:28:34+00:00",
+ "generated_at": "2026-12-13T18:02:19+00:00",
  "season": 2026,
  "week": 14,
  "deadline_week": 12,
@@ -100,21 +100,21 @@
       "injury_status": null
      },
      {
-      "id": "11625",
-      "label": "Adonai Mitchell",
+      "id": "5850",
+      "label": "Josh Jacobs",
       "kind": "player",
-      "value": 1417,
-      "age": 24.1,
-      "pos": "WR",
+      "value": 1961,
+      "age": 28.8,
+      "pos": "RB",
       "core": false,
       "injured": false,
-      "injury_status": null
+      "injury_status": "Questionable"
      },
      {
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1250,
+      "value": 1254,
       "age": 30.9,
       "pos": "WR",
       "core": false,
@@ -122,18 +122,22 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 4814,
-    "ratio": 1.167,
-    "fit": 0.88
+    "total": 5362,
+    "ratio": 1.3,
+    "fit": 0.98
    },
    "shared": [
     {
      "label": "Jaylen Warren",
-     "offers": 8
+     "offers": 9
+    },
+    {
+     "label": "Josh Jacobs",
+     "offers": 6
     },
     {
      "label": "Deebo Samuel Sr.",
-     "offers": 4
+     "offers": 3
     }
    ],
    "alt_offer": {
@@ -217,44 +221,29 @@
       "injury_status": null
      },
      {
-      "id": "13394",
-      "label": "Josh Cameron",
+      "id": "5850",
+      "label": "Josh Jacobs",
       "kind": "player",
-      "value": 1065,
-      "age": 23.7,
-      "pos": "WR",
+      "value": 1961,
+      "age": 28.8,
+      "pos": "RB",
       "core": false,
       "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "3257",
-      "label": "Jacoby Brissett",
-      "kind": "player",
-      "value": 1014,
-      "age": 34.0,
-      "pos": "QB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
+      "injury_status": "Questionable"
      }
     ],
-    "total": 4226,
-    "ratio": 1.161,
-    "fit": 0.85
+    "total": 4108,
+    "ratio": 1.129,
+    "fit": 1.0
    },
    "shared": [
     {
      "label": "Jaylen Warren",
-     "offers": 8
+     "offers": 9
     },
     {
-     "label": "Josh Cameron",
-     "offers": 3
-    },
-    {
-     "label": "Jacoby Brissett",
-     "offers": 3
+     "label": "Josh Jacobs",
+     "offers": 6
     }
    ],
    "alt_offer": {
@@ -274,7 +263,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1250,
+      "value": 1254,
       "age": 30.9,
       "pos": "WR",
       "core": false,
@@ -293,8 +282,8 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 4228,
-    "ratio": 1.162,
+    "total": 4232,
+    "ratio": 1.163,
     "fit": 0.87
    },
    "injury_status": null
@@ -341,7 +330,7 @@
       "id": "2027-2-8",
       "label": "2027 2nd (Mid)",
       "kind": "pick",
-      "value": 1877,
+      "value": 1883,
       "age": null,
       "pos": null,
       "core": false,
@@ -359,13 +348,17 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 4618,
-    "ratio": 1.162,
+    "total": 4624,
+    "ratio": 1.163,
     "fit": 0.96
    },
    "shared": [
     {
      "label": "2029 1st",
+     "offers": 2
+    },
+    {
+     "label": "Tommy DeVito",
      "offers": 2
     }
    ],
@@ -386,7 +379,7 @@
       "id": "2027-2-8",
       "label": "2027 2nd (Mid)",
       "kind": "pick",
-      "value": 1877,
+      "value": 1883,
       "age": null,
       "pos": null,
       "core": false,
@@ -403,8 +396,8 @@
       "injured": false
      }
     ],
-    "total": 5404,
-    "ratio": 1.36,
+    "total": 5410,
+    "ratio": 1.361,
     "fit": 0.76
    },
    "injury_status": null
@@ -474,7 +467,7 @@
       "id": "2027-2-8",
       "label": "2027 2nd (Mid)",
       "kind": "pick",
-      "value": 1877,
+      "value": 1883,
       "age": null,
       "pos": null,
       "core": false,
@@ -501,8 +494,8 @@
       "injured": false
      }
     ],
-    "total": 3908,
-    "ratio": 1.165,
+    "total": 3914,
+    "ratio": 1.167,
     "fit": 1.0
    },
    "injury_status": null
@@ -536,6 +529,56 @@
    "offer": {
     "assets": [
      {
+      "id": "8228",
+      "label": "Jaylen Warren",
+      "kind": "player",
+      "value": 2146,
+      "age": 28.1,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "5850",
+      "label": "Josh Jacobs",
+      "kind": "player",
+      "value": 1961,
+      "age": 28.8,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": "Questionable"
+     },
+     {
+      "id": "11655",
+      "label": "Tyrone Tracy Jr.",
+      "kind": "player",
+      "value": 598,
+      "age": 27.0,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": "Questionable"
+     }
+    ],
+    "total": 4706,
+    "ratio": 1.166,
+    "fit": 0.95
+   },
+   "shared": [
+    {
+     "label": "Jaylen Warren",
+     "offers": 9
+    },
+    {
+     "label": "Josh Jacobs",
+     "offers": 6
+    }
+   ],
+   "alt_offer": {
+    "assets": [
+     {
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
@@ -550,7 +593,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1250,
+      "value": 1254,
       "age": 30.9,
       "pos": "WR",
       "core": false,
@@ -561,7 +604,7 @@
       "id": "13394",
       "label": "Josh Cameron",
       "kind": "player",
-      "value": 1065,
+      "value": 1078,
       "age": 23.7,
       "pos": "WR",
       "core": false,
@@ -569,61 +612,9 @@
       "injury_status": null
      }
     ],
-    "total": 4695,
-    "ratio": 1.164,
+    "total": 4712,
+    "ratio": 1.168,
     "fit": 0.86
-   },
-   "shared": [
-    {
-     "label": "Kyren Williams",
-     "offers": 4
-    },
-    {
-     "label": "Deebo Samuel Sr.",
-     "offers": 4
-    },
-    {
-     "label": "Josh Cameron",
-     "offers": 3
-    }
-   ],
-   "alt_offer": {
-    "assets": [
-     {
-      "id": "8228",
-      "label": "Jaylen Warren",
-      "kind": "player",
-      "value": 2146,
-      "age": 28.1,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "2028-2-8",
-      "label": "2028 2nd",
-      "kind": "pick",
-      "value": 1598,
-      "age": null,
-      "pos": null,
-      "core": false,
-      "injured": false
-     },
-     {
-      "id": "2028-3-5",
-      "label": "2028 3rd (from Coke Heads)",
-      "kind": "pick",
-      "value": 1002,
-      "age": null,
-      "pos": null,
-      "core": false,
-      "injured": false
-     }
-    ],
-    "total": 4746,
-    "ratio": 1.177,
-    "fit": 0.75
    },
    "injury_status": null
   },
@@ -678,29 +669,33 @@
       "injury_status": null
      },
      {
-      "id": "5045",
-      "label": "Courtland Sutton",
+      "id": "11292",
+      "label": "Tommy DeVito",
       "kind": "player",
-      "value": 558,
-      "age": 31.1,
-      "pos": "WR",
+      "value": 560,
+      "age": 28.3,
+      "pos": "QB",
       "core": false,
       "injured": false,
-      "injury_status": null
+      "injury_status": "Questionable"
      }
     ],
-    "total": 5084,
+    "total": 5086,
     "ratio": 1.174,
-    "fit": 0.91
+    "fit": 0.92
    },
    "shared": [
     {
      "label": "Kyren Williams",
-     "offers": 4
+     "offers": 2
     },
     {
      "label": "Jaylen Warren",
-     "offers": 8
+     "offers": 9
+    },
+    {
+     "label": "Tommy DeVito",
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -716,29 +711,31 @@
       "injured": false
      },
      {
-      "id": "2027-2-8",
-      "label": "2027 2nd (Mid)",
-      "kind": "pick",
-      "value": 1877,
-      "age": null,
-      "pos": null,
+      "id": "5850",
+      "label": "Josh Jacobs",
+      "kind": "player",
+      "value": 1961,
+      "age": 28.8,
+      "pos": "RB",
       "core": false,
-      "injured": false
+      "injured": false,
+      "injury_status": "Questionable"
      },
      {
-      "id": "2028-3-5",
-      "label": "2028 3rd (from Coke Heads)",
-      "kind": "pick",
-      "value": 1002,
-      "age": null,
-      "pos": null,
+      "id": "3257",
+      "label": "Jacoby Brissett",
+      "kind": "player",
+      "value": 1014,
+      "age": 34.0,
+      "pos": "QB",
       "core": false,
-      "injured": false
+      "injured": false,
+      "injury_status": null
      }
     ],
-    "total": 5060,
-    "ratio": 1.168,
-    "fit": 0.55
+    "total": 5156,
+    "ratio": 1.19,
+    "fit": 0.75
    },
    "injury_status": null
   },
@@ -771,6 +768,45 @@
    "offer": {
     "assets": [
      {
+      "id": "5850",
+      "label": "Josh Jacobs",
+      "kind": "player",
+      "value": 1961,
+      "age": 28.8,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": "Questionable"
+     },
+     {
+      "id": "5872",
+      "label": "Deebo Samuel Sr.",
+      "kind": "player",
+      "value": 1254,
+      "age": 30.9,
+      "pos": "WR",
+      "core": false,
+      "injured": false,
+      "injury_status": "Questionable"
+     }
+    ],
+    "total": 3216,
+    "ratio": 1.266,
+    "fit": 0.97
+   },
+   "shared": [
+    {
+     "label": "Josh Jacobs",
+     "offers": 6
+    },
+    {
+     "label": "Deebo Samuel Sr.",
+     "offers": 3
+    }
+   ],
+   "alt_offer": {
+    "assets": [
+     {
       "id": "8228",
       "label": "Jaylen Warren",
       "kind": "player",
@@ -796,41 +832,6 @@
     "total": 2910,
     "ratio": 1.145,
     "fit": 0.9
-   },
-   "shared": [
-    {
-     "label": "Jaylen Warren",
-     "offers": 8
-    }
-   ],
-   "alt_offer": {
-    "assets": [
-     {
-      "id": "8150",
-      "label": "Kyren Williams",
-      "kind": "player",
-      "value": 2380,
-      "age": 26.3,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "5045",
-      "label": "Courtland Sutton",
-      "kind": "player",
-      "value": 558,
-      "age": 31.1,
-      "pos": "WR",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     }
-    ],
-    "total": 2938,
-    "ratio": 1.157,
-    "fit": 0.85
    },
    "injury_status": null
   },
@@ -874,44 +875,29 @@
       "injury_status": null
      },
      {
-      "id": "13394",
-      "label": "Josh Cameron",
+      "id": "5850",
+      "label": "Josh Jacobs",
       "kind": "player",
-      "value": 1065,
-      "age": 23.7,
-      "pos": "WR",
+      "value": 1961,
+      "age": 28.8,
+      "pos": "RB",
       "core": false,
       "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "3257",
-      "label": "Jacoby Brissett",
-      "kind": "player",
-      "value": 1014,
-      "age": 34.0,
-      "pos": "QB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
+      "injury_status": "Questionable"
      }
     ],
-    "total": 4226,
-    "ratio": 1.232,
-    "fit": 0.85
+    "total": 4108,
+    "ratio": 1.198,
+    "fit": 1.0
    },
    "shared": [
     {
      "label": "Jaylen Warren",
-     "offers": 8
+     "offers": 9
     },
     {
-     "label": "Josh Cameron",
-     "offers": 3
-    },
-    {
-     "label": "Jacoby Brissett",
-     "offers": 3
+     "label": "Josh Jacobs",
+     "offers": 6
     }
    ],
    "alt_offer": {
@@ -931,7 +917,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1250,
+      "value": 1254,
       "age": 30.9,
       "pos": "WR",
       "core": false,
@@ -949,8 +935,8 @@
       "injured": false
      }
     ],
-    "total": 4104,
-    "ratio": 1.197,
+    "total": 4108,
+    "ratio": 1.198,
     "fit": 0.87
    },
    "injury_status": "Questionable"
@@ -1009,7 +995,7 @@
       "id": "8136",
       "label": "Rachaad White",
       "kind": "player",
-      "value": 622,
+      "value": 620,
       "age": 27.9,
       "pos": "RB",
       "core": false,
@@ -1017,18 +1003,18 @@
       "injury_status": null
      }
     ],
-    "total": 5148,
+    "total": 5146,
     "ratio": 1.164,
     "fit": 0.91
    },
    "shared": [
     {
      "label": "Kyren Williams",
-     "offers": 4
+     "offers": 2
     },
     {
      "label": "Jaylen Warren",
-     "offers": 8
+     "offers": 9
     }
    ],
    "alt_offer": null,
@@ -1043,11 +1029,11 @@
    "owner": "Brock & Roll",
    "owner_label": "contender",
    "owner_roster_id": 7,
-   "value": 2790,
+   "value": 2798,
    "redraft": 3488,
    "trend": -266,
    "fc_value": 2920,
-   "ktc_value": 2659,
+   "ktc_value": 2676,
    "disagree": false,
    "gain": 928,
    "motive": 0.2,
@@ -1077,7 +1063,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1250,
+      "value": 1254,
       "age": 30.9,
       "pos": "WR",
       "core": false,
@@ -1085,48 +1071,48 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 3396,
-    "ratio": 1.218,
+    "total": 3401,
+    "ratio": 1.216,
     "fit": 0.97
    },
    "shared": [
     {
      "label": "Jaylen Warren",
-     "offers": 8
+     "offers": 9
     },
     {
      "label": "Deebo Samuel Sr.",
-     "offers": 4
+     "offers": 3
     }
    ],
    "alt_offer": {
     "assets": [
      {
-      "id": "8150",
-      "label": "Kyren Williams",
+      "id": "5850",
+      "label": "Josh Jacobs",
       "kind": "player",
-      "value": 2380,
-      "age": 26.3,
+      "value": 1961,
+      "age": 28.8,
       "pos": "RB",
       "core": false,
       "injured": false,
-      "injury_status": null
+      "injury_status": "Questionable"
      },
      {
-      "id": "11630",
-      "label": "Roman Wilson",
+      "id": "13670",
+      "label": "Harrison Wallace III",
       "kind": "player",
-      "value": 763,
-      "age": 25.5,
+      "value": 1070,
+      "age": 23.6,
       "pos": "WR",
       "core": false,
       "injured": false,
       "injury_status": null
      }
     ],
-    "total": 3143,
-    "ratio": 1.127,
-    "fit": 0.83
+    "total": 3032,
+    "ratio": 1.083,
+    "fit": 0.86
    },
    "injury_status": "Out"
   },
@@ -1177,7 +1163,7 @@
    "shared": [
     {
      "label": "Jaylen Warren",
-     "offers": 8
+     "offers": 9
     }
    ],
    "alt_offer": {
@@ -1229,6 +1215,55 @@
    "offer": {
     "assets": [
      {
+      "id": "8228",
+      "label": "Jaylen Warren",
+      "kind": "player",
+      "value": 2146,
+      "age": 28.1,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "5850",
+      "label": "Josh Jacobs",
+      "kind": "player",
+      "value": 1961,
+      "age": 28.8,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": "Questionable"
+     },
+     {
+      "id": "2029-4-8",
+      "label": "2029 4th",
+      "kind": "pick",
+      "value": 474,
+      "age": null,
+      "pos": null,
+      "core": false,
+      "injured": false
+     }
+    ],
+    "total": 4582,
+    "ratio": 1.163,
+    "fit": 0.95
+   },
+   "shared": [
+    {
+     "label": "Jaylen Warren",
+     "offers": 9
+    },
+    {
+     "label": "Josh Jacobs",
+     "offers": 6
+    }
+   ],
+   "alt_offer": {
+    "assets": [
+     {
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
@@ -1243,7 +1278,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1250,
+      "value": 1254,
       "age": 30.9,
       "pos": "WR",
       "core": false,
@@ -1262,51 +1297,9 @@
       "injury_status": null
      }
     ],
-    "total": 4644,
-    "ratio": 1.179,
+    "total": 4649,
+    "ratio": 1.18,
     "fit": 0.86
-   },
-   "shared": [
-    {
-     "label": "Kyren Williams",
-     "offers": 4
-    },
-    {
-     "label": "Deebo Samuel Sr.",
-     "offers": 4
-    },
-    {
-     "label": "Jacoby Brissett",
-     "offers": 3
-    }
-   ],
-   "alt_offer": {
-    "assets": [
-     {
-      "id": "2029-1-8",
-      "label": "2029 1st",
-      "kind": "pick",
-      "value": 2181,
-      "age": null,
-      "pos": null,
-      "core": false,
-      "injured": false
-     },
-     {
-      "id": "8228",
-      "label": "Jaylen Warren",
-      "kind": "player",
-      "value": 2146,
-      "age": 28.1,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     }
-    ],
-    "total": 4328,
-    "ratio": 1.098,
-    "fit": 0.77
    },
    "injury_status": null
   }
@@ -1350,11 +1343,11 @@
    "owner": "WR U ",
    "owner_label": "rebuilder",
    "owner_roster_id": 2,
-   "value": 5210,
+   "value": 5206,
    "redraft": 6945,
    "trend": 760,
    "fc_value": 5353,
-   "ktc_value": 5068,
+   "ktc_value": 5059,
    "disagree": false,
    "gain": 4385,
    "motive": 0.6,
@@ -1379,11 +1372,11 @@
    "owner": "jaywah",
    "owner_label": "contender",
    "owner_roster_id": 11,
-   "value": 10752,
+   "value": 10392,
    "redraft": 10496,
    "trend": 680,
    "fc_value": 10752,
-   "ktc_value": 10752,
+   "ktc_value": 10031,
    "disagree": false,
    "gain": 7936,
    "motive": 0.2,
@@ -1408,11 +1401,11 @@
    "owner": "KPop Travis Hunter",
    "owner_label": "contender",
    "owner_roster_id": 10,
-   "value": 10031,
+   "value": 10392,
    "redraft": 10346,
    "trend": 6,
    "fc_value": 10031,
-   "ktc_value": 10031,
+   "ktc_value": 10752,
    "disagree": false,
    "gain": 6773,
    "motive": 0.2,
@@ -1468,9 +1461,9 @@
    "owner": "WR U ",
    "owner_label": "rebuilder",
    "owner_roster_id": 2,
-   "value": 5210,
+   "value": 5206,
    "fc_value": 5353,
-   "ktc_value": 5068,
+   "ktc_value": 5059,
    "disagree": false,
    "motive": 0.6,
    "why": "WR U  is rebuilding, but he's young, so expect to pay full price",
@@ -1501,7 +1494,7 @@
       "id": "2027-2-8",
       "label": "2027 2nd (Mid)",
       "kind": "pick",
-      "value": 1877,
+      "value": 1883,
       "age": null,
       "pos": null,
       "core": false,
@@ -1518,8 +1511,8 @@
       "injured": false
      }
     ],
-    "total": 6140,
-    "ratio": 1.178,
+    "total": 6146,
+    "ratio": 1.18,
     "fit": 0.87
    }
   },
@@ -1620,21 +1613,10 @@
       "id": "6804",
       "label": "Jordan Love",
       "kind": "player",
-      "value": 5168,
+      "value": 5173,
       "age": 28.1,
       "pos": "QB",
       "core": true,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "8150",
-      "label": "Kyren Williams",
-      "kind": "player",
-      "value": 2380,
-      "age": 26.3,
-      "pos": "RB",
-      "core": false,
       "injured": false,
       "injury_status": null
      },
@@ -1648,11 +1630,22 @@
       "core": false,
       "injured": false,
       "injury_status": null
+     },
+     {
+      "id": "5850",
+      "label": "Josh Jacobs",
+      "kind": "player",
+      "value": 1961,
+      "age": 28.8,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": "Questionable"
      }
     ],
-    "total": 9695,
-    "ratio": 1.248,
-    "fit": 0.98
+    "total": 9280,
+    "ratio": 1.194,
+    "fit": 1.0
    }
   },
   {
@@ -1708,7 +1701,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1250,
+      "value": 1254,
       "age": 30.9,
       "pos": "WR",
       "core": false,
@@ -1716,8 +1709,8 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 6061,
-    "ratio": 1.166,
+    "total": 6066,
+    "ratio": 1.167,
     "fit": 0.95
    }
   },
@@ -1771,19 +1764,19 @@
       "injury_status": null
      },
      {
-      "id": "8228",
-      "label": "Jaylen Warren",
+      "id": "5850",
+      "label": "Josh Jacobs",
       "kind": "player",
-      "value": 2146,
-      "age": 28.1,
+      "value": 1961,
+      "age": 28.8,
       "pos": "RB",
       "core": false,
       "injured": false,
-      "injury_status": null
+      "injury_status": "Questionable"
      }
     ],
-    "total": 8538,
-    "ratio": 1.215,
+    "total": 8352,
+    "ratio": 1.189,
     "fit": 0.97
    }
   }
@@ -1848,9 +1841,16 @@
    "pos": "RB"
   },
   {
+   "label": "Josh Jacobs",
+   "kind": "player",
+   "value": 1961.0,
+   "age": 28.8,
+   "pos": "RB"
+  },
+  {
    "label": "2027 2nd (Mid)",
    "kind": "pick",
-   "value": 1877.0,
+   "value": 1883.0,
    "age": null,
    "pos": null
   },
@@ -1878,8 +1878,15 @@
   {
    "label": "Deebo Samuel Sr.",
    "kind": "player",
-   "value": 1250.0,
+   "value": 1254.5,
    "age": 30.9,
+   "pos": "WR"
+  },
+  {
+   "label": "Josh Cameron",
+   "kind": "player",
+   "value": 1077.5,
+   "age": 23.7,
    "pos": "WR"
   },
   {
@@ -1890,25 +1897,11 @@
    "pos": "WR"
   },
   {
-   "label": "Josh Cameron",
-   "kind": "player",
-   "value": 1065.0,
-   "age": 23.7,
-   "pos": "WR"
-  },
-  {
    "label": "2027 3rd (Late) (from vipkraken)",
    "kind": "pick",
    "value": 1029.0,
    "age": null,
    "pos": null
-  },
-  {
-   "label": "Jacoby Brissett",
-   "kind": "player",
-   "value": 1014.5,
-   "age": 34.0,
-   "pos": "QB"
   }
  ],
  "teams": [
@@ -1948,7 +1941,7 @@
    "win_now_rank": 2,
    "dynasty_rank": 12,
    "age": 27.3,
-   "youth": 0.033,
+   "youth": 0.034,
    "label": "contender",
    "reasons": [
     "21-5, 2nd in standings",
@@ -2036,9 +2029,9 @@
    "losses": 9,
    "record_rank": 6,
    "win_now_rank": 6,
-   "dynasty_rank": 7,
+   "dynasty_rank": 6,
    "age": 25.7,
-   "youth": 0.233,
+   "youth": 0.232,
    "label": "contender",
    "reasons": [
     "17-9, 6th in standings",
@@ -2059,7 +2052,7 @@
    "losses": 14,
    "record_rank": 7,
    "win_now_rank": 7,
-   "dynasty_rank": 4,
+   "dynasty_rank": 5,
    "age": 24.8,
    "youth": 0.521,
    "label": "middle",
@@ -2114,7 +2107,7 @@
    "losses": 18,
    "record_rank": 9,
    "win_now_rank": 8,
-   "dynasty_rank": 5,
+   "dynasty_rank": 4,
    "age": 24.6,
    "youth": 0.542,
    "label": "rebuilder",
@@ -2176,7 +2169,7 @@
    "win_now_rank": 12,
    "dynasty_rank": 9,
    "age": 24.5,
-   "youth": 0.889,
+   "youth": 0.89,
    "label": "rebuilder",
    "reasons": [
     "4-22, 11th in standings",
@@ -2209,7 +2202,7 @@
    "losses": 25,
    "record_rank": 12,
    "win_now_rank": 11,
-   "dynasty_rank": 6,
+   "dynasty_rank": 7,
    "age": 24.2,
    "youth": 0.9,
    "label": "rebuilder",
