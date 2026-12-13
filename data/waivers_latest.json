@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T07:58:26+00:00",
+ "generated_at": "2026-12-13T16:31:31+00:00",
  "season": "2026",
  "week": 14,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,64 +33,63 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 98
+  "value": 90
  },
- "adds": [
+ "adds": [],
+ "streamers": [],
+ "rest": [
   {
-   "player_id": "11370",
-   "name": "Chris Brooks",
+   "player_id": "6918",
+   "name": "Salvon Ahmed",
    "pos": "RB",
-   "nfl_team": "GB",
-   "age": 26,
+   "nfl_team": "CHI",
+   "age": 27,
    "injury_status": null,
-   "proj": 2.5,
-   "score": 2.8,
+   "proj": 6.8,
+   "score": 4.7,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 54,
-   "consensus_rank": "RB57",
-   "hot": null,
-   "value": 214,
-   "tier": "add",
+   "dynasty": 0,
+   "consensus_rank": "RB60",
+   "hot": 12,
+   "value": 0,
+   "tier": "depth",
    "bid": {
     "bid": 1,
-    "aggressive": 2,
-    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "aggressive": 1,
+    "reason": "3 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
     "capped": false,
     "cap": 20,
     "value_capped": false,
-    "contested_share": 0.25,
+    "contested_share": 0.38,
     "teams_can_outbid": 5,
     "examples": [
      {
-      "name": "Israel Abanikanda",
-      "week": 10,
+      "name": "Zonovan Knight",
+      "week": 7,
       "bid": 0,
-      "runner_up": null,
-      "proj": 2.2
+      "runner_up": 0,
+      "proj": 7.1
      },
      {
-      "name": "Jawhar Jordan",
-      "week": 6,
-      "bid": 15,
-      "runner_up": null,
-      "proj": 2.1
+      "name": "DeeJay Dallas",
+      "week": 2,
+      "bid": 14,
+      "runner_up": 0,
+      "proj": 5.9
      },
      {
-      "name": "George Holani",
-      "week": 9,
+      "name": "Ameer Abdullah",
+      "week": 13,
       "bid": 0,
       "runner_up": null,
-      "proj": 2.8
+      "proj": 5.4
      }
     ]
    },
    "playoff_gain": 0.0,
-   "handcuff_for": "Josh Jacobs"
-  }
- ],
- "streamers": [],
- "rest": [
+   "handcuff_for": null
+  },
   {
    "player_id": "7562",
    "name": "Tutu Atwell",
@@ -102,10 +101,10 @@
    "score": 2.5,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 142,
-   "consensus_rank": "WR96",
+   "dynasty": 139,
+   "consensus_rank": "WR93",
    "hot": null,
-   "value": 36,
+   "value": 35,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -154,10 +153,10 @@
    "score": 2.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 51,
+   "dynasty": 48,
    "consensus_rank": "TE46",
    "hot": null,
-   "value": 13,
+   "value": 12,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -202,14 +201,14 @@
    "nfl_team": "CIN",
    "age": 22,
    "injury_status": null,
-   "proj": 1.1,
-   "score": 2.1,
+   "proj": 1.2,
+   "score": 1.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 218,
-   "consensus_rank": "TE41",
+   "dynasty": 221,
+   "consensus_rank": "TE44",
    "hot": null,
-   "value": 54,
+   "value": 55,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -259,7 +258,7 @@
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "TE51",
+   "consensus_rank": "TE52",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -311,7 +310,7 @@
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "WR105",
+   "consensus_rank": "WR104",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -352,20 +351,20 @@
    "handcuff_for": null
   },
   {
-   "player_id": "6918",
-   "name": "Salvon Ahmed",
+   "player_id": "11370",
+   "name": "Chris Brooks",
    "pos": "RB",
-   "nfl_team": "CHI",
-   "age": 27,
+   "nfl_team": "GB",
+   "age": 26,
    "injury_status": null,
-   "proj": 2.9,
+   "proj": 2.5,
    "score": 2.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 0,
-   "consensus_rank": "RB61",
+   "dynasty": 52,
+   "consensus_rank": "RB58",
    "hot": null,
-   "value": 0,
+   "value": 13,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -378,25 +377,25 @@
     "teams_can_outbid": 5,
     "examples": [
      {
+      "name": "Israel Abanikanda",
+      "week": 10,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 2.2
+     },
+     {
+      "name": "Jawhar Jordan",
+      "week": 6,
+      "bid": 15,
+      "runner_up": null,
+      "proj": 2.1
+     },
+     {
       "name": "George Holani",
       "week": 9,
       "bid": 0,
       "runner_up": null,
       "proj": 2.8
-     },
-     {
-      "name": "Tyler Goodson",
-      "week": 3,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.2
-     },
-     {
-      "name": "Travis Homer",
-      "week": 4,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.3
      }
     ]
    },
@@ -411,63 +410,11 @@
    "age": 25,
    "injury_status": null,
    "proj": 2.6,
-   "score": 1.8,
+   "score": 1.9,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "RB75",
-   "hot": null,
-   "value": 0,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 20,
-    "value_capped": false,
-    "contested_share": 0.25,
-    "teams_can_outbid": 5,
-    "examples": [
-     {
-      "name": "George Holani",
-      "week": 9,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.8
-     },
-     {
-      "name": "Israel Abanikanda",
-      "week": 10,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.2
-     },
-     {
-      "name": "Jawhar Jordan",
-      "week": 6,
-      "bid": 15,
-      "runner_up": null,
-      "proj": 2.1
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
-   "player_id": "11186",
-   "name": "Carlos Washington Jr.",
-   "pos": "RB",
-   "nfl_team": "MIA",
-   "age": 27,
-   "injury_status": null,
-   "proj": 2.6,
-   "score": 2.6,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 0,
-   "consensus_rank": null,
+   "consensus_rank": "RB73",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -515,16 +462,16 @@
   17
  ],
  "my_rbs": [
-  "Josh Jacobs",
+  "Kyle Monangai",
   "Tony Pollard",
   "Zach Charbonnet"
  ],
  "handcuffs": [
   {
-   "starter": "Josh Jacobs",
-   "backup": "Chris Brooks",
-   "team": "GB",
-   "owner": null,
+   "starter": "Kyle Monangai",
+   "backup": "Kyle Monangai",
+   "team": "CHI",
+   "owner": "you",
    "injury_status": null
   },
   {
