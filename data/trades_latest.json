@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:02:46+00:00",
+ "generated_at": "2026-12-13T21:32:56+00:00",
  "season": 2026,
  "week": 14,
  "deadline_week": 12,
@@ -281,11 +281,11 @@
    "owner": "Honolulu Blues",
    "owner_label": "rebuilder",
    "owner_roster_id": 3,
-   "value": 3363,
+   "value": 3457,
    "redraft": 3971,
    "trend": 303,
    "fc_value": 3519,
-   "ktc_value": 3207,
+   "ktc_value": 3395,
    "disagree": false,
    "gain": 1361,
    "motive": 0.6,
@@ -322,7 +322,7 @@
      }
     ],
     "total": 3782,
-    "ratio": 1.124,
+    "ratio": 1.094,
     "fit": 1.0
    },
    "shared": [
@@ -344,29 +344,30 @@
       "injured": false
      },
      {
-      "id": "2027-3-6",
-      "label": "2027 3rd (Late) (from vipkraken)",
+      "id": "2028-2-8",
+      "label": "2028 2nd",
       "kind": "pick",
-      "value": 1040,
+      "value": 1602,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "2028-3-5",
-      "label": "2028 3rd (from Coke Heads)",
-      "kind": "pick",
-      "value": 1009,
-      "age": null,
-      "pos": null,
+      "id": "11292",
+      "label": "Tommy DeVito",
+      "kind": "player",
+      "value": 555,
+      "age": 28.3,
+      "pos": "QB",
       "core": false,
-      "injured": false
+      "injured": false,
+      "injury_status": "Questionable"
      }
     ],
-    "total": 3920,
-    "ratio": 1.166,
-    "fit": 1.0
+    "total": 4028,
+    "ratio": 1.165,
+    "fit": 0.96
    },
    "injury_status": null
   },
@@ -488,11 +489,11 @@
    "owner": "vipkraken",
    "owner_label": "contender",
    "owner_roster_id": 6,
-   "value": 4040,
+   "value": 4036,
    "redraft": 5302,
    "trend": -262,
    "fc_value": 4242,
-   "ktc_value": 3838,
+   "ktc_value": 3829,
    "disagree": false,
    "gain": 2694,
    "motive": 0.2,
@@ -531,7 +532,7 @@
      }
     ],
     "total": 4550,
-    "ratio": 1.126,
+    "ratio": 1.128,
     "fit": 0.95
    },
    "shared": [
@@ -580,7 +581,7 @@
      }
     ],
     "total": 4700,
-    "ratio": 1.163,
+    "ratio": 1.164,
     "fit": 0.75
    },
    "injury_status": null
@@ -807,11 +808,11 @@
    "owner": "KPop Travis Hunter",
    "owner_label": "contender",
    "owner_roster_id": 10,
-   "value": 3432,
+   "value": 3338,
    "redraft": 4057,
    "trend": -251,
    "fc_value": 3469,
-   "ktc_value": 3395,
+   "ktc_value": 3207,
    "disagree": false,
    "gain": 1449,
    "motive": 0.2,
@@ -850,7 +851,7 @@
      }
     ],
     "total": 4132,
-    "ratio": 1.204,
+    "ratio": 1.238,
     "fit": 1.0
    },
    "shared": [
@@ -886,22 +887,11 @@
       "core": false,
       "injured": false,
       "injury_status": null
-     },
-     {
-      "id": "13405",
-      "label": "Kaytron Allen",
-      "kind": "player",
-      "value": 356,
-      "age": 23.9,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
      }
     ],
-    "total": 3984,
-    "ratio": 1.161,
-    "fit": 0.88
+    "total": 3628,
+    "ratio": 1.087,
+    "fit": 0.91
    },
    "injury_status": "Questionable"
   },
@@ -1089,11 +1079,11 @@
    "owner": "Brock & Roll",
    "owner_label": "contender",
    "owner_roster_id": 7,
-   "value": 2094,
+   "value": 2099,
    "redraft": 3242,
    "trend": -514,
    "fc_value": 2239,
-   "ktc_value": 1950,
+   "ktc_value": 1959,
    "disagree": false,
    "gain": 634,
    "motive": 0.2,
@@ -1121,7 +1111,7 @@
      }
     ],
     "total": 2168,
-    "ratio": 1.035,
+    "ratio": 1.033,
     "fit": 1.0
    },
    "shared": [
@@ -1145,7 +1135,7 @@
      }
     ],
     "total": 2382,
-    "ratio": 1.138,
+    "ratio": 1.135,
     "fit": 0.9
    },
    "injury_status": null
@@ -1354,11 +1344,11 @@
    "owner": "KPop Travis Hunter",
    "owner_label": "contender",
    "owner_roster_id": 10,
-   "value": 10366,
+   "value": 10032,
    "redraft": 10307,
    "trend": 7,
    "fc_value": 10032,
-   "ktc_value": 10700,
+   "ktc_value": 10032,
    "disagree": false,
    "gain": 6646,
    "motive": 0.2,
@@ -1982,9 +1972,9 @@
    "losses": 9,
    "record_rank": 6,
    "win_now_rank": 6,
-   "dynasty_rank": 6,
+   "dynasty_rank": 7,
    "age": 25.7,
-   "youth": 0.232,
+   "youth": 0.234,
    "label": "contender",
    "reasons": [
     "17-9, 6th in standings",
@@ -2030,7 +2020,7 @@
    "win_now_rank": 9,
    "dynasty_rank": 8,
    "age": 26.4,
-   "youth": 0.616,
+   "youth": 0.615,
    "label": "rebuilder",
    "reasons": [
     "10-16, 8th in standings",
@@ -2155,7 +2145,7 @@
    "losses": 25,
    "record_rank": 12,
    "win_now_rank": 11,
-   "dynasty_rank": 7,
+   "dynasty_rank": 6,
    "age": 24.2,
    "youth": 0.899,
    "label": "rebuilder",
