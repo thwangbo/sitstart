@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T05:09:04+00:00",
+ "generated_at": "2026-12-14T05:18:42+00:00",
  "season": 2026,
  "week": 14,
  "deadline_week": 12,
@@ -458,11 +458,11 @@
    "owner": "vipkraken",
    "owner_label": "contender",
    "owner_roster_id": 6,
-   "value": 4034,
+   "value": 3992,
    "redraft": 5377,
    "trend": -282,
    "fc_value": 4222,
-   "ktc_value": 3845,
+   "ktc_value": 3763,
    "disagree": false,
    "gain": 2633,
    "motive": 0.2,
@@ -501,7 +501,7 @@
      }
     ],
     "total": 4572,
-    "ratio": 1.133,
+    "ratio": 1.145,
     "fit": 0.96
    },
    "shared": [
@@ -550,7 +550,7 @@
      }
     ],
     "total": 4723,
-    "ratio": 1.171,
+    "ratio": 1.183,
     "fit": 0.75
    },
    "injury_status": null
@@ -1556,72 +1556,6 @@
    }
   },
   {
-   "player_id": "6786",
-   "name": "CeeDee Lamb",
-   "pos": "WR",
-   "age": 27.7,
-   "nfl_team": "DAL",
-   "owner": "vipkraken",
-   "owner_label": "contender",
-   "owner_roster_id": 6,
-   "value": 7086,
-   "fc_value": 7165,
-   "ktc_value": 7007,
-   "disagree": false,
-   "motive": 0.2,
-   "why": "vipkraken is contending, so they'll want help now in return",
-   "ppg": 18.7,
-   "injury_status": "Questionable",
-   "net_gain": 3531,
-   "score": 706,
-   "gives_starter": [
-    {
-     "name": "Matthew Golden",
-     "ppg": 14.5
-    }
-   ],
-   "offer": {
-    "assets": [
-     {
-      "id": "12501",
-      "label": "Matthew Golden",
-      "kind": "player",
-      "value": 5116,
-      "age": 23.3,
-      "pos": "WR",
-      "core": true,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "8228",
-      "label": "Jaylen Warren",
-      "kind": "player",
-      "value": 2152,
-      "age": 28.1,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "3257",
-      "label": "Jacoby Brissett",
-      "kind": "player",
-      "value": 1027,
-      "age": 34.0,
-      "pos": "QB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     }
-    ],
-    "total": 8296,
-    "ratio": 1.171,
-    "fit": 0.95
-   }
-  },
-  {
    "player_id": "7547",
    "name": "Amon-Ra St. Brown",
    "pos": "WR",
@@ -1652,7 +1586,7 @@
       "id": "7569",
       "label": "Nico Collins",
       "kind": "player",
-      "value": 3819,
+      "value": 3838,
       "age": 27.7,
       "pos": "WR",
       "core": true,
@@ -1682,8 +1616,74 @@
       "injury_status": null
      }
     ],
-    "total": 8390,
-    "ratio": 1.161,
+    "total": 8410,
+    "ratio": 1.163,
+    "fit": 0.98
+   }
+  },
+  {
+   "player_id": "6786",
+   "name": "CeeDee Lamb",
+   "pos": "WR",
+   "age": 27.7,
+   "nfl_team": "DAL",
+   "owner": "vipkraken",
+   "owner_label": "contender",
+   "owner_roster_id": 6,
+   "value": 7086,
+   "fc_value": 7165,
+   "ktc_value": 7007,
+   "disagree": false,
+   "motive": 0.2,
+   "why": "vipkraken is contending, so they'll want help now in return",
+   "ppg": 18.7,
+   "injury_status": "Questionable",
+   "net_gain": 3385,
+   "score": 677,
+   "gives_starter": [
+    {
+     "name": "Nico Collins",
+     "ppg": 12.7
+    }
+   ],
+   "offer": {
+    "assets": [
+     {
+      "id": "7569",
+      "label": "Nico Collins",
+      "kind": "player",
+      "value": 3838,
+      "age": 27.7,
+      "pos": "WR",
+      "core": true,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "8150",
+      "label": "Kyren Williams",
+      "kind": "player",
+      "value": 2419,
+      "age": 26.3,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "5850",
+      "label": "Josh Jacobs",
+      "kind": "player",
+      "value": 1980,
+      "age": 28.8,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     }
+    ],
+    "total": 8238,
+    "ratio": 1.163,
     "fit": 0.98
    }
   }
