@@ -170,8 +170,8 @@
         "score_with_stats": 24.6,
         "live": {
           "pts": 36.14,
-          "final": false,
-          "left": 0.6
+          "final": true,
+          "left": 0.0
         },
         "weather": null,
         "vegas": {
@@ -700,8 +700,8 @@
         "score_with_stats": 15.21,
         "live": {
           "pts": 23.4,
-          "final": false,
-          "left": 0.4
+          "final": true,
+          "left": 0.0
         },
         "weather": null,
         "vegas": {
@@ -1018,8 +1018,8 @@
         "score_with_stats": 17.99,
         "live": {
           "pts": 29.28,
-          "final": false,
-          "left": 0.6
+          "final": true,
+          "left": 0.0
         },
         "weather": null,
         "vegas": {
@@ -1180,8 +1180,8 @@
       "score_with_stats": 14.41,
       "live": {
         "pts": 16.6,
-        "final": false,
-        "left": 0.4
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -1652,12 +1652,12 @@
       "bye": false,
       "opponent": "@ JAX",
       "kickoff_utc": "2026-12-15T01:15:00+00:00",
-      "implied_total": 15.5,
+      "implied_total": 15.8,
       "locked": false,
       "xfp": 10.55,
       "usage_trend": 3.3,
-      "stat_pts": 9.01,
-      "matchup": 0.854,
+      "stat_pts": 9.08,
+      "matchup": 0.861,
       "xfp_recent": [
         [
           13,
@@ -1683,7 +1683,7 @@
         "detail": "6 mph wind (gusts 11), 66\u00b0F, 0.04 in rain (85% chance)",
         "stadium": "EverBank Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-14T04:43+00:00",
+        "as_of": "2026-12-14T05:08+00:00",
         "wind": 5.9,
         "gust": 11.4,
         "rain": 0.04,
@@ -1692,9 +1692,9 @@
         "temp": 66
       },
       "vegas": {
-        "implied": 15.5,
+        "implied": 15.8,
         "total": 37.5,
-        "margin": -6.5,
+        "margin": -6.0,
         "rank": 28,
         "of": 30,
         "tier": "bad",
@@ -1702,7 +1702,7 @@
         "first_implied": 16.5,
         "first_seen": "2026-12-09T16:25+00:00",
         "move_total": -2.0,
-        "move_implied": -1.0,
+        "move_implied": -0.7,
         "flag": false
       },
       "practice": null,
@@ -2159,12 +2159,12 @@
       "bye": false,
       "opponent": "vs PIT",
       "kickoff_utc": "2026-12-15T01:15:00+00:00",
-      "implied_total": 22.0,
+      "implied_total": 21.8,
       "locked": false,
       "xfp": 8.41,
       "usage_trend": -0.4,
-      "stat_pts": 8.44,
-      "matchup": 1.003,
+      "stat_pts": 8.39,
+      "matchup": 0.998,
       "xfp_recent": [
         [
           13,
@@ -2183,14 +2183,14 @@
           6.3
         ]
       ],
-      "stat_adj": 0.099,
-      "score_with_stats": 8.44,
+      "stat_adj": 0.092,
+      "score_with_stats": 8.39,
       "weather": {
         "flags": [],
         "detail": "6 mph wind (gusts 11), 66\u00b0F, 0.04 in rain (85% chance)",
         "stadium": "EverBank Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-14T04:43+00:00",
+        "as_of": "2026-12-14T05:08+00:00",
         "wind": 5.9,
         "gust": 11.4,
         "rain": 0.04,
@@ -2199,9 +2199,9 @@
         "temp": 66
       },
       "vegas": {
-        "implied": 22.0,
+        "implied": 21.8,
         "total": 37.5,
-        "margin": 6.5,
+        "margin": 6.0,
         "rank": 17,
         "of": 30,
         "tier": "mid",
@@ -2209,7 +2209,7 @@
         "first_implied": 23.0,
         "first_seen": "2026-12-09T16:25+00:00",
         "move_total": -2.0,
-        "move_implied": -1.0,
+        "move_implied": -1.2,
         "flag": false
       },
       "practice": null,
@@ -2940,12 +2940,12 @@
       "bye": false,
       "opponent": "@ JAX",
       "kickoff_utc": "2026-12-15T01:15:00+00:00",
-      "implied_total": 15.5,
+      "implied_total": 15.8,
       "locked": false,
       "xfp": 3.1,
       "usage_trend": -3.2,
-      "stat_pts": 2.65,
-      "matchup": 0.854,
+      "stat_pts": 2.67,
+      "matchup": 0.861,
       "xfp_recent": [
         [
           13,
@@ -2964,14 +2964,14 @@
           1.4
         ]
       ],
-      "stat_adj": 0.086,
-      "score_with_stats": 2.65,
+      "stat_adj": 0.094,
+      "score_with_stats": 2.67,
       "weather": {
         "flags": [],
         "detail": "6 mph wind (gusts 11), 66\u00b0F, 0.04 in rain (85% chance)",
         "stadium": "EverBank Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-14T04:43+00:00",
+        "as_of": "2026-12-14T05:08+00:00",
         "wind": 5.9,
         "gust": 11.4,
         "rain": 0.04,
@@ -2980,9 +2980,9 @@
         "temp": 66
       },
       "vegas": {
-        "implied": 15.5,
+        "implied": 15.8,
         "total": 37.5,
-        "margin": -6.5,
+        "margin": -6.0,
         "rank": 28,
         "of": 30,
         "tier": "bad",
@@ -2990,7 +2990,7 @@
         "first_implied": 16.5,
         "first_seen": "2026-12-09T16:25+00:00",
         "move_total": -2.0,
-        "move_implied": -1.0,
+        "move_implied": -0.7,
         "flag": false
       },
       "practice": null,
@@ -4141,12 +4141,12 @@
           "bye": false,
           "opponent": "@ JAX",
           "kickoff_utc": "2026-12-15T01:15:00+00:00",
-          "implied_total": 15.5,
+          "implied_total": 15.8,
           "locked": false,
           "xfp": 7.74,
           "usage_trend": -0.7,
-          "stat_pts": 6.61,
-          "matchup": 0.854,
+          "stat_pts": 6.66,
+          "matchup": 0.861,
           "xfp_recent": [
             [
               13,
@@ -4165,14 +4165,14 @@
               10.9
             ]
           ],
-          "stat_adj": -0.139,
-          "score_with_stats": 6.61,
+          "stat_adj": -0.133,
+          "score_with_stats": 6.66,
           "weather": {
             "flags": [],
             "detail": "6 mph wind (gusts 11), 66\u00b0F, 0.04 in rain (85% chance)",
             "stadium": "EverBank Stadium",
             "roof": "outdoor",
-            "as_of": "2026-12-14T04:43+00:00",
+            "as_of": "2026-12-14T05:08+00:00",
             "wind": 5.9,
             "gust": 11.4,
             "rain": 0.04,
@@ -4181,9 +4181,9 @@
             "temp": 66
           },
           "vegas": {
-            "implied": 15.5,
+            "implied": 15.8,
             "total": 37.5,
-            "margin": -6.5,
+            "margin": -6.0,
             "rank": 28,
             "of": 30,
             "tier": "bad",
@@ -4191,7 +4191,7 @@
             "first_implied": 16.5,
             "first_seen": "2026-12-09T16:25+00:00",
             "move_total": -2.0,
-            "move_implied": -1.0,
+            "move_implied": -0.7,
             "flag": false
           },
           "practice": null,
@@ -4231,12 +4231,12 @@
           "bye": false,
           "opponent": "@ JAX",
           "kickoff_utc": "2026-12-15T01:15:00+00:00",
-          "implied_total": 15.5,
+          "implied_total": 15.8,
           "locked": false,
           "xfp": 8.89,
           "usage_trend": 10.8,
-          "stat_pts": 7.59,
-          "matchup": 0.854,
+          "stat_pts": 7.65,
+          "matchup": 0.861,
           "xfp_recent": [
             [
               13,
@@ -4262,7 +4262,7 @@
             "detail": "6 mph wind (gusts 11), 66\u00b0F, 0.04 in rain (85% chance)",
             "stadium": "EverBank Stadium",
             "roof": "outdoor",
-            "as_of": "2026-12-14T04:43+00:00",
+            "as_of": "2026-12-14T05:08+00:00",
             "wind": 5.9,
             "gust": 11.4,
             "rain": 0.04,
@@ -4271,9 +4271,9 @@
             "temp": 66
           },
           "vegas": {
-            "implied": 15.5,
+            "implied": 15.8,
             "total": 37.5,
-            "margin": -6.5,
+            "margin": -6.0,
             "rank": 28,
             "of": 30,
             "tier": "bad",
@@ -4281,7 +4281,7 @@
             "first_implied": 16.5,
             "first_seen": "2026-12-09T16:25+00:00",
             "move_total": -2.0,
-            "move_implied": -1.0,
+            "move_implied": -0.7,
             "flag": false
           },
           "practice": null,
@@ -5158,5 +5158,5 @@
       "best": 167.44
     }
   ],
-  "generated_at": "2026-12-14T04:43:53+00:00"
+  "generated_at": "2026-12-14T05:08:55+00:00"
 }
