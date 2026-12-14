@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:13:43+00:00",
+  "generated_at": "2026-12-14T03:43:41+00:00",
   "week": 14,
   "playoff_week_start": 15,
   "playoff_teams": 6,
@@ -38,7 +38,7 @@
       "rank": 2,
       "playoff_pct": 1.0,
       "bye_pct": 1.0,
-      "avg_wins": 22.1,
+      "avg_wins": 21.8,
       "me": false
     },
     {
@@ -63,7 +63,7 @@
       "losses": 8,
       "status": "clinched",
       "bye_status": "eliminated",
-      "avg_seed": 3.5,
+      "avg_seed": 3.9,
       "fpts": 1655.1,
       "rank": 4,
       "playoff_pct": 1.0,
@@ -78,12 +78,12 @@
       "losses": 8,
       "status": "clinched",
       "bye_status": "eliminated",
-      "avg_seed": 3.5,
+      "avg_seed": 3.1,
       "fpts": 1605.8,
       "rank": 5,
       "playoff_pct": 1.0,
       "bye_pct": 0.0,
-      "avg_wins": 19.6,
+      "avg_wins": 19.9,
       "me": true
     },
     {
@@ -199,12 +199,12 @@
     "losses": 8,
     "status": "clinched",
     "bye_status": "eliminated",
-    "avg_seed": 3.5,
+    "avg_seed": 3.1,
     "fpts": 1605.8,
     "rank": 5,
     "playoff_pct": 1.0,
     "bye_pct": 0.0,
-    "avg_wins": 19.6,
+    "avg_wins": 19.9,
     "me": true
   },
   "remaining": [
@@ -212,17 +212,16 @@
       "week": 14,
       "opponent": "jaywah",
       "opp_rank": 2,
-      "my_proj": 111.9,
+      "my_proj": 125.0,
       "opp_proj": 110.6,
-      "win_pct": 0.552,
+      "win_pct": 0.911,
       "in_progress": true
     }
   ],
   "if_win_all": 1.0,
   "if_lose_all": 1.0,
   "my_seed": {
-    "3": 0.548,
-    "4": 0.45,
-    "5": 0.002
+    "3": 0.906,
+    "4": 0.094
   }
 }
