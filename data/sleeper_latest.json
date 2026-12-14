@@ -143,7 +143,7 @@
         "opponent": "@ GB",
         "kickoff_utc": "2026-12-14T01:20:00+00:00",
         "implied_total": 27.0,
-        "locked": false,
+        "locked": true,
         "xfp": 22.1,
         "usage_trend": -1.2,
         "stat_pts": 24.69,
@@ -168,19 +168,12 @@
         ],
         "stat_adj": 0.15,
         "score_with_stats": 24.6,
-        "weather": {
-          "flags": [],
-          "detail": "7 mph wind (gusts 18), 31\u00b0F",
-          "stadium": "Lambeau Field",
-          "roof": "outdoor",
-          "as_of": "2026-12-14T01:13+00:00",
-          "wind": 7.2,
-          "gust": 17.9,
-          "rain": 0.0,
-          "snow": 0.0,
-          "precip_prob": 0,
-          "temp": 31
+        "live": {
+          "pts": 5.24,
+          "final": false,
+          "left": 18.8
         },
+        "weather": null,
         "vegas": {
           "implied": 27.0,
           "total": 51.5,
@@ -230,7 +223,7 @@
         }
       },
       "empty": false,
-      "locked": false,
+      "locked": true,
       "flag": null
     },
     {
@@ -680,7 +673,7 @@
         "opponent": "vs BUF",
         "kickoff_utc": "2026-12-14T01:20:00+00:00",
         "implied_total": 24.5,
-        "locked": false,
+        "locked": true,
         "xfp": 14.35,
         "usage_trend": 1.5,
         "stat_pts": 15.21,
@@ -705,19 +698,12 @@
         ],
         "stat_adj": 0.121,
         "score_with_stats": 15.21,
-        "weather": {
-          "flags": [],
-          "detail": "7 mph wind (gusts 18), 31\u00b0F",
-          "stadium": "Lambeau Field",
-          "roof": "outdoor",
-          "as_of": "2026-12-14T01:13+00:00",
-          "wind": 7.2,
-          "gust": 17.9,
-          "rain": 0.0,
-          "snow": 0.0,
-          "precip_prob": 0,
-          "temp": 31
+        "live": {
+          "pts": 0.0,
+          "final": false,
+          "left": 11.9
         },
+        "weather": null,
         "vegas": {
           "implied": 24.5,
           "total": 51.5,
@@ -732,15 +718,7 @@
           "move_implied": 1.0,
           "flag": false
         },
-        "practice": {
-          "status": "Limited",
-          "injury": "Ankle",
-          "rest": false,
-          "trail": [
-            "Limited"
-          ],
-          "flag": false
-        },
+        "practice": null,
         "snaps": {
           "last": 73,
           "avg": 78,
@@ -775,7 +753,7 @@
         }
       },
       "empty": false,
-      "locked": false,
+      "locked": true,
       "flag": null
     },
     {
@@ -1013,7 +991,7 @@
         "opponent": "vs BUF",
         "kickoff_utc": "2026-12-14T01:20:00+00:00",
         "implied_total": 24.5,
-        "locked": false,
+        "locked": true,
         "xfp": 16.98,
         "usage_trend": 2.9,
         "stat_pts": 18.0,
@@ -1038,19 +1016,12 @@
         ],
         "stat_adj": -0.03,
         "score_with_stats": 17.99,
-        "weather": {
-          "flags": [],
-          "detail": "7 mph wind (gusts 18), 31\u00b0F",
-          "stadium": "Lambeau Field",
-          "roof": "outdoor",
-          "as_of": "2026-12-14T01:13+00:00",
-          "wind": 7.2,
-          "gust": 17.9,
-          "rain": 0.0,
-          "snow": 0.0,
-          "precip_prob": 0,
-          "temp": 31
+        "live": {
+          "pts": 0.72,
+          "final": false,
+          "left": 16.3
         },
+        "weather": null,
         "vegas": {
           "implied": 24.5,
           "total": 51.5,
@@ -1100,7 +1071,7 @@
         }
       },
       "empty": false,
-      "locked": false,
+      "locked": true,
       "flag": null
     }
   ],
@@ -1182,7 +1153,7 @@
       "opponent": "vs BUF",
       "kickoff_utc": "2026-12-14T01:20:00+00:00",
       "implied_total": 24.5,
-      "locked": false,
+      "locked": true,
       "xfp": 13.59,
       "usage_trend": -13.9,
       "stat_pts": 14.41,
@@ -1207,19 +1178,12 @@
       ],
       "stat_adj": 0.135,
       "score_with_stats": 14.41,
-      "weather": {
-        "flags": [],
-        "detail": "7 mph wind (gusts 18), 31\u00b0F",
-        "stadium": "Lambeau Field",
-        "roof": "outdoor",
-        "as_of": "2026-12-14T01:13+00:00",
-        "wind": 7.2,
-        "gust": 17.9,
-        "rain": 0.0,
-        "snow": 0.0,
-        "precip_prob": 0,
-        "temp": 31
+      "live": {
+        "pts": 0.6,
+        "final": false,
+        "left": 11.2
       },
+      "weather": null,
       "vegas": {
         "implied": 24.5,
         "total": 51.5,
@@ -1234,15 +1198,7 @@
         "move_implied": 1.0,
         "flag": false
       },
-      "practice": {
-        "status": "Limited",
-        "injury": "Finger",
-        "rest": false,
-        "trail": [
-          "Limited"
-        ],
-        "flag": false
-      },
+      "practice": null,
       "snaps": {
         "last": 65,
         "avg": 51,
@@ -1729,7 +1685,7 @@
         "detail": "3 mph wind (gusts 7), 65\u00b0F, 0.12 in rain (85% chance)",
         "stadium": "EverBank Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-14T01:13+00:00",
+        "as_of": "2026-12-14T01:43+00:00",
         "wind": 3.3,
         "gust": 7.4,
         "rain": 0.12,
@@ -2238,7 +2194,7 @@
         "detail": "3 mph wind (gusts 7), 65\u00b0F, 0.12 in rain (85% chance)",
         "stadium": "EverBank Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-14T01:13+00:00",
+        "as_of": "2026-12-14T01:43+00:00",
         "wind": 3.3,
         "gust": 7.4,
         "rain": 0.12,
@@ -3021,7 +2977,7 @@
         "detail": "3 mph wind (gusts 7), 65\u00b0F, 0.12 in rain (85% chance)",
         "stadium": "EverBank Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-14T01:13+00:00",
+        "as_of": "2026-12-14T01:43+00:00",
         "wind": 3.3,
         "gust": 7.4,
         "rain": 0.12,
@@ -4224,7 +4180,7 @@
             "detail": "3 mph wind (gusts 7), 65\u00b0F, 0.12 in rain (85% chance)",
             "stadium": "EverBank Stadium",
             "roof": "outdoor",
-            "as_of": "2026-12-14T01:13+00:00",
+            "as_of": "2026-12-14T01:43+00:00",
             "wind": 3.3,
             "gust": 7.4,
             "rain": 0.12,
@@ -4316,7 +4272,7 @@
             "detail": "3 mph wind (gusts 7), 65\u00b0F, 0.12 in rain (85% chance)",
             "stadium": "EverBank Stadium",
             "roof": "outdoor",
-            "as_of": "2026-12-14T01:13+00:00",
+            "as_of": "2026-12-14T01:43+00:00",
             "wind": 3.3,
             "gust": 7.4,
             "rain": 0.12,
@@ -4950,7 +4906,7 @@
     "blend_weight": 0.5,
     "stats_players": 557,
     "decision_cutoff_utc": "2026-12-13T18:00:00+00:00",
-    "weather_games": 2,
+    "weather_games": 1,
     "weather_flagged": [
       "JAX",
       "PIT"
@@ -4979,7 +4935,7 @@
         "slot": "QB",
         "player_id": "4984",
         "name": "Josh Allen",
-        "locked": false
+        "locked": true
       },
       {
         "slot": "RB",
@@ -5009,7 +4965,7 @@
         "slot": "WR",
         "player_id": "12501",
         "name": "Matthew Golden",
-        "locked": false
+        "locked": true
       },
       {
         "slot": "TE",
@@ -5027,7 +4983,7 @@
         "slot": "SUPER_FLEX",
         "player_id": "6804",
         "name": "Jordan Love",
-        "locked": false
+        "locked": true
       }
     ]
   },
@@ -5044,7 +5000,7 @@
         "slot": "QB",
         "player_id": "4984",
         "name": "Josh Allen",
-        "locked": false
+        "locked": true
       },
       {
         "slot": "RB",
@@ -5074,7 +5030,7 @@
         "slot": "WR",
         "player_id": "12501",
         "name": "Matthew Golden",
-        "locked": false
+        "locked": true
       },
       {
         "slot": "TE",
@@ -5092,7 +5048,7 @@
         "slot": "SUPER_FLEX",
         "player_id": "6804",
         "name": "Jordan Love",
-        "locked": false
+        "locked": true
       }
     ]
   },
@@ -5215,5 +5171,5 @@
       "best": 167.44
     }
   ],
-  "generated_at": "2026-12-14T01:13:23+00:00"
+  "generated_at": "2026-12-14T01:43:34+00:00"
 }
