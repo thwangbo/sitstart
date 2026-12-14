@@ -170,12 +170,12 @@
         "score_with_stats": 24.6,
         "weather": {
           "flags": [],
-          "detail": "6 mph wind (gusts 17), 31\u00b0F",
+          "detail": "7 mph wind (gusts 18), 31\u00b0F",
           "stadium": "Lambeau Field",
           "roof": "outdoor",
-          "as_of": "2026-12-14T00:51+00:00",
-          "wind": 5.9,
-          "gust": 17.0,
+          "as_of": "2026-12-14T01:13+00:00",
+          "wind": 7.2,
+          "gust": 17.9,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 0,
@@ -707,12 +707,12 @@
         "score_with_stats": 15.21,
         "weather": {
           "flags": [],
-          "detail": "6 mph wind (gusts 17), 31\u00b0F",
+          "detail": "7 mph wind (gusts 18), 31\u00b0F",
           "stadium": "Lambeau Field",
           "roof": "outdoor",
-          "as_of": "2026-12-14T00:51+00:00",
-          "wind": 5.9,
-          "gust": 17.0,
+          "as_of": "2026-12-14T01:13+00:00",
+          "wind": 7.2,
+          "gust": 17.9,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 0,
@@ -934,8 +934,8 @@
         "score_with_stats": 16.74,
         "live": {
           "pts": 15.9,
-          "final": false,
-          "left": 0.4
+          "final": true,
+          "left": 0.0
         },
         "weather": null,
         "vegas": {
@@ -1040,12 +1040,12 @@
         "score_with_stats": 17.99,
         "weather": {
           "flags": [],
-          "detail": "6 mph wind (gusts 17), 31\u00b0F",
+          "detail": "7 mph wind (gusts 18), 31\u00b0F",
           "stadium": "Lambeau Field",
           "roof": "outdoor",
-          "as_of": "2026-12-14T00:51+00:00",
-          "wind": 5.9,
-          "gust": 17.0,
+          "as_of": "2026-12-14T01:13+00:00",
+          "wind": 7.2,
+          "gust": 17.9,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 0,
@@ -1209,12 +1209,12 @@
       "score_with_stats": 14.41,
       "weather": {
         "flags": [],
-        "detail": "6 mph wind (gusts 17), 31\u00b0F",
+        "detail": "7 mph wind (gusts 18), 31\u00b0F",
         "stadium": "Lambeau Field",
         "roof": "outdoor",
-        "as_of": "2026-12-14T00:51+00:00",
-        "wind": 5.9,
-        "gust": 17.0,
+        "as_of": "2026-12-14T01:13+00:00",
+        "wind": 7.2,
+        "gust": 17.9,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
@@ -1722,7 +1722,21 @@
       ],
       "stat_adj": -0.15,
       "score_with_stats": 9.95,
-      "weather": null,
+      "weather": {
+        "flags": [
+          "Rain"
+        ],
+        "detail": "3 mph wind (gusts 7), 65\u00b0F, 0.12 in rain (85% chance)",
+        "stadium": "EverBank Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-14T01:13+00:00",
+        "wind": 3.3,
+        "gust": 7.4,
+        "rain": 0.12,
+        "snow": 0.0,
+        "precip_prob": 85,
+        "temp": 65
+      },
       "vegas": {
         "implied": 15.5,
         "total": 37.5,
@@ -1819,8 +1833,8 @@
       "score_with_stats": 8.52,
       "live": {
         "pts": 3.5,
-        "final": false,
-        "left": 0.3
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -2217,7 +2231,21 @@
       ],
       "stat_adj": 0.099,
       "score_with_stats": 8.44,
-      "weather": null,
+      "weather": {
+        "flags": [
+          "Rain"
+        ],
+        "detail": "3 mph wind (gusts 7), 65\u00b0F, 0.12 in rain (85% chance)",
+        "stadium": "EverBank Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-14T01:13+00:00",
+        "wind": 3.3,
+        "gust": 7.4,
+        "rain": 0.12,
+        "snow": 0.0,
+        "precip_prob": 85,
+        "temp": 65
+      },
       "vegas": {
         "implied": 22.0,
         "total": 37.5,
@@ -2314,8 +2342,8 @@
       "score_with_stats": 2.85,
       "live": {
         "pts": 0.0,
-        "final": false,
-        "left": 0.1
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -2514,8 +2542,8 @@
       "score_with_stats": 4.43,
       "live": {
         "pts": 1.7,
-        "final": false,
-        "left": 0.2
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -2986,7 +3014,21 @@
       ],
       "stat_adj": 0.086,
       "score_with_stats": 2.65,
-      "weather": null,
+      "weather": {
+        "flags": [
+          "Rain"
+        ],
+        "detail": "3 mph wind (gusts 7), 65\u00b0F, 0.12 in rain (85% chance)",
+        "stadium": "EverBank Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-14T01:13+00:00",
+        "wind": 3.3,
+        "gust": 7.4,
+        "rain": 0.12,
+        "snow": 0.0,
+        "precip_prob": 85,
+        "temp": 65
+      },
       "vegas": {
         "implied": 15.5,
         "total": 37.5,
@@ -3083,8 +3125,8 @@
       "score_with_stats": 7.26,
       "live": {
         "pts": 11.2,
-        "final": false,
-        "left": 0.2
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -3253,8 +3295,8 @@
       "score_with_stats": 2.29,
       "live": {
         "pts": 2.5,
-        "final": false,
-        "left": 0.1
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -4175,7 +4217,21 @@
           ],
           "stat_adj": -0.139,
           "score_with_stats": 6.61,
-          "weather": null,
+          "weather": {
+            "flags": [
+              "Rain"
+            ],
+            "detail": "3 mph wind (gusts 7), 65\u00b0F, 0.12 in rain (85% chance)",
+            "stadium": "EverBank Stadium",
+            "roof": "outdoor",
+            "as_of": "2026-12-14T01:13+00:00",
+            "wind": 3.3,
+            "gust": 7.4,
+            "rain": 0.12,
+            "snow": 0.0,
+            "precip_prob": 85,
+            "temp": 65
+          },
           "vegas": {
             "implied": 15.5,
             "total": 37.5,
@@ -4253,7 +4309,21 @@
           ],
           "stat_adj": -0.15,
           "score_with_stats": 9.72,
-          "weather": null,
+          "weather": {
+            "flags": [
+              "Rain"
+            ],
+            "detail": "3 mph wind (gusts 7), 65\u00b0F, 0.12 in rain (85% chance)",
+            "stadium": "EverBank Stadium",
+            "roof": "outdoor",
+            "as_of": "2026-12-14T01:13+00:00",
+            "wind": 3.3,
+            "gust": 7.4,
+            "rain": 0.12,
+            "snow": 0.0,
+            "precip_prob": 85,
+            "temp": 65
+          },
           "vegas": {
             "implied": 15.5,
             "total": 37.5,
@@ -4880,8 +4950,11 @@
     "blend_weight": 0.5,
     "stats_players": 557,
     "decision_cutoff_utc": "2026-12-13T18:00:00+00:00",
-    "weather_games": 1,
-    "weather_flagged": [],
+    "weather_games": 2,
+    "weather_flagged": [
+      "JAX",
+      "PIT"
+    ],
     "usage_pages": true,
     "lines_flagged": [
       "CIN",
@@ -5142,5 +5215,5 @@
       "best": 167.44
     }
   ],
-  "generated_at": "2026-12-14T00:51:49+00:00"
+  "generated_at": "2026-12-14T01:13:23+00:00"
 }
