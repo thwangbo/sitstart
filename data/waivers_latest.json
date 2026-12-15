@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T03:47:17+00:00",
+ "generated_at": "2026-12-15T04:17:09+00:00",
  "season": "2026",
  "week": 14,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 91
+  "value": 102
  },
  "adds": [
   {
@@ -47,7 +47,7 @@
    "score": 6.0,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 26,
+   "dynasty": 23,
    "consensus_rank": "RB44",
    "hot": 6,
    "value": 206,
@@ -102,10 +102,10 @@
    "score": 2.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 130,
+   "dynasty": 133,
    "consensus_rank": "WR91",
    "hot": null,
-   "value": 32,
+   "value": 33,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -154,10 +154,10 @@
    "score": 2.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 70,
+   "dynasty": 64,
    "consensus_rank": "TE45",
    "hot": null,
-   "value": 17,
+   "value": 16,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -206,10 +206,10 @@
    "score": 2.1,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 238,
+   "dynasty": 236,
    "consensus_rank": "TE40",
    "hot": null,
-   "value": 60,
+   "value": 59,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -241,6 +241,58 @@
       "bid": 0,
       "runner_up": null,
       "proj": 1.4
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
+   "player_id": "11370",
+   "name": "Chris Brooks",
+   "pos": "RB",
+   "nfl_team": "GB",
+   "age": 26,
+   "injury_status": null,
+   "proj": 2.5,
+   "score": 2.6,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 72,
+   "consensus_rank": "RB59",
+   "hot": null,
+   "value": 18,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 20,
+    "value_capped": false,
+    "contested_share": 0.25,
+    "teams_can_outbid": 5,
+    "examples": [
+     {
+      "name": "Israel Abanikanda",
+      "week": 10,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 2.2
+     },
+     {
+      "name": "Jawhar Jordan",
+      "week": 6,
+      "bid": 15,
+      "runner_up": null,
+      "proj": 2.1
+     },
+     {
+      "name": "George Holani",
+      "week": 9,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 2.8
      }
     ]
    },
@@ -345,58 +397,6 @@
       "bid": 0,
       "runner_up": null,
       "proj": 3.5
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
-   "player_id": "11370",
-   "name": "Chris Brooks",
-   "pos": "RB",
-   "nfl_team": "GB",
-   "age": 26,
-   "injury_status": null,
-   "proj": 2.5,
-   "score": 2.6,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 56,
-   "consensus_rank": "RB59",
-   "hot": null,
-   "value": 14,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 20,
-    "value_capped": false,
-    "contested_share": 0.25,
-    "teams_can_outbid": 5,
-    "examples": [
-     {
-      "name": "Israel Abanikanda",
-      "week": 10,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.2
-     },
-     {
-      "name": "Jawhar Jordan",
-      "week": 6,
-      "bid": 15,
-      "runner_up": null,
-      "proj": 2.1
-     },
-     {
-      "name": "George Holani",
-      "week": 9,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.8
      }
     ]
    },
