@@ -1644,16 +1644,16 @@
       "years_exp": 4,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 9.94,
-      "proj_pts_sleeper_half": 9.95,
+      "proj_pts": 10.2,
+      "proj_pts_sleeper_half": 10.19,
       "consensus_rank": "RB19",
       "expert_pts": 11.64,
-      "score": 10.79,
+      "score": 10.92,
       "bye": false,
       "opponent": "@ JAX",
       "kickoff_utc": "2026-12-15T01:15:00+00:00",
       "implied_total": 16.0,
-      "locked": false,
+      "locked": true,
       "xfp": 10.55,
       "usage_trend": 3.3,
       "stat_pts": 9.14,
@@ -1677,20 +1677,13 @@
         ]
       ],
       "stat_adj": -0.15,
-      "score_with_stats": 9.17,
-      "weather": {
-        "flags": [],
-        "detail": "7 mph wind (gusts 14), 65\u00b0F, 0.03 in rain (80% chance)",
-        "stadium": "EverBank Stadium",
-        "roof": "outdoor",
-        "as_of": "2026-12-14T23:51+00:00",
-        "wind": 6.7,
-        "gust": 13.6,
-        "rain": 0.03,
-        "snow": 0.0,
-        "precip_prob": 80,
-        "temp": 65
+      "score_with_stats": 9.28,
+      "live": {
+        "pts": 0.0,
+        "final": false,
+        "left": 10.8
       },
+      "weather": null,
       "vegas": {
         "implied": 16.0,
         "total": 37.5,
@@ -2054,8 +2047,8 @@
       "proj_pts": 3.93,
       "proj_pts_sleeper_half": 3.92,
       "consensus_rank": "RB50",
-      "expert_pts": 4.42,
-      "score": 4.17,
+      "expert_pts": 4.22,
+      "score": 4.08,
       "bye": false,
       "opponent": "vs CHI",
       "kickoff_utc": "2026-12-13T18:00:00+00:00",
@@ -2084,7 +2077,7 @@
         ]
       ],
       "stat_adj": -0.15,
-      "score_with_stats": 3.54,
+      "score_with_stats": 3.47,
       "live": {
         "pts": 7.0,
         "final": true,
@@ -2151,16 +2144,16 @@
       "years_exp": 0,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 7.95,
-      "proj_pts_sleeper_half": 7.96,
+      "proj_pts": 7.72,
+      "proj_pts_sleeper_half": 7.78,
       "consensus_rank": "WR37",
       "expert_pts": 7.54,
-      "score": 7.75,
+      "score": 7.63,
       "bye": false,
       "opponent": "vs PIT",
       "kickoff_utc": "2026-12-15T01:15:00+00:00",
       "implied_total": 21.5,
-      "locked": false,
+      "locked": true,
       "xfp": 8.41,
       "usage_trend": -0.4,
       "stat_pts": 8.33,
@@ -2183,21 +2176,14 @@
           6.3
         ]
       ],
-      "stat_adj": 0.075,
+      "stat_adj": 0.092,
       "score_with_stats": 8.33,
-      "weather": {
-        "flags": [],
-        "detail": "7 mph wind (gusts 14), 65\u00b0F, 0.03 in rain (80% chance)",
-        "stadium": "EverBank Stadium",
-        "roof": "outdoor",
-        "as_of": "2026-12-14T23:51+00:00",
-        "wind": 6.7,
-        "gust": 13.6,
-        "rain": 0.03,
-        "snow": 0.0,
-        "precip_prob": 80,
-        "temp": 65
+      "live": {
+        "pts": 0.0,
+        "final": false,
+        "left": 7.6
       },
+      "weather": null,
       "vegas": {
         "implied": 21.5,
         "total": 37.5,
@@ -2261,8 +2247,8 @@
       "proj_pts": 0.88,
       "proj_pts_sleeper_half": 0.86,
       "consensus_rank": "WR81",
-      "expert_pts": 3.72,
-      "score": 2.3,
+      "expert_pts": 3.96,
+      "score": 2.42,
       "bye": false,
       "opponent": "@ SEA",
       "kickoff_utc": "2026-12-13T21:25:00+00:00",
@@ -2291,7 +2277,7 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 2.64,
+      "score_with_stats": 2.78,
       "live": {
         "pts": 0.0,
         "final": true,
@@ -2461,8 +2447,8 @@
       "proj_pts": 4.95,
       "proj_pts_sleeper_half": 4.96,
       "consensus_rank": "RB49",
-      "expert_pts": 4.59,
-      "score": 4.77,
+      "expert_pts": 4.42,
+      "score": 4.69,
       "bye": false,
       "opponent": "@ SEA",
       "kickoff_utc": "2026-12-13T21:25:00+00:00",
@@ -2490,7 +2476,7 @@
           0.5
         ]
       ],
-      "stat_adj": -0.071,
+      "stat_adj": -0.055,
       "score_with_stats": 4.43,
       "live": {
         "pts": 1.7,
@@ -2835,8 +2821,8 @@
       "proj_pts": 12.6,
       "proj_pts_sleeper_half": 12.62,
       "consensus_rank": "RB21",
-      "expert_pts": 10.18,
-      "score": 11.39,
+      "expert_pts": 10.93,
+      "score": 11.77,
       "bye": false,
       "opponent": "vs IND",
       "kickoff_utc": "2026-12-13T18:00:00+00:00",
@@ -2865,7 +2851,7 @@
         ]
       ],
       "stat_adj": -0.15,
-      "score_with_stats": 9.68,
+      "score_with_stats": 10.0,
       "live": {
         "pts": 5.6,
         "final": true,
@@ -2932,16 +2918,16 @@
       "years_exp": 2,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 1.29,
-      "proj_pts_sleeper_half": 1.31,
+      "proj_pts": 1.27,
+      "proj_pts_sleeper_half": 1.29,
       "consensus_rank": "WR88",
       "expert_pts": 3.03,
-      "score": 2.16,
+      "score": 2.15,
       "bye": false,
       "opponent": "@ JAX",
       "kickoff_utc": "2026-12-15T01:15:00+00:00",
       "implied_total": 16.0,
-      "locked": false,
+      "locked": true,
       "xfp": 3.1,
       "usage_trend": -3.2,
       "stat_pts": 2.68,
@@ -2965,20 +2951,13 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 2.48,
-      "weather": {
-        "flags": [],
-        "detail": "7 mph wind (gusts 14), 65\u00b0F, 0.03 in rain (80% chance)",
-        "stadium": "EverBank Stadium",
-        "roof": "outdoor",
-        "as_of": "2026-12-14T23:51+00:00",
-        "wind": 6.7,
-        "gust": 13.6,
-        "rain": 0.03,
-        "snow": 0.0,
-        "precip_prob": 80,
-        "temp": 65
+      "score_with_stats": 2.47,
+      "live": {
+        "pts": 0.0,
+        "final": false,
+        "left": 2.1
       },
+      "weather": null,
       "vegas": {
         "implied": 16.0,
         "total": 37.5,
@@ -3290,8 +3269,8 @@
       "proj_pts": 2.77,
       "proj_pts_sleeper_half": 2.8,
       "consensus_rank": "RB55",
-      "expert_pts": 3.87,
-      "score": 3.32,
+      "expert_pts": 3.68,
+      "score": 3.23,
       "bye": false,
       "opponent": "vs HOU",
       "kickoff_utc": "2026-12-13T18:00:00+00:00",
@@ -3320,7 +3299,7 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 3.82,
+      "score_with_stats": 3.71,
       "live": {
         "pts": 3.0,
         "final": true,
@@ -3721,8 +3700,8 @@
           "proj_pts": 9.69,
           "proj_pts_sleeper_half": 9.66,
           "consensus_rank": "RB24",
-          "expert_pts": 9.81,
-          "score": 9.75,
+          "expert_pts": 9.9,
+          "score": 9.79,
           "bye": false,
           "opponent": "@ CAR",
           "kickoff_utc": "2026-12-13T18:00:00+00:00",
@@ -3751,7 +3730,7 @@
             ]
           ],
           "stat_adj": 0.15,
-          "score_with_stats": 11.21,
+          "score_with_stats": 11.26,
           "live": {
             "pts": 13.4,
             "final": true,
@@ -4133,16 +4112,16 @@
           "years_exp": 7,
           "injury_status": null,
           "status": "Active",
-          "proj_pts": 7.25,
-          "proj_pts_sleeper_half": 7.2,
+          "proj_pts": 7.05,
+          "proj_pts_sleeper_half": 7.05,
           "consensus_rank": "WR34",
-          "expert_pts": 8.11,
-          "score": 7.68,
+          "expert_pts": 8.25,
+          "score": 7.65,
           "bye": false,
           "opponent": "@ JAX",
           "kickoff_utc": "2026-12-15T01:15:00+00:00",
           "implied_total": 16.0,
-          "locked": false,
+          "locked": true,
           "xfp": 7.74,
           "usage_trend": -0.7,
           "stat_pts": 6.7,
@@ -4165,21 +4144,14 @@
               10.9
             ]
           ],
-          "stat_adj": -0.128,
+          "stat_adj": -0.124,
           "score_with_stats": 6.7,
-          "weather": {
-            "flags": [],
-            "detail": "7 mph wind (gusts 14), 65\u00b0F, 0.03 in rain (80% chance)",
-            "stadium": "EverBank Stadium",
-            "roof": "outdoor",
-            "as_of": "2026-12-14T23:51+00:00",
-            "wind": 6.7,
-            "gust": 13.6,
-            "rain": 0.03,
-            "snow": 0.0,
-            "precip_prob": 80,
-            "temp": 65
+          "live": {
+            "pts": 0.0,
+            "final": false,
+            "left": 7.6
           },
+          "weather": null,
           "vegas": {
             "implied": 16.0,
             "total": 37.5,
@@ -4206,7 +4178,7 @@
           }
         },
         "empty": false,
-        "locked": false,
+        "locked": true,
         "flag": null
       },
       {
@@ -4223,16 +4195,16 @@
           "years_exp": 8,
           "injury_status": null,
           "status": "Active",
-          "proj_pts": 11.65,
-          "proj_pts_sleeper_half": 11.66,
+          "proj_pts": 11.48,
+          "proj_pts_sleeper_half": 11.51,
           "consensus_rank": "QB28",
-          "expert_pts": 11.65,
-          "score": 11.65,
+          "expert_pts": 11.48,
+          "score": 11.48,
           "bye": false,
           "opponent": "@ JAX",
           "kickoff_utc": "2026-12-15T01:15:00+00:00",
           "implied_total": 16.0,
-          "locked": false,
+          "locked": true,
           "xfp": 8.89,
           "usage_trend": 10.8,
           "stat_pts": 7.7,
@@ -4256,20 +4228,13 @@
             ]
           ],
           "stat_adj": -0.15,
-          "score_with_stats": 9.9,
-          "weather": {
-            "flags": [],
-            "detail": "7 mph wind (gusts 14), 65\u00b0F, 0.03 in rain (80% chance)",
-            "stadium": "EverBank Stadium",
-            "roof": "outdoor",
-            "as_of": "2026-12-14T23:51+00:00",
-            "wind": 6.7,
-            "gust": 13.6,
-            "rain": 0.03,
-            "snow": 0.0,
-            "precip_prob": 80,
-            "temp": 65
+          "score_with_stats": 9.76,
+          "live": {
+            "pts": 0.0,
+            "final": false,
+            "left": 11.4
           },
+          "weather": null,
           "vegas": {
             "implied": 16.0,
             "total": 37.5,
@@ -4296,11 +4261,11 @@
           }
         },
         "empty": false,
-        "locked": false,
+        "locked": true,
         "flag": null
       }
     ],
-    "proj_total": 120.1
+    "proj_total": 119.9
   },
   "league_rosters": [
     {
@@ -4896,7 +4861,7 @@
     "blend_weight": 0.5,
     "stats_players": 557,
     "decision_cutoff_utc": "2026-12-13T18:00:00+00:00",
-    "weather_games": 1,
+    "weather_games": 0,
     "weather_flagged": [],
     "usage_pages": true,
     "lines_flagged": [
@@ -5158,5 +5123,5 @@
       "best": 167.44
     }
   ],
-  "generated_at": "2026-12-14T23:51:31+00:00"
+  "generated_at": "2026-12-15T01:16:39+00:00"
 }
