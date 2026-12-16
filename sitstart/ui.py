@@ -1,8 +1,8 @@
-"""Shared look for every page: theme (light and dark), header, bottom tab bar.
+"""Shared look for every page: theme, header, bottom tab bar.
 
-Design: "Today feed" home with the Pressbox lineup table, approved Nov 24 (canvas
-"Sit/Start UI prototypes", Recommended row). Phone first; on a desktop the same
-column is centered. Dark mode follows the phone or browser setting.
+Design: "Asst GM" in the Clubhouse style, approved Dec 16 (canvas "Sit/Start UI prototypes",
+Asst GM page). Dark theme, Barlow (bundled, SIL Open Font License), colored position pills.
+Phone first; on a desktop the same column is centered.
 """
 
 from __future__ import annotations
@@ -13,111 +13,154 @@ from html import escape
 from . import pwa
 from .schedule import utc_to_pacific
 
-FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
-         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700'
-         '&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">')
+APP_NAME = "Asst GM"
+FONT_WEIGHTS = (400, 500, 600, 700, 800)
+FONTS = ('<link rel="preload" href="fonts/barlow-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>'
+         '<style>' + "".join(
+             f"@font-face{{font-family:Barlow;font-style:normal;font-weight:{w};font-display:swap;"
+             f"src:url(fonts/barlow-latin-{w}-normal.woff2) format('woff2')}}" for w in FONT_WEIGHTS) + '</style>')
 
-LIGHT = ("--bg:#F6F5F1;--card:#FFFFFF;--nav:#FFFFFF;--ink:#16181D;--body:#3D424A;--sub:#5B6068;--line:#E4E1D9;"
-         "--line2:#DAD7CF;--rule:#F1EFE9;--track:#EDEBE5;--good:#1F7A4D;--warn:#8A4B06;--bad:#A8320C;--blue:#2B4FB0;"
-         "--hero:#1F7A4D;--hero2:#8A4B06;--okbg:#E3F1E8;--okfg:#14583A;--warnbg:#F7EBDD;--warnfg:#6B3A05")
-DARK = ("--bg:#0E1116;--card:#161B22;--nav:#11161D;--ink:#E6EDF3;--body:#C2CAD4;--sub:#9AA4B2;--line:#222A35;"
-        "--line2:#2E3846;--rule:#1E252F;--track:#222A35;--good:#5CC98E;--warn:#F0A04B;--bad:#FF8A70;--blue:#8AB4FF;"
-        "--hero:#1B5E3C;--hero2:#7A4206;--okbg:#12301F;--okfg:#8FE3B5;--warnbg:#33240F;--warnfg:#F5C27A")
+THEME = ("--bg:#141A24;--card:#1D2532;--card2:#222B3A;--nav:#0F141C;--ink:#F2F4F8;--body:#C7CEDA;--sub:#9AA4B5;"
+         "--muted:#7F8A9C;--line:#263042;--line2:#2E3846;--rule:#263042;--track:#3A4458;--good:#6FD597;--warn:#F2BC6B;"
+         "--bad:#F48A8A;--blue:#6DB6EE;--hero:#1B3A2C;--hero2:#3A2E1B;--okbg:#1B3A2C;--okfg:#DDF5E6;--oksub:#A9D9BC;"
+         "--warnbg:#3A2E1B;--warnfg:#F6E2BF;--onpill:#10151E")
+# Position pills: the slot's color (FLX and SF have their own)
+POS_COLORS = {"QB": "#EC8AA8", "RB": "#5ED0B0", "WR": "#6DB6EE", "TE": "#F3AE6B", "FLX": "#A99BEA", "SF": "#EC8AA8",
+              "K": "#C7CEDA", "DEF": "#C7CEDA", "BN": "#C7CEDA"}
+FONT = "Barlow,system-ui,-apple-system,Segoe UI,Roboto,sans-serif"
 
 CSS = f"""
-:root{{{LIGHT};color-scheme:light dark}}
-@media (prefers-color-scheme:dark){{:root{{{DARK}}}}}
+:root{{{THEME};color-scheme:dark}}
 *{{box-sizing:border-box}}
-body{{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-text-size-adjust:100%}}
-a{{color:var(--good)}}
-.wrap{{max-width:720px;margin:0 auto;padding:20px 18px calc(96px + env(safe-area-inset-bottom))}}
-.top{{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}}
-.eyebrow{{font-size:13px;color:var(--sub)}}
-h1{{font-family:'Space Grotesk',Inter,sans-serif;font-size:24px;font-weight:700;margin:2px 0 0;line-height:1.15}}
-h2{{font-family:'Space Grotesk',Inter,sans-serif;font-size:18px;font-weight:600;margin:0}}
-.reload{{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line2);background:var(--card);color:var(--ink);
-font:500 13px Inter,sans-serif;display:flex;align-items:center;gap:6px;cursor:pointer;white-space:nowrap}}
-.reload .stale{{color:var(--bad);font-weight:600}}
-.stack{{display:flex;flex-direction:column;gap:14px}}
-.card{{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}}
-.card.flush{{padding:4px 14px}}
+body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 {FONT};-webkit-text-size-adjust:100%}}
+button{{font-family:inherit}}
+a{{color:var(--blue)}}
+.wrap{{max-width:720px;margin:0 auto;padding:14px 12px calc(96px + env(safe-area-inset-bottom))}}
+.top{{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 4px 12px}}
+.eyebrow{{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}}
+.eyebrow a{{text-transform:none;letter-spacing:0;font-size:14px;color:var(--sub);text-decoration:none}}
+.brand{{color:var(--ink);font-weight:800;letter-spacing:.01em;text-transform:none}}
+h1{{font-size:26px;font-weight:800;margin:0;line-height:1.15}}
+h2{{font-size:17px;font-weight:700;margin:0}}
+.reload{{min-height:40px;padding:0 14px;border-radius:999px;border:none;background:var(--card2);color:var(--ink);
+font:600 13px {FONT};display:flex;align-items:center;gap:6px;cursor:pointer;white-space:nowrap}}
+.reload .stale{{color:var(--bad);font-weight:700}}
+.stack{{display:flex;flex-direction:column;gap:12px}}
+.card{{background:var(--card);border-radius:18px;padding:16px}}
+.card.flush{{padding:4px 16px}}
 a.card{{display:block;text-decoration:none;color:var(--ink)}}
-.label{{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}}
-.label.good{{color:var(--good)}}.label.warn{{color:var(--warn)}}.label.blue{{color:var(--blue)}}.label.sub{{color:var(--sub)}}
-.section{{font-size:13px;font-weight:600;color:var(--sub);letter-spacing:.04em;text-transform:uppercase;margin:6px 0 -4px}}
+.label{{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}}
+.label.good{{color:var(--good)}}.label.warn{{color:var(--warn)}}.label.blue{{color:var(--blue)}}.label.sub{{color:var(--muted)}}
+.label.bad{{color:var(--bad)}}
+.section{{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.05em;text-transform:uppercase;margin:6px 4px -2px}}
 .row{{display:flex;justify-content:space-between;align-items:baseline;gap:10px}}
-.title{{font-family:'Space Grotesk',Inter,sans-serif;font-size:19px;font-weight:600;margin:4px 0}}
+.title{{font-size:19px;font-weight:700;margin:4px 0;line-height:1.25}}
 .body{{font-size:14px;color:var(--body);line-height:1.4}}
-.sub{{color:var(--sub);font-size:13px}}.small{{font-size:12px}}
+.sub{{color:var(--sub);font-size:13px}}.small{{font-size:12.5px}}
 .gain{{color:var(--good);font-weight:700;font-variant-numeric:tabular-nums}}
 .num{{font-variant-numeric:tabular-nums}}
-.hero{{display:block;text-decoration:none;background:var(--hero);color:#fff;border-radius:18px;padding:16px 18px}}
-.hero.act{{background:var(--hero2)}}
-.hero .h-top{{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;letter-spacing:.02em}}
-.hero .h-msg{{font-family:'Space Grotesk',Inter,sans-serif;font-size:22px;font-weight:600;line-height:1.2;margin:10px 0 12px}}
-.hero .moves{{font-size:15px;margin:-4px 0 12px;line-height:1.5}}
-.score3{{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end}}
-.score3 .nm{{font-size:12px;color:var(--sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
-.score3 .big{{font-family:'Space Grotesk',Inter,sans-serif;font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}}
-.score3 .mid{{display:flex;flex-direction:column;align-items:center;gap:2px;padding-bottom:6px}}
-.score3 .mid b{{font-family:'Space Grotesk',Inter,sans-serif;font-size:15px}}
-.score3 .r{{text-align:right}}
-.hero .score3{{border-top:1px solid rgba(255,255,255,.25);padding-top:10px}}
-.hero .score3 .nm,.hero .score3 .mid span{{color:#fff;opacity:.85}}
-.card .score3 .me{{color:var(--good)}}.card .score3 .mid b{{color:var(--good)}}.card .score3 .mid b.behind{{color:var(--bad)}}
-.strip{{display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;font-size:14px;font-weight:600}}
-.strip.ok{{background:var(--okbg);color:var(--okfg)}}.strip.warn{{background:var(--warnbg);color:var(--warnfg)}}
+.go{{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;padding:8px 16px;background:var(--card);
+border-radius:14px;text-decoration:none;color:var(--ink)}}
+.go>span{{display:flex;flex-direction:column;min-width:0}}.go b{{font-size:15px;font-weight:600}}
+.go .sub{{font-size:12.5px}}.go svg{{color:var(--sub);flex-shrink:0}}
+.banner{{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:14px;min-height:48px;text-decoration:none;
+background:var(--okbg);color:var(--okfg)}}
+.banner svg{{flex-shrink:0}}.banner>span{{flex-grow:1;display:flex;flex-direction:column;gap:2px;min-width:0}}
+.banner b{{font-size:15px;font-weight:600}}.banner .bs{{font-size:12.5px;color:var(--oksub)}}
+.banner.ok>svg:first-child{{color:var(--good)}}
+.banner.act{{background:var(--warnbg);color:var(--warnfg)}}.banner.act .bs{{color:var(--warnfg);opacity:.85}}
+.banner.act>svg:first-child{{color:var(--warn)}}
+.banner .moves{{font-size:14px;line-height:1.5;margin-top:2px}}
+.mx{{display:flex;flex-direction:column;gap:10px}}
+.mx-n{{display:flex;justify-content:space-between;gap:8px}}
+.mx-n span{{max-width:calc(50% - 4px);font-size:13.5px;font-weight:600;color:var(--body);line-height:18px;white-space:nowrap;
+overflow:hidden;text-overflow:ellipsis}}
+.mx-n span:last-child{{text-align:right}}.mx-n i{{font-style:normal;color:var(--muted)}}
+.mx-s{{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);column-gap:10px;align-items:center;margin-top:-8px}}
+.mx-s b{{font-size:32px;font-weight:800;line-height:36px;font-variant-numeric:tabular-nums}}.mx-s b:last-child{{text-align:right}}
+.mx-s b.me{{color:var(--good)}}.mx-s b.lv{{color:var(--blue)}}
+.vs{{font-size:12px;font-weight:700;color:var(--onpill);background:var(--ink);border-radius:999px;padding:4px 9px}}
+.wbar{{display:flex;height:8px;border-radius:999px;overflow:hidden;gap:2px}}.wbar i{{background:var(--good)}}
+.wbar u{{flex-grow:1;background:var(--track)}}
+.mx-c{{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;font-weight:600;color:var(--sub)}}
+.mx-c .good{{color:var(--good)}}.mx-c .bad{{color:var(--bad)}}
+.strip{{display:flex;align-items:center;gap:8px;padding:12px 14px;border-radius:14px;font-size:15px;font-weight:600}}
+.strip.ok{{background:var(--okbg);color:var(--okfg)}}.strip.ok svg{{color:var(--good)}}
+.strip.warn{{background:var(--warnbg);color:var(--warnfg)}}.strip.warn svg{{color:var(--warn)}}
 .note{{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:var(--warnbg);color:var(--warnfg);font-size:14px;line-height:1.4}}
-.tag{{display:inline-block;font-size:11px;font-weight:600;padding:1px 7px;border-radius:999px;border:1px solid currentColor;
-white-space:nowrap;vertical-align:1px}}
-.sc .lv{{color:var(--blue)}}.sc .lvs{{font-size:11px;color:var(--sub);text-align:right;letter-spacing:.04em;text-transform:uppercase}}
+.tag{{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;border:1px solid currentColor;
+white-space:nowrap;vertical-align:1px;line-height:1.4}}
 .mu{{font-weight:600;white-space:nowrap}}.mu.good{{color:var(--good)}}.mu.ok{{color:var(--warn)}}.mu.bad{{color:var(--bad)}}.mu.mid{{color:var(--sub);font-weight:500}}
+.vg{{color:var(--sub);white-space:nowrap}}.vg b{{font-weight:700}}.vg b.good{{color:var(--good)}}.vg b.bad{{color:var(--bad)}}.vg b.mid{{color:var(--ink)}}
 .tag.bad{{color:var(--bad)}}.tag.warn{{color:var(--warn)}}.tag.muted{{color:var(--sub)}}.tag.good{{color:var(--good)}}.tag.blue{{color:var(--blue)}}
-.lbl-rebuilder{{color:var(--warn);font-weight:600}}.lbl-middle{{color:var(--blue);font-weight:600}}.lbl-contender{{color:var(--sub);font-weight:600}}
-.grid5{{display:grid;grid-template-columns:34px minmax(0,1fr) 40px 40px 50px;gap:6px;align-items:center}}
-.thead{{padding:8px 0 6px;font-size:11px;font-weight:600;color:var(--sub);border-bottom:1px solid var(--line)}}
-.trow{{padding:7px 0;border-bottom:1px solid var(--rule);font-variant-numeric:tabular-nums}}
-.trow:last-child{{border-bottom:none}}
-.trow .slot{{font-size:11px;font-weight:600;color:var(--sub)}}
-.pn{{font-size:14px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
-.meta{{font-size:11px;color:var(--sub)}}
+.lbl-rebuilder{{color:var(--blue);font-weight:600}}.lbl-middle{{color:var(--sub);font-weight:600}}.lbl-contender{{color:var(--warn);font-weight:600}}
+.pos{{width:38px;height:30px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;
+font-size:13px;font-weight:700;color:var(--onpill);background:#C7CEDA}}
+.pos.sm{{width:34px;height:26px;font-size:12px;border-radius:8px}}
+{"".join(f".pos.p-{k}{{background:{v}}}" for k, v in POS_COLORS.items())}
+.list{{background:var(--card);border-radius:18px;overflow:hidden}}
+.lh{{display:flex;justify-content:space-between;align-items:flex-end;padding:12px 14px 8px}}
+.lh .sh{{display:flex;flex-direction:column;align-items:flex-end;gap:1px;font-size:10.5px;color:var(--muted)}}
+.lh .sh b{{font-size:11px;font-weight:700;letter-spacing:.05em}}
+.pr{{display:flex;align-items:center;gap:12px;min-height:64px;padding:10px 14px;border-top:1px solid var(--line);
+text-decoration:none;color:var(--ink)}}
+.pm{{flex-grow:1;display:flex;flex-direction:column;gap:2px;min-width:0}}
+.l1{{display:flex;align-items:center;gap:6px;min-height:21px;white-space:nowrap;min-width:0}}
+.pn{{font-size:16px;font-weight:600;line-height:21px;overflow:hidden;text-overflow:ellipsis;min-width:0}}
+.tm{{font-size:12px;font-weight:500;color:var(--sub)}}
+.l2{{font-size:12.5px;color:var(--sub);line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.ps{{display:flex;flex-direction:column;align-items:flex-end;gap:2px;flex-shrink:0;font-variant-numeric:tabular-nums}}
+.ps b{{font-size:18px;font-weight:700;line-height:21px}}.ps span{{font-size:12px;color:var(--sub);line-height:18px}}
+.ps b.lv{{color:var(--blue)}}.ps span.lvs{{letter-spacing:.04em;text-transform:uppercase;font-size:11px}}
+.ltot{{display:flex;justify-content:space-between;align-items:center;min-height:52px;padding:0 14px;border-top:1px solid var(--line)}}
+.ltot span{{font-size:15px;font-weight:600}}.ltot b{{font-size:18px;font-weight:800;font-variant-numeric:tabular-nums}}
+.meta{{font-size:12px;color:var(--sub)}}
 .r{{text-align:right}}.c3{{font-size:13px;color:var(--body)}}
-.sc{{display:flex;flex-direction:column;align-items:flex-end;gap:3px}}.sc b{{font-size:14px}}
-.bar{{width:40px;height:3px;background:var(--track);border-radius:2px;overflow:hidden}}.bar i{{display:block;height:3px;background:var(--good)}}
+.thead{{padding:10px 0 6px;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.04em;border-bottom:1px solid var(--line)}}
+.trow{{padding:9px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}}
+.trow:last-child{{border-bottom:none}}
 .chips{{display:flex;gap:6px;flex-wrap:wrap}}
-.chip{{min-height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--line2);background:var(--card);color:var(--ink);
-font:500 13px Inter,sans-serif;cursor:pointer}}
-.chip[aria-pressed=true]{{background:var(--hero);border-color:var(--hero);color:#fff;font-weight:600}}
-details.item{{border-bottom:1px solid var(--rule)}}details.item:last-of-type{{border-bottom:none}}
-details.item>summary{{list-style:none;cursor:pointer;padding:11px 0;display:flex;flex-direction:column;gap:4px}}
+.chip{{min-height:36px;padding:0 14px;border-radius:999px;border:none;background:var(--card2);color:var(--ink);
+font:600 13px {FONT};cursor:pointer}}
+.chip[aria-pressed=true]{{background:var(--ink);color:var(--onpill)}}
+.oc{{display:inline-block;font-size:12.5px;font-weight:600;background:var(--card2);border-radius:999px;padding:6px 10px}}
+details.item{{border-bottom:1px solid var(--line)}}details.item:last-of-type{{border-bottom:none}}
+details.item>summary{{list-style:none;cursor:pointer;padding:12px 0;display:flex;flex-direction:column;gap:4px}}
 details.item>summary::-webkit-details-marker{{display:none}}
-details.item>summary .pname{{font-size:15px;font-weight:600}}
+details.item>summary .pname{{font-size:16px;font-weight:600}}
 details.item[open]>summary{{padding-bottom:6px}}
 .more{{padding:2px 0 14px;display:flex;flex-direction:column;gap:10px}}
 .lines{{display:flex;flex-direction:column;gap:6px}}
 .lines .row{{font-size:14px}}
 .vbar{{height:8px;border-radius:999px;background:var(--track);overflow:hidden}}.vbar i{{display:block;height:8px;background:var(--good)}}
-.twisty{{color:var(--sub);font-size:12px}}
+.twisty{{color:var(--sub);font-size:13px;font-weight:600}}
 details[open] .twisty .o{{display:none}}details:not([open]) .twisty .c{{display:none}}
-details.fold{{background:var(--card);border:1px solid var(--line);border-radius:16px}}
-details.fold>summary{{list-style:none;cursor:pointer;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px}}
+details.fold{{background:var(--card);border-radius:14px}}
+details.fold>summary{{list-style:none;cursor:pointer;padding:14px 16px;min-height:52px;display:flex;justify-content:space-between;align-items:center;gap:8px}}
 details.fold>summary::-webkit-details-marker{{display:none}}
+details.fold>summary h2{{font-size:15px;font-weight:600}}
 details.fold>.in{{padding:0 16px 14px}}
+details.fold>.in>.list{{margin:0 -16px;border-radius:0;background:none}}
 table.plain{{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}}
-table.plain td{{padding:6px 4px;border-top:1px solid var(--rule)}}table.plain tr:first-child td{{border-top:none}}
-table.plain .h td{{color:var(--sub);font-size:11px;font-weight:600}}table.plain td.r{{text-align:right;white-space:nowrap}}
-table.plain tr.bt td{{color:var(--sub)}}table.plain tr.me td{{background:var(--okbg)}}table.plain tr.tot td{{font-weight:700;border-top:2px solid var(--line)}}
-.wx{{display:inline-flex;align-items:center;justify-content:center;width:22px;height:18px;border-radius:999px;
-border:1px solid var(--blue);color:var(--blue);vertical-align:-4px;box-sizing:border-box}}
-.wx.strong{{background:var(--blue);color:var(--card)}}.wx.roof{{border-color:transparent;color:var(--sub);width:16px}}
-.foot{{font-size:12px;color:var(--sub);line-height:1.5;margin-top:4px}}
-nav.tabs{{position:fixed;left:0;right:0;bottom:0;background:var(--nav);border-top:1px solid var(--line);z-index:5;
-padding:6px 4px calc(8px + env(safe-area-inset-bottom))}}
+table.plain td{{padding:7px 4px;border-top:1px solid var(--line)}}table.plain tr:first-child td{{border-top:none}}
+table.plain .h td{{color:var(--muted);font-size:11px;font-weight:700}}table.plain td.r{{text-align:right;white-space:nowrap}}
+table.plain tr.bt td{{color:var(--sub)}}table.plain tr.me td{{background:var(--okbg)}}table.plain tr.tot td{{font-weight:700;border-top:2px solid var(--line2)}}
+.tiles{{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
+.tile{{background:var(--card2);border-radius:12px;padding:10px;display:flex;flex-direction:column;min-width:0}}
+.tile .k{{font-size:12px;color:var(--sub)}}.tile .v{{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums}}
+.tile .v.good{{color:var(--good)}}.tile .s{{font-size:11px;color:var(--sub)}}
+.wx{{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:999px;flex-shrink:0;
+border:1.5px solid var(--blue);color:var(--blue);vertical-align:-4px;box-sizing:border-box}}
+.wx.strong{{background:var(--blue);color:var(--onpill)}}.wx.roof{{border-color:transparent;color:var(--sub);width:16px}}
+.wx.big{{width:26px;height:26px}}
+.foot{{font-size:12px;color:var(--muted);line-height:1.5;margin:4px 4px 0}}
+.foot a{{color:var(--sub)}}
+nav.tabs{{position:fixed;left:0;right:0;bottom:0;background:var(--nav);border-top:1px solid var(--card2);z-index:5;
+padding:4px 4px calc(6px + env(safe-area-inset-bottom))}}
 nav.tabs .in{{max-width:720px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}}
-nav.tabs a{{text-decoration:none;color:var(--sub);display:flex;flex-direction:column;align-items:center;justify-content:center;
-gap:3px;min-height:48px;font-size:12px}}
-nav.tabs a[aria-current=page]{{color:var(--good);font-weight:600}}
+nav.tabs a{{text-decoration:none;color:var(--muted);display:flex;flex-direction:column;align-items:center;justify-content:center;
+gap:3px;min-height:56px;font-size:11.5px;font-weight:500}}
+nav.tabs a[aria-current=page]{{color:var(--ink);font-weight:700}}
 @media (min-width:760px){{.wrap{{padding-top:28px}}}}
 """
 
@@ -134,6 +177,8 @@ ICONS = {
     "snow": '<path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"></path><path d="M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"></path>',
     "roof": '<path d="M3 18a9 9 0 0 1 18 0z"></path><path d="M3 18h18"></path>',
     "chev": '<path d="M6 9l6 6 6-6"></path>',
+    "chevr": '<path d="M9 6l6 6-6 6"></path>',
+    "clock": '<circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path>',
     "okc": '<circle cx="12" cy="12" r="10"></circle><path d="M8 12.5l2.5 2.5L16 9.5"></path>',
     "dash": '<circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path>',
     "tri": '<path d="M12 3l10 18H2z"></path><path d="M12 10v4"></path><path d="M12 17.5v.5"></path>',
@@ -171,7 +216,7 @@ WX_ICON = {"Windy": ("wind", False), "High wind": ("wind", True), "Rain": ("rain
            "Heavy rain": ("rain", True), "Snow": ("snow", False), "Heavy snow": ("snow", True)}
 
 
-def weather_icons(wx: dict | None) -> str:
+def weather_icons(wx: dict | None, big: bool = False) -> str:
     """Icon-only weather flags: outline = flag, filled = strong. The label and forecast are in
     the tooltip and screen-reader text; the Weather card on Lineup spells them out."""
     if not wx or not wx.get("flags"):
@@ -180,12 +225,22 @@ def weather_icons(wx: dict | None) -> str:
     for f in wx["flags"]:
         name, strong = WX_ICON.get(f, ("wind", False))
         label = escape(f"{f}: {wx.get('detail') or ''}".strip(": "))
-        out.append(f'<span class="wx{" strong" if strong else ""}" role="img" aria-label="{label}" title="{label}">'
-                   f'{icon(name, 12, 2.4)}</span>')
+        out.append(f'<span class="wx{" strong" if strong else ""}{" big" if big else ""}" role="img" aria-label="{label}" '
+                   f'title="{label}">{icon(name, 16 if big else 11, 2.4)}</span>')
     if wx.get("roof") == "retractable":
         out.append(f'<span class="wx roof" role="img" aria-label="Retractable roof: may close" '
                    f'title="Retractable roof: may close">{icon("roof", 12, 2.2)}</span>')
     return " ".join(out)
+
+
+SLOT_PILL = {"SUPER_FLEX": "SF", "FLEX": "FLX", "REC_FLEX": "FLX", "WRRB_FLEX": "FLX", "IDP_FLEX": "IDP"}
+
+
+def pill(label: str, small: bool = False, color_key: str | None = None) -> str:
+    """Colored position bubble. label = what it says (QB, FLX, BN...); color_key picks the color if different."""
+    key = color_key or label
+    return (f'<span class="pos{" sm" if small else ""} p-{escape(key if key in POS_COLORS else "BN")}">'
+            f'{escape(label)}</span>')
 
 
 def tabs(active: str) -> str:
@@ -195,8 +250,9 @@ def tabs(active: str) -> str:
     return f'<nav class="tabs" aria-label="Main"><div class="in">{links}</div></nav>'
 
 
-def header(eyebrow: str, title: str, generated_at: str | None) -> str:
-    return (f'<div class="top"><div><div class="eyebrow">{eyebrow}</div><h1>{title}</h1></div>'
+def header(eyebrow: str, title: str, generated_at: str | None, brand: bool = True) -> str:
+    eb = f'<span class="brand">{APP_NAME}</span> · {eyebrow}' if brand else eyebrow
+    return (f'<div class="top"><div><div class="eyebrow">{eb}</div><h1>{title}</h1></div>'
             f'<button id="reload" class="reload" type="button" aria-label="Reload data">{icon("reload", 16)}'
             f'<span id="age" data-ts="{escape(generated_at or "")}"></span></button></div>')
 
@@ -208,13 +264,13 @@ def footer(extra: str = "") -> str:
 
 
 def page(title: str, active: str, eyebrow: str, heading: str, generated_at: str | None, body: str,
-         extra_css: str = "", script: str = "") -> str:
+         extra_css: str = "", script: str = "", brand: bool = True) -> str:
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark"><title>{title}</title>{pwa.HEAD}{FONTS}
+<meta name="color-scheme" content="dark"><title>{title} · {APP_NAME}</title>{pwa.HEAD}{FONTS}
 <style>{CSS}{extra_css}</style></head><body>
 <main class="wrap">
-{header(eyebrow, heading, generated_at)}
+{header(eyebrow, heading, generated_at, brand)}
 {body}
 </main>
 {tabs(active)}

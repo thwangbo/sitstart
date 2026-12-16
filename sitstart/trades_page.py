@@ -5,6 +5,7 @@ from __future__ import annotations
 from html import escape
 
 from . import ui
+from .ui import icon, pill
 
 LABEL_WORDS = {"rebuilder": "rebuilding", "middle": "in between", "contender": "contending"}
 
@@ -161,58 +162,86 @@ def _swing_rows(items: list[dict]) -> str:
     return "".join(out)
 
 
+SHOW_FIRST = 3
+
+
 def _target_items(targets: list[dict]) -> str:
     out = []
     for i, t in enumerate(targets, 1):
         o = t["offer"]
         give = sum(a["value"] for a in o["assets"])
-        ppg = ""
-        if isinstance(t.get("ppg"), (int, float)):
-            rep_ppg = [p for p in t.get("replaces_ppg") or [] if isinstance(p, (int, float))]
-            ppg = f'{t["ppg"]:.1f} pts/game' + (
-                f' vs {rep_ppg[0]:.1f} for {escape(t["replaces"][0])}' if rep_ppg and t.get("replaces") else "")
-        replaces = f'Replaces {escape(", ".join(t["replaces"]))}.' if t.get("replaces") else ""
+        rep_ppg = [p for p in t.get("replaces_ppg") or [] if isinstance(p, (int, float))]
+        if t.get("replaces"):
+            replaces = (f'Replaces {escape(t["replaces"][0])}, {rep_ppg[0]:.1f} pts/game. ' if rep_ppg
+                        else f'Replaces {escape(", ".join(t["replaces"]))}. ')
+        else:
+            replaces = ""
+        has_ppg = isinstance(t.get("ppg"), (int, float))
+        right = (f'<span class="ps"><b class="gain">{t["ppg"]:.1f}</b><span>pts/game</span></span>' if has_ppg else
+                 f'<span class="ps"><b class="gain">+{_fmt(t["gain"])}</b><span>lineup value</span></span>')
         trend = t.get("trend")
         trend_s = f' ({trend:+,} in 30 days)' if isinstance(trend, (int, float)) and abs(trend) >= 100 else ""
         alt = t.get("alt_offer")
+        chips = "".join(f'<span class="oc">{escape(a["label"])}' + (f' ({escape(a["injury_status"])})' if a.get("injury_status") else "")
+                        + '</span>' for a in o["assets"])
+        extra = " extra" if i > SHOW_FIRST else ""
         out.append(
-            f'<details class="item" id="t{i}" data-label="{escape(t["owner_label"])}" data-pos="{escape(t["pos"] or "")}">'
-            f'<summary><div class="row"><span><span class="pname">{escape(t["name"])}</span>{_inj(t.get("injury_status"))} '
-            f'<span class="sub small">{escape(t["pos"] or "")} · {_age(t["age"])} · {escape(t.get("nfl_team") or "FA")}</span></span>'
-            f'<span class="gain">+{_fmt(t["gain"])}</span></div>'
-            f'<div class="row sub small"><span>{escape(t["owner"])} · {_tag(t["owner_label"])}</span>'
-            f'<span>value {_fmt(t["value"])}</span></div>'
-            f'<div class="row body"><span>Give: {_short(o["assets"])}</span>'
-            f'<span class="sub" style="white-space:nowrap">{o["ratio"]:.0%}</span></div></summary>'
-            f'<div class="more"><div class="body">{escape(t["why"])}. {replaces}</div>'
-            + (f'<div class="sub small">{ppg}</div>' if ppg else "")
-            + f'<div><span class="label sub">Suggested offer · {o["ratio"]:.0%} of his value</span>'
-            f'<div class="lines" style="margin-top:6px">{_lines(o["assets"])}</div></div>'
+            f'<details class="tc{extra}" id="t{i}" data-label="{escape(t["owner_label"])}" data-pos="{escape(t["pos"] or "")}"'
+            f'{" hidden" if extra else ""}><summary>'
+            f'<div class="pick">{pill(t["pos"] or "BN")}<span class="pm"><span class="nm"><b>{escape(t["name"])}</b> '
+            f'<span class="tm">{escape(t.get("nfl_team") or "FA")} · {_age(t["age"])}</span>{_inj(t.get("injury_status"))}</span>'
+            f'<span class="sub small">from {escape(t["owner"].strip())} · {_tag(t["owner_label"])}</span></span>{right}</div>'
+            f'<div class="body">{replaces}{escape(t["why"].replace(t["owner"], t["owner"].strip()))}.</div>'
+            f'<div class="offer"><span class="label">Offer · {o["ratio"]:.0%} of his value</span><div class="chips">{chips}</div></div>'
+            f'</summary>'
+            f'<div class="more"><div class="row body"><span>Lineup gain</span><span class="gain">+{_fmt(t["gain"])}</span></div>'
+            f'<div class="lines">{_lines(o["assets"])}</div>'
             f'{_value_bar(give, t["value"])}'
             f'<div class="sub small">Market value {_fmt(t["value"])}{trend_s}</div>{_sources(t)}{_reuse(t)}'
             + (f'<div class="sub small">Alternate offer: {_short(alt["assets"])} ({alt["ratio"]:.0%}).</div>'
                if alt and not t.get("shared") else "")
-            + '</div></details>')
+            + '<div class="sub small tap">Tap to close</div></div></details>')
     return "".join(out)
 
 
 FILTER_JS = """<script>
 (function () {
   var chips = document.querySelectorAll('.chip[data-f]');
-  function apply(f) {
-    var shown = 0;
-    document.querySelectorAll('#targets details.item').forEach(function (d) {
+  var all = document.getElementById('t-all');
+  function apply(f, showAll) {
+    var shown = 0, n = 0;
+    document.querySelectorAll('#targets details.tc').forEach(function (d) {
       var ok = f === 'all' || d.getAttribute('data-label') === f || d.getAttribute('data-pos') === f;
-      d.hidden = !ok; if (ok) shown++;
+      var vis = ok && (showAll || f !== 'all' || !d.classList.contains('extra'));
+      d.hidden = !vis; if (vis) shown++; if (ok) n++;
     });
     var empty = document.getElementById('t-empty'); if (empty) empty.hidden = shown > 0;
+    if (all) all.hidden = shown >= n;
     chips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-f') === f ? 'true' : 'false'); });
   }
-  chips.forEach(function (c) { c.addEventListener('click', function () { apply(c.getAttribute('data-f')); }); });
+  chips.forEach(function (c) { c.addEventListener('click', function () { apply(c.getAttribute('data-f'), false); }); });
+  if (all) all.addEventListener('click', function () { apply('all', true); });
   var h = location.hash && document.getElementById(location.hash.slice(1));
-  if (h && h.tagName === 'DETAILS') { h.open = true; }
+  if (h && h.tagName === 'DETAILS') { if (h.hidden) apply('all', true); h.open = true; }
 })();
 </script>"""
+
+TRADES_CSS = """
+.tc{background:var(--card);border-radius:18px;padding:14px 16px}
+.tc>summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:10px}.tc>summary::-webkit-details-marker{display:none}
+.tc .more{padding:12px 0 0;border-top:1px solid var(--line);margin-top:12px}
+.tc .tap{text-align:right}
+.pick{display:flex;align-items:center;gap:12px}
+.pick .nm{font-size:16px;line-height:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pick .nm b{font-weight:600}
+.pick .pm .sub{line-height:17px}
+.pick .ps b{font-size:20px;font-weight:800;line-height:22px}.pick .ps span{white-space:nowrap}
+.offer{display:flex;flex-direction:column;gap:6px}
+.needs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
+.need{background:var(--card2);border-radius:12px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.need b{font-size:14px}.need span:last-child{font-size:11px;font-weight:600;color:var(--sub)}
+.need.on{outline:2px solid var(--warn)}.need.on span:last-child{color:var(--warn)}
+.showall{width:100%;min-height:48px;border:none;border-radius:14px;background:var(--card);color:var(--ink);font-size:15px;font-weight:600;cursor:pointer}
+"""
 
 
 def render(rep: dict) -> str:
@@ -225,8 +254,11 @@ def render(rep: dict) -> str:
     chips += [(p, p) for p in positions]
     chip_html = "".join(f'<button type="button" class="chip" data-f="{k}" aria-pressed="{"true" if k == "all" else "false"}">'
                         f'{escape(v)}</button>' for k, v in chips) if targets else ""
-    target_html = (f'<div class="card flush" id="targets">{_target_items(targets)}'
-                   '<p class="sub" id="t-empty" hidden style="padding:10px 0">No targets match this filter.</p></div>'
+    more_btn = (f'<button type="button" class="showall" id="t-all">Show all {len(targets)} targets</button>'
+                if len(targets) > SHOW_FIRST else "")
+    target_html = (f'<div class="stack" id="targets">{_target_items(targets)}'
+                   '<p class="sub" id="t-empty" hidden style="padding:10px 4px">No targets match this filter.</p>'
+                   f'{more_btn}</div>'
                    ) if targets else '<div class="card"><div class="body">No upgrades found that your surplus can pay for.</div></div>'
     oor = rep.get("out_of_reach") or []
     oor_html = ('<p class="sub small" style="margin:0 4px">Out of reach without a starter: '
@@ -281,8 +313,20 @@ def render(rep: dict) -> str:
                  f'this season\'s trades ({rep.get("trades_this_season", 0)} in the league).</p></div></details>')
 
     deadline = _deadline(rep)
+    passed = "passed" in deadline
+    dl_html = (f'<div class="note">{icon("clock", 20, 2.4)}<span><b>{escape(deadline)}</b></span></div>' if passed else
+               f'<div class="sub" style="margin:0 4px">{escape(deadline)}</div>' if deadline else "")
+    need_html = ""
+    if rep.get("needs"):
+        tiles = "".join(f'<div class="need{" on" if n["need"] else ""}">{pill(n["pos"], small=True)}'
+                        f'<b>{n["rank"]}{_suffix(n["rank"])}</b><span>{"need" if n["need"] else "set"}</span></div>'
+                        for n in rep["needs"])
+        need_html = (f'<div class="card"><div class="row"><span class="label">Your room by position</span>'
+                     f'<span class="sub small">starters\' rank of {len(rep.get("teams") or []) or 12}</span></div>'
+                     f'<div class="needs">{tiles}</div></div>')
     body = f"""<div class="stack">
-{f'<div class="sub">{escape(deadline)}</div>' if deadline else ''}
+{dl_html}
+{need_html}
 <div class="chips">{chip_html}</div>
 {target_html}
 {oor_html}
@@ -296,4 +340,4 @@ def render(rep: dict) -> str:
     eyebrow = (f"You're {'a ' + me['label'] if me['label'] != 'middle' else 'in between'} · {me['wins']}-{me['losses']}"
                + (f", {rank}{_suffix(rank)}" if rank else ""))
     return ui.page(f"Trades &middot; Week {rep['week']}", "trades", escape(eyebrow), "Trades",
-                   rep.get("generated_at"), body, script=FILTER_JS)
+                   rep.get("generated_at"), body, extra_css=TRADES_CSS, script=FILTER_JS)

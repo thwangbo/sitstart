@@ -358,7 +358,7 @@ def main(argv=None) -> int:
         html_path = Path(args.html)
         html_path.parent.mkdir(parents=True, exist_ok=True)
         lineup_path = html_path.parent / "lineup.html"
-        lineup_path.write_text(render(snap.to_dict()), encoding="utf-8")
+        lineup_path.write_text(render(snap.to_dict(), playoffs_rep), encoding="utf-8")
         html_path.write_text(render_today(snap.to_dict(), trades_rep, waivers_rep, playoffs_rep), encoding="utf-8")
         if usage:
             from .usage_page import player_href, render_player, render_trends

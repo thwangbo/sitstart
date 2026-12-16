@@ -310,8 +310,8 @@ class PageAndAlertTests(unittest.TestCase):
         self.assertIn("<h1>Lineup</h1>", html)
         self.assertIn("Make these changes", html)
         self.assertIn("On bye", html)
-        self.assertIn("locked", html)
-        self.assertIn("WAS @ NYG · locked", html)  # Thursday game, already kicked off
+        self.assertIn("Locked · @ NYG", html)  # Thursday game, already kicked off
+        self.assertIn("Asst GM", html)
 
     def test_page_escapes_names(self):
         from sitstart.page import render
@@ -1096,7 +1096,7 @@ class TodayPageTests(unittest.TestCase):
     def test_today_without_trades_or_waivers(self):
         from sitstart.page import render_today
         html = render_today(self.snap)
-        self.assertIn("TO MAKE", html)              # the fixture lineup has changes to make
+        self.assertIn("to make", html)              # the fixture lineup has changes to make
         self.assertIn('aria-current=page>', html.split('nav class="tabs"')[1].split("Today")[0] + ">")
         self.assertNotIn("Worth a look", html)
 
@@ -1108,14 +1108,15 @@ class TodayPageTests(unittest.TestCase):
         waivers = {"my_left": 64, "weeks_left": 7, "adds": [], "streamers": []}
         snap = dict(self.snap, grades=[{"week": 10, "you": 92.8, "app": 92.8, "best": 92.8}])
         html = render_today(snap, trades, waivers)
-        for s in ("14-6, 5th", "Star WR is gettable", "Hurt Guy (IR), 2029 1st", "+7,623", "Nothing worth a bid",
-                  "Week 10: perfect lineup", 'href="trades.html#t1"'):
+        for s in ("14-6, 5th", "Star WR", "Hurt Guy (IR)", "2029 1st", "+7,623", "Nothing worth a bid",
+                  "Perfect lineup", 'href="trades.html#t1"'):
             self.assertIn(s, html)
 
     def test_dark_mode_and_tabs_on_every_page(self):
         from sitstart.page import render, render_today
         for html in (render(self.snap), render_today(self.snap)):
-            self.assertIn("prefers-color-scheme:dark", html)
+            self.assertIn("color-scheme:dark", html)
+            self.assertIn("fonts/barlow-latin-600-normal.woff2", html)
             for href in ('href="./"', 'href="lineup.html"', 'href="trades.html"', 'href="waivers.html"'):
                 self.assertIn(href, html)
 
@@ -1342,7 +1343,7 @@ class WeatherFlagTests(unittest.TestCase):
                 "bench": [], "opponent": {"lineup": [{"player": {"name": "Drake Maye", "team": "NE", "opponent": "vs BUF",
                                                                   "weather": wx}}]}}
         html = _weather_note(snap)
-        for s in ("High wind", "Gillette Stadium", "22 mph wind", "yours: Josh Allen", "opponent's: Drake Maye"):
+        for s in ("High wind", "Gillette Stadium", "22 mph wind", "Yours: Josh Allen", "Opponent's: Drake Maye"):
             self.assertIn(s, html)
 
 
@@ -1472,7 +1473,7 @@ class AdvStatsTests(unittest.TestCase):
         self.assertIn(">SNAP<", html)
         self.assertIn("RB detail", html)
         self.assertIn("Goal-line carries", html)
-        self.assertIn("Workload <span style=\"color:var(--good)\">· Heavy", html)   # 70% of carries
+        self.assertIn('Workload <span class="ftag" style="background:var(--good)">Heavy', html)   # 70% of carries
 
 
 class MatchupRankTests(unittest.TestCase):
@@ -1584,9 +1585,8 @@ class VegasLineTests(unittest.TestCase):
                                         "tier": "good", "flag": True, "move_total": -3.5, "move_implied": -1.7,
                                         "first_total": 48.0, "first_implied": 27.2, "first_seen": "2026-12-02T18:00+00:00"}}
         html = vegas_html(card)
-        self.assertIn("Vegas 25.5", html)
+        self.assertIn('Vegas <b class="good">25.5', html)
         self.assertIn("&#9660;3.5", html)
-        self.assertIn('class="mu good"', html)
         self.assertEqual(vegas_html({"team": "GB"}), "")
 
 
@@ -1878,3 +1878,51 @@ class ScoutingReportTests(unittest.TestCase):
                     "2026,REG,TEN,14,G1,RB,A,,,Not injury related - resting player,Full Participation in Practice\n")
         p = parse_practice(csv_text, 14, {"G1": "1"})["1"]
         self.assertEqual((p["status"], p["rest"], p["injury"]), ("Full", False, ""))
+
+
+class AsstGmDesignTests(unittest.TestCase):
+    def test_path_card_and_seeds(self):
+        from sitstart.bracket import build
+        from sitstart.page import _path_card, _scoreboard
+        b = build(BracketTests.BRACKET, BracketTests.ROSTERS, BracketTests.NAMES, 4, 15, 15, 6)
+        html = _path_card(b)
+        self.assertIn("QF · Wk 15", html)
+        self.assertIn("T5 (5)", html)
+        self.assertIn("SF · Wk 16", html)
+        self.assertIn("T1 (1)", html)
+        self.assertIn("play for 5th in Week 16", html)
+        snap = {"me": {"team_name": "Me"}, "lineup": [{"player": {"score": 120.0}}],
+                "opponent": {"team_name": "Them", "lineup": [{"player": {"score": 110.0}}]}}
+        sb = _scoreboard(snap, b)
+        self.assertIn("Me <i>(4)</i>", sb)
+        self.assertIn("Them <i>(5)</i>", sb)
+        self.assertIn("to win", sb)
+
+    def test_grade_card_and_rows(self):
+        from sitstart.page import _grade_card, _row
+        html = _grade_card([{"week": 14, "you": 158.8, "app": 174.9, "best": 186.1}])
+        self.assertIn("Following Asst GM would have added 16.1 points", html)
+        row = _row("FLX", {"name": "Tony Pollard", "team": "TEN", "position": "RB", "score": 16.8, "proj_pts": 17.1,
+                           "expert_pts": 16.4, "opponent": "vs IND", "injury_status": "Questionable"})
+        self.assertIn('class="pos p-FLX">FLX', row)
+        self.assertIn("17.1 · 16.4", row)
+        self.assertIn('title="Questionable">Q<', row)
+        self.assertNotIn(">RB<", row)
+
+    def test_trades_show_three_then_all(self):
+        from sitstart.trades_page import _target_items
+        t = {"name": "X", "pos": "RB", "age": 24, "nfl_team": "TB", "owner": "WR U", "owner_label": "rebuilder",
+             "value": 4000, "gain": 3000, "why": "WR U is rebuilding", "replaces": ["Saquon Barkley"], "ppg": 17.0,
+             "replaces_ppg": [8.9], "offer": {"ratio": 1.1, "assets": [{"label": "Sam LaPorta", "value": 3000}]}}
+        html = _target_items([dict(t, name=f"P{i}") for i in range(5)])
+        self.assertEqual(html.count(" hidden>"), 2)
+        self.assertIn("Replaces Saquon Barkley, 8.9 pts/game.", html)
+        self.assertIn('<span class="oc">Sam LaPorta</span>', html)
+
+    def test_manifest_renamed_and_font_shipped(self):
+        from sitstart.pwa import MANIFEST, write_static
+        self.assertEqual(MANIFEST["short_name"], "Asst GM")
+        with tempfile.TemporaryDirectory() as d:
+            write_static(d)
+            self.assertTrue((Path(d) / "fonts" / "barlow-latin-600-normal.woff2").exists())
+            self.assertTrue((Path(d) / "fonts" / "OFL.txt").exists())

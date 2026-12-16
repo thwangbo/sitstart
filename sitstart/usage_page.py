@@ -15,11 +15,6 @@ from .sleeper import card_value
 from .ui import pt, pts
 
 EXTRA_CSS = """
-.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column}
-.tile .k{font-size:11px;font-weight:600;color:var(--sub);letter-spacing:.04em}
-.tile .v{font-family:'Space Grotesk',Inter,sans-serif;font-size:22px;font-weight:700}
-.tile .s{font-size:11px;color:var(--sub)}
 .chart{display:grid;gap:4px;align-items:end;height:150px;border-bottom:1px solid var(--line)}
 .col{position:relative;height:150px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
 .col .b{width:100%;border-radius:3px 3px 0 0;background:var(--xbar)}
@@ -44,9 +39,8 @@ EXTRA_CSS = """
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .duo>div{border-radius:12px;padding:10px 12px;font-size:13px}
 .duo .rise{background:var(--okbg);color:var(--okfg)}.duo .fall{background:var(--warnbg);color:var(--warnfg)}
-:root{--xbar:#9FD0B1;--h0:#EEF5F0;--h1:#CFE7D8;--h2:#9FD0B1;--h3:#5FAE81;--h4:#1F7A4D}
-@media (prefers-color-scheme:dark){:root{--xbar:#2F6B4B;--h0:#17251D;--h1:#1E3A2A;--h2:#2F6B4B;--h3:#3F9466;--h4:#5CC98E}
-.h4{color:#0E1116}}
+:root{--xbar:#2E5A45;--h0:#1B2A2A;--h1:#1E3A2E;--h2:#2E5A45;--h3:#3F9466;--h4:#6FD597}
+.h4{color:#10151E}
 """
 
 
@@ -536,7 +530,7 @@ def render_player(card: dict, profile: dict | None, week: int, generated_at: str
     tag = f' <span class="tag {"warn" if inj == "Questionable" else "bad"}">{escape(inj)}</span>' if inj else ""
     from .page import matchup_html
     when = "locked" if card.get("locked") else pt(card.get("kickoff_utc"), "%a %-I:%M %p")
-    meta = " · ".join(x for x in (escape(pos), matchup_html(card), when, where) if x)
+    meta = ui.pill(pos or "BN", small=True) + '<span>' + " · ".join(x for x in (matchup_html(card), when, where) if x) + '</span>'
     items = findings(pos, card, games, weekly, snaps, (adv.get("players") or {}).get(str(card.get("player_id"))),
                      adv.get("pos_avg"))
     label, cls, reason = verdict(card, call, items)
@@ -545,68 +539,75 @@ def render_player(card: dict, profile: dict | None, week: int, generated_at: str
     big = f'{lv["pts"]:.1f}' if lv else pts(score)
     sub = ("live points" if lv and not lv["final"] else "final points" if lv else
            f'Sleeper {pts(card.get("proj_pts"))} · experts {pts(card.get("expert_pts"))}')
-    hero = (f'<div class="verdict"><div><span class="vl {cls}">{label}</span><span class="vr">{escape(reason)}</span></div>'
+    hero = (f'<div class="verdict {cls}"><div><span class="vl {cls}">{label}</span><span class="vr">{escape(reason)}</span></div>'
             f'<div class="vs"><b>{big}</b><span>{sub}</span></div></div>')
     rows = []
     for i, f in enumerate(items):
         color, ic = LEVEL[f["level"]]
         rows.append(f'<div class="fd"><div class="ft"><span class="fh"><span style="color:{color};display:inline-flex">'
-                    f'{ui.icon(ic, 16, 2.6)}</span>{escape(f["title"])} <span style="color:{color}">· {escape(f["tag"])}</span>'
-                    f'</span><span class="fx">{escape(f["text"])}</span></div>{f["spark"]}</div>')
+                    f'{ui.icon(ic, 17, 2.6)}</span>{escape(f["title"])} <span class="ftag" style="background:{color}">'
+                    f'{escape(f["tag"])}</span></span><span class="fx">{escape(f["text"])}</span></div>{f["spark"]}</div>')
     report = f'<div class="card fds">{"".join(rows)}</div>'
     full = (f'<div class="card flush">{_log(pos, games, snaps)}</div>{_production(pos, games, weekly)}'
             f'{advanced_card(pos, card, adv)}') if games else ""
     trends = trends_section(pos, games, weekly, snaps, int(week), full) if games else \
         '<div class="card"><div class="body">No game stats for him this season yet.</div></div>'
-    body = (f'<div class="stack"><div class="sub">{meta}</div>{hero}{report}{trends}'
+    body = (f'<div class="stack"><div class="pmeta">{meta}</div>{hero}{report}{trends}'
             + ui.footer("Findings compare him with his own season and with the NFL average at his position (volume-weighted, "
                         "this season). Workload, red zone, efficiency: nflverse play-by-play and ffopportunity; yards after "
                         "contact: Pro Football Reference; snaps: nflverse. Matchup: Vegas lines and points allowed to his "
                         "position, scored your way. Practice: the NFL injury report. Points are in your league's scoring.")
             + '<p><a href="lineup.html">&larr; Lineup</a> &middot; <a href="trends.html">Roster trends</a></p></div>')
     return ui.page(f"{escape(card['name'])}", "lineup", f'<a href="lineup.html">&larr; Lineup</a>',
-                   f'{escape(card["name"])}{tag}', generated_at, body, extra_css=EXTRA_CSS + PLAYER_CSS, script=TRENDS_JS)
+                   f'{escape(card["name"])}{tag}', generated_at, body, extra_css=EXTRA_CSS + PLAYER_CSS, script=TRENDS_JS,
+                   brand=False)
 
 
 PLAYER_CSS = """
-.verdict{background:var(--ink);color:var(--bg);border-radius:16px;padding:14px 16px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.pmeta{display:flex;align-items:center;gap:10px;margin:-4px 4px 0;font-size:13px;color:var(--sub)}
+.verdict{background:var(--card);border-radius:18px;padding:16px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.verdict.good{background:var(--okbg)}.verdict.watch,.verdict.bad{background:var(--warnbg)}
 .verdict>div:first-child{display:flex;flex-direction:column;gap:6px}
-.vl{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.06em;border-radius:999px;padding:3px 9px}
-.vl.good{background:#9FD0B1;color:#0E3B24}.vl.watch{background:#F2C98B;color:#4A2A03}.vl.mid{background:#D5D7DB;color:#1E2127}.vl.bad{background:#F0B4AE;color:#5A1510}
-.vr{font-size:13px;line-height:1.35;opacity:.85}
-.vs{display:flex;flex-direction:column;align-items:flex-end;flex-shrink:0}
-.vs b{font-family:'Space Grotesk',Inter,sans-serif;font-size:32px;line-height:1}.vs span{font-size:11px;opacity:.75}
-.fds{padding:2px 14px}
-.fd{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--rule)}.fd:last-child{border-bottom:none}
-.ft{flex-grow:1;display:flex;flex-direction:column;gap:3px;min-width:0}
-.fh{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;flex-wrap:wrap}
-.fx{font-size:13px;line-height:1.4;color:var(--body)}
+.vl{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.06em;border-radius:999px;padding:4px 10px;color:var(--onpill)}
+.vl.good{background:var(--good)}.vl.watch{background:var(--warn)}.vl.mid{background:var(--sub)}.vl.bad{background:var(--bad)}
+.vr{font-size:14px;line-height:1.35;color:var(--body)}.verdict.good .vr{color:var(--okfg)}
+.vs{display:flex;flex-direction:column;align-items:flex-end;flex-shrink:0;background:none;padding:0;color:inherit}
+.vs b{font-size:34px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}.vs span{font-size:11.5px;color:var(--sub)}
+.verdict.good .vs span{color:var(--oksub)}
+.fds{padding:2px 16px}
+.fd{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line)}.fd:last-child{border-bottom:none}
+.ft{flex-grow:1;display:flex;flex-direction:column;gap:4px;min-width:0}
+.fh{display:flex;align-items:center;gap:7px;font-size:15px;font-weight:600;flex-wrap:wrap}
+.ftag{font-size:12px;font-weight:700;color:var(--onpill);border-radius:999px;padding:1px 8px}
+.fx{font-size:13px;line-height:1.4;color:var(--sub)}
 .spk{display:flex;flex-direction:column;align-items:center;gap:2px;flex-shrink:0;width:64px}.spk>span{font-size:10px;color:var(--sub)}
-.spk .big{font-family:'Space Grotesk',Inter,sans-serif;font-size:20px}.spk .big.watch{color:var(--warn)}.spk .big.good{color:var(--good)}
-details.trends{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 14px}
+.spk .big{font-size:20px;font-weight:800}.spk .big.watch{color:var(--warn)}.spk .big.good{color:var(--good)}
+details.trends{background:var(--card);border-radius:14px;padding:0 16px}
 details.trends[open]{padding-bottom:14px}
-details.trends>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;cursor:pointer}
+details.trends>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:56px;cursor:pointer}
 details.trends>summary::-webkit-details-marker{display:none}
 details.trends>summary>span{display:flex;flex-direction:column;gap:1px}
-details.trends>summary b{font-family:'Space Grotesk',Inter,sans-serif;font-size:17px}
+details.trends>summary b{font-size:16px;font-weight:700}
 details.trends>summary svg{transition:transform .15s;color:var(--sub)}details.trends[open]>summary svg{transform:rotate(180deg)}
+details.trends details.fold{background:var(--card2)}
 .legend .avgk{display:inline-block;width:14px;border-top:2px dashed var(--warn);margin-right:2px;vertical-align:middle;height:0;background:none}
 .mcs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.mc{border:1px solid var(--line);border-radius:12px;padding:9px 9px 7px;display:flex;flex-direction:column;gap:6px}
-.mh{display:flex;justify-content:space-between;align-items:baseline;gap:4px;font-size:12px;font-weight:600}
-.mh b{font-family:'Space Grotesk',Inter,sans-serif;font-size:16px}
-.mini{position:relative;display:grid;gap:2px;align-items:end;height:56px;border-bottom:1px solid var(--line)}
+.mc{background:var(--card2);border-radius:12px;padding:9px 9px 7px;display:flex;flex-direction:column;gap:6px}
+.mh{display:flex;justify-content:space-between;align-items:baseline;gap:4px;font-size:12px;font-weight:600;color:var(--sub)}
+.mh b{font-size:16px;font-weight:700;color:var(--ink)}
+.mini{position:relative;display:grid;gap:2px;align-items:end;height:56px;border-bottom:1px solid var(--line2)}
 .mini i{display:block;border-radius:3px 3px 0 0;background:var(--xbar)}.mini i.hi{background:var(--good)}.mini i.sel{background:var(--ink)}
 .mini i.x{height:0}
 .mini .avg{position:absolute;left:0;right:0;border-top:2px dashed var(--warn);pointer-events:none}
 .mf{display:flex;justify-content:space-between;font-size:10px;color:var(--sub)}
 .wk{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
-.wk button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 13px Inter,system-ui,sans-serif;cursor:pointer}
-.wk button.on{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.wk button{min-height:44px;border-radius:10px;border:none;background:var(--card2);color:var(--ink);font:600 13px Barlow,system-ui,sans-serif;cursor:pointer}
+.wk button.on{background:var(--ink);color:var(--onpill)}
+.game{background:var(--card2)}
 .gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;margin-top:8px}
-.gr{display:flex;justify-content:space-between;gap:6px;border-bottom:1px solid var(--rule);padding-bottom:6px;font-size:13px}
+.gr{display:flex;justify-content:space-between;gap:6px;border-bottom:1px solid var(--line2);padding-bottom:6px;font-size:13px}
 .gr span{color:var(--sub)}.gr b{font-variant-numeric:tabular-nums;text-align:right}
-.gp{font-family:'Space Grotesk',Inter,sans-serif;font-size:20px;color:var(--ink)}
+.gp{font-size:20px;color:var(--ink)}
 """
 
 

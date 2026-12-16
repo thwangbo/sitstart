@@ -6,7 +6,7 @@ from html import escape
 
 from . import ui
 from .sleeper import card_value
-from .ui import fmt, icon, pt, pts
+from .ui import fmt, icon, pill, pt, pts
 
 FLAG_WORDS = {
     "EMPTY_SLOT": "Empty slot",
@@ -34,8 +34,11 @@ def _status(card: dict | None, flag: str | None = None, locked: bool = False) ->
     elif card and card.get("bye"):
         tags.append('<span class="tag muted">Bye</span>')
     elif card and card.get("injury_status"):
-        cls = "warn" if card["injury_status"] == "Questionable" else "bad"
-        tags.append(f'<span class="tag {cls}">{escape(card["injury_status"])}</span>')
+        st = card["injury_status"]
+        if st == "Questionable":
+            tags.append('<span class="tag warn" title="Questionable">Q</span>')
+        else:
+            tags.append(f'<span class="tag bad">{escape(st)}</span>')
     elif card and not card.get("team"):
         tags.append('<span class="tag muted">No team</span>')
     pr = (card or {}).get("practice")
@@ -80,9 +83,21 @@ def vegas_html(card: dict) -> str:
         from .lines import IMPLIED_MOVE
         mv = vg["move_implied"] if abs(vg["move_implied"]) >= IMPLIED_MOVE else vg["move_total"]
         arrow = f' {"&#9650;" if mv > 0 else "&#9660;"}{abs(mv):g}'
-    cls = {"good": "mu good", "bad": "mu bad"}.get(vg["tier"], "mu mid")
-    return (f'<span class="{cls}" title="{escape(describe(card.get("team") or "", vg))}">Vegas {vg["implied"]:.1f}'
-            f'{arrow}</span>')
+    tier = vg["tier"] if vg["tier"] in ("good", "bad") else "mid"
+    return (f'<span class="vg" title="{escape(describe(card.get("team") or "", vg))}">Vegas <b class="{tier}">'
+            f'{vg["implied"]:.1f}{arrow}</b></span>')
+
+
+def opp_html(card: dict) -> str:
+    """'vs WAS (13th)': matchup_html without his own team."""
+    opp = card.get("opponent")
+    if not opp:
+        return ""
+    d = card.get("dvp")
+    if not d:
+        return escape(opp)
+    title = f'{d["opp"]} allows {d["ppg"]:.1f} {d["pos"]} pts a game (NFL avg {d["avg"]:.1f})'
+    return f'<span class="mu {d["tier"]}" title="{escape(title)}">{escape(opp)} ({_ordinal(d["rank"])})</span>'
 
 
 def _ordinal(n: int) -> str:
@@ -90,22 +105,15 @@ def _ordinal(n: int) -> str:
 
 
 def _meta(card: dict, slot: str = "", locked: bool = False) -> str:
-    """Short game line: position only where the slot doesn't say it, then game, then kickoff or 'locked'."""
-    parts = []
-    if slot not in ("QB", "RB", "WR", "TE", "K", "DEF"):
-        parts.append(escape(card.get("position") or ""))
-    game = matchup_html(card)
-    if game:
-        parts.append(game)
-    vg = vegas_html(card) if not (locked or card.get("locked")) else ""
-    if vg:
-        parts.append(vg)
-    if locked or card.get("locked"):
-        parts.append("locked")
-    else:
-        when = pt(card.get("kickoff_utc"), "%a %-I:%M%p").replace("AM", "a").replace("PM", "p")
-        if when:
-            parts.append(f'<span style="white-space:nowrap">{when}</span>')
+    """Second line of a player row: kickoff (or Locked), opponent with matchup rank, Vegas total."""
+    if card.get("bye"):
+        return "No game this week"
+    is_locked = locked or card.get("locked")
+    parts = ["Locked" if is_locked else pt(card.get("kickoff_utc"), "%a %-I:%M %p"), opp_html(card)]
+    if not is_locked:
+        parts.append(vegas_html(card))
+    if not card.get("opponent") and not card.get("bye"):
+        parts.append(escape(card.get("team") or ""))
     return " · ".join(p for p in parts if p)
 
 
@@ -119,28 +127,33 @@ def _pname(card: dict) -> str:
     return name
 
 
+def _pill_for(slot: str, card: dict | None) -> str:
+    if slot == "BN" and card:
+        return pill(card.get("position") or "BN")
+    return pill(slot)
+
+
 def _row(slot: str, card: dict | None, flag: str | None = None, locked: bool = False, scale: float = 25.0) -> str:
+    """One player: position pill, name + team + tags (line 1), game line (line 2), Score over Sleeper · experts."""
     if not card:
-        return (f'<div class="grid5 trow"><span class="slot">{escape(slot)}</span>'
-                f'<div><div class="pn">Empty</div><div class="meta">{_status(None, flag)}</div></div>'
-                '<span></span><span></span><div class="sc"><b>&ndash;</b></div></div>')
+        return (f'<div class="pr">{pill(slot)}<div class="pm"><div class="l1"><span class="pn">Empty</span>'
+                f'{_status(None, flag)}</div></div><div class="ps"><b>&ndash;</b></div></div>')
     v = card_value(card)
-    width = 0 if not isinstance(v, (int, float)) or scale <= 0 else max(0, min(100, round(v / scale * 100)))
     tags = _status(card, flag, False)
     lv = card.get("live")
-    score_cell = (f'<div class="sc"><b>{pts(v)}</b><div class="bar"><i style="width:{width}%"></i></div></div>' if not lv else
-                  f'<div class="sc"><b class="lv">{lv["pts"]:.1f}</b><div class="lvs">'
-                  f'{"final" if lv["final"] else "live"}</div></div>')
-    return (f'<div class="grid5 trow"><span class="slot">{escape(slot)}</span>'
-            f'<div style="min-width:0"><div class="pn">{_pname(card)}</div>'
-            f'<div class="meta">{_meta(card, slot, locked)}{" " + tags if tags else ""}</div></div>'
-            f'<span class="c3 r">{pts(card.get("proj_pts"))}</span><span class="c3 r">{pts(card.get("expert_pts"))}</span>'
-            f'{score_cell}</div>')
+    score = (f'<div class="ps"><b>{pts(v)}</b><span>{pts(card.get("proj_pts"))} · {pts(card.get("expert_pts"))}</span></div>'
+             if not lv else
+             f'<div class="ps"><b class="lv">{lv["pts"]:.1f}</b><span class="lvs">{"final" if lv["final"] else "live"}</span></div>')
+    link = LINK_PLAYERS["on"] and card.get("player_id")
+    tag, end = ((f'a class="pr" href="player-{escape(str(card["player_id"]))}.html"', "a") if link else ('div class="pr"', "div"))
+    return (f'<{tag}>{_pill_for(slot, card)}<div class="pm"><div class="l1"><span class="pn">{escape(card["name"])}</span>'
+            f'<span class="tm">{escape(card.get("team") or "")}</span>{tags}</div>'
+            f'<div class="l2">{_meta(card, slot, locked)}</div></div>{score}</{end}>')
 
 
-def _table(rows: str, head_slot: str = "SLOT") -> str:
-    return (f'<div class="card flush"><div class="grid5 thead"><span>{head_slot}</span><span>PLAYER</span>'
-            f'<span class="r">SLPR</span><span class="r">EXP</span><span class="r">SCORE</span></div>{rows}</div>')
+def _table(rows: str, head: str = "Starters", total: str = "") -> str:
+    return (f'<div class="list"><div class="lh"><span class="label">{head}</span><span class="sh"><b>SCORE</b>'
+            f'<span>Sleeper · experts</span></span></div>{rows}{total}</div>')
 
 
 TEAM_SD = 25.0   # typical spread of a team's weekly score around its projection (league history ~24-27)
@@ -190,35 +203,48 @@ def _wp(p: float) -> str:
     return "&gt;99%" if p > 0.99 else "&lt;1%" if p < 0.01 else f"{p:.0%}"
 
 
-def _scoreboard(snap: dict, in_hero: bool = False) -> str:
+def _seeds(snap: dict, bracket: dict | None) -> tuple[str, str]:
+    """' (3)' after each team name in the playoffs."""
+    if not bracket or bracket.get("status") not in ("playing", "bye"):
+        return "", ""
+    mine = f' <i>({bracket["my_seed"]})</i>' if bracket.get("my_seed") else ""
+    o = bracket.get("opponent") or {}
+    theirs = f' <i>({o["seed"]})</i>' if o.get("seed") else ""
+    return mine, theirs
+
+
+def _scoreboard(snap: dict, bracket: dict | None = None, note: str = "projected") -> str:
+    """Matchup card body: names on one row, scores on the next, win bar, then the odds."""
     me_name = escape(snap["me"].get("team_name") or snap["me"].get("display_name") or "You")
     opp = snap.get("opponent") or {}
     me = team_live(snap["lineup"])
+    s_me, s_opp = _seeds(snap, bracket)
     if not opp.get("lineup"):
         label = "live" if me["started"] else "projected"
-        return (f'<div class="score3"><div><div class="nm">{me_name}</div><div class="big me">{me["proj"]:.1f}</div></div>'
-                f'<div class="mid"><span class="small">{label}</span></div><div></div></div>')
+        return (f'<div class="mx"><div class="mx-n"><span>{me_name}{s_me}</span></div>'
+                f'<div class="mx-s"><b class="me">{me["proj"]:.1f}</b></div><div class="mx-c"><span>{label}</span></div></div>')
     th = team_live(opp["lineup"])
     opp_name = escape(opp.get("team_name") or opp.get("display_name") or "Opponent")
     diff = me["proj"] - th["proj"]
     p = win_prob(me, th)
     if me["started"] or th["started"]:
+        a, b, cls = f'{me["banked"]:.1f}', f'{th["banked"]:.1f}', "lv"
         if me["final"] and th["final"]:
-            mid = (f'<b class="{"" if diff >= 0 else "behind"}">{"Won" if diff > 0 else "Lost" if diff < 0 else "Tied"}'
-                   f'</b><span class="small sub">final, by {abs(diff):.1f}</span>')
+            left = (f'<span class="{"good" if diff > 0 else "bad" if diff < 0 else ""}">'
+                    f'{"Won" if diff > 0 else "Lost" if diff < 0 else "Tied"}{f" by {abs(diff):.1f}" if diff else ""}</span>')
+            right, p = "final", (1.0 if diff > 0 else 0.0 if diff < 0 else 0.5)
         else:
-            mid = (f'<b class="{"" if diff >= 0 else "behind"}">{diff:+.1f}</b>'
-                   f'<span class="small sub">live · {_wp(p)} to win</span>')
-
-        def side(t, cls, name, align=""):
-            sub = "" if t["final"] else f'<div class="small sub">proj {t["proj"]:.1f}</div>'
-            return (f'<div{align}><div class="nm">{name}</div><div class="big {cls}">{t["banked"]:.1f}</div>{sub}</div>')
-        return (f'<div class="score3">{side(me, "me", me_name)}<div class="mid">{mid}</div>'
-                f'{side(th, "", opp_name, " class=r")}</div>')
-    return (f'<div class="score3"><div><div class="nm">{me_name}</div><div class="big me">{me["proj"]:.1f}</div></div>'
-            f'<div class="mid"><b class="{"" if diff >= 0 else "behind"}">{diff:+.1f}</b>'
-            f'<span class="small sub">projected · {_wp(p)} to win</span></div>'
-            f'<div class="r"><div class="nm">{opp_name}</div><div class="big">{th["proj"]:.1f}</div></div></div>')
+            left = f'<span class="{"good" if p >= 0.5 else "bad"}">live · {_wp(p)} to win</span>'
+            right = f'proj {me["proj"]:.1f}&ndash;{th["proj"]:.1f}'
+    else:
+        a, b, cls = f'{me["proj"]:.1f}', f'{th["proj"]:.1f}', "me"
+        left = f'<span class="{"good" if p >= 0.5 else "bad"}">{_wp(p)} to win</span>'
+        right = note
+    w = max(2, min(98, round(p * 100)))
+    return (f'<div class="mx"><div class="mx-n"><span>{me_name}{s_me}</span><span>{opp_name}{s_opp}</span></div>'
+            f'<div class="mx-s"><b class="{cls}">{a}</b><span class="vs">VS</span><b>{b}</b></div>'
+            f'<div class="wbar" role="img" aria-label="{_wp(p)} chance to win"><i style="width:{w}%"></i><u></u></div>'
+            f'<div class="mx-c">{left}<span>{right}</span></div></div>')
 
 
 def _moves(sug: dict) -> list[str]:
@@ -237,12 +263,12 @@ def _moves(sug: dict) -> list[str]:
 
 def _verdict(sug: dict | None) -> str:
     if not sug:
-        return f'<div class="strip warn">{icon("alert", 16, 2.4)}Projections unavailable this run</div>'
+        return f'<div class="banner act">{icon("alert", 20, 2.4)}<span><b>Projections unavailable this run</b></span></div>'
     if sug.get("blocked") == "schedule":
-        return (f'<div class="strip warn">{icon("alert", 16, 2.4)}Kickoff times didn\'t load, so locked players are '
-                'unknown. No changes recommended this run; tap refresh.</div>')
+        return (f'<div class="banner act">{icon("alert", 20, 2.4)}<span><b>Kickoff times didn\'t load</b><span class="bs">'
+                'Locked players are unknown. No changes recommended this run; tap refresh.</span></span></div>')
     if not sug.get("actionable"):
-        return f'<div class="strip ok">{icon("check", 16, 2.6)}Best lineup · no changes</div>'
+        return f'<div class="banner ok">{icon("check", 20, 2.6)}<span><b>Best lineup. Nothing to change.</b></span></div>'
     rows = "".join(f'<div class="row"><span>{m}</span></div>' for m in _moves(sug))
     slots = ""
     if sug.get("slot_moves"):
@@ -287,20 +313,19 @@ def _weather_note(snap: dict) -> str:
         wx = g["wx"]
         who = []
         if g["you"]:
-            who.append("yours: " + ", ".join(escape(n) for n in g["you"]))
+            who.append("Yours: " + ", ".join(escape(n) for n in g["you"]))
         if g["opp"]:
-            who.append("opponent's: " + ", ".join(escape(n) for n in g["opp"]))
+            who.append("Opponent's: " + ", ".join(escape(n) for n in g["opp"]))
         roof = " Retractable roof: may close." if wx.get("roof") == "retractable" else ""
-        lines.append(f'<div class="body">{ui.weather_icons(wx)} <b>{escape(", ".join(wx["flags"]))}</b> · {escape(g["game"])} at '
-                     f'{escape(wx.get("stadium") or "")}: {escape(wx.get("detail") or "")}.{roof}'
-                     f'<div class="sub small">{"; ".join(who)}</div></div>')
+        lines.append(f'<div class="wxr"><span class="wxi">{ui.weather_icons(dict(wx, roof=None), big=True)}</span><span class="pm">'
+                     f'<b>{escape(", ".join(wx["flags"]))} <span class="sub">· {escape(g["game"])}</span></b>'
+                     f'<span class="body small">{escape(wx.get("detail") or "")} · {escape(wx.get("stadium") or "")}.{roof}</span>'
+                     f'<span class="sub small">{"; ".join(who)}</span></span></div>')
     as_of = pt(next(iter(games.values()))["wx"].get("as_of"), "%a %-I:%M %p")
-    legend = (f'<div class="sub small" style="margin-top:6px">{ui.icon("wind", 12, 2.4)} wind &nbsp;{ui.icon("rain", 12, 2.4)} rain '
-              f'&nbsp;{ui.icon("snow", 12, 2.4)} snow &nbsp;·&nbsp; outline = flag, filled = strong</div>')
-    return ('<div class="card"><div class="row"><span class="label blue">Weather</span>'
-            f'<span class="sub small">forecast {as_of}</span></div>{legend}<div class="lines" style="margin-top:6px">{"".join(lines)}'
-            '</div><p class="sub small">Context only: Vegas totals already reflect most weather, so Score isn\'t changed. '
-            'Kickoff plus 3 hours at the stadium (Open-Meteo).</p></div>')
+    return ('<div class="card"><div class="row"><span class="label">Weather</span>'
+            f'<span class="sub small">forecast {as_of}</span></div><div class="wxs">{"".join(lines)}'
+            '</div><p class="foot" style="margin:6px 0 0">Context only: Vegas totals already reflect most weather, so Score '
+            'isn\'t changed. Kickoff plus 3 hours at the stadium (Open-Meteo). Outline = flag, filled = strong.</p></div>')
 
 
 def _report_card(grades: list[dict]) -> str:
@@ -314,63 +339,63 @@ def _report_card(grades: list[dict]) -> str:
     tot = lambda k: sum(g.get(k) or 0 for g in grades)
     return ('<details class="fold"><summary><h2>Report card</h2><span class="twisty"><span class="o">Show</span>'
             '<span class="c">Hide</span></span></summary><div class="in">'
-            '<table class="plain"><tr class="h"><td>Week</td><td class="r">You</td><td class="r">App</td>'
+            '<table class="plain"><tr class="h"><td>Week</td><td class="r">You</td><td class="r">Asst GM</td>'
             '<td class="r">Sleeper</td><td class="r">Best</td></tr>'
             f'{rows}<tr class="tot"><td>Season</td><td class="r">{tot("you"):.1f}</td><td class="r">{tot("app"):.1f}</td>'
             f'<td class="r">{tot("sleeper"):.1f}</td><td class="r">{tot("best"):.1f}</td></tr></table>'
             '<p class="sub small">Points your lineup scored under each approach. Gray rows are backtest weeks (before the '
-            'app existed, no injury info).</p></div></details>')
+            'app existed, no injury info). Asst GM = the lineup this app recommended.</p></div></details>')
 
 
 def _blend_note(ds: dict) -> str:
     if ds.get("consensus_players"):
         w = ds.get("blend_weight", 0.5)
         return (f"Score blends Sleeper's projection in your scoring ({1 - w:.0%}) with the expert consensus ({w:.0%}, "
-                f"FantasyPros via DynastyProcess, {ds.get('consensus_scrape_date')}). SLPR = Sleeper, EXP = experts.")
+                f"FantasyPros via DynastyProcess, {ds.get('consensus_scrape_date')}). Under each Score: Sleeper · experts.")
     return "Score = Sleeper projection in your league scoring. Expert consensus was unavailable this run."
 
 
-def render(snap: dict) -> str:
-    """The Lineup page (lineup.html)."""
+def render(snap: dict, bracket: dict | None = None) -> str:
+    """The Lineup page (lineup.html). bracket: the playoff bracket report, for seeds and the round name."""
     ds = snap.get("data_status") or {}
     LINK_PLAYERS["on"] = bool(ds.get("usage_pages"))
+    br = bracket if bracket and "status" in bracket else None
     starters = [r for r in snap["lineup"]]
-    scale = max([card_value(r["player"]) or 0 for r in starters] + [1.0])
-    rows = "".join(_row(_slot(r["slot"]), r["player"], r["flag"], r.get("locked"), scale) for r in starters)
+    rows = "".join(_row(_slot(r["slot"]), r["player"], r["flag"], r.get("locked")) for r in starters)
     mine, _ = _totals(snap)
-    rows += (f'<div class="grid5 trow"><span></span><b class="pn">Projected total</b><span></span><span></span>'
-             f'<div class="sc"><b>{mine:.1f}</b></div></div>')
+    total = f'<div class="ltot"><span>Projected total</span><b>{mine:.1f}</b></div>'
 
     bench = sorted(snap["bench"], key=lambda c: -(card_value(c) or 0))
-    top3 = " · ".join(f'{escape(c["name"])} {pts(card_value(c))}' for c in bench[:3] if (card_value(c) or 0) > 0)
+    nxt = next((c for c in bench if (card_value(c) or 0) > 0), None)
+    top = f'· {escape(nxt["name"])} {pts(card_value(nxt))} is next up' if nxt else "· no bench points"
     hurt = {}
     for c in bench + list(snap.get("reserve") or []):
-        s = c.get("injury_status") or ("IR" if c in (snap.get("reserve") or []) else None)
-        if s in INJURED:
-            hurt.setdefault(s, []).append(escape(c["name"]))
-    hurt_line = " · ".join(f'{s}: {", ".join(n)}' for s, n in hurt.items())
-    bench_rows = "".join(_row("BN", c, scale=scale) for c in bench)
+        s_ = c.get("injury_status") or ("IR" if c in (snap.get("reserve") or []) else None)
+        if s_ in INJURED:
+            hurt.setdefault(s_, []).append(escape(c["name"]))
+    hurt_line = " · ".join(f'{k}: {", ".join(n)}' for k, n in hurt.items())
+    bench_rows = "".join(_row("BN", c) for c in bench)
     taxi = ", ".join(escape(c["name"]) for c in snap.get("taxi") or [])
-    bench_html = (f'<details class="fold"><summary><div><h2>Bench</h2><div class="sub small">{top3 or "No bench points"}</div>'
+    bench_html = (f'<details class="fold"><summary><div><h2>Bench <span class="sub">{top}</span></h2>'
                   + (f'<div class="small" style="color:var(--warn)">{hurt_line}</div>' if hurt_line else "")
                   + f'</div><span class="twisty"><span class="o">All {len(bench)}</span><span class="c">Hide</span></span>'
-                  f'</summary><div class="in">{_table(bench_rows, "")}'
+                  f'</summary><div class="in">{_table(bench_rows, "Bench")}'
                   + (f'<p class="sub small">Taxi: {taxi}</p>' if taxi else "") + '</div></details>')
 
     opp_html = ""
     opp = snap.get("opponent")
     if opp:
-        oscale = max([card_value(r["player"]) or 0 for r in opp["lineup"]] + [1.0])
-        orows = "".join(_row(_slot(r["slot"]), r["player"], r["flag"], r.get("locked"), oscale) for r in opp["lineup"])
+        orows = "".join(_row(_slot(r["slot"]), r["player"], r["flag"], r.get("locked")) for r in opp["lineup"])
         opp_html = (f'<details class="fold"><summary><h2>{escape(opp.get("team_name") or "Opponent")} '
-                    f'<span class="sub">{pts(opp.get("proj_total"))}</span></h2><span class="twisty"><span class="o">Show lineup</span>'
-                    f'<span class="c">Hide</span></span></summary><div class="in">{_table(orows)}</div></details>')
+                    f'<span class="sub">· {pts(_totals(snap)[1])}</span></h2><span class="twisty"><span class="o">Show lineup</span>'
+                    f'<span class="c">Hide</span></span></summary><div class="in">{_table(orows, "Their starters")}</div></details>')
 
     byes = ", ".join(ds.get("bye_teams") or []) or "none"
+    note = f'projected · {escape(br["round_name"].lower())}' if br and br.get("status") == "playing" else "projected"
     body = f"""<div class="stack">
-<div class="card">{_scoreboard(snap)}</div>
+<div class="card">{_scoreboard(snap, br, note)}</div>
 {_verdict(snap.get("suggestion"))}
-{_table(rows)}
+{_table(rows, "Starters", total)}
 {_practice_note(snap)}
 {_weather_note(snap)}
 {bench_html}
@@ -385,7 +410,15 @@ def render(snap: dict) -> str:
            f'{ds.get("projections_count")} players). Byes: {escape(byes)}. Times are Pacific.')}
 </div>"""
     return ui.page(f"Lineup &middot; Week {snap['week']}", "lineup",
-                   f"Week {snap['week']}", "Lineup", snap.get("generated_at"), body)
+                   f"Week {snap['week']}", "Lineup", snap.get("generated_at"), body, extra_css=LINEUP_CSS)
+
+
+LINEUP_CSS = """
+.wxs{display:flex;flex-direction:column;margin-top:4px}
+.wxr{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}.wxr:first-child{border-top:none}
+.wxr .wxi{display:flex;gap:4px;flex-shrink:0;padding-top:1px}
+.wxr .pm{gap:3px}.wxr b{font-size:15px;font-weight:600}
+"""
 
 
 def _record(trades: dict | None) -> str:
@@ -402,15 +435,15 @@ def _trade_card(trades: dict | None) -> str:
     if not targets:
         return ""
     t = targets[0]
-    phrase = {"rebuilder": "is rebuilding", "middle": "is in between", "contender": "is contending"}.get(t["owner_label"], "")
-    offer = ", ".join(escape(a["label"]) + (f' ({escape(a["injury_status"])})' if a.get("injury_status") else "")
-                      for a in t["offer"]["assets"])
+    mood = {"rebuilder": "rebuilding", "middle": "in between", "contender": "contending"}.get(t["owner_label"], "")
+    offer = "".join(f'<span class="oc">{escape(a["label"])}' + (f' ({escape(a["injury_status"])})' if a.get("injury_status") else "")
+                    + '</span>' for a in t["offer"]["assets"])
     return (f'<a class="card" href="trades.html#t1"><div class="row"><span class="label good">Top trade</span>'
             f'<span class="sub small">1 of {len(targets)} targets</span></div>'
-            f'<div class="title">{escape(t["name"])} is gettable</div>'
-            f'<div class="body">{escape(t["owner"])} {phrase}. Offer {offer}.</div>'
-            f'<div class="row" style="margin-top:6px"><span class="gain">+{fmt(t["gain"])} lineup value</span>'
-            f'<span class="gain">See offer &rarr;</span></div></a>')
+            f'<div class="pick">{pill(t.get("pos") or "BN")}<span class="pm"><b>{escape(t["name"])}</b>'
+            f'<span class="sub small">from {escape(t["owner"])} · <span class="lbl-{escape(t["owner_label"])}">{mood}</span></span></span>'
+            f'<span class="ps"><b class="gain">+{fmt(t["gain"])}</b><span>lineup value</span></span></div>'
+            f'<div class="chips" style="margin-top:10px">{offer}</div></a>')
 
 
 def _pct(x, status: str | None = None) -> str:
@@ -468,6 +501,62 @@ def _data_check(snap: dict) -> str:
             f'<div class="lines" style="margin-top:4px">{items}</div></div>')
 
 
+ROUND_SHORT = {"Quarterfinal": "QF", "Semifinal": "SF", "Final": "Final", "Championship": "Final"}
+
+
+def _bracket_rows(br: dict) -> str:
+    from .bracket import _label
+    rows = ""
+    for rd in br.get("bracket") or []:
+        ms = "".join(
+            f'<div class="row small"><span>{"<b>" if m["mine"] else ""}{escape(_label(m["t1"]))} vs '
+            f'{escape(_label(m["t2"]))}{"</b>" if m["mine"] else ""}'
+            + (f' <span class="sub">({escape(_ord_place(m["p"]))})</span>' if m.get("p") and m["p"] != 1 else "")
+            + f'</span><span class="num">{"&#10003; " + escape(_winner(m)) if m.get("w") else ""}</span></div>'
+            for m in rd["matches"] if m["mine"] or not m.get("p") or m["p"] == 1)
+        rows += (f'<div class="sub small" style="margin-top:8px">{escape(rd["name"])} &middot; Week '
+                 f'{"&ndash;".join(str(w) for w in rd["weeks"])}</div>{ms}')
+    return (f'<details style="margin-top:4px"><summary class="sub small" style="cursor:pointer">Full bracket</summary>'
+            f'{rows}</details>') if rows else ""
+
+
+def _path_card(br: dict) -> str:
+    """Playoff path: this round and the rounds after it, what a loss means, and the full bracket."""
+    from .bracket import _label
+    st = br.get("status")
+    nxt = br.get("if_win") if st == "playing" else br.get("next")
+    steps = []
+    for rd in br.get("bracket") or []:
+        if rd["r"] < br["round"]:
+            continue
+        if rd["r"] == br["round"]:
+            who, cur = ("Bye" if st == "bye" else _label(br.get("opponent"))), True
+        elif rd["r"] == br["round"] + 1 and nxt and (nxt.get("opponent") or {}).get("roster_id"):
+            who, cur = _label(nxt["opponent"]), False
+        else:
+            who, cur = "TBD", False
+        steps.append(f'<div class="step{" cur" if cur else ""}"><span>{escape(ROUND_SHORT.get(rd["name"], rd["name"]))} · '
+                     f'Wk {rd["weeks"][0]}</span><b>{escape(who)}</b></div>')
+    if br.get("decided"):
+        tail = "You won this round." if br.get("won") else "You lost this round."
+    elif st == "bye":
+        tail = "First-round bye: you play next week."
+    elif br.get("if_lose"):
+        import re
+        rn = br["if_lose"]["round_name"]
+        m = re.match(r"(\d+\w\w)-place game", rn)
+        tail = (f'Lose this week and you play for {m.group(1)} in Week {br["if_lose"]["weeks"][0]}.' if m
+                else f'Lose this week: {escape(rn.lower())} in Week {br["if_lose"]["weeks"][0]}.')
+    elif br["round"] < br["rounds"]:
+        tail = "Lose this week and you're out of the title race."
+    else:
+        tail = "Win this week for the title."
+    seed = f'{br["my_seed"]} seed' if br.get("my_seed") else ""
+    return (f'<div class="card"><div class="row"><span class="label">Your path</span><span class="sub small">{seed}</span></div>'
+            f'<div class="steps">{"".join(steps)}</div><div class="sub" style="margin-top:10px">{tail}</div>'
+            f'{_bracket_rows(br)}</div>')
+
+
 def _bracket_card(br: dict, snap: dict) -> str:
     """Playoff mode: this round, the opponent, win chance, what a win or loss leads to, and the bracket."""
     from .bracket import _label
@@ -507,18 +596,7 @@ def _bracket_card(br: dict, snap: dict) -> str:
         elif st == "playing" and not br.get("decided") and br["round"] < br["rounds"]:
             parts.append("Lose: you're out of the title race.")
         body = f'You\'re the {br["my_seed"]} seed. ' * bool(br.get("my_seed")) + " ".join(parts)
-    rows = ""
-    for rd in br.get("bracket") or []:
-        ms = "".join(
-            f'<div class="row small"><span>{"<b>" if m["mine"] else ""}{escape(_label(m["t1"]))} vs '
-            f'{escape(_label(m["t2"]))}{"</b>" if m["mine"] else ""}'
-            + (f' <span class="sub">({escape(_ord_place(m["p"]))})</span>' if m.get("p") and m["p"] != 1 else "")
-            + f'</span><span class="num">{"&#10003; " + escape(_winner(m)) if m.get("w") else ""}</span></div>'
-            for m in rd["matches"] if m["mine"] or not m.get("p") or m["p"] == 1)
-        rows += (f'<div class="sub small" style="margin-top:8px">{escape(rd["name"])} &middot; Week '
-                 f'{"&ndash;".join(str(w) for w in rd["weeks"])}</div>{ms}')
-    fold = (f'<details style="margin-top:8px"><summary class="sub small" style="cursor:pointer">Bracket</summary>'
-            f'{rows}</details>') if rows else ""
+    fold = _bracket_rows(br)
     return (f'<div class="card"><div class="row"><span class="label blue">Playoffs</span>'
             f'<span class="sub small">Week {br["week"]}</span></div><div class="title">{head}</div>'
             f'<div class="body">{body}</div>{fold}</div>')
@@ -609,24 +687,28 @@ def _waiver_card(w: dict | None) -> str:
         return ""
     meta = f'${w["my_left"]} left · {w["weeks_left"]} weeks'
     adds, streams = w.get("adds") or [], w.get("streamers") or []
-    if adds:
-        r = adds[0]
-        title = f'Bid ${r["bid"]["bid"]} on {escape(r["name"])}'
-        body = (f'{escape(r["pos"] or "")}, {escape(r.get("nfl_team") or "FA")}. '
-                + (f'Improves your lineup by {fmt(r["ros_gain"])} for the rest of the season.' if r["ros_gain"] > 0
-                   else f'Adds {r["playoff_gain"]:.1f} pts/week to your playoff lineup.' if (r.get("playoff_gain") or 0) >= 1
-                   else f'Backup to your RB {escape(r["handcuff_for"])}.' if r.get("handcuff_for")
-                   else f'Stash value {fmt(r["dynasty"])}.')
-                + (f' {len(adds) - 1} more worth a claim.' if len(adds) > 1 else ""))
-    elif streams:
-        r = streams[0]
-        title = f'Stream {escape(r["name"])}'
-        body = f'+{r["week_gain"]:.1f} points to this week\'s best lineup. Bid ${r["bid"]["bid"]}.'
+    r = adds[0] if adds else streams[0] if streams else None
+    if r:
+        if adds:
+            why = (f'+{fmt(r["ros_gain"])} rest of season' if r["ros_gain"] > 0
+                   else f'+{r["playoff_gain"]:.1f} pts/week in your playoff weeks' if (r.get("playoff_gain") or 0) >= 1
+                   else f'Backup to {escape(r["handcuff_for"])}' if r.get("handcuff_for")
+                   else f'Stash value {fmt(r["dynasty"])}')
+        else:
+            why = f'+{r["week_gain"]:.1f} points to this week\'s best lineup'
+        b = r["bid"]
+        safe = f'<span>${b["aggressive"]} to be safe</span>' if b.get("aggressive", 0) > b["bid"] else '<span>bid</span>'
+        more = len(adds) - 1 if adds else len(streams) - 1
+        main = (f'<div class="pick">{pill(r.get("pos") or "BN")}<span class="pm"><b>{escape(r["name"])} '
+                f'<span class="tm">{escape(r.get("nfl_team") or "FA")}</span></b><span class="sub small">{why}</span></span>'
+                f'<span class="ps"><b class="gain">${b["bid"]}</b>{safe}</span></div>')
+        link = f'All waiver options' + (f' · {more} more worth a claim' if more > 0 else "")
     else:
-        title = "Nothing worth a bid"
-        body = "Nobody on the wire would start for you. Depth options are $1 claims."
-    return (f'<a class="card" href="waivers.html"><div class="row"><span class="label warn">Waivers</span>'
-            f'<span class="sub small">{meta}</span></div><div class="title">{title}</div><div class="body">{body}</div></a>')
+        main = ('<div class="title">Nothing worth a bid</div><div class="body">Nobody on the wire would start for you. '
+                'Depth options are $1 claims.</div>')
+        link = "All waiver options"
+    return (f'<div class="card"><div class="row"><span class="label">Waivers</span><span class="sub small">{meta}</span></div>'
+            f'{main}<a class="more-link" href="waivers.html"><span>{link}</span>{ui.icon("chevr", 18, 2.2)}</a></div>')
 
 
 def _grade_card(grades: list[dict]) -> str:
@@ -634,41 +716,102 @@ def _grade_card(grades: list[dict]) -> str:
     if not live:
         return ""
     g = max(live, key=lambda g: g["week"])
+    app = g.get("app") if isinstance(g.get("app"), (int, float)) else None
+    tiles = [("You", g["you"], ""), ("Asst GM's lineup", app, " good" if app is not None and app > g["you"] + 0.05 else ""),
+             ("Best possible", g["best"], "")]
+    tiles_html = "".join(f'<div class="tile"><span class="k">{k}</span><span class="v{c}">{pts(v)}</span></div>'
+                         for k, v, c in tiles if v is not None)
     if g["best"] - g["you"] < 0.05:
-        title, body = f'Week {g["week"]}: perfect lineup', f'You scored {g["you"]:.1f}, the most your roster could have scored.'
+        line = "Perfect lineup: you scored the most your roster could."
+    elif app is not None and app - g["you"] >= 0.05:
+        line = f'Following Asst GM would have added {app - g["you"]:.1f} points.'
+    elif app is not None:
+        line = f'Your lineup matched or beat Asst GM\'s; {g["best"] - g["you"]:.1f} points were left on the bench.'
     else:
-        app = f' The app\'s lineup would have scored {g["app"]:.1f}.' if isinstance(g.get("app"), (int, float)) else ""
-        title = f'Week {g["week"]}: {g["you"]:.1f} points'
-        body = f'Best possible was {g["best"]:.1f}.{app}'
-    return (f'<a class="card" href="lineup.html"><span class="label blue">Report card</span>'
-            f'<div class="title">{title}</div><div class="body">{body}</div></a>')
+        line = f'{g["best"] - g["you"]:.1f} points were left on the bench.'
+    return (f'<a class="card" href="lineup.html"><div class="row"><span class="label">Week {g["week"]} report card</span></div>'
+            f'<div class="tiles" style="margin-top:10px">{tiles_html}</div><div class="sub" style="margin-top:10px">{line}</div></a>')
+
+
+def _first_kickoff(snap: dict) -> str:
+    """'First kickoff Sat 2:00 PM · Charbonnet': your earliest starter still to play."""
+    left = [r["player"] for r in snap["lineup"] if r.get("player") and r["player"].get("kickoff_utc")
+            and not (r.get("locked") or r["player"].get("locked") or r["player"].get("live"))]
+    if not left:
+        return "All your starters have kicked off."
+    c = min(left, key=lambda c: c["kickoff_utc"])
+    who = c["name"].split(" ", 1)[-1]
+    return f'{"First" if len(left) == len([r for r in snap["lineup"] if r.get("player")]) else "Next"} kickoff ' \
+           f'{pt(c["kickoff_utc"], "%a %-I:%M %p")} · {escape(who)}'
+
+
+def _status_banner(snap: dict) -> str:
+    sug = snap.get("suggestion")
+    chev = ui.icon("chevr", 18, 2.2)
+    if not sug:
+        return (f'<a class="banner act" href="lineup.html">{icon("alert", 20, 2.4)}<span><b>Projections unavailable</b>'
+                f'<span class="bs">Sleeper didn\'t return projections this run.</span></span>{chev}</a>')
+    if sug.get("blocked") == "schedule":
+        return (f'<a class="banner act" href="lineup.html">{icon("alert", 20, 2.4)}<span><b>Check before moving anyone</b>'
+                f'<span class="bs">Kickoff times didn\'t load, so the app can\'t tell who has already played. Refresh in a '
+                f'few minutes.</span></span>{chev}</a>')
+    if sug.get("actionable"):
+        mv = _moves(sug)
+        return (f'<a class="banner act" href="lineup.html">{icon("alert", 20, 2.4)}<span><b>{len(mv)} change'
+                f'{"s" if len(mv) != 1 else ""} to make · +{sug["gain"]:.1f} pts</b><span class="moves">{"<br>".join(mv)}</span>'
+                f'</span>{chev}</a>')
+    return (f'<a class="banner ok" href="lineup.html">{icon("check", 20, 2.6)}<span><b>Lineup set. Nothing to change.</b>'
+            f'<span class="bs">{_first_kickoff(snap)}</span></span>{chev}</a>')
+
+
+def _when(snap: dict) -> str:
+    me, th = team_live(snap["lineup"]), team_live(((snap.get("opponent") or {}).get("lineup")) or [])
+    if me["final"] and (th["final"] or not snap.get("opponent")):
+        return "final"
+    if me["started"] or th["started"]:
+        return "live"
+    ks = [r["player"]["kickoff_utc"] for r in snap["lineup"] + ((snap.get("opponent") or {}).get("lineup") or [])
+          if r.get("player") and r["player"].get("kickoff_utc")]
+    return f'starts {pt(min(ks), "%a")}' if ks else ""
 
 
 def render_today(snap: dict, trades: dict | None = None, waivers: dict | None = None,
                  playoffs: dict | None = None) -> str:
-    """The home page (index.html): what needs doing, one card each."""
-    sug = snap.get("suggestion")
-    if not sug:
-        top, msg, cls, moves = "PROJECTIONS UNAVAILABLE", "Sleeper didn't return projections this run.", "act", ""
-    elif sug.get("blocked") == "schedule":
-        top, msg, cls, moves = ("CHECK BEFORE MOVING ANYONE", "Kickoff times didn't load, so the app can't tell who has "
-                                "already played. Refresh in a few minutes.", "act", "")
-    elif sug.get("actionable"):
-        mv = _moves(sug)
-        top = f'{len(mv)} CHANGE{"S" if len(mv) != 1 else ""} TO MAKE'
-        msg = f'Your best lineup scores {sug["gain"]:.1f} more.'
-        cls = "act"
-        moves = '<div class="moves">' + "<br>".join(mv) + "</div>"
+    """The home page (index.html): the matchup, what needs doing, one card each."""
+    br = playoffs if playoffs and "status" in playoffs else None
+    head = (f'{br["round_name"]} · Week {snap["week"]}' if br and br.get("status") == "playing"
+            else f'Week {snap["week"]} matchup')
+    matchup = (f'<div class="card"><div class="row" style="margin-bottom:10px"><span class="label">{escape(head)}</span>'
+               f'<span class="sub small" style="font-weight:600">{_when(snap)}</span></div>{_scoreboard(snap, br)}</div>')
+    if br and br.get("status") in ("playing", "bye"):
+        po_card = _path_card(br)
+    elif br:
+        po_card = _bracket_card(br, snap)
     else:
-        top, msg, cls, moves = "LINEUP IS SET", "No changes needed. You're starting the best possible lineup.", "", ""
-    hero = (f'<a class="hero {cls}" href="lineup.html"><div class="h-top"><span style="display:flex;align-items:center;gap:8px">'
-            f'{icon("check" if not cls else "alert", 18, 2.4)}{top}</span><span style="font-weight:500">View &rarr;</span></div>'
-            f'<div class="h-msg">{msg}</div>{moves}{_scoreboard(snap, in_hero=True)}</a>')
+        po_card = _playoff_card(playoffs)
     trade = _trade_card(trades) if _trade_window_open(trades) else ""
-    po_card = _bracket_card(playoffs, snap) if playoffs and "status" in playoffs else _playoff_card(playoffs)
-    cards = "".join(c for c in (po_card, trade, _waiver_card(waivers),
-                                _grade_card(snap.get("grades") or [])) if c)
-    body = (f'<div class="stack">{_data_check(snap)}{hero}' + (f'<div class="section">Worth a look</div>{cards}' if cards else "")
+    trades_link = ""
+    if trades and not trade:
+        n = len(trades.get("targets") or [])
+        trades_link = (f'<a class="go" href="trades.html"><span><b>Trades</b><span class="sub">Deadline passed · '
+                       f'{n} offseason target{"s" if n != 1 else ""}</span></span>{ui.icon("chevr", 18, 2.2)}</a>')
+    cards = "".join(c for c in (po_card, trade, _waiver_card(waivers), _grade_card(snap.get("grades") or []), trades_link) if c)
+    body = (f'<div class="stack">{_data_check(snap)}{matchup}{_status_banner(snap)}{cards}'
             + ui.footer(f'Updated {pt(snap.get("generated_at"), "%a %b %-d, %-I:%M %p PT")}.') + '</div>')
     return ui.page(f"Today &middot; Week {snap['week']}", "today", f"Week {snap['week']}{_record(trades)}", "Today",
-                   snap.get("generated_at"), body)
+                   snap.get("generated_at"), body, extra_css=TODAY_CSS)
+
+
+TODAY_CSS = """
+.pick{display:flex;align-items:center;gap:12px;margin-top:10px}
+.pick .pm b{font-size:16px;font-weight:600;line-height:22px}.pick .pm .sub{line-height:17px}
+.pick .ps b{font-size:20px;font-weight:800;line-height:22px}.pick .ps span{white-space:nowrap}
+.more-link{display:flex;justify-content:space-between;align-items:center;min-height:44px;margin:12px 0 -6px;
+border-top:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:14px;font-weight:600}
+.more-link svg{color:var(--sub)}
+.steps{display:flex;gap:6px;margin-top:10px}
+.step{flex:1;display:flex;flex-direction:column;gap:4px;padding:10px;border-radius:12px;background:var(--card2);min-width:0}
+.step span{font-size:11px;font-weight:700;letter-spacing:.05em;color:var(--muted);text-transform:uppercase}
+.step b{font-size:13.5px;font-weight:600;line-height:1.25}
+.step.cur{background:#2A3A55;outline:2px solid var(--blue)}.step.cur span{color:var(--blue)}
+"""

@@ -1,4 +1,4 @@
-# sitstart: dynasty sit/start helper for Sleeper (v0.3, Nov 12 2026)
+# Asst GM (sitstart): dynasty lineup, trade and waiver helper for Sleeper
 
 Pulls your dynasty Superflex league from Sleeper and the NFL schedule from nflverse, then saves a JSON snapshot for the scoring model (step 3). It's free, needs no API keys, and uses only the Python standard library.
 

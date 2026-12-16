@@ -20,17 +20,17 @@ from pathlib import Path
 
 STATIC = Path(__file__).parent / "static"
 ICONS = ["icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "favicon.png"]
-THEME = "#1f7a4d"
+THEME = "#141A24"
 
 MANIFEST = {
-    "name": "Sit/Start: lineup, trades and waivers",
-    "short_name": "Sit/Start",
+    "name": "Asst GM: lineup, trades and waivers",
+    "short_name": "Asst GM",
     "description": "Weekly lineup calls and trade targets for your Sleeper dynasty team.",
     "start_url": "./",
     "scope": "./",
     "display": "standalone",
     "orientation": "portrait",
-    "background_color": "#F6F5F1",
+    "background_color": "#141A24",
     "theme_color": THEME,
     "icons": [
         {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
@@ -50,7 +50,7 @@ HEAD = (
     f'<meta name="theme-color" content="{THEME}">'
     '<meta name="mobile-web-app-capable" content="yes">'
     '<meta name="apple-mobile-web-app-capable" content="yes">'
-    '<meta name="apple-mobile-web-app-title" content="Sit/Start">'
+    '<meta name="apple-mobile-web-app-title" content="Asst GM">'
     '<link rel="apple-touch-icon" href="apple-touch-icon.png">'
     '<link rel="icon" type="image/png" href="favicon.png">'
 )
@@ -99,7 +99,7 @@ def appbar(generated_at: str | None) -> str:
 
 
 def write_static(dest_dir: str | Path) -> list[Path]:
-    """Copy the manifest and icons next to the pages."""
+    """Copy the manifest, icons and the bundled font next to the pages."""
     dest = Path(dest_dir)
     dest.mkdir(parents=True, exist_ok=True)
     out = [dest / "manifest.webmanifest"]
@@ -107,4 +107,9 @@ def write_static(dest_dir: str | Path) -> list[Path]:
     for name in ICONS:
         shutil.copyfile(STATIC / name, dest / name)
         out.append(dest / name)
+    fonts = dest / "fonts"
+    fonts.mkdir(exist_ok=True)
+    for f in sorted((STATIC / "fonts").iterdir()):
+        shutil.copyfile(f, fonts / f.name)
+        out.append(fonts / f.name)
     return out
