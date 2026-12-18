@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:13:55+00:00",
+ "generated_at": "2026-12-18T02:44:01+00:00",
  "season": 2026,
  "week": 15,
  "deadline_week": 12,
@@ -92,7 +92,7 @@
       "id": "2028-2-8",
       "label": "2028 2nd",
       "kind": "pick",
-      "value": 1624,
+      "value": 1606,
       "age": null,
       "pos": null,
       "core": false,
@@ -109,41 +109,45 @@
       "injured": false
      }
     ],
-    "total": 3042,
-    "ratio": 1.176,
+    "total": 3024,
+    "ratio": 1.169,
     "fit": 1.0
    },
    "shared": [
     {
      "label": "2028 2nd",
-     "offers": 3
+     "offers": 5
+    },
+    {
+     "label": "2029 2nd",
+     "offers": 2
     }
    ],
    "alt_offer": {
     "assets": [
      {
-      "id": "2027-2-8",
-      "label": "2027 2nd (Late)",
+      "id": "2029-1-8",
+      "label": "2029 1st",
       "kind": "pick",
-      "value": 1627,
+      "value": 2275,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "2029-2-8",
-      "label": "2029 2nd",
+      "id": "2029-3-8",
+      "label": "2029 3rd",
       "kind": "pick",
-      "value": 1418,
+      "value": 890,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 3044,
-    "ratio": 1.177,
+    "total": 3166,
+    "ratio": 1.224,
     "fit": 1.0
    },
    "injury_status": "Questionable"
@@ -461,25 +465,25 @@
       "id": "2028-2-8",
       "label": "2028 2nd",
       "kind": "pick",
-      "value": 1624,
+      "value": 1606,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 3900,
-    "ratio": 1.112,
+    "total": 3881,
+    "ratio": 1.106,
     "fit": 1.0
    },
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 3
+     "offers": 2
     },
     {
      "label": "2028 2nd",
-     "offers": 3
+     "offers": 5
     }
    ],
    "alt_offer": {
@@ -658,29 +662,28 @@
       "injury_status": null
      },
      {
-      "id": "2029-1-8",
-      "label": "2029 1st",
+      "id": "2028-2-8",
+      "label": "2028 2nd",
       "kind": "pick",
-      "value": 2275,
+      "value": 1606,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "11630",
-      "label": "Roman Wilson",
-      "kind": "player",
-      "value": 758,
-      "age": 25.5,
-      "pos": "WR",
+      "id": "2029-2-8",
+      "label": "2029 2nd",
+      "kind": "pick",
+      "value": 1418,
+      "age": null,
+      "pos": null,
       "core": false,
-      "injured": false,
-      "injury_status": null
+      "injured": false
      }
     ],
-    "total": 5898,
-    "ratio": 1.178,
+    "total": 5888,
+    "ratio": 1.176,
     "fit": 0.8
    },
    "shared": [
@@ -689,8 +692,12 @@
      "offers": 4
     },
     {
-     "label": "2029 1st",
-     "offers": 3
+     "label": "2028 2nd",
+     "offers": 5
+    },
+    {
+     "label": "2029 2nd",
+     "offers": 2
     }
    ],
    "alt_offer": null,
@@ -749,15 +756,15 @@
       "id": "2028-2-8",
       "label": "2028 2nd",
       "kind": "pick",
-      "value": 1624,
+      "value": 1606,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 6116,
-    "ratio": 1.167,
+    "total": 6098,
+    "ratio": 1.163,
     "fit": 0.8
    },
    "shared": [
@@ -767,7 +774,7 @@
     },
     {
      "label": "2028 2nd",
-     "offers": 3
+     "offers": 5
     }
    ],
    "alt_offer": null,
@@ -812,35 +819,39 @@
       "injured": false
      },
      {
-      "id": "13670",
-      "label": "Harrison Wallace III",
-      "kind": "player",
-      "value": 1112,
-      "age": 23.6,
-      "pos": "WR",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "2027-3-6",
-      "label": "2027 3rd (Late) (from vipkraken)",
+      "id": "2028-2-8",
+      "label": "2028 2nd",
       "kind": "pick",
-      "value": 1043,
+      "value": 1606,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
+     },
+     {
+      "id": "11292",
+      "label": "Tommy DeVito",
+      "kind": "player",
+      "value": 541,
+      "age": 28.3,
+      "pos": "QB",
+      "core": false,
+      "injured": false,
+      "injury_status": "Questionable"
      }
     ],
-    "total": 4430,
-    "ratio": 1.167,
-    "fit": 1.0
+    "total": 4422,
+    "ratio": 1.165,
+    "fit": 0.96
    },
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 3
+     "offers": 2
+    },
+    {
+     "label": "2028 2nd",
+     "offers": 5
     }
    ],
    "alt_offer": {
@@ -1674,7 +1685,7 @@
   {
    "name": "Christian Kirk",
    "status": "IR",
-   "value": 15,
+   "value": 8,
    "redraft": 0,
    "long_term": true
   }
@@ -1725,7 +1736,7 @@
   {
    "label": "2028 2nd",
    "kind": "pick",
-   "value": 1624.5,
+   "value": 1606.0,
    "age": null,
    "pos": null
   },
@@ -1760,7 +1771,7 @@
   {
    "label": "Josh Cameron",
    "kind": "player",
-   "value": 1081.0,
+   "value": 1087.0,
    "age": 23.7,
    "pos": "WR"
   }
