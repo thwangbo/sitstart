@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:38:32+00:00",
+ "generated_at": "2026-12-19T19:40:22+00:00",
  "season": "2026",
  "week": 15,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 64
+  "value": 93
  },
  "adds": [
   {
@@ -47,7 +47,7 @@
    "score": 3.4,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 44,
+   "dynasty": 42,
    "consensus_rank": "RB60",
    "hot": null,
    "value": 211,
@@ -99,13 +99,13 @@
    "age": 27,
    "injury_status": null,
    "proj": 4.4,
-   "score": 4.4,
+   "score": 4.3,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 148,
-   "consensus_rank": "WR79",
+   "dynasty": 150,
+   "consensus_rank": "WR80",
    "hot": null,
-   "value": 37,
+   "value": 38,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -206,7 +206,7 @@
    "score": 3.0,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 4,
+   "dynasty": 3,
    "consensus_rank": "WR110",
    "hot": null,
    "value": 1,
@@ -255,13 +255,13 @@
    "age": 25,
    "injury_status": null,
    "proj": 1.6,
-   "score": 1.5,
+   "score": 1.4,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 226,
-   "consensus_rank": "WR123",
+   "dynasty": 216,
+   "consensus_rank": "WR125",
    "hot": null,
-   "value": 56,
+   "value": 54,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -311,7 +311,7 @@
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "TE52",
+   "consensus_rank": "TE51",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -352,70 +352,18 @@
    "handcuff_for": null
   },
   {
-   "player_id": "8127",
-   "name": "Charlie Kolar",
-   "pos": "TE",
-   "nfl_team": "LAC",
-   "age": 27,
-   "injury_status": null,
-   "proj": 2.5,
-   "score": 2.6,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 56,
-   "consensus_rank": "TE46",
-   "hot": null,
-   "value": 14,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": false,
-    "contested_share": 0.25,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Sam Roush",
-      "week": 12,
-      "bid": 93,
-      "runner_up": 59,
-      "proj": 2.4
-     },
-     {
-      "name": "Darnell Washington",
-      "week": 4,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.6
-     },
-     {
-      "name": "Zach Ertz",
-      "week": 12,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.2
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
    "player_id": "7596",
    "name": "Elijah Moore",
    "pos": "WR",
    "nfl_team": "PHI",
    "age": 26,
    "injury_status": null,
-   "proj": 2.9,
-   "score": 2.3,
+   "proj": 3.0,
+   "score": 2.4,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 10,
-   "consensus_rank": "WR119",
+   "dynasty": 7,
+   "consensus_rank": "WR116",
    "hot": null,
    "value": 2,
    "tier": "depth",
@@ -449,6 +397,58 @@
       "bid": 0,
       "runner_up": 0,
       "proj": 2.8
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
+   "player_id": "8127",
+   "name": "Charlie Kolar",
+   "pos": "TE",
+   "nfl_team": "LAC",
+   "age": 27,
+   "injury_status": null,
+   "proj": 2.5,
+   "score": 2.6,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 53,
+   "consensus_rank": "TE46",
+   "hot": null,
+   "value": 13,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.25,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Sam Roush",
+      "week": 12,
+      "bid": 93,
+      "runner_up": 59,
+      "proj": 2.4
+     },
+     {
+      "name": "Darnell Washington",
+      "week": 4,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 2.6
+     },
+     {
+      "name": "Zach Ertz",
+      "week": 12,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 2.2
      }
     ]
    },
@@ -508,7 +508,7 @@
    "handcuff_for": null
   }
  ],
- "free_agents_checked": 57,
+ "free_agents_checked": 55,
  "playoff_weeks": [
   15,
   16,
