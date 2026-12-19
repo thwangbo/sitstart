@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:30:51+00:00",
+ "generated_at": "2026-12-19T23:56:06+00:00",
  "season": 2026,
  "week": 15,
  "deadline_week": 12,
@@ -69,11 +69,11 @@
    "owner": "WR U ",
    "owner_label": "rebuilder",
    "owner_roster_id": 2,
-   "value": 2250,
+   "value": 2248,
    "redraft": 5730,
    "trend": -1878,
    "fc_value": 2463,
-   "ktc_value": 2036,
+   "ktc_value": 2032,
    "disagree": false,
    "gain": 2831,
    "motive": 0.6,
@@ -92,21 +92,21 @@
       "id": "2029-1-8",
       "label": "2029 1st",
       "kind": "pick",
-      "value": 2322,
+      "value": 2282,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 2322,
-    "ratio": 1.032,
+    "total": 2282,
+    "ratio": 1.015,
     "fit": 1.0
    },
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 4
+     "offers": 5
     }
    ],
    "alt_offer": {
@@ -133,7 +133,7 @@
      }
     ],
     "total": 2439,
-    "ratio": 1.084,
+    "ratio": 1.085,
     "fit": 1.0
    },
    "injury_status": "Out"
@@ -437,34 +437,34 @@
       "id": "2029-1-8",
       "label": "2029 1st",
       "kind": "pick",
-      "value": 2322,
+      "value": 2282,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "2029-2-8",
-      "label": "2029 2nd",
+      "id": "2028-2-8",
+      "label": "2028 2nd",
       "kind": "pick",
-      "value": 1432,
+      "value": 1618,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 3754,
-    "ratio": 1.09,
+    "total": 3900,
+    "ratio": 1.132,
     "fit": 1.0
    },
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 4
+     "offers": 5
     },
     {
-     "label": "2029 2nd",
+     "label": "2028 2nd",
      "offers": 2
     }
    ],
@@ -482,10 +482,10 @@
       "injury_status": null
      },
      {
-      "id": "2028-2-8",
-      "label": "2028 2nd",
+      "id": "2027-2-8",
+      "label": "2027 2nd (Late)",
       "kind": "pick",
-      "value": 1618,
+      "value": 1650,
       "age": null,
       "pos": null,
       "core": false,
@@ -502,8 +502,8 @@
       "injured": false
      }
     ],
-    "total": 4149,
-    "ratio": 1.204,
+    "total": 4182,
+    "ratio": 1.214,
     "fit": 0.85
    },
    "injury_status": null
@@ -662,25 +662,26 @@
       "id": "2029-1-8",
       "label": "2029 1st",
       "kind": "pick",
-      "value": 2322,
+      "value": 2282,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "2027-3-6",
-      "label": "2027 3rd (Late) (from vipkraken)",
-      "kind": "pick",
-      "value": 1042,
-      "age": null,
-      "pos": null,
+      "id": "13670",
+      "label": "Harrison Wallace III",
+      "kind": "player",
+      "value": 1136,
+      "age": 23.7,
+      "pos": "WR",
       "core": false,
-      "injured": false
+      "injured": false,
+      "injury_status": null
      }
     ],
-    "total": 6208,
-    "ratio": 1.161,
+    "total": 6262,
+    "ratio": 1.171,
     "fit": 0.8
    },
    "shared": [
@@ -690,7 +691,7 @@
     },
     {
      "label": "2029 1st",
-     "offers": 4
+     "offers": 5
     }
    ],
    "alt_offer": null,
@@ -816,28 +817,29 @@
       "injury_status": null
      },
      {
-      "id": "2028-2-8",
-      "label": "2028 2nd",
+      "id": "2029-1-8",
+      "label": "2029 1st",
       "kind": "pick",
-      "value": 1618,
+      "value": 2282,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "2029-2-8",
-      "label": "2029 2nd",
-      "kind": "pick",
-      "value": 1432,
-      "age": null,
-      "pos": null,
+      "id": "11630",
+      "label": "Roman Wilson",
+      "kind": "player",
+      "value": 752,
+      "age": 25.5,
+      "pos": "WR",
       "core": false,
-      "injured": false
+      "injured": false,
+      "injury_status": null
      }
     ],
-    "total": 5894,
-    "ratio": 1.165,
+    "total": 5878,
+    "ratio": 1.162,
     "fit": 0.8
    },
    "shared": [
@@ -846,8 +848,8 @@
      "offers": 4
     },
     {
-     "label": "2029 2nd",
-     "offers": 2
+     "label": "2029 1st",
+     "offers": 5
     }
    ],
    "alt_offer": null,
@@ -885,42 +887,46 @@
       "id": "2029-1-8",
       "label": "2029 1st",
       "kind": "pick",
-      "value": 2322,
+      "value": 2282,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "13670",
-      "label": "Harrison Wallace III",
+      "id": "2028-2-8",
+      "label": "2028 2nd",
+      "kind": "pick",
+      "value": 1618,
+      "age": null,
+      "pos": null,
+      "core": false,
+      "injured": false
+     },
+     {
+      "id": "11292",
+      "label": "Tommy DeVito",
       "kind": "player",
-      "value": 1136,
-      "age": 23.7,
-      "pos": "WR",
+      "value": 549,
+      "age": 28.4,
+      "pos": "QB",
       "core": false,
       "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "2028-3-5",
-      "label": "2028 3rd (from Coke Heads)",
-      "kind": "pick",
-      "value": 1006,
-      "age": null,
-      "pos": null,
-      "core": false,
-      "injured": false
+      "injury_status": "Questionable"
      }
     ],
-    "total": 4464,
-    "ratio": 1.168,
-    "fit": 1.0
+    "total": 4448,
+    "ratio": 1.164,
+    "fit": 0.96
    },
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 4
+     "offers": 5
+    },
+    {
+     "label": "2028 2nd",
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -1666,6 +1672,13 @@
  ],
  "injured_mine": [
   {
+   "name": "Saquon Barkley",
+   "status": "Out",
+   "value": 2260,
+   "redraft": 2899,
+   "long_term": false
+  },
+  {
    "name": "David Montgomery",
    "status": "IR",
    "value": 1163,
@@ -1712,7 +1725,7 @@
   {
    "label": "2029 1st",
    "kind": "pick",
-   "value": 2322.0,
+   "value": 2282.0,
    "age": null,
    "pos": null
   },
@@ -1790,7 +1803,7 @@
    "win_now_rank": 3,
    "dynasty_rank": 1,
    "age": 27.2,
-   "youth": 0.259,
+   "youth": 0.258,
    "label": "contender",
    "reasons": [
     "24-4, 1st in standings",
@@ -1985,7 +1998,7 @@
    "win_now_rank": 8,
    "dynasty_rank": 7,
    "age": 24.6,
-   "youth": 0.556,
+   "youth": 0.555,
    "label": "rebuilder",
    "reasons": [
     "9-19, 9th in standings",
