@@ -382,8 +382,8 @@
         "score_with_stats": 14.89,
         "live": {
           "pts": 17.0,
-          "final": false,
-          "left": 0.5
+          "final": true,
+          "left": 0.0
         },
         "weather": null,
         "vegas": {
@@ -488,8 +488,8 @@
         "score_with_stats": 12.69,
         "live": {
           "pts": 18.6,
-          "final": false,
-          "left": 0.4
+          "final": true,
+          "left": 0.0
         },
         "weather": null,
         "vegas": {
@@ -594,8 +594,8 @@
         "score_with_stats": 10.63,
         "live": {
           "pts": 6.2,
-          "final": false,
-          "left": 0.4
+          "final": true,
+          "left": 0.0
         },
         "weather": null,
         "vegas": {
@@ -700,8 +700,8 @@
         "score_with_stats": 13.86,
         "live": {
           "pts": 6.4,
-          "final": false,
-          "left": 0.5
+          "final": true,
+          "left": 0.0
         },
         "weather": null,
         "vegas": {
@@ -811,7 +811,7 @@
           "detail": "20 mph wind (gusts 42), 56\u00b0F",
           "stadium": "Arrowhead Stadium",
           "roof": "outdoor",
-          "as_of": "2026-12-20T21:18+00:00",
+          "as_of": "2026-12-20T21:48+00:00",
           "wind": 20.3,
           "gust": 42.3,
           "rain": 0.0,
@@ -921,8 +921,8 @@
         "score_with_stats": 18.52,
         "live": {
           "pts": 16.8,
-          "final": false,
-          "left": 0.5
+          "final": true,
+          "left": 0.0
         },
         "weather": null,
         "vegas": {
@@ -1027,8 +1027,8 @@
         "score_with_stats": 20.52,
         "live": {
           "pts": 27.3,
-          "final": false,
-          "left": 0.7
+          "final": true,
+          "left": 0.0
         },
         "weather": null,
         "vegas": {
@@ -1111,8 +1111,8 @@
       "score_with_stats": 3.26,
       "live": {
         "pts": 1.3,
-        "final": false,
-        "left": 0.1
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -1188,9 +1188,9 @@
       "stat_adj": 0.063,
       "score_with_stats": 14.08,
       "live": {
-        "pts": 5.38,
-        "final": false,
-        "left": 0.4
+        "pts": 6.34,
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -1262,7 +1262,7 @@
       "opponent": "@ LV",
       "kickoff_utc": "2026-12-20T21:25:00+00:00",
       "implied_total": 25.5,
-      "locked": false,
+      "locked": true,
       "xfp": 8.51,
       "usage_trend": 0.3,
       "stat_pts": 9.04,
@@ -1287,6 +1287,11 @@
       ],
       "stat_adj": 0.15,
       "score_with_stats": 5.75,
+      "live": {
+        "pts": 0.0,
+        "final": false,
+        "left": 4.4
+      },
       "weather": {
         "unknown": true
       },
@@ -1385,9 +1390,9 @@
       "stat_adj": 0.086,
       "score_with_stats": 8.12,
       "live": {
-        "pts": 0.0,
+        "pts": 1.0,
         "final": false,
-        "left": 6.9
+        "left": 5.8
       },
       "weather": null,
       "vegas": {
@@ -1486,8 +1491,8 @@
       "score_with_stats": 10.59,
       "live": {
         "pts": 3.9,
-        "final": false,
-        "left": 0.4
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -1551,7 +1556,7 @@
       "injury_status": null,
       "status": "Active",
       "proj_pts": 11.99,
-      "proj_pts_sleeper_half": 11.97,
+      "proj_pts_sleeper_half": 12.02,
       "consensus_rank": "RB28",
       "expert_pts": 10.19,
       "score": 11.09,
@@ -1559,7 +1564,7 @@
       "opponent": "vs DAL",
       "kickoff_utc": "2026-12-20T21:25:00+00:00",
       "implied_total": 28.0,
-      "locked": false,
+      "locked": true,
       "xfp": 6.04,
       "usage_trend": -7.8,
       "stat_pts": 6.75,
@@ -1584,6 +1589,11 @@
       ],
       "stat_adj": -0.15,
       "score_with_stats": 9.43,
+      "live": {
+        "pts": 1.4,
+        "final": false,
+        "left": 9.7
+      },
       "weather": null,
       "vegas": {
         "implied": 28.0,
@@ -1599,16 +1609,7 @@
         "move_implied": 0.5,
         "flag": false
       },
-      "practice": {
-        "status": "Full",
-        "injury": "Toe",
-        "rest": false,
-        "trail": [
-          "Limited",
-          "Full"
-        ],
-        "flag": false
-      },
+      "practice": null,
       "snaps": {
         "last": 71,
         "avg": 57,
@@ -1790,7 +1791,7 @@
       "score_with_stats": 0.0,
       "live": {
         "pts": 0.0,
-        "final": false,
+        "final": true,
         "left": 0.0
       },
       "weather": null,
@@ -1990,8 +1991,8 @@
       "score_with_stats": 5.44,
       "live": {
         "pts": 0.7,
-        "final": false,
-        "left": 0.2
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -2089,9 +2090,9 @@
       "stat_adj": 0.15,
       "score_with_stats": 4.84,
       "live": {
-        "pts": 4.5,
-        "final": false,
-        "left": 0.1
+        "pts": 3.5,
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -2190,7 +2191,7 @@
       "score_with_stats": 0.0,
       "live": {
         "pts": 0.0,
-        "final": false,
+        "final": true,
         "left": 0.0
       },
       "weather": null,
@@ -2295,7 +2296,7 @@
         "detail": "20 mph wind (gusts 42), 56\u00b0F",
         "stadium": "Arrowhead Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-20T21:18+00:00",
+        "as_of": "2026-12-20T21:48+00:00",
         "wind": 20.3,
         "gust": 42.3,
         "rain": 0.0,
@@ -2507,8 +2508,8 @@
       "score_with_stats": 5.62,
       "live": {
         "pts": 12.6,
-        "final": false,
-        "left": 0.2
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -2708,7 +2709,7 @@
       "live": {
         "pts": 0.0,
         "final": false,
-        "left": 7.4
+        "left": 6.2
       },
       "weather": null,
       "vegas": {
@@ -2780,7 +2781,7 @@
       "opponent": "@ LV",
       "kickoff_utc": "2026-12-20T21:25:00+00:00",
       "implied_total": 25.5,
-      "locked": false,
+      "locked": true,
       "xfp": 3.8,
       "usage_trend": -2.0,
       "stat_pts": 4.04,
@@ -2805,6 +2806,11 @@
       ],
       "stat_adj": -0.142,
       "score_with_stats": 4.04,
+      "live": {
+        "pts": 0.0,
+        "final": false,
+        "left": 4.1
+      },
       "weather": {
         "unknown": true
       },
@@ -3004,8 +3010,8 @@
       "score_with_stats": 2.15,
       "live": {
         "pts": 0.0,
-        "final": false,
-        "left": 0.1
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -3272,9 +3278,14 @@
       "opponent": "vs DAL",
       "kickoff_utc": "2026-12-20T21:25:00+00:00",
       "implied_total": 28.0,
-      "locked": false,
+      "locked": true,
       "stat_adj": null,
       "score_with_stats": 2.9,
+      "live": {
+        "pts": 0.0,
+        "final": false,
+        "left": 2.5
+      },
       "weather": null,
       "vegas": {
         "implied": 28.0,
@@ -3350,8 +3361,8 @@
       "score_with_stats": 4.12,
       "live": {
         "pts": 4.4,
-        "final": false,
-        "left": 0.1
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -3450,8 +3461,8 @@
       "score_with_stats": 5.18,
       "live": {
         "pts": 16.0,
-        "final": false,
-        "left": 0.2
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -3789,8 +3800,8 @@
           "score_with_stats": 13.37,
           "live": {
             "pts": 10.1,
-            "final": false,
-            "left": 0.5
+            "final": true,
+            "left": 0.0
           },
           "weather": null,
           "vegas": {
@@ -3919,16 +3930,16 @@
           "years_exp": 4,
           "injury_status": null,
           "status": "Active",
-          "proj_pts": 11.69,
-          "proj_pts_sleeper_half": 11.67,
+          "proj_pts": 11.63,
+          "proj_pts_sleeper_half": 11.64,
           "consensus_rank": "WR14",
           "expert_pts": 12.42,
-          "score": 12.05,
+          "score": 12.03,
           "bye": false,
           "opponent": "@ LAR",
           "kickoff_utc": "2026-12-20T21:25:00+00:00",
           "implied_total": 23.5,
-          "locked": false,
+          "locked": true,
           "xfp": 15.27,
           "usage_trend": -17.4,
           "stat_pts": 15.54,
@@ -3952,7 +3963,12 @@
             ]
           ],
           "stat_adj": 0.15,
-          "score_with_stats": 13.86,
+          "score_with_stats": 13.83,
+          "live": {
+            "pts": 0.0,
+            "final": false,
+            "left": 10.6
+          },
           "weather": null,
           "vegas": {
             "implied": 23.5,
@@ -3972,7 +3988,7 @@
           "dvp": null
         },
         "empty": false,
-        "locked": false,
+        "locked": true,
         "flag": null
       },
       {
@@ -4108,8 +4124,8 @@
           "score_with_stats": 8.77,
           "live": {
             "pts": 8.5,
-            "final": false,
-            "left": 0.3
+            "final": true,
+            "left": 0.0
           },
           "weather": null,
           "vegas": {
@@ -4155,16 +4171,16 @@
           "years_exp": 5,
           "injury_status": null,
           "status": "Active",
-          "proj_pts": 13.6,
-          "proj_pts_sleeper_half": 13.63,
+          "proj_pts": 13.53,
+          "proj_pts_sleeper_half": 13.55,
           "consensus_rank": "RB16",
           "expert_pts": 12.81,
-          "score": 13.21,
+          "score": 13.17,
           "bye": false,
           "opponent": "@ LAR",
           "kickoff_utc": "2026-12-20T21:25:00+00:00",
           "implied_total": 23.5,
-          "locked": false,
+          "locked": true,
           "xfp": 16.73,
           "usage_trend": 3.3,
           "stat_pts": 17.03,
@@ -4188,7 +4204,12 @@
             ]
           ],
           "stat_adj": 0.15,
-          "score_with_stats": 15.19,
+          "score_with_stats": 15.15,
+          "live": {
+            "pts": 0.6,
+            "final": false,
+            "left": 11.6
+          },
           "weather": null,
           "vegas": {
             "implied": 23.5,
@@ -4208,7 +4229,7 @@
           "dvp": null
         },
         "empty": false,
-        "locked": false,
+        "locked": true,
         "flag": null
       },
       {
@@ -4260,9 +4281,9 @@
           "stat_adj": -0.118,
           "score_with_stats": 9.98,
           "live": {
-            "pts": 2.3,
+            "pts": 2.5,
             "final": false,
-            "left": 10.5
+            "left": 8.8
           },
           "weather": null,
           "vegas": {
@@ -4295,7 +4316,7 @@
         "flag": null
       }
     ],
-    "proj_total": 120.9
+    "proj_total": 120.8
   },
   "league_rosters": [
     {
@@ -5163,5 +5184,5 @@
       "best": 186.12
     }
   ],
-  "generated_at": "2026-12-20T21:18:53+00:00"
+  "generated_at": "2026-12-20T21:48:56+00:00"
 }
