@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:46:20+00:00",
+ "generated_at": "2026-12-20T17:13:14+00:00",
  "season": 2026,
  "week": 15,
  "deadline_week": 12,
@@ -118,7 +118,7 @@
    "shared": [
     {
      "label": "Kyren Williams",
-     "offers": 3
+     "offers": 4
     },
     {
      "label": "Jaylen Warren",
@@ -131,7 +131,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2852,
+      "value": 2831,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -150,9 +150,9 @@
       "injury_status": null
      }
     ],
-    "total": 4916,
-    "ratio": 1.219,
-    "fit": 0.89
+    "total": 4895,
+    "ratio": 1.213,
+    "fit": 0.9
    },
    "injury_status": null
   },
@@ -188,7 +188,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2852,
+      "value": 2831,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -196,31 +196,31 @@
       "injury_status": null
      },
      {
-      "id": "12534",
-      "label": "Kyle Monangai",
+      "id": "8150",
+      "label": "Kyren Williams",
       "kind": "player",
-      "value": 2064,
-      "age": 24.6,
+      "value": 2480,
+      "age": 26.3,
       "pos": "RB",
       "core": false,
       "injured": false,
       "injury_status": null
      },
      {
-      "id": "13394",
-      "label": "Josh Cameron",
+      "id": "11630",
+      "label": "Roman Wilson",
       "kind": "player",
-      "value": 1096,
-      "age": 23.8,
+      "value": 762,
+      "age": 25.5,
       "pos": "WR",
       "core": false,
       "injured": false,
       "injury_status": null
      }
     ],
-    "total": 6011,
-    "ratio": 1.163,
-    "fit": 0.86
+    "total": 6072,
+    "ratio": 1.175,
+    "fit": 0.87
    },
    "shared": [
     {
@@ -228,8 +228,8 @@
      "offers": 6
     },
     {
-     "label": "Kyle Monangai",
-     "offers": 3
+     "label": "Kyren Williams",
+     "offers": 4
     }
    ],
    "alt_offer": null,
@@ -293,7 +293,7 @@
    "shared": [
     {
      "label": "Kyren Williams",
-     "offers": 3
+     "offers": 4
     },
     {
      "label": "Jaylen Warren",
@@ -306,7 +306,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2852,
+      "value": 2831,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -325,9 +325,9 @@
       "injury_status": null
      }
     ],
-    "total": 4916,
-    "ratio": 1.256,
-    "fit": 0.89
+    "total": 4895,
+    "ratio": 1.251,
+    "fit": 0.9
    },
    "injury_status": null
   },
@@ -373,21 +373,25 @@
       "id": "2028-2-8",
       "label": "2028 2nd",
       "kind": "pick",
-      "value": 1631,
+      "value": 1625,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 3922,
-    "ratio": 1.129,
+    "total": 3916,
+    "ratio": 1.127,
     "fit": 1.0
    },
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 4
+     "offers": 3
+    },
+    {
+     "label": "2028 2nd",
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -489,7 +493,7 @@
    "shared": [
     {
      "label": "Kyren Williams",
-     "offers": 3
+     "offers": 4
     },
     {
      "label": "Jaylen Warren",
@@ -502,7 +506,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2852,
+      "value": 2831,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -521,9 +525,9 @@
       "injury_status": null
      }
     ],
-    "total": 4916,
-    "ratio": 1.136,
-    "fit": 0.89
+    "total": 4895,
+    "ratio": 1.132,
+    "fit": 0.9
    },
    "injury_status": null
   },
@@ -559,7 +563,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2852,
+      "value": 2831,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -587,8 +591,8 @@
       "injured": false
      }
     ],
-    "total": 6184,
-    "ratio": 1.164,
+    "total": 6164,
+    "ratio": 1.161,
     "fit": 0.8
    },
    "shared": [
@@ -598,7 +602,7 @@
     },
     {
      "label": "2029 1st",
-     "offers": 4
+     "offers": 3
     },
     {
      "label": "2027 3rd (Late) (from vipkraken)",
@@ -617,11 +621,11 @@
    "owner": "Brock & Roll",
    "owner_label": "contender",
    "owner_roster_id": 7,
-   "value": 2622,
+   "value": 2612,
    "redraft": 4531,
    "trend": 264,
    "fc_value": 2860,
-   "ktc_value": 2383,
+   "ktc_value": 2364,
    "disagree": false,
    "gain": 1995,
    "motive": 0.2,
@@ -640,7 +644,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2852,
+      "value": 2831,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -648,8 +652,8 @@
       "injury_status": null
      }
     ],
-    "total": 2852,
-    "ratio": 1.088,
+    "total": 2831,
+    "ratio": 1.084,
     "fit": 0.9
    },
    "shared": [
@@ -675,7 +679,7 @@
       "id": "13405",
       "label": "Kaytron Allen",
       "kind": "player",
-      "value": 354,
+      "value": 356,
       "age": 24.0,
       "pos": "RB",
       "core": false,
@@ -683,8 +687,8 @@
       "injury_status": null
      }
     ],
-    "total": 2834,
-    "ratio": 1.081,
+    "total": 2836,
+    "ratio": 1.086,
     "fit": 0.88
    },
    "injury_status": null
@@ -721,7 +725,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2852,
+      "value": 2831,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -729,29 +733,28 @@
       "injury_status": null
      },
      {
-      "id": "2029-1-8",
-      "label": "2029 1st",
+      "id": "2028-2-8",
+      "label": "2028 2nd",
       "kind": "pick",
-      "value": 2291,
+      "value": 1625,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "11630",
-      "label": "Roman Wilson",
-      "kind": "player",
-      "value": 766,
-      "age": 25.5,
-      "pos": "WR",
+      "id": "2029-2-8",
+      "label": "2029 2nd",
+      "kind": "pick",
+      "value": 1426,
+      "age": null,
+      "pos": null,
       "core": false,
-      "injured": false,
-      "injury_status": null
+      "injured": false
      }
     ],
-    "total": 5909,
-    "ratio": 1.172,
+    "total": 5882,
+    "ratio": 1.167,
     "fit": 0.8
    },
    "shared": [
@@ -760,8 +763,8 @@
      "offers": 6
     },
     {
-     "label": "2029 1st",
-     "offers": 4
+     "label": "2028 2nd",
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -778,28 +781,28 @@
       "injury_status": "Out"
      },
      {
-      "id": "2027-2-8",
-      "label": "2027 2nd (Late)",
+      "id": "2029-1-8",
+      "label": "2029 1st",
       "kind": "pick",
-      "value": 1652,
+      "value": 2291,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "2028-2-8",
-      "label": "2028 2nd",
+      "id": "2028-3-5",
+      "label": "2028 3rd (from Coke Heads)",
       "kind": "pick",
-      "value": 1631,
+      "value": 998,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 5857,
-    "ratio": 1.162,
+    "total": 5863,
+    "ratio": 1.163,
     "fit": 0.8
    },
    "injury_status": null
@@ -871,7 +874,7 @@
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 4
+     "offers": 3
     },
     {
      "label": "2027 3rd (Late) (from vipkraken)",
@@ -950,7 +953,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2852,
+      "value": 2831,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -969,9 +972,9 @@
       "injury_status": null
      }
     ],
-    "total": 4916,
-    "ratio": 1.107,
-    "fit": 0.89
+    "total": 4895,
+    "ratio": 1.103,
+    "fit": 0.9
    },
    "shared": [
     {
@@ -980,7 +983,7 @@
     },
     {
      "label": "Kyle Monangai",
-     "offers": 3
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -1092,7 +1095,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2852,
+      "value": 2831,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -1111,8 +1114,8 @@
       "injury_status": null
      }
     ],
-    "total": 3878,
-    "ratio": 1.184,
+    "total": 3858,
+    "ratio": 1.178,
     "fit": 0.86
    },
    "injury_status": null
@@ -1149,7 +1152,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2852,
+      "value": 2831,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -1168,9 +1171,9 @@
       "injury_status": null
      }
     ],
-    "total": 4916,
-    "ratio": 1.086,
-    "fit": 0.89
+    "total": 4895,
+    "ratio": 1.082,
+    "fit": 0.9
    },
    "shared": [
     {
@@ -1179,7 +1182,7 @@
     },
     {
      "label": "Kyle Monangai",
-     "offers": 3
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -1264,11 +1267,11 @@
    "owner": "jaywah",
    "owner_label": "contender",
    "owner_roster_id": 11,
-   "value": 10937,
+   "value": 10538,
    "redraft": 10052,
    "trend": 323,
    "fc_value": 10937,
-   "ktc_value": 10937,
+   "ktc_value": 10139,
    "disagree": false,
    "gain": 7136,
    "motive": 0.2,
@@ -1415,7 +1418,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2852,
+      "value": 2831,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -1423,19 +1426,20 @@
       "injury_status": null
      },
      {
-      "id": "2029-1-8",
-      "label": "2029 1st",
-      "kind": "pick",
-      "value": 2291,
-      "age": null,
-      "pos": null,
+      "id": "8150",
+      "label": "Kyren Williams",
+      "kind": "player",
+      "value": 2480,
+      "age": 26.3,
+      "pos": "RB",
       "core": false,
-      "injured": false
+      "injured": false,
+      "injury_status": null
      }
     ],
-    "total": 10540,
-    "ratio": 1.161,
-    "fit": 0.92
+    "total": 10708,
+    "ratio": 1.179,
+    "fit": 0.78
    }
   },
   {
@@ -1612,7 +1616,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2852,
+      "value": 2831,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -1631,9 +1635,9 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 8342,
-    "ratio": 1.168,
-    "fit": 0.95
+    "total": 8321,
+    "ratio": 1.165,
+    "fit": 0.96
    }
   },
   {
@@ -1768,7 +1772,7 @@
   {
    "name": "Christian Kirk",
    "status": "IR",
-   "value": 7,
+   "value": 14,
    "redraft": 0,
    "long_term": true
   }
@@ -1777,7 +1781,7 @@
   {
    "label": "Sam LaPorta",
    "kind": "player",
-   "value": 2851.5,
+   "value": 2831.0,
    "age": 25.9,
    "pos": "TE"
   },
@@ -1819,7 +1823,7 @@
   {
    "label": "2028 2nd",
    "kind": "pick",
-   "value": 1631.0,
+   "value": 1625.0,
    "age": null,
    "pos": null
   },
@@ -1869,7 +1873,7 @@
    "win_now_rank": 3,
    "dynasty_rank": 1,
    "age": 27.2,
-   "youth": 0.26,
+   "youth": 0.259,
    "label": "contender",
    "reasons": [
     "24-4, 1st in standings",
@@ -1896,7 +1900,7 @@
    "win_now_rank": 2,
    "dynasty_rank": 12,
    "age": 27.3,
-   "youth": 0.032,
+   "youth": 0.033,
    "label": "contender",
    "reasons": [
     "21-7, 2nd in standings",
