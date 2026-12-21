@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:28:34+00:00",
+ "generated_at": "2026-12-21T23:48:22+00:00",
  "season": "2026",
  "week": 16,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -92,6 +92,58 @@
  "streamers": [],
  "rest": [
   {
+   "player_id": "6001",
+   "name": "Drew Sample",
+   "pos": "TE",
+   "nfl_team": "CIN",
+   "age": 30,
+   "injury_status": null,
+   "proj": 3.7,
+   "score": 3.7,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 0,
+   "consensus_rank": null,
+   "hot": null,
+   "value": 0,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.12,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Brevyn Spann-Ford",
+      "week": 9,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.6
+     },
+     {
+      "name": "Elijah Higgins",
+      "week": 8,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.5
+     },
+     {
+      "name": "John Bates",
+      "week": 2,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.8
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
    "player_id": "13075",
    "name": "Myles Price",
    "pos": "WR",
@@ -137,58 +189,6 @@
       "bid": 6,
       "runner_up": 0,
       "proj": 1.2
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
-   "player_id": "6001",
-   "name": "Drew Sample",
-   "pos": "TE",
-   "nfl_team": "CIN",
-   "age": 30,
-   "injury_status": null,
-   "proj": 3.6,
-   "score": 3.6,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 0,
-   "consensus_rank": null,
-   "hot": null,
-   "value": 0,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": false,
-    "contested_share": 0.12,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Brevyn Spann-Ford",
-      "week": 9,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.6
-     },
-     {
-      "name": "Elijah Higgins",
-      "week": 8,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.5
-     },
-     {
-      "name": "John Bates",
-      "week": 2,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.8
      }
     ]
    },
