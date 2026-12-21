@@ -7,15 +7,18 @@ Rules:
 - A starter whose game has kicked off stays in his slot; a locked bench player can't come in.
 - Slots are filled most-restrictive first (QB/RB/WR/TE, then FLEX, then SUPER_FLEX).
   With nested eligibility like Sleeper's, this greedy order gives the optimal lineup.
-- In multi-position slots, a player within 0.5 pts of the best but kicking off later is
-  preferred, keeping late swaps possible if an early starter gets hurt.
+- Points decide who plays. A gap of KEEP_POINTS or less isn't worth a move, so the current starter
+  stays; an exact tie goes to the later kickoff. Later kickoffs are then moved into the flex slots
+  when that costs nothing, keeping late swaps possible if an early starter gets hurt. (Until Dec 21
+  flex slots gave up as much as 0.5 pts for a later kickoff, which could cancel out a real upgrade
+  elsewhere and read as "nothing to change".)
 """
 
 from __future__ import annotations
 
 from .sleeper import OUT_STATUSES, SLOT_ELIGIBILITY, can_fill
 
-TIE_POINTS = 0.5
+KEEP_POINTS = 0.05
 
 
 def can_play(card: dict) -> bool:
@@ -68,6 +71,9 @@ def _late_into_flex(rows: list[dict]) -> None:
 def best_lineup(lineup: list[dict], bench: list[dict]) -> list[dict]:
     """lineup: rows from lineup_from_starters. bench: bench player cards (no IR/taxi).
     Returns rows in slot order: {"slot", "player", "locked"}."""
+    starting = {r["player"]["player_id"] for r in lineup if r["player"]}
+    rank = lambda c: (_value(c) + (KEEP_POINTS if c["player_id"] in starting and can_play(c) else 0.0),
+                      c.get("kickoff_utc") or "")
     result: list[dict | None] = [None] * len(lineup)
     pool: list[dict] = []
     for i, row in enumerate(lineup):
@@ -88,12 +94,7 @@ def best_lineup(lineup: list[dict], bench: list[dict]) -> list[dict]:
         if not eligible:
             result[i] = {"slot": slot, "player": None, "locked": False}
             continue
-        top = max(_value(c) for c in eligible)
-        if len(SLOT_ELIGIBILITY.get(slot, ())) > 1:
-            near = [c for c in eligible if top - _value(c) <= TIE_POINTS]
-            pick = max(near, key=lambda c: (c.get("kickoff_utc") or "", _value(c)))
-        else:
-            pick = max(eligible, key=_value)
+        pick = max(eligible, key=rank)
         used.add(pick["player_id"])
         result[i] = {"slot": slot, "player": pick, "locked": False}
     rows: list[dict] = result  # type: ignore[assignment]

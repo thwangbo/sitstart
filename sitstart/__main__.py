@@ -116,7 +116,7 @@ def run_advanced(snap, season, week, ids_text, gsis_map, out_dir, usage, usage_c
     return ctx
 
 
-def load_consensus(client, schedule, ids_text):
+def load_consensus(client, schedule, ids_text, quiet=False):
     """This week's expert consensus mapped to Sleeper ids, or None (with a warning) if unavailable or stale."""
     from .consensus import WEEKLY_URL, fetch, map_to_sleeper, matches_week, parse_ecr, parse_id_map
     if not ids_text:
@@ -128,6 +128,8 @@ def load_consensus(client, schedule, ids_text):
         warn('Expert rankings', f"expert consensus unavailable ({e}). Using Sleeper projections only.")
         return None
     if schedule is not None and not matches_week(ecr, schedule.games):
+        if quiet:
+            return None
         warn('Expert rankings', "expert consensus file is for a different week (not updated yet). "
               "Using Sleeper projections only.")
         return None
@@ -184,8 +186,46 @@ def run_bracket(client, snap, args):
     return rep
 
 
-def run_trades(client, snap, args, consensus=None, schedule=None):
-    """v2 trade finder. Never fails the weekly run. Returns (trades report, waivers report), either may be None."""
+def run_next_week(client, snap, args, bracket, ids_text, stats_source):
+    """Next week's lineup once this week's matchup is decided. Returns (snapshot, plan, consensus) or
+    (None, None, None). Never fails the run."""
+    out = Path(args.out) / "next_latest.json"
+    try:
+        from .nextweek import plan
+        p = plan(snap.to_dict(), bracket)
+        if not p:
+            out.unlink(missing_ok=True)
+            return None, None, None
+        sched = load_schedule(snap.season, p["week"], backup=Path(args.out) / f"schedule_{snap.season}.csv")
+        cons = None if args.no_experts else load_consensus(client, sched, ids_text, quiet=True)
+        nxt = build_snapshot(client, args.username, snap.season, p["week"], args.league_id, schedule=sched,
+                             consensus=cons, weight=args.expert_weight, stats_source=stats_source,
+                             opponent_roster_id=(p.get("opponent") or {}).get("roster_id"))
+        cards = ([r["player"] for r in nxt.lineup if r["player"]] + nxt.bench + nxt.taxi + nxt.reserve
+                 + [r["player"] for r in (nxt.opponent or {}).get("lineup", []) if r.get("player")])
+        from .lines import track
+        vegas = track(Path(args.out) / "lines_next.json", int(snap.season), p["week"], sched.games)
+        for c in cards:
+            c["vegas"] = None if c.get("bye") else vegas.get(c.get("team"))
+        if stats_source:
+            from .advstats import matchup_rank, points_allowed
+            allowed = points_allowed(stats_source[0], nxt.league.get("scoring_settings") or {}, p["week"])
+            for c in cards:
+                c["dvp"] = None if c.get("bye") else matchup_rank(c, allowed)
+        nxt.data_status["plan"] = p
+        out.write_text(json.dumps(nxt.to_dict(), indent=1), encoding="utf-8")
+        opp = (nxt.opponent or {}).get("team_name") or "opponent not set yet"
+        print(f"\nNext week: matchup {p['result']}; Week {p['week']} preview vs {opp}"
+              f"{'' if cons else ' (experts not updated yet)'}")
+        return nxt, p, cons
+    except Exception as e:
+        warn("Next week's preview", f"next week's lineup not built ({e})")
+        return None, None, None
+
+
+def run_trades(client, snap, args, consensus=None, schedule=None, bracket=None, waiver_week=None):
+    """v2 trade finder. Never fails the weekly run. Returns (trades report, waivers report, playoffs report); any may
+    be None. waiver_week: (snapshot, consensus) to judge waivers on instead, once this week is decided."""
     from .consensus import fetch
     from .market import FC_URL
     from .trades import build_report
@@ -204,7 +244,7 @@ def run_trades(client, snap, args, consensus=None, schedule=None):
                                    return_context=True)
     except Exception as e:
         warn('Trade targets', f"trade targets not updated ({e})")
-        return None, None, None
+        return None, None, bracket
     Path(args.out, "trades_latest.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
     out = Path(args.trades)
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -215,10 +255,11 @@ def run_trades(client, snap, args, consensus=None, schedule=None):
     print(f"  Values: FantasyCalc {vs.get('fantasycalc_players')} players; KTC {vs.get('ktc')}"
           + (f" ({vs.get('ktc_players_mapped')} matched, {vs.get('ktc_players_unmapped')} unmatched, {vs.get('ktc_picks')} picks)"
              if vs.get("ktc") == "blended" else ""))
-    waivers = run_waivers(client, snap, args, ctx, consensus) if getattr(args, "waivers", None) else None
+    wsnap, wcons = waiver_week or (snap, consensus)
+    waivers = run_waivers(client, wsnap, args, ctx, wcons) if getattr(args, "waivers", None) else None
     for t in report["targets"][:3]:
         print(f"  {t['name']} ({t['owner']}): offer " + ", ".join(a["label"] for a in t["offer"]["assets"]))
-    playoffs = run_playoffs(client, snap, args, ctx, schedule) or run_bracket(client, snap, args)
+    playoffs = run_playoffs(client, snap, args, ctx, schedule) or bracket
     return report, waivers, playoffs
 
 
@@ -346,10 +387,18 @@ def main(argv=None) -> int:
     path = save_snapshot(snap, args.out)
     print(format_summary(snap))
     print(f"\nSaved {path}")
+    try:
+        from .advice import track as track_advice
+        track_advice(args.out, snap.to_dict())
+    except Exception as e:
+        warn('Report card', f"this week's advice not recorded ({e})")
 
-    trades_rep = waivers_rep = playoffs_rep = None
+    bracket = run_bracket(client, snap, args)
+    nxt, nxt_plan, nxt_cons = run_next_week(client, snap, args, bracket, ids_text, stats_source)
+    trades_rep, waivers_rep, playoffs_rep = None, None, bracket
     if args.trades:
-        trades_rep, waivers_rep, playoffs_rep = run_trades(client, snap, args, consensus, schedule)
+        trades_rep, waivers_rep, playoffs_rep = run_trades(client, snap, args, consensus, schedule, bracket,
+                                                           (nxt, nxt_cons) if nxt else None)
 
     if args.html:
         # index.html is the Today page; the full lineup sits beside it as lineup.html
@@ -358,8 +407,12 @@ def main(argv=None) -> int:
         html_path = Path(args.html)
         html_path.parent.mkdir(parents=True, exist_ok=True)
         lineup_path = html_path.parent / "lineup.html"
-        lineup_path.write_text(render(snap.to_dict(), playoffs_rep), encoding="utf-8")
-        html_path.write_text(render_today(snap.to_dict(), trades_rep, waivers_rep, playoffs_rep), encoding="utf-8")
+        nxt_d = nxt.to_dict() if nxt else None
+        lineup_path.write_text(render(snap.to_dict(), playoffs_rep, other_week=nxt_plan), encoding="utf-8")
+        if nxt_d:
+            from .page import render_next
+            (html_path.parent / "next.html").write_text(render_next(nxt_d, snap.week), encoding="utf-8")
+        html_path.write_text(render_today(snap.to_dict(), trades_rep, waivers_rep, playoffs_rep, nxt_d), encoding="utf-8")
         if usage:
             from .usage_page import player_href, render_player, render_trends
             d = snap.to_dict()

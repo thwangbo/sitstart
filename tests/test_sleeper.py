@@ -259,13 +259,29 @@ class OptimizerTests(unittest.TestCase):
         self.assertIn(sug["sit"][0]["name"], {"Wr Two", "Wr Three"})
         self.assertTrue(sug["slot_moves"])
 
-    def test_flex_tiebreak_prefers_later_kickoff(self):
+    def test_later_kickoff_never_costs_points(self):
         def card(pid, pos, pts, ko):
             return {"player_id": pid, "name": pid, "position": pos, "fantasy_positions": [pos],
                     "team": "X", "proj_pts": pts, "kickoff_utc": ko}
         lineup = [{"slot": "FLEX", "player": card("early", "RB", 10.0, "2026-11-15T18:00:00+00:00"), "locked": False}]
-        bench = [card("late", "WR", 9.7, "2026-11-16T01:20:00+00:00")]
-        self.assertEqual(self.best_lineup(lineup, bench)[0]["player"]["name"], "late")
+        ko = "2026-11-16T01:20:00+00:00"
+        self.assertEqual(self.best_lineup(lineup, [card("late", "WR", 9.7, ko)])[0]["player"]["name"], "early")
+        self.assertEqual(self.best_lineup(lineup, [card("bit", "WR", 10.04, ko)])[0]["player"]["name"], "early")  # not worth it
+        self.assertEqual(self.best_lineup(lineup, [card("late", "WR", 10.2, ko)])[0]["player"]["name"], "late")
+
+    def test_week_14_kelce_upgrade_isnt_hidden(self):
+        """Dec 13: a later-kickoff preference for Jacobs cancelled out Kelce over LaPorta: 'nothing to change'."""
+        from sitstart.optimizer import suggested_changes
+        def card(pid, pos, pts, ko):
+            return {"player_id": pid, "name": pid, "position": pos, "fantasy_positions": [pos],
+                    "team": "X", "score": pts, "kickoff_utc": ko}
+        early, late = "2026-12-13T18:00:00+00:00", "2026-12-14T01:20:00+00:00"
+        lineup = [{"slot": "TE", "player": card("LaPorta", "TE", 10.57, early), "locked": False},
+                  {"slot": "FLEX", "player": card("Monangai", "RB", 13.13, early), "locked": False}]
+        bench = [card("Kelce", "TE", 10.98, early), card("Jacobs", "RB", 12.70, late)]
+        sug = suggested_changes(lineup, self.best_lineup(lineup, bench))
+        self.assertTrue(sug["actionable"])
+        self.assertEqual(([c["name"] for c in sug["start"]], [c["name"] for c in sug["sit"]]), (["Kelce"], ["LaPorta"]))
 
     def test_keeps_current_slots_when_only_one_player_changes(self):
         def card(pid, pos, pts):
@@ -1613,12 +1629,15 @@ class GateTests(unittest.TestCase):
 
     def test_runs_after_each_slots_inactives_once(self):
         from sitstart.gate import decide, kickoffs
-        now = self.at(16, 35)
+        now = self.at(16, 46)
         ks = kickoffs(self.SCHED, now)
         self.assertEqual(len(ks), 3)
-        self.assertTrue(decide(ks, self.at(15, 0), now)[0])           # 10:00a PT slot, inactives out
-        self.assertFalse(decide(ks, self.at(16, 33), self.at(16, 50))[0])   # already ran after inactives
-        self.assertTrue(decide(ks, self.at(19, 0), self.at(19, 58))[0])     # 1:25p PT slot
+        self.assertFalse(decide(ks, self.at(15, 0), self.at(16, 35))[0])    # 85 min out: Sleeper doesn't show them yet
+        self.assertTrue(decide(ks, self.at(16, 33), now)[0])                # 74 min out; a run at 87 min doesn't count
+        self.assertFalse(decide(ks, self.at(16, 46), self.at(17, 10))[0])   # had this window's run
+        self.assertTrue(decide(ks, self.at(16, 46), self.at(17, 21))[0])    # 39 min out: last injury check
+        self.assertFalse(decide(ks, self.at(17, 21), self.at(17, 45))[0])   # had both
+        self.assertTrue(decide(ks, self.at(19, 40), self.at(20, 12))[0])    # 1:25p PT slot, between live refreshes
 
     def test_live_every_half_hour_and_after_finals(self):
         from sitstart.gate import decide, kickoffs
@@ -1636,7 +1655,7 @@ class GateTests(unittest.TestCase):
             (Path(d) / "sleeper_latest.json").write_text(json.dumps({"generated_at": "2026-12-13T15:00:00+00:00"}))
             buf = io.StringIO()
             with mock.patch("sys.stdout", buf):
-                gate.main(d, self.at(16, 35))
+                gate.main(d, self.at(16, 46))
             self.assertEqual(buf.getvalue().strip(), "run=true")
 
 
@@ -1926,3 +1945,123 @@ class AsstGmDesignTests(unittest.TestCase):
             write_static(d)
             self.assertTrue((Path(d) / "fonts" / "barlow-latin-600-normal.woff2").exists())
             self.assertTrue((Path(d) / "fonts" / "OFL.txt").exists())
+
+
+class AdviceTests(unittest.TestCase):
+    def card(self, pid, pos, pts, locked=False, sl=None):
+        return {"player_id": pid, "name": pid, "position": pos, "fantasy_positions": [pos], "team": "X", "score": pts,
+                "proj_pts": sl if sl is not None else pts, "locked": locked}
+
+    def snap(self, lineup, bench, t, loaded=True):
+        return {"season": "2026", "week": 16, "generated_at": t, "suggestion": {"actionable": False},
+                "data_status": {"schedule_loaded": loaded}, "bench": bench,
+                "lineup": [{"slot": s, "player": c, "locked": bool(c.get("locked"))} for s, c in lineup]}
+
+    def test_thursday_advice_counts_after_he_locks(self):
+        from sitstart.advice import step
+        from sitstart.grades import grade_week
+        te1, te2 = self.card("A", "TE", 9.0), self.card("B", "TE", 10.0, sl=8.0)
+        st = step(None, self.snap([("TE", te1)], [te2], "2026-12-24T20:00"))
+        self.assertEqual((st["app"], st["sleeper"]), (["B"], ["A"]))
+        # B played Thursday; you kept A, who now projects higher. The app's lineup still has B in it.
+        a, b = self.card("A", "TE", 12.0), self.card("B", "TE", 10.0, locked=True)
+        sunday = self.snap([("TE", a)], [b], "2026-12-27T17:00")
+        st = step(st, sunday)
+        self.assertEqual((st["app"], st["sleeper"]), (["B"], ["A"]))
+        g = grade_week(sunday, {"starters": ["A"], "players_points": {"A": 3.0, "B": 15.0}}, st)
+        self.assertEqual((g["you"], g["app"], g["sleeper"], g["graded"]), (3.0, 15.0, 3.0, "each kickoff"))
+
+    def test_no_schedule_changes_nothing(self):
+        from sitstart.advice import step
+        self.assertIsNone(step(None, self.snap([("TE", self.card("A", "TE", 1))], [], "t", loaded=False)))
+
+    def test_old_grades_are_redone_once(self):
+        from sitstart import advice, grades
+        with tempfile.TemporaryDirectory() as d:
+            snap = self.snap([("TE", self.card("A", "TE", 9.0))], [self.card("B", "TE", 8.0)], "2026-12-27T17:00")
+            (Path(d) / "sleeper_2026_wk16.json").write_text(json.dumps(snap))
+            grades.save(d, [{"week": 16, "source": "live", "you": 3.0, "app": 3.0, "sleeper": 3.0, "stats": None, "best": 15.0}])
+            calls = []
+            def get(p):
+                calls.append(p)
+                return [{"roster_id": 8, "starters": ["A"], "players_points": {"A": 3.0, "B": 15.0}}]
+            grades.update(d, "2026", 17, "L", 8, get)
+            self.assertEqual(calls, [])                       # nothing tracked: left alone
+            advice.path(d, "2026", 16).write_text(json.dumps({"app": ["B"], "sleeper": ["A"], "stats": ["B"]}))
+            self.assertEqual(grades.update(d, "2026", 17, "L", 8, get)[0]["app"], 15.0)
+            grades.update(d, "2026", 17, "L", 8, get)
+            self.assertEqual(len(calls), 1)
+
+
+class NextWeekTests(unittest.TestCase):
+    def rows(self, *cards):
+        return [{"slot": "WR", "flag": None, "locked": bool(live),
+                 "player": {"player_id": n, "name": n, "position": "WR", "team": "X", "score": 10.0, "proj_pts": 10.0,
+                            "live": live}} for n, live in cards]
+
+    def snap(self, mine, theirs, week=15):
+        return {"week": week, "me": {"team_name": "Me"}, "lineup": self.rows(*mine), "bench": [],
+                "opponent": {"team_name": "Them", "lineup": self.rows(*theirs)}}
+
+    F = staticmethod(lambda p: {"pts": p, "final": True, "left": 0.0})
+
+    def bracket(self):
+        from sitstart.bracket import build
+        return build(BracketTests.BRACKET, BracketTests.ROSTERS, BracketTests.NAMES, 4, 15, 15, 6)
+
+    def test_decided_only_when_the_trailing_team_is_done(self):
+        from sitstart.nextweek import outcome
+        won = self.snap([("a", self.F(30.0)), ("kelce", None)], [("x", self.F(20.0))])
+        self.assertEqual(outcome(won, playoffs=True), "won")
+        self.assertIsNone(outcome(won))                                   # regular season: wait for your last starter
+        self.assertIsNone(outcome(self.snap([("a", self.F(22.0)), ("b", None)], [("x", self.F(20.0))]), playoffs=True))
+        self.assertIsNone(outcome(self.snap([("a", self.F(30.0))], [("x", self.F(5.0)), ("y", None)]), playoffs=True))
+        self.assertEqual(outcome(self.snap([("a", self.F(5.0))], [("x", self.F(20.0)), ("y", None)]), playoffs=True), "lost")
+        self.assertIsNone(outcome(self.snap([("a", None)], [("x", None)]), playoffs=True))
+
+    def test_plan_follows_the_bracket(self):
+        from sitstart.nextweek import plan
+        won = self.snap([("a", self.F(30.0))], [("x", self.F(20.0))])
+        p = plan(won, self.bracket())
+        self.assertEqual((p["week"], p["result"], p["round_name"], p["opponent"]["name"]), (16, "won", "Semifinal", "T1"))
+        lost = plan(self.snap([("a", self.F(3.0))], [("x", self.F(20.0))]), self.bracket())
+        self.assertEqual((lost["result"], lost["round_name"], lost["opponent"]), ("lost", "5th-place game", None))
+        self.assertIsNone(plan(won, {**self.bracket(), "status": "eliminated"}))
+        self.assertIsNone(plan(won, {**self.bracket(), "if_win": None}))     # won the title: no next week
+
+    def test_pages_switch_to_next_week(self):
+        from sitstart.nextweek import plan
+        from sitstart.page import render, render_next, render_today
+        now, br = self.snap([("a", self.F(30.0)), ("kelce", None)], [("x", self.F(20.0))]), self.bracket()
+        p = plan(now, br)
+        nxt = self.snap([("a", None)], [("z", None)], week=16)
+        nxt["data_status"] = {"plan": p}
+        nxt["suggestion"] = {"actionable": False, "start": [], "sit": []}
+        today = render_today({**now, "suggestion": nxt["suggestion"]}, None, None, br, nxt)
+        for t in ("Win locked up", "Next · Semifinal · Week 16", "You&#x27;re in the semifinal", 'href="next.html"'):
+            self.assertIn(t.replace("&#x27;", "'"), today)
+        self.assertNotIn("Lose this week", today)
+        lineup = render(now, br, other_week=p)
+        self.assertIn('href="next.html"', lineup)
+        self.assertIn("How to read this page", lineup)
+        page = render_next(nxt, 15)
+        self.assertIn("Expert ranks for next week aren't out yet", page)
+        self.assertIn('href="lineup.html"', page)
+        self.assertNotIn("next.html", render(now, br))
+
+    def test_opponent_from_bracket_gets_their_best_lineup(self):
+        routes = {k: v for k, v in ROUTES.items()}
+        key = next(k for k in routes if "/matchups/10" in k)
+        routes[key] = []
+        mine = LeagueTests("test_scoring_summary"); mine.setUp()
+        other = next(r["roster_id"] for r in mine.snap.league_rosters if r["roster_id"] != mine.snap.me["roster_id"])
+        snap = build_snapshot(FakeClient(routes), "tim", schedule=make_schedule(), now=FRIDAY, opponent_roster_id=other)
+        self.assertTrue(snap.opponent["best_guess"])
+        self.assertEqual(snap.opponent["roster_id"], other)
+        self.assertIsNone(build_snapshot(FakeClient(routes), "tim", schedule=make_schedule(), now=FRIDAY).opponent)
+
+    def test_out_starter_counts_zero_until_he_has_played(self):
+        from sitstart.page import team_live
+        c = {"player_id": "1", "name": "A", "score": 13.6, "injury_status": "Out"}
+        self.assertEqual(team_live([{"player": c}])["proj"], 0.0)
+        self.assertEqual(team_live([{"player": {**c, "live": self.F(7.2)}}])["proj"], 7.2)   # hurt during the game

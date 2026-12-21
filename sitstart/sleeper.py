@@ -302,8 +302,11 @@ def build_snapshot(client: SleeperClient, username: str, season: str | None = No
                    consensus: dict[str, dict] | None = None,
                    weight: float = 0.5,
                    stats: dict[str, dict] | None = None,
-                   stats_source: tuple[str, dict] | None = None) -> SleeperSnapshot:
-    """stats_source = (ffopportunity weekly csv text, gsis->sleeper id map); scored here in league settings."""
+                   stats_source: tuple[str, dict] | None = None,
+                   opponent_roster_id=None) -> SleeperSnapshot:
+    """stats_source = (ffopportunity weekly csv text, gsis->sleeper id map); scored here in league settings.
+    opponent_roster_id: who you'll play if Sleeper hasn't posted the matchup yet (next week's preview); they're
+    shown with their best lineup."""
     state = client.get("state/nfl") or {}
     season = str(season or state.get("league_season") or state.get("season"))
     week = int(week or state.get("display_week") or state.get("week") or 1)
@@ -380,10 +383,22 @@ def build_snapshot(client: SleeperClient, username: str, season: str | None = No
             opponent = {**team_label(opp_roster), "lineup": opp_lineup,
                         "proj_total": _lineup_total(opp_lineup)}
 
+    if opponent is None and opponent_roster_id is not None:
+        r = next((x for x in rosters if x.get("roster_id") == opponent_roster_id), None)
+        if r:
+            from .optimizer import best_lineup
+            sit_out = set(r.get("taxi") or []) | set(r.get("reserve") or [])
+            now_in = lineup_from_starters(slots, r.get("starters") or [], players, ctx)
+            in_ids = {x["player"]["player_id"] for x in now_in if x["player"]}
+            best = best_lineup(now_in, cards(p for p in r.get("players") or [] if p not in in_ids and p not in sit_out))
+            rows = [{"slot": x["slot"], "player": x["player"], "empty": x["player"] is None, "locked": x["locked"],
+                     "flag": lineup_flag(x["slot"], x["player"])} for x in best]
+            opponent = {**team_label(r), "lineup": rows, "proj_total": _lineup_total(rows), "best_guess": True}
+
     # Live scores: players whose games have kicked off carry Sleeper's points so far
     attach_live(lineup, (my_match or {}).get("players_points") or {}, ctx.now)
     if opponent:
-        attach_live(opponent["lineup"], (opp or {}).get("players_points") or {}, ctx.now)
+        attach_live(opponent["lineup"], ({} if opponent.get("best_guess") else opp or {}).get("players_points") or {}, ctx.now)
 
     settings = league.get("settings") or {}
     league_info = {

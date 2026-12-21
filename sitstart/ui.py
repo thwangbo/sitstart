@@ -88,6 +88,7 @@ overflow:hidden;text-overflow:ellipsis}}
 .strip.ok{{background:var(--okbg);color:var(--okfg)}}.strip.ok svg{{color:var(--good)}}
 .strip.warn{{background:var(--warnbg);color:var(--warnfg)}}.strip.warn svg{{color:var(--warn)}}
 .note{{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:var(--warnbg);color:var(--warnfg);font-size:14px;line-height:1.4}}
+.note svg{{flex-shrink:0}}.note.quiet{{background:var(--card);color:var(--sub);font-size:13px}}
 .tag{{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;border:1px solid currentColor;
 white-space:nowrap;vertical-align:1px;line-height:1.4}}
 .mu{{font-weight:600;white-space:nowrap}}.mu.good{{color:var(--good)}}.mu.ok{{color:var(--warn)}}.mu.bad{{color:var(--bad)}}.mu.mid{{color:var(--sub);font-weight:500}}

@@ -1,8 +1,10 @@
 """Should a game-day refresh run now? Called every 15 minutes on game days; prints run=true|false.
 
 A refresh runs when
-  - a kickoff is under 88 minutes away and nothing has run since inactives came out
-    (90 minutes before kickoff), so every kickoff slot gets one run with its inactives;
+  - a kickoff is under 75 minutes away and nothing has run inside that window. Inactives come out 90
+    minutes before kickoff, but Sleeper takes a while to show them: in Weeks 14-15 all five late status
+    changes were still missing 82-91 minutes out;
+  - a kickoff is under 40 minutes away and nothing has run inside that window (the last look);
   - games are in progress and the last run is 28+ minutes old (live scores);
   - a game slot has just finished and nothing has run since (final scores).
 Kickoff times come from the schedule copy each run saves (data/schedule_{season}.csv).
@@ -18,8 +20,7 @@ from pathlib import Path
 
 from .schedule import eastern_to_utc
 
-INACTIVES = timedelta(minutes=90)
-PRE_WINDOW = timedelta(minutes=88)
+PRE_CHECKS = ((timedelta(minutes=40), "last injury check"), (timedelta(minutes=75), "inactives"))
 GAME_LENGTH = timedelta(hours=3, minutes=45)
 LIVE_EVERY = timedelta(minutes=28)
 FINAL_WINDOW = timedelta(hours=2, minutes=15)
@@ -41,8 +42,9 @@ def kickoffs(schedule_csv: str, now: datetime) -> list[datetime]:
 
 def decide(kicks: list[datetime], last: datetime | None, now: datetime) -> tuple[bool, str]:
     for k in kicks:
-        if k - PRE_WINDOW <= now < k and (last is None or last < k - INACTIVES):
-            return True, f"inactives for the {k:%H:%M} UTC kickoff"
+        for window, what in PRE_CHECKS:
+            if k - window <= now < k and (last is None or last < k - window):
+                return True, f"{what} for the {k:%H:%M} UTC kickoff"
     if any(k <= now <= k + GAME_LENGTH for k in kicks) and (last is None or now - last >= LIVE_EVERY):
         return True, "games in progress"
     for k in kicks:
