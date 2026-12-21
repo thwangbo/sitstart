@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T02:09:54+00:00",
+ "generated_at": "2026-12-21T02:40:01+00:00",
  "season": 2026,
  "week": 15,
  "deadline_week": 12,
@@ -153,14 +153,14 @@
       "id": "2029-4-8",
       "label": "2029 4th",
       "kind": "pick",
-      "value": 472,
+      "value": 474,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 4697,
+    "total": 4699,
     "ratio": 1.166,
     "fit": 0.87
    },
@@ -254,11 +254,11 @@
    "owner": "simonyangpp",
    "owner_label": "contender",
    "owner_roster_id": 1,
-   "value": 3907,
+   "value": 3936,
    "redraft": 7088,
    "trend": 728,
    "fc_value": 4152,
-   "ktc_value": 3662,
+   "ktc_value": 3720,
    "disagree": false,
    "gain": 4188,
    "motive": 0.2,
@@ -297,7 +297,7 @@
      }
     ],
     "total": 4702,
-    "ratio": 1.204,
+    "ratio": 1.195,
     "fit": 0.95
    },
    "shared": [
@@ -333,11 +333,22 @@
       "core": false,
       "injured": false,
       "injury_status": "Questionable"
+     },
+     {
+      "id": "13405",
+      "label": "Kaytron Allen",
+      "kind": "player",
+      "value": 350,
+      "age": 24.0,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
      }
     ],
-    "total": 4225,
-    "ratio": 1.081,
-    "fit": 0.9
+    "total": 4576,
+    "ratio": 1.162,
+    "fit": 0.88
    },
    "injury_status": null
   },
@@ -373,7 +384,7 @@
       "id": "2029-1-8",
       "label": "2029 1st",
       "kind": "pick",
-      "value": 2294,
+      "value": 2290,
       "age": null,
       "pos": null,
       "core": false,
@@ -383,25 +394,25 @@
       "id": "2028-2-8",
       "label": "2028 2nd",
       "kind": "pick",
-      "value": 1626,
+      "value": 1624,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 3919,
-    "ratio": 1.121,
+    "total": 3914,
+    "ratio": 1.12,
     "fit": 1.0
    },
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 3
+     "offers": 4
     },
     {
      "label": "2028 2nd",
-     "offers": 3
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -431,15 +442,15 @@
       "id": "2029-4-8",
       "label": "2029 4th",
       "kind": "pick",
-      "value": 472,
+      "value": 474,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 4182,
-    "ratio": 1.196,
+    "total": 4184,
+    "ratio": 1.197,
     "fit": 0.85
    },
    "injury_status": null
@@ -594,7 +605,7 @@
       "id": "2029-1-8",
       "label": "2029 1st",
       "kind": "pick",
-      "value": 2294,
+      "value": 2290,
       "age": null,
       "pos": null,
       "core": false,
@@ -604,15 +615,15 @@
       "id": "2027-3-6",
       "label": "2027 3rd (Late) (from vipkraken)",
       "kind": "pick",
-      "value": 1042,
+      "value": 1040,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 6192,
-    "ratio": 1.163,
+    "total": 6188,
+    "ratio": 1.162,
     "fit": 0.8
    },
    "shared": [
@@ -622,7 +633,7 @@
     },
     {
      "label": "2029 1st",
-     "offers": 3
+     "offers": 4
     }
    ],
    "alt_offer": null,
@@ -695,14 +706,14 @@
       "id": "2029-4-8",
       "label": "2029 4th",
       "kind": "pick",
-      "value": 472,
+      "value": 474,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 2938,
+    "total": 2940,
     "ratio": 1.124,
     "fit": 0.86
    },
@@ -748,27 +759,28 @@
       "injury_status": null
      },
      {
-      "id": "2028-2-8",
-      "label": "2028 2nd",
+      "id": "2029-1-8",
+      "label": "2029 1st",
       "kind": "pick",
-      "value": 1626,
+      "value": 2290,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "2029-2-8",
-      "label": "2029 2nd",
-      "kind": "pick",
-      "value": 1425,
-      "age": null,
-      "pos": null,
+      "id": "5022",
+      "label": "Dallas Goedert",
+      "kind": "player",
+      "value": 758,
+      "age": 32.0,
+      "pos": "TE",
       "core": false,
-      "injured": false
+      "injured": true,
+      "injury_status": "Out"
      }
     ],
-    "total": 5908,
+    "total": 5906,
     "ratio": 1.178,
     "fit": 0.8
    },
@@ -778,8 +790,8 @@
      "offers": 6
     },
     {
-     "label": "2028 2nd",
-     "offers": 3
+     "label": "2029 1st",
+     "offers": 4
     }
    ],
    "alt_offer": null,
@@ -817,7 +829,7 @@
       "id": "2029-1-8",
       "label": "2029 1st",
       "kind": "pick",
-      "value": 2294,
+      "value": 2290,
       "age": null,
       "pos": null,
       "core": false,
@@ -827,7 +839,7 @@
       "id": "2028-2-8",
       "label": "2028 2nd",
       "kind": "pick",
-      "value": 1626,
+      "value": 1624,
       "age": null,
       "pos": null,
       "core": false,
@@ -845,18 +857,18 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 4464,
-    "ratio": 1.167,
+    "total": 4460,
+    "ratio": 1.166,
     "fit": 0.96
    },
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 3
+     "offers": 4
     },
     {
      "label": "2028 2nd",
-     "offers": 3
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -886,15 +898,15 @@
       "id": "2028-3-5",
       "label": "2028 3rd (from Coke Heads)",
       "kind": "pick",
-      "value": 992,
+      "value": 1001,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 4473,
-    "ratio": 1.169,
+    "total": 4482,
+    "ratio": 1.171,
     "fit": 0.86
    },
    "injury_status": null
@@ -1623,7 +1635,7 @@
    "motive": 0.2,
    "why": "jaywah is contending, so they'll want help now in return",
    "ppg": 16.2,
-   "injury_status": null,
+   "injury_status": "Questionable",
    "net_gain": 3632,
    "score": 726,
    "gives_starter": [
@@ -1750,7 +1762,7 @@
   {
    "label": "2029 1st",
    "kind": "pick",
-   "value": 2293.5,
+   "value": 2290.5,
    "age": null,
    "pos": null
   },
@@ -1778,7 +1790,7 @@
   {
    "label": "2028 2nd",
    "kind": "pick",
-   "value": 1625.5,
+   "value": 1624.0,
    "age": null,
    "pos": null
   },
@@ -1922,7 +1934,7 @@
    "win_now_rank": 5,
    "dynasty_rank": 11,
    "age": 27.8,
-   "youth": 0.22,
+   "youth": 0.221,
    "label": "contender",
    "reasons": [
     "19-9, 5th in standings",
@@ -1968,7 +1980,7 @@
    "win_now_rank": 7,
    "dynasty_rank": 4,
    "age": 24.8,
-   "youth": 0.521,
+   "youth": 0.522,
    "label": "middle",
    "reasons": [
     "12-16, 7th in standings",
