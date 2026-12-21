@@ -808,12 +808,12 @@
           "flags": [
             "High wind"
           ],
-          "detail": "20 mph wind (gusts 43), 55\u00b0F",
+          "detail": "20 mph wind (gusts 36), 55\u00b0F",
           "stadium": "Arrowhead Stadium",
           "roof": "outdoor",
-          "as_of": "2026-12-21T22:30+00:00",
-          "wind": 20.0,
-          "gust": 43.2,
+          "as_of": "2026-12-21T23:28+00:00",
+          "wind": 20.5,
+          "gust": 36.0,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 0,
@@ -2293,12 +2293,12 @@
         "flags": [
           "High wind"
         ],
-        "detail": "20 mph wind (gusts 43), 55\u00b0F",
+        "detail": "20 mph wind (gusts 36), 55\u00b0F",
         "stadium": "Arrowhead Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-21T22:30+00:00",
-        "wind": 20.0,
-        "gust": 43.2,
+        "as_of": "2026-12-21T23:28+00:00",
+        "wind": 20.5,
+        "gust": 36.0,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
@@ -5149,8 +5149,9 @@
       "you": 92.82,
       "app": 92.82,
       "sleeper": 92.82,
-      "stats": 92.82,
-      "best": 112.6
+      "stats": 75.82,
+      "best": 112.6,
+      "graded": "each kickoff"
     },
     {
       "week": 11,
@@ -5159,16 +5160,18 @@
       "app": 100.04,
       "sleeper": 100.04,
       "stats": 94.14,
-      "best": 108.74
+      "best": 108.74,
+      "graded": "each kickoff"
     },
     {
       "week": 12,
       "source": "live",
       "you": 109.56,
-      "app": 110.84,
-      "sleeper": 110.84,
-      "stats": 109.56,
-      "best": 140.86
+      "app": 112.86,
+      "sleeper": 114.14,
+      "stats": 110.36,
+      "best": 140.86,
+      "graded": "each kickoff"
     },
     {
       "week": 13,
@@ -5176,8 +5179,9 @@
       "you": 136.74,
       "app": 137.74,
       "sleeper": 137.74,
-      "stats": 136.74,
-      "best": 167.44
+      "stats": 114.34,
+      "best": 167.44,
+      "graded": "each kickoff"
     },
     {
       "week": 14,
@@ -5186,8 +5190,9 @@
       "app": 174.92,
       "sleeper": 180.12,
       "stats": 174.92,
-      "best": 186.12
+      "best": 186.12,
+      "graded": "each kickoff"
     }
   ],
-  "generated_at": "2026-12-21T22:30:31+00:00"
+  "generated_at": "2026-12-21T23:28:16+00:00"
 }
