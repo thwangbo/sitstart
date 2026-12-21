@@ -214,9 +214,9 @@
         },
         "dvp": {
           "opp": "CHI",
-          "rank": 17,
+          "rank": 23,
           "of": 32,
-          "ppg": 17.9,
+          "ppg": 19.0,
           "avg": 17.5,
           "tier": "good",
           "pos": "QB"
@@ -320,11 +320,11 @@
         },
         "dvp": {
           "opp": "PHI",
-          "rank": 16,
+          "rank": 17,
           "of": 32,
-          "ppg": 19.7,
+          "ppg": 19.5,
           "avg": 20.0,
-          "tier": "ok",
+          "tier": "good",
           "pos": "RB"
         }
       },
@@ -426,9 +426,9 @@
         },
         "dvp": {
           "opp": "MIA",
-          "rank": 26,
+          "rank": 27,
           "of": 32,
-          "ppg": 23.4,
+          "ppg": 23.8,
           "avg": 20.0,
           "tier": "good",
           "pos": "RB"
@@ -534,8 +534,8 @@
           "opp": "CAR",
           "rank": 27,
           "of": 32,
-          "ppg": 28.5,
-          "avg": 26.3,
+          "ppg": 29.8,
+          "avg": 26.4,
           "tier": "good",
           "pos": "WR"
         }
@@ -638,10 +638,10 @@
         },
         "dvp": {
           "opp": "JAX",
-          "rank": 23,
+          "rank": 25,
           "of": 32,
-          "ppg": 27.7,
-          "avg": 26.3,
+          "ppg": 28.1,
+          "avg": 26.4,
           "tier": "good",
           "pos": "WR"
         }
@@ -744,11 +744,11 @@
         },
         "dvp": {
           "opp": "MIA",
-          "rank": 8,
+          "rank": 10,
           "of": 32,
-          "ppg": 24.5,
-          "avg": 26.3,
-          "tier": "bad",
+          "ppg": 25.0,
+          "avg": 26.4,
+          "tier": "ok",
           "pos": "WR"
         }
       },
@@ -778,12 +778,12 @@
         "bye": false,
         "opponent": "vs NE",
         "kickoff_utc": "2026-12-22T01:15:00+00:00",
-        "implied_total": 24.0,
+        "implied_total": 23.5,
         "locked": false,
         "xfp": 11.8,
         "usage_trend": -0.7,
-        "stat_pts": 12.12,
-        "matchup": 1.027,
+        "stat_pts": 11.99,
+        "matchup": 1.016,
         "xfp_recent": [
           [
             14,
@@ -811,7 +811,7 @@
           "detail": "20 mph wind (gusts 42), 56\u00b0F",
           "stadium": "Arrowhead Stadium",
           "roof": "outdoor",
-          "as_of": "2026-12-21T00:34+00:00",
+          "as_of": "2026-12-21T01:37+00:00",
           "wind": 20.3,
           "gust": 42.3,
           "rain": 0.0,
@@ -820,17 +820,17 @@
           "temp": 56
         },
         "vegas": {
-          "implied": 24.0,
-          "total": 37.5,
+          "implied": 23.5,
+          "total": 36.5,
           "margin": 10.5,
-          "rank": 15,
+          "rank": 16,
           "of": 32,
           "tier": "mid",
           "first_total": 38.5,
           "first_implied": 24.5,
           "first_seen": "2026-12-16T09:10+00:00",
-          "move_total": -1.0,
-          "move_implied": -0.5,
+          "move_total": -2.0,
+          "move_implied": -1.0,
           "flag": false
         },
         "practice": null,
@@ -862,7 +862,7 @@
           "rank": 5,
           "of": 32,
           "ppg": 8.1,
-          "avg": 10.6,
+          "avg": 10.5,
           "tier": "bad",
           "pos": "TE"
         }
@@ -965,9 +965,9 @@
         },
         "dvp": {
           "opp": "IND",
-          "rank": 22,
+          "rank": 19,
           "of": 32,
-          "ppg": 20.4,
+          "ppg": 20.1,
           "avg": 20.0,
           "tier": "good",
           "pos": "RB"
@@ -1071,11 +1071,11 @@
         },
         "dvp": {
           "opp": "MIA",
-          "rank": 15,
+          "rank": 19,
           "of": 32,
-          "ppg": 17.4,
+          "ppg": 18.1,
           "avg": 17.5,
-          "tier": "ok",
+          "tier": "good",
           "pos": "QB"
         }
       },
@@ -1135,8 +1135,8 @@
         "opp": "PIT",
         "rank": 8,
         "of": 32,
-        "ppg": 8.7,
-        "avg": 10.6,
+        "ppg": 8.4,
+        "avg": 10.5,
         "tier": "bad",
         "pos": "TE"
       }
@@ -1233,9 +1233,9 @@
       },
       "dvp": {
         "opp": "PIT",
-        "rank": 4,
+        "rank": 3,
         "of": 32,
-        "ppg": 13.3,
+        "ppg": 12.8,
         "avg": 17.5,
         "tier": "bad",
         "pos": "QB"
@@ -1289,8 +1289,8 @@
       "score_with_stats": 5.75,
       "live": {
         "pts": 3.1,
-        "final": false,
-        "left": 0.2
+        "final": true,
+        "left": 0.0
       },
       "weather": {
         "unknown": true
@@ -1335,10 +1335,10 @@
       },
       "dvp": {
         "opp": "LV",
-        "rank": 28,
+        "rank": 29,
         "of": 32,
-        "ppg": 29.3,
-        "avg": 26.3,
+        "ppg": 30.3,
+        "avg": 26.4,
         "tier": "good",
         "pos": "WR"
       }
@@ -1391,8 +1391,8 @@
       "score_with_stats": 8.1,
       "live": {
         "pts": 5.9,
-        "final": false,
-        "left": 0.2
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -1435,10 +1435,10 @@
       },
       "dvp": {
         "opp": "ARI",
-        "rank": 15,
+        "rank": 13,
         "of": 32,
-        "ppg": 26.3,
-        "avg": 26.3,
+        "ppg": 26.1,
+        "avg": 26.4,
         "tier": "ok",
         "pos": "WR"
       }
@@ -1535,11 +1535,11 @@
       },
       "dvp": {
         "opp": "BAL",
-        "rank": 11,
+        "rank": 8,
         "of": 32,
-        "ppg": 18.5,
+        "ppg": 17.8,
         "avg": 20.0,
-        "tier": "ok",
+        "tier": "bad",
         "pos": "RB"
       }
     },
@@ -1591,8 +1591,8 @@
       "score_with_stats": 9.43,
       "live": {
         "pts": 12.4,
-        "final": false,
-        "left": 0.3
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -1635,9 +1635,9 @@
       },
       "dvp": {
         "opp": "DAL",
-        "rank": 29,
+        "rank": 31,
         "of": 32,
-        "ppg": 24.9,
+        "ppg": 25.6,
         "avg": 20.0,
         "tier": "good",
         "pos": "RB"
@@ -1737,7 +1737,7 @@
         "opp": "SEA",
         "rank": 3,
         "of": 32,
-        "ppg": 16.2,
+        "ppg": 15.7,
         "avg": 20.0,
         "tier": "bad",
         "pos": "RB"
@@ -1837,7 +1837,7 @@
         "opp": "JAX",
         "rank": 1,
         "of": 32,
-        "ppg": 14.3,
+        "ppg": 13.6,
         "avg": 20.0,
         "tier": "bad",
         "pos": "RB"
@@ -1858,7 +1858,7 @@
       "proj_pts": 7.75,
       "proj_pts_sleeper_half": 7.74,
       "consensus_rank": "RB32",
-      "expert_pts": 9.5,
+      "expert_pts": 9.49,
       "score": 8.62,
       "bye": false,
       "opponent": "@ BUF",
@@ -1935,9 +1935,9 @@
       },
       "dvp": {
         "opp": "BUF",
-        "rank": 19,
+        "rank": 22,
         "of": 32,
-        "ppg": 20.0,
+        "ppg": 20.5,
         "avg": 20.0,
         "tier": "good",
         "pos": "RB"
@@ -2035,9 +2035,9 @@
       },
       "dvp": {
         "opp": "GB",
-        "rank": 28,
+        "rank": 26,
         "of": 32,
-        "ppg": 24.6,
+        "ppg": 23.2,
         "avg": 20.0,
         "tier": "good",
         "pos": "RB"
@@ -2135,11 +2135,11 @@
       },
       "dvp": {
         "opp": "HOU",
-        "rank": 20,
+        "rank": 12,
         "of": 32,
-        "ppg": 27.1,
-        "avg": 26.3,
-        "tier": "good",
+        "ppg": 25.9,
+        "avg": 26.4,
+        "tier": "ok",
         "pos": "WR"
       }
     },
@@ -2199,7 +2199,7 @@
         "implied": 21.5,
         "total": 40.5,
         "margin": 2.5,
-        "rank": 19,
+        "rank": 20,
         "of": 32,
         "tier": "mid",
         "first_total": 41.5,
@@ -2235,11 +2235,11 @@
       },
       "dvp": {
         "opp": "CLE",
-        "rank": 9,
+        "rank": 8,
         "of": 32,
-        "ppg": 24.7,
-        "avg": 26.3,
-        "tier": "ok",
+        "ppg": 24.3,
+        "avg": 26.4,
+        "tier": "bad",
         "pos": "WR"
       }
     },
@@ -2263,12 +2263,12 @@
       "bye": false,
       "opponent": "@ KC",
       "kickoff_utc": "2026-12-22T01:15:00+00:00",
-      "implied_total": 13.5,
+      "implied_total": 13.0,
       "locked": false,
       "xfp": 12.08,
       "usage_trend": 0.9,
-      "stat_pts": 9.63,
-      "matchup": 0.797,
+      "stat_pts": 9.49,
+      "matchup": 0.786,
       "xfp_recent": [
         [
           14,
@@ -2296,7 +2296,7 @@
         "detail": "20 mph wind (gusts 42), 56\u00b0F",
         "stadium": "Arrowhead Stadium",
         "roof": "outdoor",
-        "as_of": "2026-12-21T00:34+00:00",
+        "as_of": "2026-12-21T01:37+00:00",
         "wind": 20.3,
         "gust": 42.3,
         "rain": 0.0,
@@ -2305,8 +2305,8 @@
         "temp": 56
       },
       "vegas": {
-        "implied": 13.5,
-        "total": 37.5,
+        "implied": 13.0,
+        "total": 36.5,
         "margin": -10.5,
         "rank": 32,
         "of": 32,
@@ -2314,8 +2314,8 @@
         "first_total": 38.5,
         "first_implied": 14.0,
         "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": -1.0,
-        "move_implied": -0.5,
+        "move_total": -2.0,
+        "move_implied": -1.0,
         "flag": false
       },
       "practice": {
@@ -2352,7 +2352,7 @@
       },
       "dvp": {
         "opp": "KC",
-        "rank": 3,
+        "rank": 2,
         "of": 32,
         "ppg": 12.6,
         "avg": 17.5,
@@ -2454,8 +2454,8 @@
         "opp": "SEA",
         "rank": 2,
         "of": 32,
-        "ppg": 18.0,
-        "avg": 26.3,
+        "ppg": 18.9,
+        "avg": 26.4,
         "tier": "bad",
         "pos": "WR"
       }
@@ -2516,7 +2516,7 @@
         "implied": 21.5,
         "total": 40.5,
         "margin": 2.5,
-        "rank": 19,
+        "rank": 20,
         "of": 32,
         "tier": "mid",
         "first_total": 41.5,
@@ -2552,9 +2552,9 @@
       },
       "dvp": {
         "opp": "CLE",
-        "rank": 10,
+        "rank": 14,
         "of": 32,
-        "ppg": 18.1,
+        "ppg": 19.1,
         "avg": 20.0,
         "tier": "ok",
         "pos": "RB"
@@ -2655,7 +2655,7 @@
         "rank": 10,
         "of": 32,
         "ppg": 8.9,
-        "avg": 10.6,
+        "avg": 10.5,
         "tier": "ok",
         "pos": "TE"
       }
@@ -2708,8 +2708,8 @@
       "score_with_stats": 6.81,
       "live": {
         "pts": 16.9,
-        "final": false,
-        "left": 0.2
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -2752,10 +2752,10 @@
       },
       "dvp": {
         "opp": "NYJ",
-        "rank": 6,
+        "rank": 7,
         "of": 32,
-        "ppg": 23.3,
-        "avg": 26.3,
+        "ppg": 24.2,
+        "avg": 26.4,
         "tier": "bad",
         "pos": "WR"
       }
@@ -2808,8 +2808,8 @@
       "score_with_stats": 4.03,
       "live": {
         "pts": 4.0,
-        "final": false,
-        "left": 0.1
+        "final": true,
+        "left": 0.0
       },
       "weather": {
         "unknown": true
@@ -2854,10 +2854,10 @@
       },
       "dvp": {
         "opp": "LV",
-        "rank": 30,
+        "rank": 28,
         "of": 32,
-        "ppg": 13.0,
-        "avg": 10.6,
+        "ppg": 12.8,
+        "avg": 10.5,
         "tier": "good",
         "pos": "TE"
       }
@@ -2956,7 +2956,7 @@
         "opp": "SEA",
         "rank": 3,
         "of": 32,
-        "ppg": 16.2,
+        "ppg": 15.7,
         "avg": 20.0,
         "tier": "bad",
         "pos": "RB"
@@ -3054,10 +3054,10 @@
       },
       "dvp": {
         "opp": "BAL",
-        "rank": 26,
+        "rank": 23,
         "of": 32,
-        "ppg": 28.3,
-        "avg": 26.3,
+        "ppg": 27.6,
+        "avg": 26.4,
         "tier": "good",
         "pos": "WR"
       }
@@ -3154,10 +3154,10 @@
       },
       "dvp": {
         "opp": "LAC",
-        "rank": 19,
+        "rank": 17,
         "of": 32,
         "ppg": 27.0,
-        "avg": 26.3,
+        "avg": 26.4,
         "tier": "good",
         "pos": "WR"
       }
@@ -3174,20 +3174,20 @@
       "years_exp": 3,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 7.92,
-      "proj_pts_sleeper_half": 7.95,
+      "proj_pts": 7.93,
+      "proj_pts_sleeper_half": 7.96,
       "consensus_rank": "TE11",
       "expert_pts": 7.81,
       "score": 7.87,
       "bye": false,
       "opponent": "@ MIN",
       "kickoff_utc": "2026-12-21T01:20:00+00:00",
-      "implied_total": 21.5,
-      "locked": false,
+      "implied_total": 22.0,
+      "locked": true,
       "xfp": 7.31,
       "usage_trend": -1.4,
-      "stat_pts": 7.11,
-      "matchup": 0.972,
+      "stat_pts": 7.19,
+      "matchup": 0.983,
       "xfp_recent": [
         [
           14,
@@ -3206,21 +3206,26 @@
           8.0
         ]
       ],
-      "stat_adj": -0.097,
-      "score_with_stats": 7.11,
+      "stat_adj": -0.086,
+      "score_with_stats": 7.19,
+      "live": {
+        "pts": 0.9,
+        "final": false,
+        "left": 7.2
+      },
       "weather": null,
       "vegas": {
-        "implied": 21.5,
-        "total": 46.5,
+        "implied": 22.0,
+        "total": 47.5,
         "margin": -3.5,
-        "rank": 20,
+        "rank": 19,
         "of": 32,
         "tier": "mid",
         "first_total": 45.5,
         "first_implied": 20.5,
         "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": 1.0,
-        "move_implied": 1.0,
+        "move_total": 2.0,
+        "move_implied": 1.5,
         "flag": false
       },
       "practice": null,
@@ -3249,11 +3254,11 @@
       },
       "dvp": {
         "opp": "MIN",
-        "rank": 6,
+        "rank": 9,
         "of": 32,
         "ppg": 8.5,
-        "avg": 10.6,
-        "tier": "bad",
+        "avg": 10.5,
+        "tier": "ok",
         "pos": "TE"
       }
     },
@@ -3283,8 +3288,8 @@
       "score_with_stats": 2.9,
       "live": {
         "pts": 1.7,
-        "final": false,
-        "left": 0.1
+        "final": true,
+        "left": 0.0
       },
       "weather": null,
       "vegas": {
@@ -3307,8 +3312,8 @@
         "opp": "DAL",
         "rank": 30,
         "of": 32,
-        "ppg": 31.7,
-        "avg": 26.3,
+        "ppg": 31.1,
+        "avg": 26.4,
         "tier": "good",
         "pos": "WR"
       }
@@ -3405,9 +3410,9 @@
       },
       "dvp": {
         "opp": "ATL",
-        "rank": 30,
+        "rank": 28,
         "of": 32,
-        "ppg": 25.2,
+        "ppg": 24.0,
         "avg": 20.0,
         "tier": "good",
         "pos": "RB"
@@ -3505,10 +3510,10 @@
       },
       "dvp": {
         "opp": "WAS",
-        "rank": 22,
+        "rank": 26,
         "of": 32,
-        "ppg": 27.5,
-        "avg": 26.3,
+        "ppg": 28.1,
+        "avg": 26.4,
         "tier": "good",
         "pos": "WR"
       }
@@ -3569,10 +3574,10 @@
       },
       "dvp": {
         "opp": "LAC",
-        "rank": 19,
+        "rank": 17,
         "of": 32,
         "ppg": 27.0,
-        "avg": 26.3,
+        "avg": 26.4,
         "tier": "good",
         "pos": "WR"
       }
@@ -3655,7 +3660,7 @@
           "practice": null,
           "dvp": {
             "opp": "SF",
-            "rank": 13,
+            "rank": 11,
             "of": 32,
             "ppg": 17.1,
             "avg": 17.5,
@@ -3821,9 +3826,9 @@
           "practice": null,
           "dvp": {
             "opp": "CAR",
-            "rank": 32,
+            "rank": 30,
             "of": 32,
-            "ppg": 25.6,
+            "ppg": 24.7,
             "avg": 20.0,
             "tier": "good",
             "pos": "RB"
@@ -3907,7 +3912,7 @@
             "rank": 31,
             "of": 32,
             "ppg": 32.7,
-            "avg": 26.3,
+            "avg": 26.4,
             "tier": "good",
             "pos": "WR"
           }
@@ -3966,15 +3971,15 @@
           "score_with_stats": 13.83,
           "live": {
             "pts": 11.5,
-            "final": false,
-            "left": 0.4
+            "final": true,
+            "left": 0.0
           },
           "weather": null,
           "vegas": {
             "implied": 23.5,
             "total": 51.5,
             "margin": -4.5,
-            "rank": 16,
+            "rank": 15,
             "of": 32,
             "tier": "mid",
             "first_total": 51.5,
@@ -4062,11 +4067,11 @@
           "practice": null,
           "dvp": {
             "opp": "BUF",
-            "rank": 16,
+            "rank": 22,
             "of": 32,
-            "ppg": 26.4,
-            "avg": 26.3,
-            "tier": "ok",
+            "ppg": 27.5,
+            "avg": 26.4,
+            "tier": "good",
             "pos": "WR"
           }
         },
@@ -4147,8 +4152,8 @@
             "opp": "TEN",
             "rank": 12,
             "of": 32,
-            "ppg": 9.7,
-            "avg": 10.6,
+            "ppg": 9.6,
+            "avg": 10.5,
             "tier": "ok",
             "pos": "TE"
           }
@@ -4207,15 +4212,15 @@
           "score_with_stats": 15.15,
           "live": {
             "pts": 8.8,
-            "final": false,
-            "left": 0.4
+            "final": true,
+            "left": 0.0
           },
           "weather": null,
           "vegas": {
             "implied": 23.5,
             "total": 51.5,
             "margin": -4.5,
-            "rank": 16,
+            "rank": 15,
             "of": 32,
             "tier": "mid",
             "first_total": 51.5,
@@ -4282,8 +4287,8 @@
           "score_with_stats": 9.98,
           "live": {
             "pts": 5.9,
-            "final": false,
-            "left": 0.3
+            "final": true,
+            "left": 0.0
           },
           "weather": null,
           "vegas": {
@@ -4303,9 +4308,9 @@
           "practice": null,
           "dvp": {
             "opp": "NYJ",
-            "rank": 24,
+            "rank": 23,
             "of": 32,
-            "ppg": 21.6,
+            "ppg": 20.8,
             "avg": 20.0,
             "tier": "good",
             "pos": "RB"
@@ -5184,5 +5189,5 @@
       "best": 186.12
     }
   ],
-  "generated_at": "2026-12-21T00:34:35+00:00"
+  "generated_at": "2026-12-21T01:37:10+00:00"
 }
