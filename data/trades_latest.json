@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T03:18:44+00:00",
+ "generated_at": "2026-12-22T03:48:50+00:00",
  "season": 2026,
  "week": 15,
  "deadline_week": 12,
@@ -111,18 +111,19 @@
       "injury_status": "Questionable"
      },
      {
-      "id": "2029-4-8",
-      "label": "2029 4th",
-      "kind": "pick",
-      "value": 474,
-      "age": null,
-      "pos": null,
+      "id": "5045",
+      "label": "Courtland Sutton",
+      "kind": "player",
+      "value": 484,
+      "age": 31.2,
+      "pos": "WR",
       "core": false,
-      "injured": false
+      "injured": false,
+      "injury_status": null
      }
     ],
-    "total": 4724,
-    "ratio": 1.161,
+    "total": 4734,
+    "ratio": 1.163,
     "fit": 0.87
    },
    "shared": [
@@ -334,15 +335,15 @@
       "id": "2029-4-8",
       "label": "2029 4th",
       "kind": "pick",
-      "value": 474,
+      "value": 471,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 4228,
-    "ratio": 1.205,
+    "total": 4226,
+    "ratio": 1.204,
     "fit": 0.85
    },
    "injury_status": null
@@ -544,20 +545,20 @@
       "injury_status": null
      },
      {
-      "id": "11655",
-      "label": "Tyrone Tracy Jr.",
+      "id": "8136",
+      "label": "Rachaad White",
       "kind": "player",
-      "value": 603,
-      "age": 27.1,
+      "value": 608,
+      "age": 28.0,
       "pos": "RB",
       "core": false,
       "injured": false,
       "injury_status": null
      }
     ],
-    "total": 5150,
-    "ratio": 1.167,
-    "fit": 0.87
+    "total": 5155,
+    "ratio": 1.168,
+    "fit": 0.88
    },
    "injury_status": null
   },
@@ -691,31 +692,31 @@
    "alt_offer": {
     "assets": [
      {
-      "id": "8228",
-      "label": "Jaylen Warren",
+      "id": "8150",
+      "label": "Kyren Williams",
       "kind": "player",
-      "value": 2248,
-      "age": 28.1,
+      "value": 2468,
+      "age": 26.3,
       "pos": "RB",
       "core": false,
       "injured": false,
       "injury_status": null
      },
      {
-      "id": "11655",
-      "label": "Tyrone Tracy Jr.",
+      "id": "13324",
+      "label": "Matt Hibner",
       "kind": "player",
-      "value": 603,
-      "age": 27.1,
-      "pos": "RB",
+      "value": 384,
+      "age": 24.8,
+      "pos": "TE",
       "core": false,
       "injured": false,
       "injury_status": null
      }
     ],
-    "total": 2851,
-    "ratio": 1.096,
-    "fit": 0.9
+    "total": 2852,
+    "ratio": 1.097,
+    "fit": 0.87
    },
    "injury_status": null
   },
@@ -1118,11 +1119,11 @@
    "owner": "Brock & Roll",
    "owner_label": "contender",
    "owner_roster_id": 7,
-   "value": 2712,
+   "value": 2708,
    "redraft": 3564,
    "trend": -459,
    "fc_value": 2859,
-   "ktc_value": 2565,
+   "ktc_value": 2558,
    "disagree": false,
    "gain": 654,
    "motive": 0.2,
@@ -1150,7 +1151,7 @@
      }
     ],
     "total": 2880,
-    "ratio": 1.062,
+    "ratio": 1.063,
     "fit": 0.89
    },
    "shared": [
@@ -1176,14 +1177,14 @@
       "id": "2029-4-8",
       "label": "2029 4th",
       "kind": "pick",
-      "value": 474,
+      "value": 471,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 2942,
+    "total": 2939,
     "ratio": 1.085,
     "fit": 0.86
    },
@@ -1258,11 +1259,11 @@
    "owner": "KPop Travis Hunter",
    "owner_label": "contender",
    "owner_roster_id": 10,
-   "value": 10552,
+   "value": 10210,
    "redraft": 10213,
    "trend": -315,
    "fc_value": 10210,
-   "ktc_value": 10895,
+   "ktc_value": 10210,
    "disagree": false,
    "gain": 6244,
    "motive": 0.2,
@@ -1607,53 +1608,53 @@
    "why": "jaywah is contending, so they'll want help now in return",
    "ppg": 15.4,
    "injury_status": "Out",
-   "net_gain": 3497,
-   "score": 699,
+   "net_gain": 3517,
+   "score": 703,
    "gives_starter": [
     {
-     "name": "Tee Higgins",
-     "ppg": 15.1
+     "name": "Nico Collins",
+     "ppg": 12.1
     }
    ],
    "offer": {
     "assets": [
      {
-      "id": "6801",
-      "label": "Tee Higgins",
+      "id": "7569",
+      "label": "Nico Collins",
       "kind": "player",
-      "value": 4124,
-      "age": 27.9,
+      "value": 3948,
+      "age": 27.8,
       "pos": "WR",
       "core": true,
       "injured": false,
       "injury_status": null
      },
      {
-      "id": "10859",
-      "label": "Sam LaPorta",
+      "id": "8228",
+      "label": "Jaylen Warren",
       "kind": "player",
-      "value": 2880,
-      "age": 25.9,
-      "pos": "TE",
+      "value": 2248,
+      "age": 28.1,
+      "pos": "RB",
       "core": false,
       "injured": false,
       "injury_status": null
      },
      {
-      "id": "5872",
-      "label": "Deebo Samuel Sr.",
+      "id": "12534",
+      "label": "Kyle Monangai",
       "kind": "player",
-      "value": 1370,
-      "age": 30.9,
-      "pos": "WR",
+      "value": 2080,
+      "age": 24.6,
+      "pos": "RB",
       "core": false,
       "injured": false,
-      "injury_status": "Questionable"
+      "injury_status": null
      }
     ],
-    "total": 8374,
-    "ratio": 1.175,
-    "fit": 0.95
+    "total": 8276,
+    "ratio": 1.161,
+    "fit": 0.97
    }
   }
  ],
@@ -1928,7 +1929,7 @@
    "win_now_rank": 6,
    "dynasty_rank": 6,
    "age": 25.8,
-   "youth": 0.236,
+   "youth": 0.237,
    "label": "contender",
    "reasons": [
     "19-9, 6th in standings",
