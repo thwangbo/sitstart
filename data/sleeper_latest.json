@@ -770,16 +770,16 @@
         "years_exp": 13,
         "injury_status": null,
         "status": "Active",
-        "proj_pts": 9.53,
-        "proj_pts_sleeper_half": 9.56,
+        "proj_pts": 9.15,
+        "proj_pts_sleeper_half": 9.14,
         "consensus_rank": "TE7",
         "expert_pts": 8.95,
-        "score": 9.24,
+        "score": 9.05,
         "bye": false,
         "opponent": "vs NE",
         "kickoff_utc": "2026-12-22T01:15:00+00:00",
         "implied_total": 23.5,
-        "locked": false,
+        "locked": true,
         "xfp": 11.8,
         "usage_trend": -0.7,
         "stat_pts": 11.99,
@@ -803,22 +803,13 @@
           ]
         ],
         "stat_adj": 0.15,
-        "score_with_stats": 10.63,
-        "weather": {
-          "flags": [
-            "Windy"
-          ],
-          "detail": "20 mph wind (gusts 35), 55\u00b0F",
-          "stadium": "Arrowhead Stadium",
-          "roof": "outdoor",
-          "as_of": "2026-12-21T23:48+00:00",
-          "wind": 19.9,
-          "gust": 35.1,
-          "rain": 0.0,
-          "snow": 0.0,
-          "precip_prob": 0,
-          "temp": 55
+        "score_with_stats": 10.41,
+        "live": {
+          "pts": 0.0,
+          "final": false,
+          "left": 8.9
         },
+        "weather": null,
         "vegas": {
           "implied": 23.5,
           "total": 36.5,
@@ -868,7 +859,7 @@
         }
       },
       "empty": false,
-      "locked": false,
+      "locked": true,
       "flag": null
     },
     {
@@ -1358,8 +1349,8 @@
       "proj_pts": 7.56,
       "proj_pts_sleeper_half": 7.6,
       "consensus_rank": "WR47",
-      "expert_pts": 7.41,
-      "score": 7.48,
+      "expert_pts": 7.23,
+      "score": 7.39,
       "bye": false,
       "opponent": "@ ARI",
       "kickoff_utc": "2026-12-20T21:05:00+00:00",
@@ -1387,7 +1378,7 @@
           10.7
         ]
       ],
-      "stat_adj": 0.083,
+      "stat_adj": 0.096,
       "score_with_stats": 8.1,
       "live": {
         "pts": 5.9,
@@ -2253,18 +2244,18 @@
       "team": "NE",
       "age": 28,
       "years_exp": 3,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active",
-      "proj_pts": 9.48,
-      "proj_pts_sleeper_half": 9.48,
+      "proj_pts": 9.59,
+      "proj_pts_sleeper_half": 9.57,
       "consensus_rank": "QB32",
       "expert_pts": 0.74,
-      "score": 5.11,
+      "score": 5.17,
       "bye": false,
       "opponent": "@ KC",
       "kickoff_utc": "2026-12-22T01:15:00+00:00",
       "implied_total": 13.0,
-      "locked": false,
+      "locked": true,
       "xfp": 12.08,
       "usage_trend": 0.9,
       "stat_pts": 9.49,
@@ -2288,22 +2279,13 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 5.88,
-      "weather": {
-        "flags": [
-          "Windy"
-        ],
-        "detail": "20 mph wind (gusts 35), 55\u00b0F",
-        "stadium": "Arrowhead Stadium",
-        "roof": "outdoor",
-        "as_of": "2026-12-21T23:48+00:00",
-        "wind": 19.9,
-        "gust": 35.1,
-        "rain": 0.0,
-        "snow": 0.0,
-        "precip_prob": 0,
-        "temp": 55
+      "score_with_stats": 5.95,
+      "live": {
+        "pts": 0.0,
+        "final": false,
+        "left": 5.1
       },
+      "weather": null,
       "vegas": {
         "implied": 13.0,
         "total": 36.5,
@@ -2318,15 +2300,7 @@
         "move_implied": -1.0,
         "flag": false
       },
-      "practice": {
-        "status": "Limited",
-        "injury": "Chest",
-        "rest": false,
-        "trail": [
-          "Limited"
-        ],
-        "flag": false
-      },
+      "practice": null,
       "snaps": {
         "last": 100,
         "avg": 94,
@@ -2675,8 +2649,8 @@
       "proj_pts": 8.0,
       "proj_pts_sleeper_half": 8.01,
       "consensus_rank": "WR40",
-      "expert_pts": 8.02,
-      "score": 8.01,
+      "expert_pts": 8.01,
+      "score": 8.0,
       "bye": false,
       "opponent": "vs NYJ",
       "kickoff_utc": "2026-12-20T21:05:00+00:00",
@@ -2705,7 +2679,7 @@
         ]
       ],
       "stat_adj": -0.15,
-      "score_with_stats": 6.81,
+      "score_with_stats": 6.8,
       "live": {
         "pts": 16.9,
         "final": true,
@@ -4915,11 +4889,8 @@
     "blend_weight": 0.5,
     "stats_players": 567,
     "decision_cutoff_utc": "2026-12-20T18:00:00+00:00",
-    "weather_games": 1,
-    "weather_flagged": [
-      "KC",
-      "NE"
-    ],
+    "weather_games": 0,
+    "weather_flagged": [],
     "usage_pages": true,
     "lines_flagged": [
       "GB",
@@ -4936,8 +4907,8 @@
     "start": [],
     "sit": [],
     "slot_moves": [],
-    "current_total": 132.8,
-    "best_total": 132.8,
+    "current_total": 132.6,
+    "best_total": 132.6,
     "gain": 0.0,
     "lineup": [
       {
@@ -4980,7 +4951,7 @@
         "slot": "TE",
         "player_id": "1466",
         "name": "Travis Kelce",
-        "locked": false
+        "locked": true
       },
       {
         "slot": "FLEX",
@@ -5001,8 +4972,8 @@
     "start": [],
     "sit": [],
     "slot_moves": [],
-    "current_total": 128.8,
-    "best_total": 128.8,
+    "current_total": 128.6,
+    "best_total": 128.6,
     "gain": 0.0,
     "lineup": [
       {
@@ -5045,7 +5016,7 @@
         "slot": "TE",
         "player_id": "1466",
         "name": "Travis Kelce",
-        "locked": false
+        "locked": true
       },
       {
         "slot": "FLEX",
@@ -5194,5 +5165,5 @@
       "graded": "each kickoff"
     }
   ],
-  "generated_at": "2026-12-21T23:48:01+00:00"
+  "generated_at": "2026-12-22T01:18:16+00:00"
 }
