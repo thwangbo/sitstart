@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:20:51+00:00",
+ "generated_at": "2026-12-23T09:49:06+00:00",
  "season": "2026",
  "week": 16,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 96
+  "value": 86
  },
  "adds": [
   {
@@ -47,10 +47,10 @@
    "score": 3.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 56,
+   "dynasty": 51,
    "consensus_rank": "RB59",
    "hot": null,
-   "value": 214,
+   "value": 213,
    "tier": "add",
    "bid": {
     "bid": 1,
@@ -99,11 +99,11 @@
    "age": 27,
    "injury_status": null,
    "proj": 3.3,
-   "score": 3.1,
+   "score": 3.3,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 53,
-   "consensus_rank": "TE43",
+   "consensus_rank": "TE40",
    "hot": null,
    "value": 13,
    "tier": "depth",
@@ -151,11 +151,11 @@
    "age": 30,
    "injury_status": null,
    "proj": 3.6,
-   "score": 2.4,
+   "score": 2.5,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "TE62",
+   "consensus_rank": "TE60",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -203,11 +203,11 @@
    "age": 25,
    "injury_status": null,
    "proj": 1.5,
-   "score": 2.1,
+   "score": 2.2,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 203,
-   "consensus_rank": "WR102",
+   "dynasty": 204,
+   "consensus_rank": "WR100",
    "hot": null,
    "value": 51,
    "tier": "depth",
@@ -258,10 +258,10 @@
    "score": 2.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 6,
-   "consensus_rank": "WR98",
+   "dynasty": 5,
+   "consensus_rank": "WR99",
    "hot": null,
-   "value": 2,
+   "value": 1,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -310,8 +310,8 @@
    "score": 2.2,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 5,
-   "consensus_rank": "WR118",
+   "dynasty": 4,
+   "consensus_rank": "WR115",
    "hot": null,
    "value": 1,
    "tier": "depth",
@@ -352,58 +352,6 @@
    "handcuff_for": null
   },
   {
-   "player_id": "13770",
-   "name": "J. Michael Sturdivant",
-   "pos": "WR",
-   "nfl_team": "GB",
-   "age": 24,
-   "injury_status": null,
-   "proj": 1.0,
-   "score": 1.0,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 171,
-   "consensus_rank": "WR127",
-   "hot": null,
-   "value": 43,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": false,
-    "contested_share": 0.5,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Mitch Tinsley",
-      "week": 4,
-      "bid": 5,
-      "runner_up": 0,
-      "proj": 1.1
-     },
-     {
-      "name": "Ashton Dulin",
-      "week": 9,
-      "bid": 2,
-      "runner_up": 0,
-      "proj": 0.9
-     },
-     {
-      "name": "Harrison Wallace III",
-      "week": 11,
-      "bid": 6,
-      "runner_up": 0,
-      "proj": 1.2
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
    "player_id": "8117",
    "name": "Jalen Tolbert",
    "pos": "WR",
@@ -411,13 +359,13 @@
    "age": 27,
    "injury_status": null,
    "proj": 2.2,
-   "score": 2.0,
+   "score": 2.2,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 37,
-   "consensus_rank": "WR113",
+   "dynasty": 34,
+   "consensus_rank": null,
    "hot": null,
-   "value": 9,
+   "value": 8,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -456,6 +404,58 @@
    "handcuff_for": null
   },
   {
+   "player_id": "13770",
+   "name": "J. Michael Sturdivant",
+   "pos": "WR",
+   "nfl_team": "GB",
+   "age": 24,
+   "injury_status": null,
+   "proj": 1.0,
+   "score": 1.2,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 153,
+   "consensus_rank": "WR121",
+   "hot": null,
+   "value": 38,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.5,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Mitch Tinsley",
+      "week": 4,
+      "bid": 5,
+      "runner_up": 0,
+      "proj": 1.1
+     },
+     {
+      "name": "Ashton Dulin",
+      "week": 9,
+      "bid": 2,
+      "runner_up": 0,
+      "proj": 0.9
+     },
+     {
+      "name": "Harrison Wallace III",
+      "week": 11,
+      "bid": 6,
+      "runner_up": 0,
+      "proj": 1.2
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
    "player_id": "6869",
    "name": "Adam Trautman",
    "pos": "TE",
@@ -463,11 +463,11 @@
    "age": 29,
    "injury_status": null,
    "proj": 2.3,
-   "score": 2.3,
+   "score": 2.1,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 3,
-   "consensus_rank": "TE52",
+   "dynasty": 2,
+   "consensus_rank": "TE54",
    "hot": null,
    "value": 1,
    "tier": "depth",
@@ -508,7 +508,7 @@
    "handcuff_for": null
   }
  ],
- "free_agents_checked": 54,
+ "free_agents_checked": 59,
  "playoff_weeks": [
   16,
   17

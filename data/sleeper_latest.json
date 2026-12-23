@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "week": 15,
+  "week": 16,
   "league": {
     "league_id": "1312086656588738560",
     "name": "11 Beginners and 1 Pro Dynasty League",
@@ -123,77 +123,90 @@
     {
       "slot": "QB",
       "player": {
-        "player_id": "4984",
-        "name": "Josh Allen",
+        "player_id": "6804",
+        "name": "Jordan Love",
         "position": "QB",
         "fantasy_positions": [
           "QB"
         ],
-        "team": "BUF",
-        "age": 30,
-        "years_exp": 8,
+        "team": "GB",
+        "age": 28,
+        "years_exp": 6,
         "injury_status": null,
         "status": "Active",
-        "proj_pts": 23.63,
-        "proj_pts_sleeper_half": 23.67,
-        "consensus_rank": null,
-        "expert_pts": null,
-        "score": 23.63,
+        "proj_pts": 19.29,
+        "proj_pts_sleeper_half": 19.28,
+        "consensus_rank": "QB6",
+        "expert_pts": 19.29,
+        "score": 19.29,
         "bye": false,
-        "opponent": "vs CHI",
-        "kickoff_utc": "2026-12-20T01:20:00+00:00",
-        "implied_total": 29.8,
-        "locked": true,
-        "xfp": 26.58,
-        "usage_trend": 11.0,
-        "stat_pts": 30.7,
-        "matchup": 1.155,
+        "opponent": "@ CHI",
+        "kickoff_utc": "2026-12-25T18:00:00+00:00",
+        "implied_total": 22.0,
+        "locked": false,
+        "xfp": 20.18,
+        "usage_trend": 2.6,
+        "stat_pts": 19.84,
+        "matchup": 0.983,
         "xfp_recent": [
           [
+            15,
+            22.1
+          ],
+          [
             14,
-            32.7
+            18.8
           ],
           [
             13,
-            27.7
+            21.2
           ],
           [
             12,
-            13.8
-          ],
-          [
-            11,
-            24.5
+            14.6
           ]
         ],
-        "stat_adj": 0.15,
-        "score_with_stats": 27.17,
-        "live": {
-          "pts": 33.54,
-          "final": true,
-          "left": 0.0
+        "stat_adj": 0.029,
+        "score_with_stats": 19.85,
+        "weather": {
+          "flags": [
+            "Windy"
+          ],
+          "detail": "14 mph wind (gusts 31), 34\u00b0F",
+          "stadium": "Soldier Field",
+          "roof": "outdoor",
+          "as_of": "2026-12-23T09:48+00:00",
+          "wind": 13.6,
+          "gust": 31.1,
+          "rain": 0.0,
+          "snow": 0.0,
+          "precip_prob": 0,
+          "temp": 34
         },
-        "weather": null,
         "vegas": {
-          "implied": 29.8,
-          "total": 56.5,
-          "margin": 3.0,
-          "rank": 3,
+          "implied": 22.0,
+          "total": 47.5,
+          "margin": -3.5,
+          "rank": 18,
           "of": 32,
-          "tier": "good",
-          "first_total": 56.5,
-          "first_implied": 29.8,
-          "first_seen": "2026-12-16T09:10+00:00",
+          "tier": "mid",
+          "first_total": 47.5,
+          "first_implied": 22.0,
+          "first_seen": "2026-12-23T09:48+00:00",
           "move_total": 0.0,
           "move_implied": 0.0,
           "flag": false
         },
         "practice": null,
         "snaps": {
-          "last": 100,
-          "avg": 100,
-          "trend": 0,
+          "last": 92,
+          "avg": 98,
+          "trend": -4,
           "recent": [
+            [
+              15,
+              92
+            ],
             [
               14,
               100
@@ -205,10 +218,6 @@
             [
               12,
               100
-            ],
-            [
-              11,
-              99
             ]
           ]
         },
@@ -223,114 +232,111 @@
         }
       },
       "empty": false,
-      "locked": true,
+      "locked": false,
       "flag": null
     },
     {
       "slot": "RB",
       "player": {
-        "player_id": "9753",
-        "name": "Zach Charbonnet",
+        "player_id": "5967",
+        "name": "Tony Pollard",
         "position": "RB",
         "fantasy_positions": [
           "RB"
         ],
-        "team": "SEA",
-        "age": 25,
-        "years_exp": 3,
-        "injury_status": "Out",
+        "team": "TEN",
+        "age": 29,
+        "years_exp": 7,
+        "injury_status": null,
         "status": "Active",
-        "proj_pts": 13.57,
-        "proj_pts_sleeper_half": 13.53,
-        "consensus_rank": null,
-        "expert_pts": null,
-        "score": 13.57,
+        "proj_pts": 16.77,
+        "proj_pts_sleeper_half": 16.79,
+        "consensus_rank": "RB5",
+        "expert_pts": 16.77,
+        "score": 16.77,
         "bye": false,
-        "opponent": "@ PHI",
-        "kickoff_utc": "2026-12-19T22:00:00+00:00",
-        "implied_total": 26.0,
-        "locked": true,
-        "xfp": 17.54,
-        "usage_trend": 12.2,
-        "stat_pts": 18.79,
-        "matchup": 1.071,
+        "opponent": "@ LV",
+        "kickoff_utc": "2026-12-27T21:05:00+00:00",
+        "implied_total": 24.5,
+        "locked": false,
+        "xfp": 18.18,
+        "usage_trend": -1.0,
+        "stat_pts": 18.87,
+        "matchup": 1.038,
         "xfp_recent": [
           [
+            15,
+            17.5
+          ],
+          [
             14,
-            15.1
+            17.4
           ],
           [
             13,
-            28.6
+            22.8
           ],
           [
             12,
-            9.8
-          ],
-          [
-            10,
-            9.6
+            14.1
           ]
         ],
-        "stat_adj": 0.15,
-        "score_with_stats": 15.61,
-        "live": {
-          "pts": 7.2,
-          "final": true,
-          "left": 0.0
+        "stat_adj": 0.125,
+        "score_with_stats": 18.87,
+        "weather": {
+          "unknown": true
         },
-        "weather": null,
         "vegas": {
-          "implied": 26.0,
-          "total": 40.5,
-          "margin": 11.5,
-          "rank": 8,
+          "implied": 24.5,
+          "total": 51.5,
+          "margin": -2.5,
+          "rank": 12,
           "of": 32,
-          "tier": "good",
-          "first_total": 39.5,
-          "first_implied": 25.5,
-          "first_seen": "2026-12-16T09:10+00:00",
-          "move_total": 1.0,
-          "move_implied": 0.5,
+          "tier": "mid",
+          "first_total": 51.5,
+          "first_implied": 24.5,
+          "first_seen": "2026-12-23T09:48+00:00",
+          "move_total": 0.0,
+          "move_implied": 0.0,
           "flag": false
         },
         "practice": null,
         "snaps": {
-          "last": 69,
-          "avg": 65,
-          "trend": -4,
+          "last": 93,
+          "avg": 93,
+          "trend": -2,
           "recent": [
             [
+              15,
+              93
+            ],
+            [
               14,
-              69
+              91
             ],
             [
               13,
-              57
+              92
             ],
             [
               12,
-              63
-            ],
-            [
-              10,
-              72
+              96
             ]
           ]
         },
         "dvp": {
-          "opp": "PHI",
-          "rank": 17,
+          "opp": "LV",
+          "rank": 25,
           "of": 32,
-          "ppg": 19.5,
+          "ppg": 22.9,
           "avg": 20.0,
           "tier": "good",
           "pos": "RB"
         }
       },
       "empty": false,
-      "locked": true,
-      "flag": "STARTER_OUT"
+      "locked": false,
+      "flag": null
     },
     {
       "slot": "RB",
@@ -346,21 +352,25 @@
         "years_exp": 7,
         "injury_status": "Questionable",
         "status": "Active",
-        "proj_pts": 16.2,
-        "proj_pts_sleeper_half": 16.18,
-        "consensus_rank": null,
-        "expert_pts": null,
-        "score": 16.2,
+        "proj_pts": 14.03,
+        "proj_pts_sleeper_half": 14.08,
+        "consensus_rank": "RB12",
+        "expert_pts": 14.03,
+        "score": 14.03,
         "bye": false,
-        "opponent": "vs MIA",
-        "kickoff_utc": "2026-12-20T18:00:00+00:00",
-        "implied_total": 29.5,
-        "locked": true,
-        "xfp": 12.96,
-        "usage_trend": -1.1,
-        "stat_pts": 14.88,
-        "matchup": 1.148,
+        "opponent": "@ CHI",
+        "kickoff_utc": "2026-12-25T18:00:00+00:00",
+        "implied_total": 22.0,
+        "locked": false,
+        "xfp": 14.37,
+        "usage_trend": 7.4,
+        "stat_pts": 14.13,
+        "matchup": 0.983,
         "xfp_recent": [
+          [
+            15,
+            17.9
+          ],
           [
             14,
             13.8
@@ -372,40 +382,57 @@
           [
             9,
             3.0
-          ],
-          [
-            8,
-            26.8
           ]
         ],
-        "stat_adj": -0.081,
-        "score_with_stats": 14.89,
-        "live": {
-          "pts": 17.0,
-          "final": true,
-          "left": 0.0
+        "stat_adj": 0.007,
+        "score_with_stats": 14.13,
+        "weather": {
+          "flags": [
+            "Windy"
+          ],
+          "detail": "14 mph wind (gusts 31), 34\u00b0F",
+          "stadium": "Soldier Field",
+          "roof": "outdoor",
+          "as_of": "2026-12-23T09:48+00:00",
+          "wind": 13.6,
+          "gust": 31.1,
+          "rain": 0.0,
+          "snow": 0.0,
+          "precip_prob": 0,
+          "temp": 34
         },
-        "weather": null,
         "vegas": {
-          "implied": 29.5,
-          "total": 45.5,
-          "margin": 13.5,
-          "rank": 4,
+          "implied": 22.0,
+          "total": 47.5,
+          "margin": -3.5,
+          "rank": 18,
           "of": 32,
-          "tier": "good",
-          "first_total": 42.5,
-          "first_implied": 28.0,
-          "first_seen": "2026-12-16T09:10+00:00",
-          "move_total": 3.0,
-          "move_implied": 1.5,
-          "flag": true
+          "tier": "mid",
+          "first_total": 47.5,
+          "first_implied": 22.0,
+          "first_seen": "2026-12-23T09:48+00:00",
+          "move_total": 0.0,
+          "move_implied": 0.0,
+          "flag": false
         },
-        "practice": null,
+        "practice": {
+          "status": "Limited",
+          "injury": "Finger",
+          "rest": false,
+          "trail": [
+            "Limited"
+          ],
+          "flag": false
+        },
         "snaps": {
-          "last": 57,
-          "avg": 52,
+          "last": 60,
+          "avg": 49,
           "trend": 18,
           "recent": [
+            [
+              15,
+              60
+            ],
             [
               14,
               57
@@ -417,25 +444,21 @@
             [
               9,
               15
-            ],
-            [
-              8,
-              71
             ]
           ]
         },
         "dvp": {
-          "opp": "MIA",
-          "rank": 27,
+          "opp": "CHI",
+          "rank": 16,
           "of": 32,
-          "ppg": 23.8,
+          "ppg": 19.5,
           "avg": 20.0,
-          "tier": "good",
+          "tier": "ok",
           "pos": "RB"
         }
       },
       "empty": false,
-      "locked": true,
+      "locked": false,
       "flag": null
     },
     {
@@ -452,21 +475,25 @@
         "years_exp": 6,
         "injury_status": null,
         "status": "Active",
-        "proj_pts": 14.93,
-        "proj_pts_sleeper_half": 14.96,
-        "consensus_rank": null,
-        "expert_pts": null,
-        "score": 14.93,
+        "proj_pts": 14.47,
+        "proj_pts_sleeper_half": 14.48,
+        "consensus_rank": "WR8",
+        "expert_pts": 14.23,
+        "score": 14.35,
         "bye": false,
-        "opponent": "@ CAR",
-        "kickoff_utc": "2026-12-20T18:00:00+00:00",
-        "implied_total": 30.0,
-        "locked": true,
-        "xfp": 9.71,
-        "usage_trend": -0.2,
-        "stat_pts": 11.25,
-        "matchup": 1.159,
+        "opponent": "@ IND",
+        "kickoff_utc": "2026-12-26T21:30:00+00:00",
+        "implied_total": 30.2,
+        "locked": false,
+        "xfp": 11.09,
+        "usage_trend": 7.3,
+        "stat_pts": 12.9,
+        "matchup": 1.163,
         "xfp_recent": [
+          [
+            15,
+            12.9
+          ],
           [
             14,
             14.0
@@ -478,40 +505,47 @@
           [
             10,
             7.6
-          ],
-          [
-            9,
-            11.5
           ]
         ],
-        "stat_adj": -0.15,
-        "score_with_stats": 12.69,
-        "live": {
-          "pts": 18.6,
-          "final": true,
-          "left": 0.0
+        "stat_adj": -0.101,
+        "score_with_stats": 12.9,
+        "weather": {
+          "flags": [],
+          "detail": "10 mph wind (gusts 25), 44\u00b0F",
+          "stadium": "Lucas Oil Stadium",
+          "roof": "retractable",
+          "as_of": "2026-12-23T09:48+00:00",
+          "wind": 9.9,
+          "gust": 24.6,
+          "rain": 0.0,
+          "snow": 0.0,
+          "precip_prob": 5,
+          "temp": 44
         },
-        "weather": null,
         "vegas": {
-          "implied": 30.0,
-          "total": 56.5,
-          "margin": 3.5,
-          "rank": 2,
+          "implied": 30.2,
+          "total": 53.5,
+          "margin": 7.0,
+          "rank": 1,
           "of": 32,
           "tier": "good",
-          "first_total": 55.5,
-          "first_implied": 29.5,
-          "first_seen": "2026-12-16T09:10+00:00",
-          "move_total": 1.0,
-          "move_implied": 0.5,
+          "first_total": 53.5,
+          "first_implied": 30.2,
+          "first_seen": "2026-12-23T09:48+00:00",
+          "move_total": 0.0,
+          "move_implied": 0.0,
           "flag": false
         },
         "practice": null,
         "snaps": {
-          "last": 71,
-          "avg": 78,
-          "trend": 12,
+          "last": 79,
+          "avg": 81,
+          "trend": -12,
           "recent": [
+            [
+              15,
+              79
+            ],
             [
               14,
               71
@@ -523,25 +557,21 @@
             [
               10,
               77
-            ],
-            [
-              9,
-              68
             ]
           ]
         },
         "dvp": {
-          "opp": "CAR",
-          "rank": 28,
+          "opp": "IND",
+          "rank": 14,
           "of": 32,
-          "ppg": 29.8,
+          "ppg": 26.4,
           "avg": 26.3,
-          "tier": "good",
+          "tier": "ok",
           "pos": "WR"
         }
       },
       "empty": false,
-      "locked": true,
+      "locked": false,
       "flag": null
     },
     {
@@ -558,21 +588,25 @@
         "years_exp": 5,
         "injury_status": null,
         "status": "Active",
-        "proj_pts": 12.42,
-        "proj_pts_sleeper_half": 12.41,
-        "consensus_rank": null,
-        "expert_pts": null,
-        "score": 12.42,
+        "proj_pts": 11.38,
+        "proj_pts_sleeper_half": 11.39,
+        "consensus_rank": "WR18",
+        "expert_pts": 12.08,
+        "score": 11.73,
         "bye": false,
-        "opponent": "vs JAX",
-        "kickoff_utc": "2026-12-20T18:00:00+00:00",
-        "implied_total": 22.0,
-        "locked": true,
-        "xfp": 10.79,
-        "usage_trend": 1.0,
-        "stat_pts": 10.61,
-        "matchup": 0.983,
+        "opponent": "@ PHI",
+        "kickoff_utc": "2026-12-25T01:15:00+00:00",
+        "implied_total": 21.8,
+        "locked": false,
+        "xfp": 9.62,
+        "usage_trend": -0.3,
+        "stat_pts": 9.42,
+        "matchup": 0.979,
         "xfp_recent": [
+          [
+            15,
+            7.4
+          ],
           [
             14,
             12.3
@@ -584,40 +618,49 @@
           [
             12,
             10.9
-          ],
-          [
-            11,
-            8.7
           ]
         ],
-        "stat_adj": -0.146,
-        "score_with_stats": 10.61,
-        "live": {
-          "pts": 6.2,
-          "final": true,
-          "left": 0.0
+        "stat_adj": -0.15,
+        "score_with_stats": 9.97,
+        "weather": {
+          "flags": [
+            "Rain"
+          ],
+          "detail": "9 mph wind (gusts 23), 53\u00b0F, 0.29 in rain (100% chance)",
+          "stadium": "Lincoln Financial Field",
+          "roof": "outdoor",
+          "as_of": "2026-12-23T09:48+00:00",
+          "wind": 9.2,
+          "gust": 23.3,
+          "rain": 0.29,
+          "snow": 0.0,
+          "precip_prob": 100,
+          "temp": 53
         },
-        "weather": null,
         "vegas": {
-          "implied": 22.0,
-          "total": 40.5,
-          "margin": 3.5,
-          "rank": 18,
+          "implied": 21.8,
+          "total": 36.5,
+          "margin": 7.0,
+          "rank": 20,
           "of": 32,
           "tier": "mid",
-          "first_total": 42.5,
-          "first_implied": 23.0,
-          "first_seen": "2026-12-16T09:10+00:00",
-          "move_total": -2.0,
-          "move_implied": -1.0,
+          "first_total": 36.5,
+          "first_implied": 21.8,
+          "first_seen": "2026-12-23T09:48+00:00",
+          "move_total": 0.0,
+          "move_implied": 0.0,
           "flag": false
         },
         "practice": null,
         "snaps": {
-          "last": 90,
-          "avg": 88,
-          "trend": -4,
+          "last": 82,
+          "avg": 86,
+          "trend": -1,
           "recent": [
+            [
+              15,
+              82
+            ],
             [
               14,
               90
@@ -629,25 +672,21 @@
             [
               12,
               91
-            ],
-            [
-              11,
-              89
             ]
           ]
         },
         "dvp": {
-          "opp": "JAX",
-          "rank": 24,
+          "opp": "PHI",
+          "rank": 31,
           "of": 32,
-          "ppg": 28.1,
+          "ppg": 32.7,
           "avg": 26.3,
           "tier": "good",
           "pos": "WR"
         }
       },
       "empty": false,
-      "locked": true,
+      "locked": false,
       "flag": null
     },
     {
@@ -664,21 +703,25 @@
         "years_exp": 1,
         "injury_status": null,
         "status": "Active",
-        "proj_pts": 16.48,
-        "proj_pts_sleeper_half": 16.5,
-        "consensus_rank": null,
-        "expert_pts": null,
-        "score": 16.48,
+        "proj_pts": 15.15,
+        "proj_pts_sleeper_half": 15.15,
+        "consensus_rank": "WR6",
+        "expert_pts": 14.94,
+        "score": 15.04,
         "bye": false,
-        "opponent": "vs MIA",
-        "kickoff_utc": "2026-12-20T18:00:00+00:00",
-        "implied_total": 29.5,
-        "locked": true,
-        "xfp": 11.83,
-        "usage_trend": 2.0,
-        "stat_pts": 13.58,
-        "matchup": 1.148,
+        "opponent": "@ CHI",
+        "kickoff_utc": "2026-12-25T18:00:00+00:00",
+        "implied_total": 22.0,
+        "locked": false,
+        "xfp": 9.93,
+        "usage_trend": -7.2,
+        "stat_pts": 9.76,
+        "matchup": 0.983,
         "xfp_recent": [
+          [
+            15,
+            7.1
+          ],
           [
             14,
             7.9
@@ -690,40 +733,49 @@
           [
             12,
             11.5
-          ],
-          [
-            10,
-            10.2
           ]
         ],
         "stat_adj": -0.15,
-        "score_with_stats": 14.01,
-        "live": {
-          "pts": 6.4,
-          "final": true,
-          "left": 0.0
+        "score_with_stats": 12.78,
+        "weather": {
+          "flags": [
+            "Windy"
+          ],
+          "detail": "14 mph wind (gusts 31), 34\u00b0F",
+          "stadium": "Soldier Field",
+          "roof": "outdoor",
+          "as_of": "2026-12-23T09:48+00:00",
+          "wind": 13.6,
+          "gust": 31.1,
+          "rain": 0.0,
+          "snow": 0.0,
+          "precip_prob": 0,
+          "temp": 34
         },
-        "weather": null,
         "vegas": {
-          "implied": 29.5,
-          "total": 45.5,
-          "margin": 13.5,
-          "rank": 4,
+          "implied": 22.0,
+          "total": 47.5,
+          "margin": -3.5,
+          "rank": 18,
           "of": 32,
-          "tier": "good",
-          "first_total": 42.5,
-          "first_implied": 28.0,
-          "first_seen": "2026-12-16T09:10+00:00",
-          "move_total": 3.0,
-          "move_implied": 1.5,
-          "flag": true
+          "tier": "mid",
+          "first_total": 47.5,
+          "first_implied": 22.0,
+          "first_seen": "2026-12-23T09:48+00:00",
+          "move_total": 0.0,
+          "move_implied": 0.0,
+          "flag": false
         },
         "practice": null,
         "snaps": {
-          "last": 84,
-          "avg": 81,
-          "trend": -5,
+          "last": 81,
+          "avg": 80,
+          "trend": 4,
           "recent": [
+            [
+              15,
+              81
+            ],
             [
               14,
               84
@@ -735,25 +787,21 @@
             [
               12,
               83
-            ],
-            [
-              10,
-              84
             ]
           ]
         },
         "dvp": {
-          "opp": "MIA",
-          "rank": 10,
+          "opp": "CHI",
+          "rank": 23,
           "of": 32,
-          "ppg": 25.0,
+          "ppg": 28.1,
           "avg": 26.3,
-          "tier": "ok",
+          "tier": "good",
           "pos": "WR"
         }
       },
       "empty": false,
-      "locked": true,
+      "locked": false,
       "flag": null
     },
     {
@@ -770,21 +818,25 @@
         "years_exp": 13,
         "injury_status": null,
         "status": "Active",
-        "proj_pts": 9.15,
-        "proj_pts_sleeper_half": 9.14,
-        "consensus_rank": null,
-        "expert_pts": null,
-        "score": 9.15,
+        "proj_pts": 9.76,
+        "proj_pts_sleeper_half": 9.78,
+        "consensus_rank": "TE7",
+        "expert_pts": 9.53,
+        "score": 9.64,
         "bye": false,
-        "opponent": "vs NE",
-        "kickoff_utc": "2026-12-22T01:15:00+00:00",
-        "implied_total": 23.5,
-        "locked": true,
-        "xfp": 11.8,
-        "usage_trend": -0.7,
-        "stat_pts": 11.99,
-        "matchup": 1.016,
+        "opponent": "vs SF",
+        "kickoff_utc": "2026-12-27T21:25:00+00:00",
+        "implied_total": 21.8,
+        "locked": false,
+        "xfp": 11.0,
+        "usage_trend": 1.3,
+        "stat_pts": 10.77,
+        "matchup": 0.979,
         "xfp_recent": [
+          [
+            15,
+            9.8
+          ],
           [
             14,
             13.7
@@ -796,40 +848,47 @@
           [
             12,
             11.8
-          ],
-          [
-            11,
-            12.5
           ]
         ],
-        "stat_adj": 0.15,
-        "score_with_stats": 10.52,
-        "live": {
-          "pts": 8.7,
-          "final": true,
-          "left": 0.0
+        "stat_adj": 0.117,
+        "score_with_stats": 10.77,
+        "weather": {
+          "flags": [],
+          "detail": "8 mph wind (gusts 18), 42\u00b0F",
+          "stadium": "Arrowhead Stadium",
+          "roof": "outdoor",
+          "as_of": "2026-12-23T09:48+00:00",
+          "wind": 7.6,
+          "gust": 17.9,
+          "rain": 0.0,
+          "snow": 0.0,
+          "precip_prob": 0,
+          "temp": 42
         },
-        "weather": null,
         "vegas": {
-          "implied": 23.5,
-          "total": 36.5,
-          "margin": 10.5,
-          "rank": 16,
+          "implied": 21.8,
+          "total": 46.5,
+          "margin": -3.0,
+          "rank": 22,
           "of": 32,
-          "tier": "mid",
-          "first_total": 38.5,
-          "first_implied": 24.5,
-          "first_seen": "2026-12-16T09:10+00:00",
-          "move_total": -2.0,
-          "move_implied": -1.0,
+          "tier": "bad",
+          "first_total": 46.5,
+          "first_implied": 21.8,
+          "first_seen": "2026-12-23T09:48+00:00",
+          "move_total": 0.0,
+          "move_implied": 0.0,
           "flag": false
         },
         "practice": null,
         "snaps": {
-          "last": 87,
-          "avg": 82,
-          "trend": 14,
+          "last": 82,
+          "avg": 85,
+          "trend": 0,
           "recent": [
+            [
+              15,
+              82
+            ],
             [
               14,
               87
@@ -841,207 +900,221 @@
             [
               12,
               79
-            ],
-            [
-              11,
-              72
             ]
           ]
         },
         "dvp": {
-          "opp": "NE",
-          "rank": 7,
+          "opp": "SF",
+          "rank": 21,
           "of": 32,
-          "ppg": 8.3,
+          "ppg": 10.8,
           "avg": 10.6,
-          "tier": "bad",
+          "tier": "good",
           "pos": "TE"
         }
       },
       "empty": false,
-      "locked": true,
+      "locked": false,
       "flag": null
     },
     {
       "slot": "FLEX",
       "player": {
-        "player_id": "5967",
-        "name": "Tony Pollard",
+        "player_id": "8228",
+        "name": "Jaylen Warren",
         "position": "RB",
         "fantasy_positions": [
           "RB"
         ],
-        "team": "TEN",
-        "age": 29,
-        "years_exp": 7,
+        "team": "PIT",
+        "age": 28,
+        "years_exp": 4,
         "injury_status": null,
         "status": "Active",
-        "proj_pts": 17.76,
-        "proj_pts_sleeper_half": 17.77,
-        "consensus_rank": null,
-        "expert_pts": null,
-        "score": 17.76,
+        "proj_pts": 11.95,
+        "proj_pts_sleeper_half": 11.91,
+        "consensus_rank": "RB21",
+        "expert_pts": 11.95,
+        "score": 11.95,
         "bye": false,
-        "opponent": "vs IND",
-        "kickoff_utc": "2026-12-20T18:00:00+00:00",
-        "implied_total": 24.5,
-        "locked": true,
-        "xfp": 17.82,
-        "usage_trend": 6.9,
-        "stat_pts": 18.5,
-        "matchup": 1.038,
+        "opponent": "vs CAR",
+        "kickoff_utc": "2026-12-27T18:00:00+00:00",
+        "implied_total": 19.8,
+        "locked": false,
+        "xfp": 9.84,
+        "usage_trend": -2.4,
+        "stat_pts": 9.2,
+        "matchup": 0.935,
         "xfp_recent": [
           [
+            15,
+            8.6
+          ],
+          [
             14,
-            17.4
+            9.8
           ],
           [
             13,
-            22.8
+            11.5
           ],
           [
             12,
-            14.1
-          ],
-          [
-            11,
-            12.2
+            11.6
           ]
         ],
-        "stat_adj": 0.042,
-        "score_with_stats": 18.51,
-        "live": {
-          "pts": 16.8,
-          "final": true,
-          "left": 0.0
+        "stat_adj": -0.15,
+        "score_with_stats": 10.16,
+        "weather": {
+          "flags": [],
+          "detail": "5 mph wind (gusts 8), 41\u00b0F",
+          "stadium": "Acrisure Stadium",
+          "roof": "outdoor",
+          "as_of": "2026-12-23T09:48+00:00",
+          "wind": 5.1,
+          "gust": 8.5,
+          "rain": 0.0,
+          "snow": 0.0,
+          "precip_prob": 24,
+          "temp": 41
         },
-        "weather": null,
         "vegas": {
-          "implied": 24.5,
-          "total": 47.5,
-          "margin": 1.5,
-          "rank": 12,
+          "implied": 19.8,
+          "total": 42.5,
+          "margin": -3.0,
+          "rank": 25,
           "of": 32,
-          "tier": "mid",
-          "first_total": 47.5,
-          "first_implied": 24.5,
-          "first_seen": "2026-12-16T09:10+00:00",
+          "tier": "bad",
+          "first_total": 42.5,
+          "first_implied": 19.8,
+          "first_seen": "2026-12-23T09:48+00:00",
           "move_total": 0.0,
           "move_implied": 0.0,
           "flag": false
         },
         "practice": null,
         "snaps": {
-          "last": 91,
-          "avg": 90,
-          "trend": 4,
+          "last": 57,
+          "avg": 64,
+          "trend": -18,
           "recent": [
             [
+              15,
+              57
+            ],
+            [
               14,
-              91
+              54
             ],
             [
               13,
-              92
+              79
             ],
             [
               12,
-              96
-            ],
-            [
-              11,
-              80
+              67
             ]
           ]
         },
         "dvp": {
-          "opp": "IND",
-          "rank": 18,
+          "opp": "CAR",
+          "rank": 30,
           "of": 32,
-          "ppg": 20.1,
+          "ppg": 24.7,
           "avg": 20.0,
           "tier": "good",
           "pos": "RB"
         }
       },
       "empty": false,
-      "locked": true,
+      "locked": false,
       "flag": null
     },
     {
       "slot": "SUPER_FLEX",
       "player": {
-        "player_id": "6804",
-        "name": "Jordan Love",
+        "player_id": "4984",
+        "name": "Josh Allen",
         "position": "QB",
         "fantasy_positions": [
           "QB"
         ],
-        "team": "GB",
-        "age": 28,
-        "years_exp": 6,
+        "team": "BUF",
+        "age": 30,
+        "years_exp": 8,
         "injury_status": null,
         "status": "Active",
-        "proj_pts": 22.81,
-        "proj_pts_sleeper_half": 22.81,
-        "consensus_rank": null,
-        "expert_pts": null,
-        "score": 22.81,
+        "proj_pts": 23.41,
+        "proj_pts_sleeper_half": 23.42,
+        "consensus_rank": "QB1",
+        "expert_pts": 23.55,
+        "score": 23.48,
         "bye": false,
-        "opponent": "vs MIA",
-        "kickoff_utc": "2026-12-20T18:00:00+00:00",
-        "implied_total": 29.5,
-        "locked": true,
-        "xfp": 17.85,
-        "usage_trend": 7.6,
-        "stat_pts": 20.49,
-        "matchup": 1.148,
+        "opponent": "@ DEN",
+        "kickoff_utc": "2026-12-25T21:30:00+00:00",
+        "implied_total": 27.8,
+        "locked": false,
+        "xfp": 27.49,
+        "usage_trend": 9.0,
+        "stat_pts": 30.54,
+        "matchup": 1.111,
         "xfp_recent": [
           [
+            15,
+            26.9
+          ],
+          [
             14,
-            18.8
+            32.7
           ],
           [
             13,
-            21.2
+            27.7
           ],
           [
             12,
-            14.6
-          ],
-          [
-            10,
-            10.3
+            13.8
           ]
         ],
-        "stat_adj": -0.102,
-        "score_with_stats": 20.48,
-        "live": {
-          "pts": 27.3,
-          "final": true,
-          "left": 0.0
+        "stat_adj": 0.15,
+        "score_with_stats": 27.0,
+        "weather": {
+          "flags": [],
+          "detail": "3 mph wind (gusts 7), 47\u00b0F",
+          "stadium": "Empower Field at Mile High",
+          "roof": "outdoor",
+          "as_of": "2026-12-23T09:48+00:00",
+          "wind": 2.7,
+          "gust": 6.7,
+          "rain": 0.0,
+          "snow": 0.0,
+          "precip_prob": 1,
+          "temp": 47
         },
-        "weather": null,
         "vegas": {
-          "implied": 29.5,
-          "total": 45.5,
-          "margin": 13.5,
+          "implied": 27.8,
+          "total": 52.5,
+          "margin": 3.0,
           "rank": 4,
           "of": 32,
           "tier": "good",
-          "first_total": 42.5,
-          "first_implied": 28.0,
-          "first_seen": "2026-12-16T09:10+00:00",
-          "move_total": 3.0,
-          "move_implied": 1.5,
-          "flag": true
+          "first_total": 52.5,
+          "first_implied": 27.8,
+          "first_seen": "2026-12-23T09:48+00:00",
+          "move_total": 0.0,
+          "move_implied": 0.0,
+          "flag": false
         },
         "practice": null,
         "snaps": {
           "last": 100,
-          "avg": 99,
-          "trend": 2,
+          "avg": 100,
+          "trend": 0,
           "recent": [
+            [
+              15,
+              100
+            ],
             [
               14,
               100
@@ -1053,25 +1126,21 @@
             [
               12,
               100
-            ],
-            [
-              10,
-              95
             ]
           ]
         },
         "dvp": {
-          "opp": "MIA",
-          "rank": 19,
+          "opp": "DEN",
+          "rank": 16,
           "of": 32,
-          "ppg": 18.1,
+          "ppg": 17.9,
           "avg": 17.5,
-          "tier": "good",
+          "tier": "ok",
           "pos": "QB"
         }
       },
       "empty": false,
-      "locked": true,
+      "locked": false,
       "flag": null
     }
   ],
@@ -1088,49 +1157,163 @@
       "years_exp": 0,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 3.07,
-      "proj_pts_sleeper_half": 3.1,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 3.07,
+      "proj_pts": 2.83,
+      "proj_pts_sleeper_half": 2.85,
+      "consensus_rank": "TE50",
+      "expert_pts": 2.4,
+      "score": 2.62,
       "bye": false,
-      "opponent": "@ PIT",
-      "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "implied_total": 18.5,
-      "locked": true,
+      "opponent": "vs CLE",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "implied_total": 21.8,
+      "locked": false,
       "stat_adj": null,
-      "score_with_stats": 3.07,
-      "live": {
-        "pts": 1.3,
-        "final": true,
-        "left": 0.0
+      "score_with_stats": 2.62,
+      "weather": {
+        "flags": [],
+        "detail": "6 mph wind (gusts 11), 47\u00b0F, 0.02 in rain (17% chance)",
+        "stadium": "M&T Bank Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 5.9,
+        "gust": 10.7,
+        "rain": 0.02,
+        "snow": 0.0,
+        "precip_prob": 17,
+        "temp": 47
       },
-      "weather": null,
       "vegas": {
-        "implied": 18.5,
-        "total": 39.5,
-        "margin": -2.5,
-        "rank": 28,
+        "implied": 21.8,
+        "total": 40.5,
+        "margin": 3.0,
+        "rank": 21,
         "of": 32,
-        "tier": "bad",
-        "first_total": 38.5,
-        "first_implied": 18.0,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": 1.0,
-        "move_implied": 0.5,
+        "tier": "mid",
+        "first_total": 40.5,
+        "first_implied": 21.8,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": null,
       "dvp": {
-        "opp": "PIT",
-        "rank": 9,
+        "opp": "CLE",
+        "rank": 18,
         "of": 32,
-        "ppg": 8.4,
+        "ppg": 10.6,
         "avg": 10.6,
-        "tier": "ok",
+        "tier": "good",
         "pos": "TE"
       }
+    },
+    {
+      "player_id": "9753",
+      "name": "Zach Charbonnet",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "SEA",
+      "age": 25,
+      "years_exp": 3,
+      "injury_status": "Questionable",
+      "status": "Active",
+      "proj_pts": 10.79,
+      "proj_pts_sleeper_half": 10.77,
+      "consensus_rank": "RB72",
+      "expert_pts": 1.98,
+      "score": 6.38,
+      "bye": false,
+      "opponent": "vs LAR",
+      "kickoff_utc": "2026-12-26T01:15:00+00:00",
+      "implied_total": 22.0,
+      "locked": false,
+      "xfp": 15.06,
+      "usage_trend": -6.8,
+      "stat_pts": 14.8,
+      "matchup": 0.983,
+      "xfp_recent": [
+        [
+          15,
+          9.6
+        ],
+        [
+          14,
+          15.1
+        ],
+        [
+          13,
+          28.6
+        ],
+        [
+          12,
+          9.8
+        ]
+      ],
+      "stat_adj": 0.15,
+      "score_with_stats": 7.34,
+      "weather": {
+        "flags": [],
+        "detail": "10 mph wind (gusts 21), 44\u00b0F, 0.05 in rain (15% chance)",
+        "stadium": "Lumen Field",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 10.0,
+        "gust": 20.8,
+        "rain": 0.05,
+        "snow": 0.0,
+        "precip_prob": 15,
+        "temp": 44
+      },
+      "vegas": {
+        "implied": 22.0,
+        "total": 40.5,
+        "margin": 3.5,
+        "rank": 19,
+        "of": 32,
+        "tier": "mid",
+        "first_total": 40.5,
+        "first_implied": 22.0,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
+        "flag": false
+      },
+      "practice": {
+        "status": "DNP",
+        "injury": "Concussion",
+        "rest": false,
+        "trail": [
+          "DNP"
+        ],
+        "flag": true
+      },
+      "snaps": {
+        "last": 48,
+        "avg": 59,
+        "trend": -2,
+        "recent": [
+          [
+            15,
+            48
+          ],
+          [
+            14,
+            69
+          ],
+          [
+            13,
+            57
+          ],
+          [
+            12,
+            63
+          ]
+        ]
+      },
+      "dvp": null
     },
     {
       "player_id": "3257",
@@ -1144,21 +1327,25 @@
       "years_exp": 10,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 12.55,
-      "proj_pts_sleeper_half": 12.59,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 12.55,
+      "proj_pts": 13.18,
+      "proj_pts_sleeper_half": 13.2,
+      "consensus_rank": "QB26",
+      "expert_pts": 14.83,
+      "score": 14.0,
       "bye": false,
-      "opponent": "@ PIT",
-      "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "implied_total": 18.5,
-      "locked": true,
-      "xfp": 15.52,
-      "usage_trend": -2.5,
-      "stat_pts": 14.08,
-      "matchup": 0.907,
+      "opponent": "vs CLE",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "implied_total": 21.8,
+      "locked": false,
+      "xfp": 13.9,
+      "usage_trend": -1.3,
+      "stat_pts": 13.61,
+      "matchup": 0.979,
       "xfp_recent": [
+        [
+          15,
+          11.9
+        ],
         [
           14,
           15.8
@@ -1170,32 +1357,35 @@
         [
           11,
           16.7
-        ],
-        [
-          10,
-          17.7
         ]
       ],
-      "stat_adj": 0.122,
-      "score_with_stats": 14.08,
-      "live": {
-        "pts": 6.34,
-        "final": true,
-        "left": 0.0
+      "stat_adj": -0.028,
+      "score_with_stats": 13.61,
+      "weather": {
+        "flags": [],
+        "detail": "6 mph wind (gusts 11), 47\u00b0F, 0.02 in rain (17% chance)",
+        "stadium": "M&T Bank Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 5.9,
+        "gust": 10.7,
+        "rain": 0.02,
+        "snow": 0.0,
+        "precip_prob": 17,
+        "temp": 47
       },
-      "weather": null,
       "vegas": {
-        "implied": 18.5,
-        "total": 39.5,
-        "margin": -2.5,
-        "rank": 28,
+        "implied": 21.8,
+        "total": 40.5,
+        "margin": 3.0,
+        "rank": 21,
         "of": 32,
-        "tier": "bad",
-        "first_total": 38.5,
-        "first_implied": 18.0,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": 1.0,
-        "move_implied": 0.5,
+        "tier": "mid",
+        "first_total": 40.5,
+        "first_implied": 21.8,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
@@ -1204,6 +1394,10 @@
         "avg": 100,
         "trend": 0,
         "recent": [
+          [
+            15,
+            100
+          ],
           [
             14,
             100
@@ -1215,18 +1409,14 @@
           [
             11,
             100
-          ],
-          [
-            10,
-            100
           ]
         ]
       },
       "dvp": {
-        "opp": "PIT",
-        "rank": 2,
+        "opp": "CLE",
+        "rank": 5,
         "of": 32,
-        "ppg": 12.8,
+        "ppg": 14.8,
         "avg": 17.5,
         "tier": "bad",
         "pos": "QB"
@@ -1244,21 +1434,25 @@
       "years_exp": 8,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 4.5,
-      "proj_pts_sleeper_half": 4.49,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 4.5,
+      "proj_pts": 3.38,
+      "proj_pts_sleeper_half": 3.4,
+      "consensus_rank": "WR77",
+      "expert_pts": 4.72,
+      "score": 4.05,
       "bye": false,
-      "opponent": "@ LV",
-      "kickoff_utc": "2026-12-20T21:25:00+00:00",
-      "implied_total": 25.5,
-      "locked": true,
-      "xfp": 8.51,
-      "usage_trend": 0.3,
-      "stat_pts": 9.02,
-      "matchup": 1.06,
+      "opponent": "vs BUF",
+      "kickoff_utc": "2026-12-25T21:30:00+00:00",
+      "implied_total": 24.8,
+      "locked": false,
+      "xfp": 5.52,
+      "usage_trend": -0.7,
+      "stat_pts": 5.77,
+      "matchup": 1.045,
       "xfp_recent": [
+        [
+          15,
+          1.7
+        ],
         [
           14,
           8.9
@@ -1270,42 +1464,47 @@
         [
           11,
           2.5
-        ],
-        [
-          9,
-          15.5
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 5.17,
-      "live": {
-        "pts": 3.1,
-        "final": true,
-        "left": 0.0
-      },
+      "score_with_stats": 4.66,
       "weather": {
-        "unknown": true
+        "flags": [],
+        "detail": "3 mph wind (gusts 7), 47\u00b0F",
+        "stadium": "Empower Field at Mile High",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 2.7,
+        "gust": 6.7,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 1,
+        "temp": 47
       },
       "vegas": {
-        "implied": 25.5,
-        "total": 44.5,
-        "margin": 6.5,
+        "implied": 24.8,
+        "total": 52.5,
+        "margin": -3.0,
         "rank": 9,
         "of": 32,
         "tier": "good",
-        "first_total": 45.5,
-        "first_implied": 26.0,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": -1.0,
-        "move_implied": -0.5,
+        "first_total": 52.5,
+        "first_implied": 24.8,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
-        "last": 73,
-        "avg": 66,
-        "trend": -6,
+        "last": 57,
+        "avg": 63,
+        "trend": 4,
         "recent": [
+          [
+            15,
+            57
+          ],
           [
             14,
             73
@@ -1317,18 +1516,14 @@
           [
             12,
             70
-          ],
-          [
-            11,
-            67
           ]
         ]
       },
       "dvp": {
-        "opp": "LV",
-        "rank": 29,
+        "opp": "BUF",
+        "rank": 21,
         "of": 32,
-        "ppg": 30.3,
+        "ppg": 27.5,
         "avg": 26.3,
         "tier": "good",
         "pos": "WR"
@@ -1346,21 +1541,25 @@
       "years_exp": 2,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 7.56,
-      "proj_pts_sleeper_half": 7.6,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 7.56,
+      "proj_pts": 7.18,
+      "proj_pts_sleeper_half": 7.17,
+      "consensus_rank": "WR45",
+      "expert_pts": 7.43,
+      "score": 7.3,
       "bye": false,
-      "opponent": "@ ARI",
-      "kickoff_utc": "2026-12-20T21:05:00+00:00",
-      "implied_total": 24.0,
-      "locked": true,
-      "xfp": 7.89,
-      "usage_trend": -0.5,
-      "stat_pts": 8.1,
-      "matchup": 1.027,
+      "opponent": "vs NE",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "implied_total": 21.0,
+      "locked": false,
+      "xfp": 5.97,
+      "usage_trend": 1.5,
+      "stat_pts": 5.74,
+      "matchup": 0.961,
       "xfp_recent": [
+        [
+          15,
+          3.2
+        ],
         [
           14,
           10.5
@@ -1372,40 +1571,47 @@
         [
           11,
           5.7
-        ],
-        [
-          10,
-          10.7
         ]
       ],
-      "stat_adj": 0.071,
-      "score_with_stats": 8.1,
-      "live": {
-        "pts": 5.9,
-        "final": true,
-        "left": 0.0
+      "stat_adj": -0.15,
+      "score_with_stats": 6.21,
+      "weather": {
+        "flags": [],
+        "detail": "4 mph wind (gusts 8), 46\u00b0F",
+        "stadium": "MetLife Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 4.0,
+        "gust": 8.5,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 15,
+        "temp": 46
       },
-      "weather": null,
       "vegas": {
-        "implied": 24.0,
-        "total": 43.5,
-        "margin": 4.5,
-        "rank": 14,
+        "implied": 21.0,
+        "total": 40.5,
+        "margin": 1.5,
+        "rank": 23,
         "of": 32,
-        "tier": "mid",
-        "first_total": 43.5,
-        "first_implied": 24.0,
-        "first_seen": "2026-12-16T09:10+00:00",
+        "tier": "bad",
+        "first_total": 40.5,
+        "first_implied": 21.0,
+        "first_seen": "2026-12-23T09:48+00:00",
         "move_total": 0.0,
         "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
-        "last": 84,
-        "avg": 74,
-        "trend": 0,
+        "last": 54,
+        "avg": 66,
+        "trend": 6,
         "recent": [
+          [
+            15,
+            54
+          ],
           [
             14,
             84
@@ -1417,121 +1623,17 @@
           [
             11,
             62
-          ],
-          [
-            10,
-            87
           ]
         ]
       },
       "dvp": {
-        "opp": "ARI",
-        "rank": 13,
+        "opp": "NE",
+        "rank": 26,
         "of": 32,
-        "ppg": 26.1,
+        "ppg": 28.4,
         "avg": 26.3,
-        "tier": "ok",
+        "tier": "good",
         "pos": "WR"
-      }
-    },
-    {
-      "player_id": "8228",
-      "name": "Jaylen Warren",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "PIT",
-      "age": 28,
-      "years_exp": 4,
-      "injury_status": null,
-      "status": "Active",
-      "proj_pts": 12.4,
-      "proj_pts_sleeper_half": 12.41,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 12.4,
-      "bye": false,
-      "opponent": "vs BAL",
-      "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "implied_total": 21.0,
-      "locked": true,
-      "xfp": 10.49,
-      "usage_trend": 0.9,
-      "stat_pts": 10.08,
-      "matchup": 0.961,
-      "xfp_recent": [
-        [
-          14,
-          9.8
-        ],
-        [
-          13,
-          11.5
-        ],
-        [
-          12,
-          11.6
-        ],
-        [
-          11,
-          7.9
-        ]
-      ],
-      "stat_adj": -0.15,
-      "score_with_stats": 10.54,
-      "live": {
-        "pts": 3.9,
-        "final": true,
-        "left": 0.0
-      },
-      "weather": null,
-      "vegas": {
-        "implied": 21.0,
-        "total": 39.5,
-        "margin": 2.5,
-        "rank": 21,
-        "of": 32,
-        "tier": "mid",
-        "first_total": 38.5,
-        "first_implied": 20.5,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": 1.0,
-        "move_implied": 0.5,
-        "flag": false
-      },
-      "practice": null,
-      "snaps": {
-        "last": 54,
-        "avg": 67,
-        "trend": -1,
-        "recent": [
-          [
-            14,
-            54
-          ],
-          [
-            13,
-            79
-          ],
-          [
-            12,
-            67
-          ],
-          [
-            11,
-            68
-          ]
-        ]
-      },
-      "dvp": {
-        "opp": "BAL",
-        "rank": 8,
-        "of": 32,
-        "ppg": 17.8,
-        "avg": 20.0,
-        "tier": "bad",
-        "pos": "RB"
       }
     },
     {
@@ -1546,21 +1648,25 @@
       "years_exp": 4,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 11.99,
-      "proj_pts_sleeper_half": 12.02,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 11.99,
+      "proj_pts": 7.87,
+      "proj_pts_sleeper_half": 7.83,
+      "consensus_rank": "RB38",
+      "expert_pts": 7.93,
+      "score": 7.9,
       "bye": false,
-      "opponent": "vs DAL",
-      "kickoff_utc": "2026-12-20T21:25:00+00:00",
-      "implied_total": 28.0,
-      "locked": true,
-      "xfp": 6.04,
-      "usage_trend": -7.8,
-      "stat_pts": 6.73,
-      "matchup": 1.115,
+      "opponent": "@ SEA",
+      "kickoff_utc": "2026-12-26T01:15:00+00:00",
+      "implied_total": 18.5,
+      "locked": false,
+      "xfp": 7.79,
+      "usage_trend": 0.1,
+      "stat_pts": 7.06,
+      "matchup": 0.906,
       "xfp_recent": [
+        [
+          15,
+          11.9
+        ],
         [
           14,
           3.7
@@ -1572,40 +1678,47 @@
         [
           12,
           11.9
-        ],
-        [
-          10,
-          10.9
         ]
       ],
-      "stat_adj": -0.15,
-      "score_with_stats": 10.19,
-      "live": {
-        "pts": 12.4,
-        "final": true,
-        "left": 0.0
+      "stat_adj": -0.106,
+      "score_with_stats": 7.06,
+      "weather": {
+        "flags": [],
+        "detail": "10 mph wind (gusts 21), 44\u00b0F, 0.05 in rain (15% chance)",
+        "stadium": "Lumen Field",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 10.0,
+        "gust": 20.8,
+        "rain": 0.05,
+        "snow": 0.0,
+        "precip_prob": 15,
+        "temp": 44
       },
-      "weather": null,
       "vegas": {
-        "implied": 28.0,
-        "total": 51.5,
-        "margin": 4.5,
-        "rank": 5,
+        "implied": 18.5,
+        "total": 40.5,
+        "margin": -3.5,
+        "rank": 29,
         "of": 32,
-        "tier": "good",
-        "first_total": 51.5,
-        "first_implied": 27.5,
-        "first_seen": "2026-12-16T09:10+00:00",
+        "tier": "bad",
+        "first_total": 40.5,
+        "first_implied": 18.5,
+        "first_seen": "2026-12-23T09:48+00:00",
         "move_total": 0.0,
-        "move_implied": 0.5,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
-        "last": 71,
-        "avg": 57,
-        "trend": 14,
+        "last": 42,
+        "avg": 55,
+        "trend": 4,
         "recent": [
+          [
+            15,
+            42
+          ],
           [
             14,
             71
@@ -1617,20 +1730,16 @@
           [
             12,
             49
-          ],
-          [
-            10,
-            51
           ]
         ]
       },
       "dvp": {
-        "opp": "DAL",
-        "rank": 31,
+        "opp": "SEA",
+        "rank": 3,
         "of": 32,
-        "ppg": 25.6,
+        "ppg": 15.7,
         "avg": 20.0,
-        "tier": "good",
+        "tier": "bad",
         "pos": "RB"
       }
     },
@@ -1646,21 +1755,25 @@
       "years_exp": 3,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 1.27,
-      "proj_pts_sleeper_half": 1.31,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 1.27,
+      "proj_pts": 5.62,
+      "proj_pts_sleeper_half": 5.62,
+      "consensus_rank": "RB40",
+      "expert_pts": 7.85,
+      "score": 6.73,
       "bye": false,
-      "opponent": "vs SEA",
-      "kickoff_utc": "2026-12-19T22:00:00+00:00",
-      "implied_total": 14.5,
-      "locked": true,
-      "xfp": 5.13,
-      "usage_trend": 0.8,
-      "stat_pts": 4.2,
-      "matchup": 0.819,
+      "opponent": "vs HOU",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "implied_total": 14.8,
+      "locked": false,
+      "xfp": 3.98,
+      "usage_trend": -1.9,
+      "stat_pts": 3.28,
+      "matchup": 0.825,
       "xfp_recent": [
+        [
+          15,
+          2.8
+        ],
         [
           14,
           3.2
@@ -1672,40 +1785,49 @@
         [
           3,
           0.8
-        ],
-        [
-          2,
-          9.8
         ]
       ],
-      "stat_adj": 0.15,
-      "score_with_stats": 1.46,
-      "live": {
-        "pts": 1.3,
-        "final": true,
-        "left": 0.0
+      "stat_adj": -0.15,
+      "score_with_stats": 5.72,
+      "weather": {
+        "flags": [
+          "Rain"
+        ],
+        "detail": "9 mph wind (gusts 23), 53\u00b0F, 0.29 in rain (100% chance)",
+        "stadium": "Lincoln Financial Field",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 9.2,
+        "gust": 23.3,
+        "rain": 0.29,
+        "snow": 0.0,
+        "precip_prob": 100,
+        "temp": 53
       },
-      "weather": null,
       "vegas": {
-        "implied": 14.5,
-        "total": 40.5,
-        "margin": -11.5,
-        "rank": 31,
+        "implied": 14.8,
+        "total": 36.5,
+        "margin": -7.0,
+        "rank": 32,
         "of": 32,
         "tier": "bad",
-        "first_total": 39.5,
-        "first_implied": 14.0,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": 1.0,
-        "move_implied": 0.5,
+        "first_total": 36.5,
+        "first_implied": 14.8,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
         "last": 24,
-        "avg": 28,
-        "trend": 17,
+        "avg": 25,
+        "trend": -2,
         "recent": [
+          [
+            15,
+            24
+          ],
           [
             14,
             24
@@ -1717,20 +1839,16 @@
           [
             3,
             4
-          ],
-          [
-            2,
-            34
           ]
         ]
       },
       "dvp": {
-        "opp": "SEA",
-        "rank": 3,
+        "opp": "HOU",
+        "rank": 12,
         "of": 32,
-        "ppg": 15.7,
+        "ppg": 19.0,
         "avg": 20.0,
-        "tier": "bad",
+        "tier": "ok",
         "pos": "RB"
       }
     },
@@ -1752,14 +1870,14 @@
       "expert_pts": null,
       "score": 0.0,
       "bye": false,
-      "opponent": "vs JAX",
-      "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "implied_total": 22.0,
-      "locked": true,
+      "opponent": "@ PHI",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "implied_total": 21.8,
+      "locked": false,
       "xfp": 10.05,
       "usage_trend": -1.8,
-      "stat_pts": 9.88,
-      "matchup": 0.983,
+      "stat_pts": 9.84,
+      "matchup": 0.979,
       "xfp_recent": [
         [
           13,
@@ -1780,24 +1898,33 @@
       ],
       "stat_adj": null,
       "score_with_stats": 0.0,
-      "live": {
-        "pts": 0.0,
-        "final": true,
-        "left": 0.0
+      "weather": {
+        "flags": [
+          "Rain"
+        ],
+        "detail": "9 mph wind (gusts 23), 53\u00b0F, 0.29 in rain (100% chance)",
+        "stadium": "Lincoln Financial Field",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 9.2,
+        "gust": 23.3,
+        "rain": 0.29,
+        "snow": 0.0,
+        "precip_prob": 100,
+        "temp": 53
       },
-      "weather": null,
       "vegas": {
-        "implied": 22.0,
-        "total": 40.5,
-        "margin": 3.5,
-        "rank": 18,
+        "implied": 21.8,
+        "total": 36.5,
+        "margin": 7.0,
+        "rank": 20,
         "of": 32,
         "tier": "mid",
-        "first_total": 42.5,
-        "first_implied": 23.0,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": -2.0,
-        "move_implied": -1.0,
+        "first_total": 36.5,
+        "first_implied": 21.8,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
@@ -1825,12 +1952,12 @@
         ]
       },
       "dvp": {
-        "opp": "JAX",
-        "rank": 1,
+        "opp": "PHI",
+        "rank": 17,
         "of": 32,
-        "ppg": 13.6,
+        "ppg": 19.5,
         "avg": 20.0,
-        "tier": "bad",
+        "tier": "good",
         "pos": "RB"
       }
     },
@@ -1846,21 +1973,25 @@
       "years_exp": 1,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 7.75,
-      "proj_pts_sleeper_half": 7.74,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 7.75,
+      "proj_pts": 7.71,
+      "proj_pts_sleeper_half": 7.69,
+      "consensus_rank": "RB27",
+      "expert_pts": 10.04,
+      "score": 8.88,
       "bye": false,
-      "opponent": "@ BUF",
-      "kickoff_utc": "2026-12-20T01:20:00+00:00",
-      "implied_total": 26.8,
-      "locked": true,
-      "xfp": 11.78,
-      "usage_trend": 3.3,
-      "stat_pts": 12.83,
-      "matchup": 1.089,
+      "opponent": "vs GB",
+      "kickoff_utc": "2026-12-25T18:00:00+00:00",
+      "implied_total": 25.5,
+      "locked": false,
+      "xfp": 9.97,
+      "usage_trend": 2.0,
+      "stat_pts": 10.57,
+      "matchup": 1.06,
       "xfp_recent": [
+        [
+          15,
+          5.8
+        ],
         [
           14,
           17.0
@@ -1872,40 +2003,49 @@
         [
           12,
           11.9
-        ],
-        [
-          11,
-          5.4
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 8.91,
-      "live": {
-        "pts": 12.4,
-        "final": true,
-        "left": 0.0
+      "score_with_stats": 10.21,
+      "weather": {
+        "flags": [
+          "Windy"
+        ],
+        "detail": "14 mph wind (gusts 31), 34\u00b0F",
+        "stadium": "Soldier Field",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 13.6,
+        "gust": 31.1,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 0,
+        "temp": 34
       },
-      "weather": null,
       "vegas": {
-        "implied": 26.8,
-        "total": 56.5,
-        "margin": -3.0,
+        "implied": 25.5,
+        "total": 47.5,
+        "margin": 3.5,
         "rank": 6,
         "of": 32,
         "tier": "good",
-        "first_total": 56.5,
-        "first_implied": 26.8,
-        "first_seen": "2026-12-16T09:10+00:00",
+        "first_total": 47.5,
+        "first_implied": 25.5,
+        "first_seen": "2026-12-23T09:48+00:00",
         "move_total": 0.0,
         "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
-        "last": 82,
+        "last": 38,
         "avg": 48,
         "trend": 23,
         "recent": [
+          [
+            15,
+            38
+          ],
           [
             14,
             82
@@ -1917,18 +2057,14 @@
           [
             12,
             36
-          ],
-          [
-            11,
-            38
           ]
         ]
       },
       "dvp": {
-        "opp": "BUF",
-        "rank": 22,
+        "opp": "GB",
+        "rank": 26,
         "of": 32,
-        "ppg": 20.5,
+        "ppg": 23.2,
         "avg": 20.0,
         "tier": "good",
         "pos": "RB"
@@ -1946,21 +2082,25 @@
       "years_exp": 0,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 5.68,
-      "proj_pts_sleeper_half": 5.7,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 5.68,
+      "proj_pts": 3.56,
+      "proj_pts_sleeper_half": 3.58,
+      "consensus_rank": "RB63",
+      "expert_pts": 3.1,
+      "score": 3.33,
       "bye": false,
-      "opponent": "@ GB",
-      "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "implied_total": 16.0,
-      "locked": true,
-      "xfp": 4.62,
-      "usage_trend": 3.8,
-      "stat_pts": 3.94,
-      "matchup": 0.852,
+      "opponent": "vs LAC",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "implied_total": 18.5,
+      "locked": false,
+      "xfp": 4.07,
+      "usage_trend": 3.6,
+      "stat_pts": 3.69,
+      "matchup": 0.906,
       "xfp_recent": [
+        [
+          15,
+          2.2
+        ],
         [
           14,
           8.6
@@ -1972,40 +2112,47 @@
         [
           10,
           1.2
-        ],
-        [
-          9,
-          2.1
         ]
       ],
-      "stat_adj": -0.15,
-      "score_with_stats": 4.83,
-      "live": {
-        "pts": 0.7,
-        "final": true,
-        "left": 0.0
+      "stat_adj": 0.108,
+      "score_with_stats": 3.69,
+      "weather": {
+        "flags": [],
+        "detail": "10 mph wind (gusts 15), 84\u00b0F",
+        "stadium": "Hard Rock Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 10.0,
+        "gust": 15.2,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 42,
+        "temp": 84
       },
-      "weather": null,
       "vegas": {
-        "implied": 16.0,
-        "total": 45.5,
-        "margin": -13.5,
+        "implied": 18.5,
+        "total": 41.5,
+        "margin": -4.5,
         "rank": 30,
         "of": 32,
         "tier": "bad",
-        "first_total": 42.5,
-        "first_implied": 14.5,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": 3.0,
-        "move_implied": 1.5,
-        "flag": true
+        "first_total": 41.5,
+        "first_implied": 18.5,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
+        "flag": false
       },
       "practice": null,
       "snaps": {
-        "last": 41,
-        "avg": 21,
-        "trend": 28,
+        "last": 44,
+        "avg": 29,
+        "trend": 27,
         "recent": [
+          [
+            15,
+            44
+          ],
           [
             14,
             41
@@ -2017,18 +2164,14 @@
           [
             10,
             3
-          ],
-          [
-            9,
-            11
           ]
         ]
       },
       "dvp": {
-        "opp": "GB",
-        "rank": 26,
+        "opp": "LAC",
+        "rank": 29,
         "of": 32,
-        "ppg": 23.2,
+        "ppg": 24.4,
         "avg": 20.0,
         "tier": "good",
         "pos": "RB"
@@ -2046,21 +2189,25 @@
       "years_exp": 0,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 3.82,
-      "proj_pts_sleeper_half": 3.87,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 3.82,
+      "proj_pts": 5.18,
+      "proj_pts_sleeper_half": 5.24,
+      "consensus_rank": "WR69",
+      "expert_pts": 5.44,
+      "score": 5.31,
       "bye": false,
-      "opponent": "@ HOU",
-      "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "implied_total": 18.5,
-      "locked": true,
-      "xfp": 7.69,
-      "usage_trend": -4.7,
-      "stat_pts": 6.97,
-      "matchup": 0.907,
+      "opponent": "@ DAL",
+      "kickoff_utc": "2026-12-28T01:20:00+00:00",
+      "implied_total": 29.0,
+      "locked": false,
+      "xfp": 5.04,
+      "usage_trend": -3.9,
+      "stat_pts": 5.73,
+      "matchup": 1.137,
       "xfp_recent": [
+        [
+          15,
+          2.0
+        ],
         [
           14,
           6.8
@@ -2072,40 +2219,47 @@
         [
           12,
           10.9
-        ],
-        [
-          11,
-          11.1
         ]
       ],
-      "stat_adj": 0.15,
-      "score_with_stats": 4.39,
-      "live": {
-        "pts": 3.5,
-        "final": true,
-        "left": 0.0
+      "stat_adj": 0.079,
+      "score_with_stats": 5.73,
+      "weather": {
+        "flags": [],
+        "detail": "8 mph wind (gusts 19), 53\u00b0F",
+        "stadium": "AT&T Stadium",
+        "roof": "retractable",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 7.7,
+        "gust": 19.2,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 0,
+        "temp": 53
       },
-      "weather": null,
       "vegas": {
-        "implied": 18.5,
-        "total": 40.5,
-        "margin": -3.5,
-        "rank": 27,
+        "implied": 29.0,
+        "total": 54.5,
+        "margin": 3.5,
+        "rank": 2,
         "of": 32,
-        "tier": "bad",
-        "first_total": 42.5,
-        "first_implied": 19.5,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": -2.0,
-        "move_implied": -1.0,
+        "tier": "good",
+        "first_total": 54.5,
+        "first_implied": 29.0,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
-        "last": 92,
+        "last": 38,
         "avg": 73,
-        "trend": 40,
+        "trend": -16,
         "recent": [
+          [
+            15,
+            38
+          ],
           [
             14,
             92
@@ -2117,20 +2271,16 @@
           [
             12,
             68
-          ],
-          [
-            11,
-            39
           ]
         ]
       },
       "dvp": {
-        "opp": "HOU",
-        "rank": 12,
+        "opp": "DAL",
+        "rank": 30,
         "of": 32,
-        "ppg": 25.9,
+        "ppg": 31.1,
         "avg": 26.3,
-        "tier": "ok",
+        "tier": "good",
         "pos": "WR"
       }
     },
@@ -2144,22 +2294,22 @@
       "team": "NYG",
       "age": 29,
       "years_exp": 6,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
-      "proj_pts": 0.0,
-      "proj_pts_sleeper_half": null,
+      "proj_pts": 1.26,
+      "proj_pts_sleeper_half": 1.24,
       "consensus_rank": null,
       "expert_pts": null,
-      "score": 0.0,
+      "score": 1.26,
       "bye": false,
-      "opponent": "vs CLE",
-      "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "implied_total": 21.5,
-      "locked": true,
+      "opponent": "@ DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "implied_total": 22.5,
+      "locked": false,
       "xfp": 5.15,
       "usage_trend": -0.8,
-      "stat_pts": 5.01,
-      "matchup": 0.972,
+      "stat_pts": 5.12,
+      "matchup": 0.994,
       "xfp_recent": [
         [
           14,
@@ -2178,26 +2328,21 @@
           11.8
         ]
       ],
-      "stat_adj": null,
-      "score_with_stats": 0.0,
-      "live": {
-        "pts": 0.0,
-        "final": true,
-        "left": 0.0
-      },
+      "stat_adj": 0.15,
+      "score_with_stats": 1.45,
       "weather": null,
       "vegas": {
-        "implied": 21.5,
-        "total": 40.5,
-        "margin": 2.5,
-        "rank": 20,
+        "implied": 22.5,
+        "total": 50.5,
+        "margin": -5.5,
+        "rank": 17,
         "of": 32,
         "tier": "mid",
-        "first_total": 41.5,
-        "first_implied": 22.2,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": -1.0,
-        "move_implied": -0.7,
+        "first_total": 50.5,
+        "first_implied": 22.5,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
@@ -2225,12 +2370,12 @@
         ]
       },
       "dvp": {
-        "opp": "CLE",
-        "rank": 8,
+        "opp": "DET",
+        "rank": 27,
         "of": 32,
-        "ppg": 24.3,
+        "ppg": 28.6,
         "avg": 26.3,
-        "tier": "bad",
+        "tier": "good",
         "pos": "WR"
       }
     },
@@ -2246,21 +2391,25 @@
       "years_exp": 3,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 9.59,
-      "proj_pts_sleeper_half": 9.57,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 9.59,
+      "proj_pts": 15.43,
+      "proj_pts_sleeper_half": 15.41,
+      "consensus_rank": "QB28",
+      "expert_pts": 13.18,
+      "score": 14.3,
       "bye": false,
-      "opponent": "@ KC",
-      "kickoff_utc": "2026-12-22T01:15:00+00:00",
-      "implied_total": 13.0,
-      "locked": true,
-      "xfp": 12.08,
-      "usage_trend": 0.9,
-      "stat_pts": 9.49,
-      "matchup": 0.786,
+      "opponent": "@ NYJ",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "implied_total": 19.5,
+      "locked": false,
+      "xfp": 11.82,
+      "usage_trend": -1.8,
+      "stat_pts": 10.97,
+      "matchup": 0.928,
       "xfp_recent": [
+        [
+          15,
+          11.5
+        ],
         [
           14,
           10.6
@@ -2272,40 +2421,47 @@
         [
           12,
           11.2
-        ],
-        [
-          10,
-          12.2
         ]
       ],
-      "stat_adj": -0.01,
-      "score_with_stats": 9.49,
-      "live": {
-        "pts": 16.4,
-        "final": true,
-        "left": 0.0
+      "stat_adj": -0.15,
+      "score_with_stats": 12.16,
+      "weather": {
+        "flags": [],
+        "detail": "4 mph wind (gusts 8), 46\u00b0F",
+        "stadium": "MetLife Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 4.0,
+        "gust": 8.5,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 15,
+        "temp": 46
       },
-      "weather": null,
       "vegas": {
-        "implied": 13.0,
-        "total": 36.5,
-        "margin": -10.5,
-        "rank": 32,
+        "implied": 19.5,
+        "total": 40.5,
+        "margin": -1.5,
+        "rank": 26,
         "of": 32,
         "tier": "bad",
-        "first_total": 38.5,
-        "first_implied": 14.0,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": -2.0,
-        "move_implied": -1.0,
+        "first_total": 40.5,
+        "first_implied": 19.5,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
         "last": 100,
-        "avg": 94,
-        "trend": 11,
+        "avg": 99,
+        "trend": 2,
         "recent": [
+          [
+            15,
+            100
+          ],
           [
             14,
             100
@@ -2317,20 +2473,16 @@
           [
             12,
             95
-          ],
-          [
-            10,
-            83
           ]
         ]
       },
       "dvp": {
-        "opp": "KC",
-        "rank": 3,
+        "opp": "NYJ",
+        "rank": 20,
         "of": 32,
-        "ppg": 12.8,
+        "ppg": 18.1,
         "avg": 17.5,
-        "tier": "bad",
+        "tier": "good",
         "pos": "QB"
       }
     },
@@ -2344,23 +2496,27 @@
       "team": "PHI",
       "age": 28,
       "years_exp": 5,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active",
-      "proj_pts": 10.35,
-      "proj_pts_sleeper_half": 10.34,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 10.35,
+      "proj_pts": 11.86,
+      "proj_pts_sleeper_half": 11.86,
+      "consensus_rank": "WR15",
+      "expert_pts": 12.25,
+      "score": 12.05,
       "bye": false,
-      "opponent": "vs SEA",
-      "kickoff_utc": "2026-12-19T22:00:00+00:00",
-      "implied_total": 14.5,
-      "locked": true,
-      "xfp": 11.63,
-      "usage_trend": -10.1,
-      "stat_pts": 9.52,
-      "matchup": 0.819,
+      "opponent": "vs HOU",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "implied_total": 14.8,
+      "locked": false,
+      "xfp": 9.25,
+      "usage_trend": -11.8,
+      "stat_pts": 7.63,
+      "matchup": 0.825,
       "xfp_recent": [
+        [
+          15,
+          7.8
+        ],
         [
           14,
           4.3
@@ -2372,40 +2528,57 @@
         [
           12,
           22.5
-        ],
-        [
-          11,
-          15.0
         ]
       ],
-      "stat_adj": -0.08,
-      "score_with_stats": 9.52,
-      "live": {
-        "pts": 17.9,
-        "final": true,
-        "left": 0.0
+      "stat_adj": -0.15,
+      "score_with_stats": 10.24,
+      "weather": {
+        "flags": [
+          "Rain"
+        ],
+        "detail": "9 mph wind (gusts 23), 53\u00b0F, 0.29 in rain (100% chance)",
+        "stadium": "Lincoln Financial Field",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 9.2,
+        "gust": 23.3,
+        "rain": 0.29,
+        "snow": 0.0,
+        "precip_prob": 100,
+        "temp": 53
       },
-      "weather": null,
       "vegas": {
-        "implied": 14.5,
-        "total": 40.5,
-        "margin": -11.5,
-        "rank": 31,
+        "implied": 14.8,
+        "total": 36.5,
+        "margin": -7.0,
+        "rank": 32,
         "of": 32,
         "tier": "bad",
-        "first_total": 39.5,
-        "first_implied": 14.0,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": 1.0,
-        "move_implied": 0.5,
+        "first_total": 36.5,
+        "first_implied": 14.8,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
-      "practice": null,
+      "practice": {
+        "status": "Full",
+        "injury": "Glute",
+        "rest": false,
+        "trail": [
+          "Full"
+        ],
+        "flag": false
+      },
       "snaps": {
-        "last": 76,
-        "avg": 79,
-        "trend": 4,
+        "last": 95,
+        "avg": 83,
+        "trend": 6,
         "recent": [
+          [
+            15,
+            95
+          ],
           [
             14,
             76
@@ -2417,20 +2590,16 @@
           [
             12,
             73
-          ],
-          [
-            11,
-            81
           ]
         ]
       },
       "dvp": {
-        "opp": "SEA",
-        "rank": 2,
+        "opp": "HOU",
+        "rank": 12,
         "of": 32,
-        "ppg": 18.9,
+        "ppg": 25.9,
         "avg": 26.3,
-        "tier": "bad",
+        "tier": "ok",
         "pos": "WR"
       }
     },
@@ -2447,20 +2616,24 @@
       "injury_status": null,
       "status": "Active",
       "proj_pts": 7.85,
-      "proj_pts_sleeper_half": 7.85,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 7.85,
+      "proj_pts_sleeper_half": 7.87,
+      "consensus_rank": "RB45",
+      "expert_pts": 6.81,
+      "score": 7.33,
       "bye": false,
-      "opponent": "vs CLE",
-      "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "implied_total": 21.5,
-      "locked": true,
-      "xfp": 4.51,
-      "usage_trend": -2.1,
-      "stat_pts": 4.38,
-      "matchup": 0.972,
+      "opponent": "@ DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "implied_total": 22.5,
+      "locked": false,
+      "xfp": 5.64,
+      "usage_trend": -0.7,
+      "stat_pts": 5.61,
+      "matchup": 0.994,
       "xfp_recent": [
+        [
+          15,
+          7.8
+        ],
         [
           14,
           2.6
@@ -2472,40 +2645,35 @@
         [
           6,
           6.5
-        ],
-        [
-          5,
-          5.6
         ]
       ],
       "stat_adj": -0.15,
-      "score_with_stats": 6.67,
-      "live": {
-        "pts": 12.6,
-        "final": true,
-        "left": 0.0
-      },
+      "score_with_stats": 6.23,
       "weather": null,
       "vegas": {
-        "implied": 21.5,
-        "total": 40.5,
-        "margin": 2.5,
-        "rank": 20,
+        "implied": 22.5,
+        "total": 50.5,
+        "margin": -5.5,
+        "rank": 17,
         "of": 32,
         "tier": "mid",
-        "first_total": 41.5,
-        "first_implied": 22.2,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": -1.0,
-        "move_implied": -0.7,
+        "first_total": 50.5,
+        "first_implied": 22.5,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
-        "last": 45,
-        "avg": 29,
-        "trend": 2,
+        "last": 41,
+        "avg": 35,
+        "trend": 16,
         "recent": [
+          [
+            15,
+            41
+          ],
           [
             14,
             45
@@ -2517,18 +2685,14 @@
           [
             6,
             38
-          ],
-          [
-            5,
-            19
           ]
         ]
       },
       "dvp": {
-        "opp": "CLE",
-        "rank": 15,
+        "opp": "DET",
+        "rank": 11,
         "of": 32,
-        "ppg": 19.1,
+        "ppg": 18.6,
         "avg": 20.0,
         "tier": "ok",
         "pos": "RB"
@@ -2544,22 +2708,22 @@
       "team": "PHI",
       "age": 31,
       "years_exp": 8,
-      "injury_status": "Out",
+      "injury_status": null,
       "status": "Active",
-      "proj_pts": 0.0,
-      "proj_pts_sleeper_half": null,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 0.0,
+      "proj_pts": 5.78,
+      "proj_pts_sleeper_half": 5.79,
+      "consensus_rank": "TE35",
+      "expert_pts": 4.22,
+      "score": 5.0,
       "bye": false,
-      "opponent": "vs SEA",
-      "kickoff_utc": "2026-12-19T22:00:00+00:00",
-      "implied_total": 14.5,
-      "locked": true,
+      "opponent": "vs HOU",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "implied_total": 14.8,
+      "locked": false,
       "xfp": 3.07,
       "usage_trend": -3.7,
-      "stat_pts": 2.51,
-      "matchup": 0.819,
+      "stat_pts": 2.53,
+      "matchup": 0.825,
       "xfp_recent": [
         [
           12,
@@ -2578,29 +2742,46 @@
           4.8
         ]
       ],
-      "stat_adj": null,
-      "score_with_stats": 0.0,
-      "live": {
-        "pts": 0.0,
-        "final": true,
-        "left": 0.0
+      "stat_adj": -0.15,
+      "score_with_stats": 4.25,
+      "weather": {
+        "flags": [
+          "Rain"
+        ],
+        "detail": "9 mph wind (gusts 23), 53\u00b0F, 0.29 in rain (100% chance)",
+        "stadium": "Lincoln Financial Field",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 9.2,
+        "gust": 23.3,
+        "rain": 0.29,
+        "snow": 0.0,
+        "precip_prob": 100,
+        "temp": 53
       },
-      "weather": null,
       "vegas": {
-        "implied": 14.5,
-        "total": 40.5,
-        "margin": -11.5,
-        "rank": 31,
+        "implied": 14.8,
+        "total": 36.5,
+        "margin": -7.0,
+        "rank": 32,
         "of": 32,
         "tier": "bad",
-        "first_total": 39.5,
-        "first_implied": 14.0,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": 1.0,
-        "move_implied": 0.5,
+        "first_total": 36.5,
+        "first_implied": 14.8,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
-      "practice": null,
+      "practice": {
+        "status": "Full",
+        "injury": "Shoulder",
+        "rest": false,
+        "trail": [
+          "Full"
+        ],
+        "flag": false
+      },
       "snaps": {
         "last": 15,
         "avg": 66,
@@ -2625,12 +2806,12 @@
         ]
       },
       "dvp": {
-        "opp": "SEA",
-        "rank": 10,
+        "opp": "HOU",
+        "rank": 6,
         "of": 32,
-        "ppg": 8.9,
+        "ppg": 8.2,
         "avg": 10.6,
-        "tier": "ok",
+        "tier": "bad",
         "pos": "TE"
       }
     },
@@ -2646,21 +2827,25 @@
       "years_exp": 0,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 8.0,
-      "proj_pts_sleeper_half": 8.01,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 8.0,
+      "proj_pts": 9.55,
+      "proj_pts_sleeper_half": 9.56,
+      "consensus_rank": "WR26",
+      "expert_pts": 11.55,
+      "score": 10.55,
       "bye": false,
-      "opponent": "vs NYJ",
-      "kickoff_utc": "2026-12-20T21:05:00+00:00",
-      "implied_total": 19.5,
-      "locked": true,
-      "xfp": 6.68,
-      "usage_trend": 3.5,
-      "stat_pts": 6.21,
-      "matchup": 0.929,
+      "opponent": "@ NO",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "implied_total": 19.2,
+      "locked": false,
+      "xfp": 9.34,
+      "usage_trend": 5.6,
+      "stat_pts": 8.61,
+      "matchup": 0.922,
       "xfp_recent": [
+        [
+          15,
+          12.1
+        ],
         [
           13,
           9.9
@@ -2672,40 +2857,35 @@
         [
           11,
           6.5
-        ],
-        [
-          10,
-          0.8
         ]
       ],
       "stat_adj": -0.15,
-      "score_with_stats": 6.8,
-      "live": {
-        "pts": 16.9,
-        "final": true,
-        "left": 0.0
-      },
+      "score_with_stats": 8.97,
       "weather": null,
       "vegas": {
-        "implied": 19.5,
-        "total": 43.5,
-        "margin": -4.5,
-        "rank": 23,
+        "implied": 19.2,
+        "total": 44.5,
+        "margin": -6.0,
+        "rank": 27,
         "of": 32,
         "tier": "bad",
-        "first_total": 43.5,
-        "first_implied": 19.5,
-        "first_seen": "2026-12-16T09:10+00:00",
+        "first_total": 44.5,
+        "first_implied": 19.2,
+        "first_seen": "2026-12-23T09:48+00:00",
         "move_total": 0.0,
         "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
-        "last": 73,
-        "avg": 46,
-        "trend": 14,
+        "last": 80,
+        "avg": 62,
+        "trend": 28,
         "recent": [
+          [
+            15,
+            80
+          ],
           [
             13,
             73
@@ -2717,20 +2897,16 @@
           [
             11,
             64
-          ],
-          [
-            10,
-            14
           ]
         ]
       },
       "dvp": {
-        "opp": "NYJ",
-        "rank": 7,
+        "opp": "NO",
+        "rank": 9,
         "of": 32,
-        "ppg": 24.2,
+        "ppg": 24.7,
         "avg": 26.3,
-        "tier": "bad",
+        "tier": "ok",
         "pos": "WR"
       }
     },
@@ -2746,21 +2922,25 @@
       "years_exp": 9,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 4.54,
-      "proj_pts_sleeper_half": 4.53,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 4.54,
+      "proj_pts": 4.22,
+      "proj_pts_sleeper_half": 4.22,
+      "consensus_rank": "TE36",
+      "expert_pts": 4.0,
+      "score": 4.11,
       "bye": false,
-      "opponent": "@ LV",
-      "kickoff_utc": "2026-12-20T21:25:00+00:00",
-      "implied_total": 25.5,
-      "locked": true,
-      "xfp": 3.8,
-      "usage_trend": -2.0,
-      "stat_pts": 4.03,
-      "matchup": 1.06,
+      "opponent": "vs BUF",
+      "kickoff_utc": "2026-12-25T21:30:00+00:00",
+      "implied_total": 24.8,
+      "locked": false,
+      "xfp": 4.75,
+      "usage_trend": 2.1,
+      "stat_pts": 4.96,
+      "matchup": 1.045,
       "xfp_recent": [
+        [
+          15,
+          7.0
+        ],
         [
           14,
           3.0
@@ -2772,42 +2952,47 @@
         [
           12,
           1.6
-        ],
-        [
-          11,
-          9.8
         ]
       ],
-      "stat_adj": -0.112,
-      "score_with_stats": 4.03,
-      "live": {
-        "pts": 4.0,
-        "final": true,
-        "left": 0.0
-      },
+      "stat_adj": 0.15,
+      "score_with_stats": 4.73,
       "weather": {
-        "unknown": true
+        "flags": [],
+        "detail": "3 mph wind (gusts 7), 47\u00b0F",
+        "stadium": "Empower Field at Mile High",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 2.7,
+        "gust": 6.7,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 1,
+        "temp": 47
       },
       "vegas": {
-        "implied": 25.5,
-        "total": 44.5,
-        "margin": 6.5,
+        "implied": 24.8,
+        "total": 52.5,
+        "margin": -3.0,
         "rank": 9,
         "of": 32,
         "tier": "good",
-        "first_total": 45.5,
-        "first_implied": 26.0,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": -1.0,
-        "move_implied": -0.5,
+        "first_total": 52.5,
+        "first_implied": 24.8,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
-        "last": 40,
-        "avg": 45,
-        "trend": -10,
+        "last": 59,
+        "avg": 48,
+        "trend": 2,
         "recent": [
+          [
+            15,
+            59
+          ],
           [
             14,
             40
@@ -2819,20 +3004,16 @@
           [
             12,
             54
-          ],
-          [
-            11,
-            45
           ]
         ]
       },
       "dvp": {
-        "opp": "LV",
-        "rank": 27,
+        "opp": "BUF",
+        "rank": 14,
         "of": 32,
-        "ppg": 12.8,
+        "ppg": 10.0,
         "avg": 10.6,
-        "tier": "good",
+        "tier": "ok",
         "pos": "TE"
       }
     },
@@ -2846,23 +3027,27 @@
       "team": "PHI",
       "age": 29,
       "years_exp": 8,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
-      "proj_pts": 9.74,
-      "proj_pts_sleeper_half": 9.72,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 9.74,
+      "proj_pts": 7.93,
+      "proj_pts_sleeper_half": 7.96,
+      "consensus_rank": "RB71",
+      "expert_pts": 2.12,
+      "score": 5.03,
       "bye": false,
-      "opponent": "vs SEA",
-      "kickoff_utc": "2026-12-19T22:00:00+00:00",
-      "implied_total": 14.5,
-      "locked": true,
-      "xfp": 6.63,
-      "usage_trend": 2.1,
-      "stat_pts": 5.43,
-      "matchup": 0.819,
+      "opponent": "vs HOU",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "implied_total": 14.8,
+      "locked": false,
+      "xfp": 6.69,
+      "usage_trend": 0.5,
+      "stat_pts": 5.52,
+      "matchup": 0.825,
       "xfp_recent": [
+        [
+          15,
+          6.9
+        ],
         [
           14,
           5.9
@@ -2874,40 +3059,57 @@
         [
           12,
           2.1
-        ],
-        [
-          11,
-          9.3
         ]
       ],
-      "stat_adj": -0.15,
-      "score_with_stats": 8.28,
-      "live": {
-        "pts": 6.6,
-        "final": true,
-        "left": 0.0
+      "stat_adj": 0.097,
+      "score_with_stats": 5.52,
+      "weather": {
+        "flags": [
+          "Rain"
+        ],
+        "detail": "9 mph wind (gusts 23), 53\u00b0F, 0.29 in rain (100% chance)",
+        "stadium": "Lincoln Financial Field",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 9.2,
+        "gust": 23.3,
+        "rain": 0.29,
+        "snow": 0.0,
+        "precip_prob": 100,
+        "temp": 53
       },
-      "weather": null,
       "vegas": {
-        "implied": 14.5,
-        "total": 40.5,
-        "margin": -11.5,
-        "rank": 31,
+        "implied": 14.8,
+        "total": 36.5,
+        "margin": -7.0,
+        "rank": 32,
         "of": 32,
         "tier": "bad",
-        "first_total": 39.5,
-        "first_implied": 14.0,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": 1.0,
-        "move_implied": 0.5,
+        "first_total": 36.5,
+        "first_implied": 14.8,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
-      "practice": null,
+      "practice": {
+        "status": "DNP",
+        "injury": "Neck",
+        "rest": false,
+        "trail": [
+          "DNP"
+        ],
+        "flag": true
+      },
       "snaps": {
-        "last": 59,
-        "avg": 44,
-        "trend": 8,
+        "last": 32,
+        "avg": 36,
+        "trend": 18,
         "recent": [
+          [
+            15,
+            32
+          ],
           [
             14,
             59
@@ -2919,20 +3121,16 @@
           [
             12,
             17
-          ],
-          [
-            11,
-            64
           ]
         ]
       },
       "dvp": {
-        "opp": "SEA",
-        "rank": 3,
+        "opp": "HOU",
+        "rank": 12,
         "of": 32,
-        "ppg": 15.7,
+        "ppg": 19.0,
         "avg": 20.0,
-        "tier": "bad",
+        "tier": "ok",
         "pos": "RB"
       }
     },
@@ -2948,21 +3146,25 @@
       "years_exp": 2,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 2.56,
-      "proj_pts_sleeper_half": 2.57,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 2.56,
+      "proj_pts": 2.88,
+      "proj_pts_sleeper_half": 2.89,
+      "consensus_rank": "WR90",
+      "expert_pts": 3.52,
+      "score": 3.2,
       "bye": false,
-      "opponent": "vs BAL",
-      "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "implied_total": 21.0,
-      "locked": true,
-      "xfp": 2.23,
-      "usage_trend": -3.6,
-      "stat_pts": 2.14,
-      "matchup": 0.961,
+      "opponent": "vs CAR",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "implied_total": 19.8,
+      "locked": false,
+      "xfp": 2.19,
+      "usage_trend": 0.5,
+      "stat_pts": 2.05,
+      "matchup": 0.935,
       "xfp_recent": [
+        [
+          15,
+          3.2
+        ],
         [
           14,
           1.2
@@ -2974,40 +3176,47 @@
         [
           12,
           1.8
-        ],
-        [
-          11,
-          8.5
         ]
       ],
       "stat_adj": -0.15,
-      "score_with_stats": 2.18,
-      "live": {
-        "pts": 0.0,
-        "final": true,
-        "left": 0.0
+      "score_with_stats": 2.72,
+      "weather": {
+        "flags": [],
+        "detail": "5 mph wind (gusts 8), 41\u00b0F",
+        "stadium": "Acrisure Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 5.1,
+        "gust": 8.5,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 24,
+        "temp": 41
       },
-      "weather": null,
       "vegas": {
-        "implied": 21.0,
-        "total": 39.5,
-        "margin": 2.5,
-        "rank": 21,
+        "implied": 19.8,
+        "total": 42.5,
+        "margin": -3.0,
+        "rank": 25,
         "of": 32,
-        "tier": "mid",
-        "first_total": 38.5,
-        "first_implied": 20.5,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": 1.0,
-        "move_implied": 0.5,
+        "tier": "bad",
+        "first_total": 42.5,
+        "first_implied": 19.8,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
-        "last": 4,
-        "avg": 22,
-        "trend": -34,
+        "last": 36,
+        "avg": 14,
+        "trend": 12,
         "recent": [
+          [
+            15,
+            36
+          ],
           [
             14,
             4
@@ -3019,18 +3228,14 @@
           [
             12,
             10
-          ],
-          [
-            11,
-            69
           ]
         ]
       },
       "dvp": {
-        "opp": "BAL",
-        "rank": 22,
+        "opp": "CAR",
+        "rank": 28,
         "of": 32,
-        "ppg": 27.6,
+        "ppg": 29.8,
         "avg": 26.3,
         "tier": "good",
         "pos": "WR"
@@ -3048,21 +3253,25 @@
       "years_exp": 7,
       "injury_status": "Questionable",
       "status": "Active",
-      "proj_pts": 8.89,
-      "proj_pts_sleeper_half": 8.9,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 8.89,
+      "proj_pts": 6.41,
+      "proj_pts_sleeper_half": 6.4,
+      "consensus_rank": "WR76",
+      "expert_pts": 4.78,
+      "score": 5.6,
       "bye": false,
-      "opponent": "@ LAC",
-      "kickoff_utc": "2026-12-18T01:15:00+00:00",
-      "implied_total": 30.0,
-      "locked": true,
-      "xfp": 9.37,
-      "usage_trend": 5.8,
-      "stat_pts": 10.86,
-      "matchup": 1.159,
+      "opponent": "@ KC",
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "implied_total": 24.8,
+      "locked": false,
+      "xfp": 9.01,
+      "usage_trend": 0.3,
+      "stat_pts": 9.42,
+      "matchup": 1.045,
       "xfp_recent": [
+        [
+          15,
+          7.4
+        ],
         [
           14,
           10.4
@@ -3074,40 +3283,47 @@
         [
           11,
           5.3
-        ],
-        [
-          10,
-          5.5
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 10.22,
-      "live": {
-        "pts": 7.5,
-        "final": true,
-        "left": 0.0
+      "score_with_stats": 6.44,
+      "weather": {
+        "flags": [],
+        "detail": "8 mph wind (gusts 18), 42\u00b0F",
+        "stadium": "Arrowhead Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 7.6,
+        "gust": 17.9,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 0,
+        "temp": 42
       },
-      "weather": null,
       "vegas": {
-        "implied": 30.0,
-        "total": 50.5,
-        "margin": 9.5,
-        "rank": 1,
+        "implied": 24.8,
+        "total": 46.5,
+        "margin": 3.0,
+        "rank": 11,
         "of": 32,
-        "tier": "good",
-        "first_total": 50.5,
-        "first_implied": 30.5,
-        "first_seen": "2026-12-16T09:10+00:00",
+        "tier": "mid",
+        "first_total": 46.5,
+        "first_implied": 24.8,
+        "first_seen": "2026-12-23T09:48+00:00",
         "move_total": 0.0,
-        "move_implied": -0.5,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
-        "last": 45,
-        "avg": 58,
-        "trend": -4,
+        "last": 43,
+        "avg": 52,
+        "trend": -15,
         "recent": [
+          [
+            15,
+            43
+          ],
           [
             14,
             45
@@ -3119,20 +3335,16 @@
           [
             11,
             52
-          ],
-          [
-            10,
-            68
           ]
         ]
       },
       "dvp": {
-        "opp": "LAC",
-        "rank": 17,
+        "opp": "KC",
+        "rank": 1,
         "of": 32,
-        "ppg": 27.0,
+        "ppg": 17.5,
         "avg": 26.3,
-        "tier": "good",
+        "tier": "bad",
         "pos": "WR"
       }
     },
@@ -3148,21 +3360,25 @@
       "years_exp": 3,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 7.93,
-      "proj_pts_sleeper_half": 7.96,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 7.93,
+      "proj_pts": 8.7,
+      "proj_pts_sleeper_half": 8.75,
+      "consensus_rank": "TE9",
+      "expert_pts": 8.7,
+      "score": 8.7,
       "bye": false,
-      "opponent": "@ MIN",
-      "kickoff_utc": "2026-12-21T01:20:00+00:00",
-      "implied_total": 22.0,
-      "locked": true,
-      "xfp": 7.31,
-      "usage_trend": -1.4,
-      "stat_pts": 7.19,
-      "matchup": 0.983,
+      "opponent": "vs NYG",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "implied_total": 28.0,
+      "locked": false,
+      "xfp": 7.49,
+      "usage_trend": -1.9,
+      "stat_pts": 8.35,
+      "matchup": 1.115,
       "xfp_recent": [
+        [
+          15,
+          8.2
+        ],
         [
           14,
           5.4
@@ -3174,40 +3390,35 @@
         [
           12,
           8.8
-        ],
-        [
-          11,
-          8.0
         ]
       ],
-      "stat_adj": -0.093,
-      "score_with_stats": 7.19,
-      "live": {
-        "pts": 3.8,
-        "final": true,
-        "left": 0.0
-      },
+      "stat_adj": -0.04,
+      "score_with_stats": 8.35,
       "weather": null,
       "vegas": {
-        "implied": 22.0,
-        "total": 47.5,
-        "margin": -3.5,
-        "rank": 19,
+        "implied": 28.0,
+        "total": 50.5,
+        "margin": 5.5,
+        "rank": 3,
         "of": 32,
-        "tier": "mid",
-        "first_total": 45.5,
-        "first_implied": 20.5,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": 2.0,
-        "move_implied": 1.5,
+        "tier": "good",
+        "first_total": 50.5,
+        "first_implied": 28.0,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
-        "last": 82,
-        "avg": 90,
-        "trend": -6,
+        "last": 96,
+        "avg": 91,
+        "trend": -4,
         "recent": [
+          [
+            15,
+            96
+          ],
           [
             14,
             82
@@ -3219,20 +3430,16 @@
           [
             12,
             94
-          ],
-          [
-            11,
-            91
           ]
         ]
       },
       "dvp": {
-        "opp": "MIN",
-        "rank": 8,
+        "opp": "NYG",
+        "rank": 16,
         "of": 32,
-        "ppg": 8.3,
+        "ppg": 10.2,
         "avg": 10.6,
-        "tier": "bad",
+        "tier": "ok",
         "pos": "TE"
       }
     },
@@ -3248,47 +3455,54 @@
       "years_exp": 0,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 2.83,
-      "proj_pts_sleeper_half": 2.82,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 2.83,
+      "proj_pts": 1.0,
+      "proj_pts_sleeper_half": 1.0,
+      "consensus_rank": "WR107",
+      "expert_pts": 2.17,
+      "score": 1.58,
       "bye": false,
-      "opponent": "vs DAL",
-      "kickoff_utc": "2026-12-20T21:25:00+00:00",
-      "implied_total": 28.0,
-      "locked": true,
+      "opponent": "@ SEA",
+      "kickoff_utc": "2026-12-26T01:15:00+00:00",
+      "implied_total": 18.5,
+      "locked": false,
       "stat_adj": null,
-      "score_with_stats": 2.83,
-      "live": {
-        "pts": 1.7,
-        "final": true,
-        "left": 0.0
+      "score_with_stats": 1.58,
+      "weather": {
+        "flags": [],
+        "detail": "10 mph wind (gusts 21), 44\u00b0F, 0.05 in rain (15% chance)",
+        "stadium": "Lumen Field",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 10.0,
+        "gust": 20.8,
+        "rain": 0.05,
+        "snow": 0.0,
+        "precip_prob": 15,
+        "temp": 44
       },
-      "weather": null,
       "vegas": {
-        "implied": 28.0,
-        "total": 51.5,
-        "margin": 4.5,
-        "rank": 5,
+        "implied": 18.5,
+        "total": 40.5,
+        "margin": -3.5,
+        "rank": 29,
         "of": 32,
-        "tier": "good",
-        "first_total": 51.5,
-        "first_implied": 27.5,
-        "first_seen": "2026-12-16T09:10+00:00",
+        "tier": "bad",
+        "first_total": 40.5,
+        "first_implied": 18.5,
+        "first_seen": "2026-12-23T09:48+00:00",
         "move_total": 0.0,
-        "move_implied": 0.5,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": null,
       "dvp": {
-        "opp": "DAL",
-        "rank": 30,
+        "opp": "SEA",
+        "rank": 2,
         "of": 32,
-        "ppg": 31.1,
+        "ppg": 18.9,
         "avg": 26.3,
-        "tier": "good",
+        "tier": "bad",
         "pos": "WR"
       }
     },
@@ -3304,21 +3518,25 @@
       "years_exp": 4,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 3.11,
-      "proj_pts_sleeper_half": 3.07,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 3.11,
+      "proj_pts": 3.5,
+      "proj_pts_sleeper_half": 3.53,
+      "consensus_rank": "RB58",
+      "expert_pts": 3.78,
+      "score": 3.64,
       "bye": false,
-      "opponent": "vs ATL",
-      "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "implied_total": 24.5,
-      "locked": true,
-      "xfp": 4.31,
-      "usage_trend": -3.5,
-      "stat_pts": 4.47,
-      "matchup": 1.038,
+      "opponent": "@ MIN",
+      "kickoff_utc": "2026-12-27T01:00:00+00:00",
+      "implied_total": 17.8,
+      "locked": false,
+      "xfp": 3.05,
+      "usage_trend": -2.7,
+      "stat_pts": 2.72,
+      "matchup": 0.891,
       "xfp_recent": [
+        [
+          15,
+          1.8
+        ],
         [
           14,
           3.1
@@ -3330,40 +3548,35 @@
         [
           10,
           7.0
-        ],
-        [
-          9,
-          6.5
         ]
       ],
-      "stat_adj": 0.15,
-      "score_with_stats": 3.58,
-      "live": {
-        "pts": 4.4,
-        "final": true,
-        "left": 0.0
-      },
+      "stat_adj": -0.15,
+      "score_with_stats": 3.09,
       "weather": null,
       "vegas": {
-        "implied": 24.5,
-        "total": 43.5,
-        "margin": 5.5,
-        "rank": 13,
+        "implied": 17.8,
+        "total": 42.5,
+        "margin": -7.0,
+        "rank": 31,
         "of": 32,
-        "tier": "mid",
-        "first_total": 41.5,
-        "first_implied": 23.5,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": 2.0,
-        "move_implied": 1.0,
+        "tier": "bad",
+        "first_total": 42.5,
+        "first_implied": 17.8,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
-        "last": 21,
-        "avg": 20,
-        "trend": -9,
+        "last": 27,
+        "avg": 21,
+        "trend": 6,
         "recent": [
+          [
+            15,
+            27
+          ],
           [
             14,
             21
@@ -3375,20 +3588,16 @@
           [
             12,
             26
-          ],
-          [
-            11,
-            22
           ]
         ]
       },
       "dvp": {
-        "opp": "ATL",
-        "rank": 28,
+        "opp": "MIN",
+        "rank": 6,
         "of": 32,
-        "ppg": 24.0,
+        "ppg": 17.5,
         "avg": 20.0,
-        "tier": "good",
+        "tier": "bad",
         "pos": "RB"
       }
     },
@@ -3404,21 +3613,25 @@
       "years_exp": 4,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 6.73,
-      "proj_pts_sleeper_half": 6.75,
-      "consensus_rank": null,
-      "expert_pts": null,
-      "score": 6.73,
+      "proj_pts": 5.99,
+      "proj_pts_sleeper_half": 6.02,
+      "consensus_rank": "WR50",
+      "expert_pts": 7.18,
+      "score": 6.58,
       "bye": false,
-      "opponent": "@ WAS",
-      "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "implied_total": 19.0,
-      "locked": true,
-      "xfp": 5.64,
-      "usage_trend": 2.1,
-      "stat_pts": 5.18,
-      "matchup": 0.918,
+      "opponent": "vs TB",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "implied_total": 19.8,
+      "locked": false,
+      "xfp": 7.4,
+      "usage_trend": 0.9,
+      "stat_pts": 6.92,
+      "matchup": 0.935,
       "xfp_recent": [
+        [
+          15,
+          10.1
+        ],
         [
           14,
           3.9
@@ -3430,40 +3643,49 @@
         [
           9,
           2.4
-        ],
-        [
-          8,
-          6.9
         ]
       ],
-      "stat_adj": -0.15,
-      "score_with_stats": 5.72,
-      "live": {
-        "pts": 16.0,
-        "final": true,
-        "left": 0.0
+      "stat_adj": 0.052,
+      "score_with_stats": 6.92,
+      "weather": {
+        "flags": [
+          "Windy"
+        ],
+        "detail": "13 mph wind (gusts 26), 47\u00b0F",
+        "stadium": "Mercedes-Benz Stadium",
+        "roof": "retractable",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 13.3,
+        "gust": 26.4,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 46,
+        "temp": 47
       },
-      "weather": null,
       "vegas": {
-        "implied": 19.0,
-        "total": 43.5,
-        "margin": -5.5,
-        "rank": 25,
+        "implied": 19.8,
+        "total": 42.5,
+        "margin": -3.0,
+        "rank": 24,
         "of": 32,
         "tier": "bad",
-        "first_total": 41.5,
-        "first_implied": 18.0,
-        "first_seen": "2026-12-16T09:10+00:00",
-        "move_total": 2.0,
-        "move_implied": 1.0,
+        "first_total": 42.5,
+        "first_implied": 19.8,
+        "first_seen": "2026-12-23T09:48+00:00",
+        "move_total": 0.0,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
       "snaps": {
-        "last": 93,
-        "avg": 80,
-        "trend": 4,
+        "last": 94,
+        "avg": 86,
+        "trend": 16,
         "recent": [
+          [
+            15,
+            94
+          ],
           [
             14,
             93
@@ -3475,20 +3697,16 @@
           [
             9,
             84
-          ],
-          [
-            8,
-            72
           ]
         ]
       },
       "dvp": {
-        "opp": "WAS",
-        "rank": 25,
+        "opp": "TB",
+        "rank": 11,
         "of": 32,
-        "ppg": 28.1,
+        "ppg": 25.4,
         "avg": 26.3,
-        "tier": "good",
+        "tier": "ok",
         "pos": "WR"
       }
     }
@@ -3513,25 +3731,37 @@
       "expert_pts": null,
       "score": 0.0,
       "bye": false,
-      "opponent": "@ LAC",
-      "kickoff_utc": "2026-12-18T01:15:00+00:00",
-      "implied_total": 30.0,
-      "locked": true,
+      "opponent": "@ KC",
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "implied_total": 24.8,
+      "locked": false,
       "stat_adj": null,
       "score_with_stats": 0.0,
-      "weather": null,
+      "weather": {
+        "flags": [],
+        "detail": "8 mph wind (gusts 18), 42\u00b0F",
+        "stadium": "Arrowhead Stadium",
+        "roof": "outdoor",
+        "as_of": "2026-12-23T09:48+00:00",
+        "wind": 7.6,
+        "gust": 17.9,
+        "rain": 0.0,
+        "snow": 0.0,
+        "precip_prob": 0,
+        "temp": 42
+      },
       "vegas": {
-        "implied": 30.0,
-        "total": 50.5,
-        "margin": 9.5,
-        "rank": 1,
+        "implied": 24.8,
+        "total": 46.5,
+        "margin": 3.0,
+        "rank": 11,
         "of": 32,
-        "tier": "good",
-        "first_total": 50.5,
-        "first_implied": 30.5,
-        "first_seen": "2026-12-16T09:10+00:00",
+        "tier": "mid",
+        "first_total": 46.5,
+        "first_implied": 24.8,
+        "first_seen": "2026-12-23T09:48+00:00",
         "move_total": 0.0,
-        "move_implied": -0.5,
+        "move_implied": 0.0,
         "flag": false
       },
       "practice": null,
@@ -3547,171 +3777,683 @@
         ]
       },
       "dvp": {
-        "opp": "LAC",
-        "rank": 17,
+        "opp": "KC",
+        "rank": 1,
         "of": 32,
-        "ppg": 27.0,
+        "ppg": 17.5,
         "avg": 26.3,
-        "tier": "good",
+        "tier": "bad",
         "pos": "WR"
       }
     }
   ],
   "opponent": {
-    "roster_id": 10,
-    "owner_id": "84461578707419136",
-    "display_name": "samhoonie",
-    "team_name": "KPop Travis Hunter",
+    "roster_id": 11,
+    "owner_id": "76437870403272704",
+    "display_name": "jaywah",
+    "team_name": "jaywah",
     "lineup": [
       {
         "slot": "QB",
         "player": {
-          "player_id": "6797",
-          "name": "Justin Herbert",
+          "player_id": "11563",
+          "name": "Bo Nix",
           "position": "QB",
           "fantasy_positions": [
             "QB"
           ],
-          "team": "LAC",
-          "age": 28,
-          "years_exp": 6,
+          "team": "DEN",
+          "age": 26,
+          "years_exp": 2,
           "injury_status": null,
           "status": "Active",
-          "proj_pts": 15.23,
-          "proj_pts_sleeper_half": 15.21,
-          "consensus_rank": null,
-          "expert_pts": null,
-          "score": 15.23,
+          "proj_pts": 16.12,
+          "proj_pts_sleeper_half": 16.13,
+          "consensus_rank": "QB17",
+          "expert_pts": 17.01,
+          "score": 16.57,
           "bye": false,
-          "opponent": "vs SF",
-          "kickoff_utc": "2026-12-18T01:15:00+00:00",
-          "implied_total": 20.5,
-          "locked": true,
-          "xfp": 17.91,
-          "usage_trend": 3.4,
-          "stat_pts": 17.01,
-          "matchup": 0.95,
+          "opponent": "vs BUF",
+          "kickoff_utc": "2026-12-25T21:30:00+00:00",
+          "implied_total": 24.8,
+          "locked": false,
+          "xfp": 17.82,
+          "usage_trend": 5.8,
+          "stat_pts": 18.62,
+          "matchup": 1.045,
           "xfp_recent": [
             [
+              15,
+              22.5
+            ],
+            [
               14,
-              23.3
+              15.6
             ],
             [
               13,
-              13.0
+              14.9
             ],
             [
-              11,
-              17.6
-            ],
-            [
-              10,
-              11.9
+              12,
+              11.6
             ]
           ],
-          "stat_adj": 0.117,
-          "score_with_stats": 17.01,
-          "live": {
-            "pts": 22.44,
-            "final": true,
-            "left": 0.0
+          "stat_adj": 0.124,
+          "score_with_stats": 18.62,
+          "weather": {
+            "flags": [],
+            "detail": "3 mph wind (gusts 7), 47\u00b0F",
+            "stadium": "Empower Field at Mile High",
+            "roof": "outdoor",
+            "as_of": "2026-12-23T09:48+00:00",
+            "wind": 2.7,
+            "gust": 6.7,
+            "rain": 0.0,
+            "snow": 0.0,
+            "precip_prob": 1,
+            "temp": 47
           },
-          "weather": null,
           "vegas": {
-            "implied": 20.5,
-            "total": 50.5,
-            "margin": -9.5,
-            "rank": 22,
+            "implied": 24.8,
+            "total": 52.5,
+            "margin": -3.0,
+            "rank": 9,
             "of": 32,
-            "tier": "bad",
-            "first_total": 50.5,
-            "first_implied": 20.0,
-            "first_seen": "2026-12-16T09:10+00:00",
+            "tier": "good",
+            "first_total": 52.5,
+            "first_implied": 24.8,
+            "first_seen": "2026-12-23T09:48+00:00",
             "move_total": 0.0,
-            "move_implied": 0.5,
+            "move_implied": 0.0,
             "flag": false
           },
           "practice": null,
           "dvp": {
-            "opp": "SF",
-            "rank": 12,
+            "opp": "BUF",
+            "rank": 14,
             "of": 32,
-            "ppg": 17.1,
+            "ppg": 17.8,
             "avg": 17.5,
             "tier": "ok",
             "pos": "QB"
           }
         },
         "empty": false,
-        "locked": true,
+        "locked": false,
         "flag": null
       },
       {
         "slot": "RB",
         "player": {
-          "player_id": "12507",
-          "name": "Omarion Hampton",
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
           "position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "team": "LAC",
-          "age": 23,
-          "years_exp": 1,
+          "team": "SEA",
+          "age": 27,
+          "years_exp": 3,
           "injury_status": null,
           "status": "Active",
-          "proj_pts": 11.11,
-          "proj_pts_sleeper_half": 11.08,
-          "consensus_rank": null,
-          "expert_pts": null,
-          "score": 11.11,
+          "proj_pts": 7.1,
+          "proj_pts_sleeper_half": 7.08,
+          "consensus_rank": "RB22",
+          "expert_pts": 11.61,
+          "score": 9.36,
           "bye": false,
-          "opponent": "vs SF",
-          "kickoff_utc": "2026-12-18T01:15:00+00:00",
-          "implied_total": 20.5,
-          "locked": true,
-          "xfp": 11.12,
-          "usage_trend": -3.2,
-          "stat_pts": 10.56,
-          "matchup": 0.95,
+          "opponent": "vs LAR",
+          "kickoff_utc": "2026-12-26T01:15:00+00:00",
+          "implied_total": 22.0,
+          "locked": false,
+          "xfp": 8.4,
+          "usage_trend": -2.6,
+          "stat_pts": 8.26,
+          "matchup": 0.983,
           "xfp_recent": [
             [
+              15,
+              9.1
+            ],
+            [
               14,
-              11.7
+              6.0
             ],
             [
               13,
-              7.3
+              8.9
+            ],
+            [
+              7,
+              11.6
+            ]
+          ],
+          "stat_adj": -0.118,
+          "score_with_stats": 8.26,
+          "weather": {
+            "flags": [],
+            "detail": "10 mph wind (gusts 21), 44\u00b0F, 0.05 in rain (15% chance)",
+            "stadium": "Lumen Field",
+            "roof": "outdoor",
+            "as_of": "2026-12-23T09:48+00:00",
+            "wind": 10.0,
+            "gust": 20.8,
+            "rain": 0.05,
+            "snow": 0.0,
+            "precip_prob": 15,
+            "temp": 44
+          },
+          "vegas": {
+            "implied": 22.0,
+            "total": 40.5,
+            "margin": 3.5,
+            "rank": 19,
+            "of": 32,
+            "tier": "mid",
+            "first_total": 40.5,
+            "first_implied": 22.0,
+            "first_seen": "2026-12-23T09:48+00:00",
+            "move_total": 0.0,
+            "move_implied": 0.0,
+            "flag": false
+          },
+          "practice": null,
+          "dvp": null
+        },
+        "empty": false,
+        "locked": false,
+        "flag": null
+      },
+      {
+        "slot": "RB",
+        "player": {
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "NO",
+          "age": 27,
+          "years_exp": 5,
+          "injury_status": null,
+          "status": "Active",
+          "proj_pts": 11.61,
+          "proj_pts_sleeper_half": 11.59,
+          "consensus_rank": "RB20",
+          "expert_pts": 12.09,
+          "score": 11.85,
+          "bye": false,
+          "opponent": "vs ARI",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "implied_total": 25.2,
+          "locked": false,
+          "xfp": 12.82,
+          "usage_trend": -4.0,
+          "stat_pts": 13.5,
+          "matchup": 1.053,
+          "xfp_recent": [
+            [
+              15,
+              14.2
+            ],
+            [
+              14,
+              10.0
+            ],
+            [
+              13,
+              9.2
             ],
             [
               12,
-              17.2
+              23.0
+            ]
+          ],
+          "stat_adj": 0.139,
+          "score_with_stats": 13.5,
+          "weather": null,
+          "vegas": {
+            "implied": 25.2,
+            "total": 44.5,
+            "margin": 6.0,
+            "rank": 8,
+            "of": 32,
+            "tier": "good",
+            "first_total": 44.5,
+            "first_implied": 25.2,
+            "first_seen": "2026-12-23T09:48+00:00",
+            "move_total": 0.0,
+            "move_implied": 0.0,
+            "flag": false
+          },
+          "practice": null,
+          "dvp": {
+            "opp": "ARI",
+            "rank": 24,
+            "of": 32,
+            "ppg": 21.7,
+            "avg": 20.0,
+            "tier": "good",
+            "pos": "RB"
+          }
+        },
+        "empty": false,
+        "locked": false,
+        "flag": null
+      },
+      {
+        "slot": "WR",
+        "player": {
+          "player_id": "9997",
+          "name": "Zay Flowers",
+          "position": "WR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "team": "BAL",
+          "age": 26,
+          "years_exp": 3,
+          "injury_status": null,
+          "status": "Active",
+          "proj_pts": 13.08,
+          "proj_pts_sleeper_half": 13.1,
+          "consensus_rank": "WR11",
+          "expert_pts": 13.08,
+          "score": 13.08,
+          "bye": false,
+          "opponent": "vs CLE",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "implied_total": 21.8,
+          "locked": false,
+          "xfp": 11.43,
+          "usage_trend": -1.1,
+          "stat_pts": 11.19,
+          "matchup": 0.979,
+          "xfp_recent": [
+            [
+              15,
+              10.4
+            ],
+            [
+              14,
+              12.4
+            ],
+            [
+              12,
+              10.4
             ],
             [
               11,
-              8.2
+              14.6
             ]
           ],
-          "stat_adj": -0.05,
-          "score_with_stats": 10.55,
-          "live": {
-            "pts": 6.6,
-            "final": true,
-            "left": 0.0
+          "stat_adj": -0.144,
+          "score_with_stats": 11.2,
+          "weather": {
+            "flags": [],
+            "detail": "6 mph wind (gusts 11), 47\u00b0F, 0.02 in rain (17% chance)",
+            "stadium": "M&T Bank Stadium",
+            "roof": "outdoor",
+            "as_of": "2026-12-23T09:48+00:00",
+            "wind": 5.9,
+            "gust": 10.7,
+            "rain": 0.02,
+            "snow": 0.0,
+            "precip_prob": 17,
+            "temp": 47
           },
+          "vegas": {
+            "implied": 21.8,
+            "total": 40.5,
+            "margin": 3.0,
+            "rank": 21,
+            "of": 32,
+            "tier": "mid",
+            "first_total": 40.5,
+            "first_implied": 21.8,
+            "first_seen": "2026-12-23T09:48+00:00",
+            "move_total": 0.0,
+            "move_implied": 0.0,
+            "flag": false
+          },
+          "practice": null,
+          "dvp": {
+            "opp": "CLE",
+            "rank": 8,
+            "of": 32,
+            "ppg": 24.3,
+            "avg": 26.3,
+            "tier": "bad",
+            "pos": "WR"
+          }
+        },
+        "empty": false,
+        "locked": false,
+        "flag": null
+      },
+      {
+        "slot": "WR",
+        "player": {
+          "player_id": "6794",
+          "name": "Justin Jefferson",
+          "position": "WR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "team": "MIN",
+          "age": 27,
+          "years_exp": 6,
+          "injury_status": null,
+          "status": "Active",
+          "proj_pts": 14.94,
+          "proj_pts_sleeper_half": 14.95,
+          "consensus_rank": "WR4",
+          "expert_pts": 15.37,
+          "score": 15.15,
+          "bye": false,
+          "opponent": "vs WAS",
+          "kickoff_utc": "2026-12-27T01:00:00+00:00",
+          "implied_total": 24.8,
+          "locked": false,
+          "xfp": 19.16,
+          "usage_trend": -9.8,
+          "stat_pts": 20.02,
+          "matchup": 1.045,
+          "xfp_recent": [
+            [
+              15,
+              13.9
+            ],
+            [
+              14,
+              17.6
+            ],
+            [
+              13,
+              32.3
+            ],
+            [
+              12,
+              18.7
+            ]
+          ],
+          "stat_adj": 0.15,
+          "score_with_stats": 17.42,
           "weather": null,
           "vegas": {
-            "implied": 20.5,
-            "total": 50.5,
-            "margin": -9.5,
+            "implied": 24.8,
+            "total": 42.5,
+            "margin": 7.0,
+            "rank": 10,
+            "of": 32,
+            "tier": "good",
+            "first_total": 42.5,
+            "first_implied": 24.8,
+            "first_seen": "2026-12-23T09:48+00:00",
+            "move_total": 0.0,
+            "move_implied": 0.0,
+            "flag": false
+          },
+          "practice": null,
+          "dvp": {
+            "opp": "WAS",
+            "rank": 25,
+            "of": 32,
+            "ppg": 28.1,
+            "avg": 26.3,
+            "tier": "good",
+            "pos": "WR"
+          }
+        },
+        "empty": false,
+        "locked": false,
+        "flag": null
+      },
+      {
+        "slot": "WR",
+        "player": {
+          "player_id": "5846",
+          "name": "DK Metcalf",
+          "position": "WR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "team": "PIT",
+          "age": 29,
+          "years_exp": 7,
+          "injury_status": null,
+          "status": "Active",
+          "proj_pts": 7.28,
+          "proj_pts_sleeper_half": 7.29,
+          "consensus_rank": "WR32",
+          "expert_pts": 9.41,
+          "score": 8.35,
+          "bye": false,
+          "opponent": "vs CAR",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "implied_total": 19.8,
+          "locked": false,
+          "xfp": 7.74,
+          "usage_trend": -0.1,
+          "stat_pts": 7.24,
+          "matchup": 0.935,
+          "xfp_recent": [
+            [
+              15,
+              8.3
+            ],
+            [
+              14,
+              6.6
+            ],
+            [
+              13,
+              9.4
+            ],
+            [
+              12,
+              5.8
+            ]
+          ],
+          "stat_adj": -0.133,
+          "score_with_stats": 7.24,
+          "weather": {
+            "flags": [],
+            "detail": "5 mph wind (gusts 8), 41\u00b0F",
+            "stadium": "Acrisure Stadium",
+            "roof": "outdoor",
+            "as_of": "2026-12-23T09:48+00:00",
+            "wind": 5.1,
+            "gust": 8.5,
+            "rain": 0.0,
+            "snow": 0.0,
+            "precip_prob": 24,
+            "temp": 41
+          },
+          "vegas": {
+            "implied": 19.8,
+            "total": 42.5,
+            "margin": -3.0,
+            "rank": 25,
+            "of": 32,
+            "tier": "bad",
+            "first_total": 42.5,
+            "first_implied": 19.8,
+            "first_seen": "2026-12-23T09:48+00:00",
+            "move_total": 0.0,
+            "move_implied": 0.0,
+            "flag": false
+          },
+          "practice": null,
+          "dvp": {
+            "opp": "CAR",
+            "rank": 28,
+            "of": 32,
+            "ppg": 29.8,
+            "avg": 26.3,
+            "tier": "good",
+            "pos": "WR"
+          }
+        },
+        "empty": false,
+        "locked": false,
+        "flag": null
+      },
+      {
+        "slot": "TE",
+        "player": {
+          "player_id": "12502",
+          "name": "Gunnar Helm",
+          "position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "team": "TEN",
+          "age": 24,
+          "years_exp": 1,
+          "injury_status": null,
+          "status": "Active",
+          "proj_pts": 5.86,
+          "proj_pts_sleeper_half": 5.82,
+          "consensus_rank": "TE15",
+          "expert_pts": 6.81,
+          "score": 6.33,
+          "bye": false,
+          "opponent": "@ LV",
+          "kickoff_utc": "2026-12-27T21:05:00+00:00",
+          "implied_total": 24.5,
+          "locked": false,
+          "xfp": 10.7,
+          "usage_trend": 10.6,
+          "stat_pts": 11.11,
+          "matchup": 1.038,
+          "xfp_recent": [
+            [
+              15,
+              15.1
+            ],
+            [
+              14,
+              12.8
+            ],
+            [
+              13,
+              1.6
+            ],
+            [
+              12,
+              5.1
+            ]
+          ],
+          "stat_adj": 0.15,
+          "score_with_stats": 7.28,
+          "weather": {
+            "unknown": true
+          },
+          "vegas": {
+            "implied": 24.5,
+            "total": 51.5,
+            "margin": -2.5,
+            "rank": 12,
+            "of": 32,
+            "tier": "mid",
+            "first_total": 51.5,
+            "first_implied": 24.5,
+            "first_seen": "2026-12-23T09:48+00:00",
+            "move_total": 0.0,
+            "move_implied": 0.0,
+            "flag": false
+          },
+          "practice": null,
+          "dvp": {
+            "opp": "LV",
+            "rank": 27,
+            "of": 32,
+            "ppg": 12.8,
+            "avg": 10.6,
+            "tier": "good",
+            "pos": "TE"
+          }
+        },
+        "empty": false,
+        "locked": false,
+        "flag": null
+      },
+      {
+        "slot": "FLEX",
+        "player": {
+          "player_id": "8151",
+          "name": "Kenneth Walker III",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "KC",
+          "age": 26,
+          "years_exp": 4,
+          "injury_status": null,
+          "status": "Active",
+          "proj_pts": 17.06,
+          "proj_pts_sleeper_half": 17.06,
+          "consensus_rank": "RB4",
+          "expert_pts": 16.8,
+          "score": 16.93,
+          "bye": false,
+          "opponent": "vs SF",
+          "kickoff_utc": "2026-12-27T21:25:00+00:00",
+          "implied_total": 21.8,
+          "locked": false,
+          "xfp": 16.69,
+          "usage_trend": 1.1,
+          "stat_pts": 16.34,
+          "matchup": 0.979,
+          "xfp_recent": [
+            [
+              15,
+              18.9
+            ],
+            [
+              14,
+              15.3
+            ],
+            [
+              13,
+              13.3
+            ],
+            [
+              9,
+              18.7
+            ]
+          ],
+          "stat_adj": -0.035,
+          "score_with_stats": 16.34,
+          "weather": {
+            "flags": [],
+            "detail": "8 mph wind (gusts 18), 42\u00b0F",
+            "stadium": "Arrowhead Stadium",
+            "roof": "outdoor",
+            "as_of": "2026-12-23T09:48+00:00",
+            "wind": 7.6,
+            "gust": 17.9,
+            "rain": 0.0,
+            "snow": 0.0,
+            "precip_prob": 0,
+            "temp": 42
+          },
+          "vegas": {
+            "implied": 21.8,
+            "total": 46.5,
+            "margin": -3.0,
             "rank": 22,
             "of": 32,
             "tier": "bad",
-            "first_total": 50.5,
-            "first_implied": 20.0,
-            "first_seen": "2026-12-16T09:10+00:00",
+            "first_total": 46.5,
+            "first_implied": 21.8,
+            "first_seen": "2026-12-23T09:48+00:00",
             "move_total": 0.0,
-            "move_implied": 0.5,
+            "move_implied": 0.0,
             "flag": false
           },
           "practice": null,
@@ -3726,576 +4468,89 @@
           }
         },
         "empty": false,
-        "locked": true,
-        "flag": null
-      },
-      {
-        "slot": "RB",
-        "player": {
-          "player_id": "9224",
-          "name": "Chase Brown",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "CIN",
-          "age": 26,
-          "years_exp": 3,
-          "injury_status": "Questionable",
-          "status": "Active",
-          "proj_pts": 15.23,
-          "proj_pts_sleeper_half": 15.2,
-          "consensus_rank": null,
-          "expert_pts": null,
-          "score": 15.23,
-          "bye": false,
-          "opponent": "@ CAR",
-          "kickoff_utc": "2026-12-20T18:00:00+00:00",
-          "implied_total": 30.0,
-          "locked": true,
-          "xfp": 11.52,
-          "usage_trend": 1.4,
-          "stat_pts": 13.35,
-          "matchup": 1.159,
-          "xfp_recent": [
-            [
-              14,
-              16.1
-            ],
-            [
-              13,
-              7.3
-            ],
-            [
-              12,
-              8.2
-            ],
-            [
-              11,
-              12.4
-            ]
-          ],
-          "stat_adj": -0.123,
-          "score_with_stats": 13.36,
-          "live": {
-            "pts": 10.1,
-            "final": true,
-            "left": 0.0
-          },
-          "weather": null,
-          "vegas": {
-            "implied": 30.0,
-            "total": 56.5,
-            "margin": 3.5,
-            "rank": 2,
-            "of": 32,
-            "tier": "good",
-            "first_total": 55.5,
-            "first_implied": 29.5,
-            "first_seen": "2026-12-16T09:10+00:00",
-            "move_total": 1.0,
-            "move_implied": 0.5,
-            "flag": false
-          },
-          "practice": null,
-          "dvp": {
-            "opp": "CAR",
-            "rank": 30,
-            "of": 32,
-            "ppg": 24.7,
-            "avg": 20.0,
-            "tier": "good",
-            "pos": "RB"
-          }
-        },
-        "empty": false,
-        "locked": true,
-        "flag": null
-      },
-      {
-        "slot": "WR",
-        "player": {
-          "player_id": "9488",
-          "name": "Jaxon Smith-Njigba",
-          "position": "WR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "team": "SEA",
-          "age": 24,
-          "years_exp": 3,
-          "injury_status": null,
-          "status": "Active",
-          "proj_pts": 20.76,
-          "proj_pts_sleeper_half": 20.75,
-          "consensus_rank": null,
-          "expert_pts": null,
-          "score": 20.76,
-          "bye": false,
-          "opponent": "@ PHI",
-          "kickoff_utc": "2026-12-19T22:00:00+00:00",
-          "implied_total": 26.0,
-          "locked": true,
-          "xfp": 10.76,
-          "usage_trend": -2.6,
-          "stat_pts": 11.52,
-          "matchup": 1.071,
-          "xfp_recent": [
-            [
-              14,
-              14.1
-            ],
-            [
-              13,
-              5.3
-            ],
-            [
-              12,
-              10.5
-            ],
-            [
-              10,
-              14.1
-            ]
-          ],
-          "stat_adj": -0.15,
-          "score_with_stats": 17.65,
-          "live": {
-            "pts": 15.0,
-            "final": true,
-            "left": 0.0
-          },
-          "weather": null,
-          "vegas": {
-            "implied": 26.0,
-            "total": 40.5,
-            "margin": 11.5,
-            "rank": 8,
-            "of": 32,
-            "tier": "good",
-            "first_total": 39.5,
-            "first_implied": 25.5,
-            "first_seen": "2026-12-16T09:10+00:00",
-            "move_total": 1.0,
-            "move_implied": 0.5,
-            "flag": false
-          },
-          "practice": null,
-          "dvp": {
-            "opp": "PHI",
-            "rank": 31,
-            "of": 32,
-            "ppg": 32.7,
-            "avg": 26.3,
-            "tier": "good",
-            "pos": "WR"
-          }
-        },
-        "empty": false,
-        "locked": true,
-        "flag": null
-      },
-      {
-        "slot": "WR",
-        "player": {
-          "player_id": "8137",
-          "name": "George Pickens",
-          "position": "WR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "team": "DAL",
-          "age": 25,
-          "years_exp": 4,
-          "injury_status": null,
-          "status": "Active",
-          "proj_pts": 11.63,
-          "proj_pts_sleeper_half": 11.64,
-          "consensus_rank": null,
-          "expert_pts": null,
-          "score": 11.63,
-          "bye": false,
-          "opponent": "@ LAR",
-          "kickoff_utc": "2026-12-20T21:25:00+00:00",
-          "implied_total": 23.5,
-          "locked": true,
-          "xfp": 15.27,
-          "usage_trend": -17.4,
-          "stat_pts": 15.51,
-          "matchup": 1.016,
-          "xfp_recent": [
-            [
-              13,
-              6.0
-            ],
-            [
-              12,
-              15.4
-            ],
-            [
-              11,
-              26.1
-            ],
-            [
-              10,
-              30.1
-            ]
-          ],
-          "stat_adj": 0.15,
-          "score_with_stats": 13.37,
-          "live": {
-            "pts": 11.5,
-            "final": true,
-            "left": 0.0
-          },
-          "weather": null,
-          "vegas": {
-            "implied": 23.5,
-            "total": 51.5,
-            "margin": -4.5,
-            "rank": 15,
-            "of": 32,
-            "tier": "mid",
-            "first_total": 51.5,
-            "first_implied": 24.0,
-            "first_seen": "2026-12-16T09:10+00:00",
-            "move_total": 0.0,
-            "move_implied": -0.5,
-            "flag": false
-          },
-          "practice": null,
-          "dvp": null
-        },
-        "empty": false,
-        "locked": true,
-        "flag": null
-      },
-      {
-        "slot": "WR",
-        "player": {
-          "player_id": "11620",
-          "name": "Rome Odunze",
-          "position": "WR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "team": "CHI",
-          "age": 24,
-          "years_exp": 2,
-          "injury_status": null,
-          "status": "Active",
-          "proj_pts": 11.64,
-          "proj_pts_sleeper_half": 11.62,
-          "consensus_rank": null,
-          "expert_pts": null,
-          "score": 11.64,
-          "bye": false,
-          "opponent": "@ BUF",
-          "kickoff_utc": "2026-12-20T01:20:00+00:00",
-          "implied_total": 26.8,
-          "locked": true,
-          "xfp": 11.33,
-          "usage_trend": -2.2,
-          "stat_pts": 12.34,
-          "matchup": 1.089,
-          "xfp_recent": [
-            [
-              14,
-              8.9
-            ],
-            [
-              13,
-              11.4
-            ],
-            [
-              12,
-              18.6
-            ],
-            [
-              11,
-              6.2
-            ]
-          ],
-          "stat_adj": 0.06,
-          "score_with_stats": 12.34,
-          "live": {
-            "pts": 12.7,
-            "final": true,
-            "left": 0.0
-          },
-          "weather": null,
-          "vegas": {
-            "implied": 26.8,
-            "total": 56.5,
-            "margin": -3.0,
-            "rank": 6,
-            "of": 32,
-            "tier": "good",
-            "first_total": 56.5,
-            "first_implied": 26.8,
-            "first_seen": "2026-12-16T09:10+00:00",
-            "move_total": 0.0,
-            "move_implied": 0.0,
-            "flag": false
-          },
-          "practice": null,
-          "dvp": {
-            "opp": "BUF",
-            "rank": 21,
-            "of": 32,
-            "ppg": 27.5,
-            "avg": 26.3,
-            "tier": "good",
-            "pos": "WR"
-          }
-        },
-        "empty": false,
-        "locked": true,
-        "flag": null
-      },
-      {
-        "slot": "TE",
-        "player": {
-          "player_id": "12518",
-          "name": "Tyler Warren",
-          "position": "TE",
-          "fantasy_positions": [
-            "TE"
-          ],
-          "team": "IND",
-          "age": 24,
-          "years_exp": 1,
-          "injury_status": "Questionable",
-          "status": "Active",
-          "proj_pts": 8.95,
-          "proj_pts_sleeper_half": 8.94,
-          "consensus_rank": null,
-          "expert_pts": null,
-          "score": 8.95,
-          "bye": false,
-          "opponent": "@ TEN",
-          "kickoff_utc": "2026-12-20T18:00:00+00:00",
-          "implied_total": 23.0,
-          "locked": true,
-          "xfp": 8.71,
-          "usage_trend": 6.0,
-          "stat_pts": 8.75,
-          "matchup": 1.005,
-          "xfp_recent": [
-            [
-              14,
-              9.7
-            ],
-            [
-              12,
-              11.1
-            ],
-            [
-              11,
-              5.9
-            ],
-            [
-              10,
-              3.0
-            ]
-          ],
-          "stat_adj": -0.022,
-          "score_with_stats": 8.75,
-          "live": {
-            "pts": 8.5,
-            "final": true,
-            "left": 0.0
-          },
-          "weather": null,
-          "vegas": {
-            "implied": 23.0,
-            "total": 47.5,
-            "margin": -1.5,
-            "rank": 17,
-            "of": 32,
-            "tier": "mid",
-            "first_total": 47.5,
-            "first_implied": 23.0,
-            "first_seen": "2026-12-16T09:10+00:00",
-            "move_total": 0.0,
-            "move_implied": 0.0,
-            "flag": false
-          },
-          "practice": null,
-          "dvp": {
-            "opp": "TEN",
-            "rank": 12,
-            "of": 32,
-            "ppg": 9.6,
-            "avg": 10.6,
-            "tier": "ok",
-            "pos": "TE"
-          }
-        },
-        "empty": false,
-        "locked": true,
-        "flag": null
-      },
-      {
-        "slot": "FLEX",
-        "player": {
-          "player_id": "7588",
-          "name": "Javonte Williams",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "DAL",
-          "age": 26,
-          "years_exp": 5,
-          "injury_status": null,
-          "status": "Active",
-          "proj_pts": 13.53,
-          "proj_pts_sleeper_half": 13.55,
-          "consensus_rank": null,
-          "expert_pts": null,
-          "score": 13.53,
-          "bye": false,
-          "opponent": "@ LAR",
-          "kickoff_utc": "2026-12-20T21:25:00+00:00",
-          "implied_total": 23.5,
-          "locked": true,
-          "xfp": 16.73,
-          "usage_trend": 3.3,
-          "stat_pts": 17.0,
-          "matchup": 1.016,
-          "xfp_recent": [
-            [
-              13,
-              10.0
-            ],
-            [
-              12,
-              25.8
-            ],
-            [
-              11,
-              20.6
-            ],
-            [
-              10,
-              8.6
-            ]
-          ],
-          "stat_adj": 0.15,
-          "score_with_stats": 15.56,
-          "live": {
-            "pts": 8.8,
-            "final": true,
-            "left": 0.0
-          },
-          "weather": null,
-          "vegas": {
-            "implied": 23.5,
-            "total": 51.5,
-            "margin": -4.5,
-            "rank": 15,
-            "of": 32,
-            "tier": "mid",
-            "first_total": 51.5,
-            "first_implied": 24.0,
-            "first_seen": "2026-12-16T09:10+00:00",
-            "move_total": 0.0,
-            "move_implied": -0.5,
-            "flag": false
-          },
-          "practice": null,
-          "dvp": null
-        },
-        "empty": false,
-        "locked": true,
+        "locked": false,
         "flag": null
       },
       {
         "slot": "SUPER_FLEX",
         "player": {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
+          "player_id": "9221",
+          "name": "Jahmyr Gibbs",
           "position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "team": "ARI",
-          "age": 26,
-          "years_exp": 4,
+          "team": "DET",
+          "age": 24,
+          "years_exp": 3,
           "injury_status": null,
           "status": "Active",
-          "proj_pts": 11.52,
-          "proj_pts_sleeper_half": 11.53,
-          "consensus_rank": null,
-          "expert_pts": null,
-          "score": 11.52,
+          "proj_pts": 24.78,
+          "proj_pts_sleeper_half": 24.75,
+          "consensus_rank": "RB1",
+          "expert_pts": 24.78,
+          "score": 24.78,
           "bye": false,
-          "opponent": "vs NYJ",
-          "kickoff_utc": "2026-12-20T21:05:00+00:00",
-          "implied_total": 19.5,
-          "locked": true,
-          "xfp": 10.73,
-          "usage_trend": 10.4,
-          "stat_pts": 9.97,
-          "matchup": 0.929,
+          "opponent": "vs NYG",
+          "kickoff_utc": "2026-12-29T01:15:00+00:00",
+          "implied_total": 28.0,
+          "locked": false,
+          "xfp": 18.2,
+          "usage_trend": -6.1,
+          "stat_pts": 20.29,
+          "matchup": 1.115,
           "xfp_recent": [
             [
+              15,
+              15.8
+            ],
+            [
               13,
-              15.5
+              17.0
             ],
             [
               12,
-              11.8
+              22.7
             ],
             [
               11,
-              3.1
-            ],
-            [
-              10,
-              3.4
+              22.3
             ]
           ],
-          "stat_adj": -0.135,
-          "score_with_stats": 9.96,
-          "live": {
-            "pts": 5.9,
-            "final": true,
-            "left": 0.0
-          },
+          "stat_adj": -0.15,
+          "score_with_stats": 21.06,
           "weather": null,
           "vegas": {
-            "implied": 19.5,
-            "total": 43.5,
-            "margin": -4.5,
-            "rank": 23,
+            "implied": 28.0,
+            "total": 50.5,
+            "margin": 5.5,
+            "rank": 3,
             "of": 32,
-            "tier": "bad",
-            "first_total": 43.5,
-            "first_implied": 19.5,
-            "first_seen": "2026-12-16T09:10+00:00",
+            "tier": "good",
+            "first_total": 50.5,
+            "first_implied": 28.0,
+            "first_seen": "2026-12-23T09:48+00:00",
             "move_total": 0.0,
             "move_implied": 0.0,
             "flag": false
           },
           "practice": null,
           "dvp": {
-            "opp": "NYJ",
-            "rank": 23,
+            "opp": "NYG",
+            "rank": 13,
             "of": 32,
-            "ppg": 20.8,
+            "ppg": 19.0,
             "avg": 20.0,
-            "tier": "good",
+            "tier": "ok",
             "pos": "RB"
           }
         },
         "empty": false,
-        "locked": true,
+        "locked": false,
         "flag": null
       }
     ],
-    "proj_total": 119.6
+    "proj_total": 122.4
   },
   "league_rosters": [
     {
@@ -4884,156 +5139,205 @@
     "schedule_loaded": true,
     "schedule_source": "live",
     "bye_teams": [],
-    "consensus_players": 0,
-    "consensus_scrape_date": null,
-    "blend_weight": 0.0,
-    "stats_players": 567,
-    "decision_cutoff_utc": "2026-12-20T18:00:00+00:00",
-    "weather_games": 0,
-    "weather_flagged": [],
-    "usage_pages": true,
-    "lines_flagged": [
+    "consensus_players": 338,
+    "consensus_scrape_date": "2026-12-23",
+    "blend_weight": 0.5,
+    "stats_players": 569,
+    "decision_cutoff_utc": "2026-12-27T18:00:00+00:00",
+    "weather_games": 12,
+    "weather_flagged": [
+      "ATL",
+      "CHI",
       "GB",
-      "MIA"
+      "HOU",
+      "PHI",
+      "TB"
     ],
+    "usage_pages": true,
+    "lines_flagged": [],
     "advanced_missing": [],
-    "practice_players": 286,
+    "practice_players": 109,
     "trades_page": true,
     "waivers_page": true,
-    "warnings": [
-      {
-        "source": "Expert rankings",
-        "detail": "expert consensus file is for a different week (not updated yet). Using Sleeper projections only."
-      }
-    ]
+    "warnings": []
   },
   "suggestion": {
-    "actionable": false,
-    "start": [],
-    "sit": [],
-    "slot_moves": [],
-    "current_total": 133.4,
-    "best_total": 133.4,
-    "gain": 0.0,
+    "actionable": true,
+    "start": [
+      {
+        "player_id": "7525",
+        "name": "DeVonta Smith",
+        "proj_pts": 12.1,
+        "value": 12.1,
+        "injury_status": null
+      }
+    ],
+    "sit": [
+      {
+        "player_id": "7569",
+        "name": "Nico Collins",
+        "proj_pts": 11.7,
+        "value": 11.7,
+        "injury_status": null
+      }
+    ],
+    "slot_moves": [
+      [
+        "RB",
+        "Tony Pollard"
+      ],
+      [
+        "FLEX",
+        "Jaylen Warren"
+      ]
+    ],
+    "current_total": 136.3,
+    "best_total": 136.6,
+    "gain": 0.3,
     "lineup": [
       {
         "slot": "QB",
-        "player_id": "4984",
-        "name": "Josh Allen",
-        "locked": true
+        "player_id": "6804",
+        "name": "Jordan Love",
+        "locked": false
       },
       {
         "slot": "RB",
-        "player_id": "9753",
-        "name": "Zach Charbonnet",
-        "locked": true
+        "player_id": "8228",
+        "name": "Jaylen Warren",
+        "locked": false
       },
       {
         "slot": "RB",
         "player_id": "5850",
         "name": "Josh Jacobs",
-        "locked": true
+        "locked": false
       },
       {
         "slot": "WR",
         "player_id": "6801",
         "name": "Tee Higgins",
-        "locked": true
+        "locked": false
       },
       {
         "slot": "WR",
-        "player_id": "7569",
-        "name": "Nico Collins",
-        "locked": true
+        "player_id": "7525",
+        "name": "DeVonta Smith",
+        "locked": false
       },
       {
         "slot": "WR",
         "player_id": "12501",
         "name": "Matthew Golden",
-        "locked": true
+        "locked": false
       },
       {
         "slot": "TE",
         "player_id": "1466",
         "name": "Travis Kelce",
-        "locked": true
+        "locked": false
       },
       {
         "slot": "FLEX",
         "player_id": "5967",
         "name": "Tony Pollard",
-        "locked": true
+        "locked": false
       },
       {
         "slot": "SUPER_FLEX",
-        "player_id": "6804",
-        "name": "Jordan Love",
-        "locked": true
+        "player_id": "4984",
+        "name": "Josh Allen",
+        "locked": false
       }
     ]
   },
   "stats_view": {
-    "actionable": false,
-    "start": [],
-    "sit": [],
-    "slot_moves": [],
-    "current_total": 128.9,
-    "best_total": 128.9,
-    "gain": 0.0,
+    "actionable": true,
+    "start": [
+      {
+        "player_id": "7525",
+        "name": "DeVonta Smith",
+        "proj_pts": 10.2,
+        "value": 10.2,
+        "injury_status": null
+      }
+    ],
+    "sit": [
+      {
+        "player_id": "7569",
+        "name": "Nico Collins",
+        "proj_pts": 10.0,
+        "value": 10.0,
+        "injury_status": null
+      }
+    ],
+    "slot_moves": [
+      [
+        "RB",
+        "Tony Pollard"
+      ],
+      [
+        "FLEX",
+        "Jaylen Warren"
+      ]
+    ],
+    "current_total": 136.4,
+    "best_total": 136.7,
+    "gain": 0.3,
     "lineup": [
       {
         "slot": "QB",
-        "player_id": "4984",
-        "name": "Josh Allen",
-        "locked": true
+        "player_id": "6804",
+        "name": "Jordan Love",
+        "locked": false
       },
       {
         "slot": "RB",
-        "player_id": "9753",
-        "name": "Zach Charbonnet",
-        "locked": true
+        "player_id": "8228",
+        "name": "Jaylen Warren",
+        "locked": false
       },
       {
         "slot": "RB",
         "player_id": "5850",
         "name": "Josh Jacobs",
-        "locked": true
+        "locked": false
       },
       {
         "slot": "WR",
         "player_id": "6801",
         "name": "Tee Higgins",
-        "locked": true
+        "locked": false
       },
       {
         "slot": "WR",
-        "player_id": "7569",
-        "name": "Nico Collins",
-        "locked": true
+        "player_id": "7525",
+        "name": "DeVonta Smith",
+        "locked": false
       },
       {
         "slot": "WR",
         "player_id": "12501",
         "name": "Matthew Golden",
-        "locked": true
+        "locked": false
       },
       {
         "slot": "TE",
         "player_id": "1466",
         "name": "Travis Kelce",
-        "locked": true
+        "locked": false
       },
       {
         "slot": "FLEX",
         "player_id": "5967",
         "name": "Tony Pollard",
-        "locked": true
+        "locked": false
       },
       {
         "slot": "SUPER_FLEX",
-        "player_id": "6804",
-        "name": "Jordan Love",
-        "locked": true
+        "player_id": "4984",
+        "name": "Josh Allen",
+        "locked": false
       }
     ]
   },
@@ -5168,7 +5472,17 @@
       "stats": 174.92,
       "best": 186.12,
       "graded": "each kickoff"
+    },
+    {
+      "week": 15,
+      "source": "live",
+      "you": 141.74,
+      "app": 141.74,
+      "sleeper": 141.74,
+      "stats": 141.74,
+      "best": 167.44,
+      "graded": "each kickoff"
     }
   ],
-  "generated_at": "2026-12-23T00:20:35+00:00"
+  "generated_at": "2026-12-23T09:48:51+00:00"
 }

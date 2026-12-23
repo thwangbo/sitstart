@@ -1,8 +1,8 @@
 {
-  "week": 15,
-  "round": 1,
+  "week": 16,
+  "round": 2,
   "rounds": 3,
-  "round_name": "Quarterfinal",
+  "round_name": "Semifinal",
   "my_seed": 3,
   "bracket": [
     {
@@ -25,7 +25,7 @@
             "name": "Brock & Roll",
             "seed": 5
           },
-          "w": null,
+          "w": 6,
           "mine": false
         },
         {
@@ -41,7 +41,7 @@
             "name": "Welcome Home Josh",
             "seed": 3
           },
-          "w": null,
+          "w": 8,
           "mine": true
         }
       ]
@@ -62,9 +62,9 @@
             "seed": 1
           },
           "t2": {
-            "roster_id": null,
-            "name": "Winner of vipkraken (4) vs Brock & Roll (5)",
-            "seed": null
+            "roster_id": 6,
+            "name": "vipkraken",
+            "seed": 4
           },
           "w": null,
           "mine": false
@@ -78,25 +78,25 @@
             "seed": 2
           },
           "t2": {
-            "roster_id": null,
-            "name": "Winner of KPop Travis Hunter (6) vs Welcome Home Josh (3)",
-            "seed": null
+            "roster_id": 8,
+            "name": "Welcome Home Josh",
+            "seed": 3
           },
           "w": null,
-          "mine": false
+          "mine": true
         },
         {
           "m": 5,
           "p": 5,
           "t1": {
-            "roster_id": null,
-            "name": "Loser of vipkraken (4) vs Brock & Roll (5)",
-            "seed": null
+            "roster_id": 7,
+            "name": "Brock & Roll",
+            "seed": 5
           },
           "t2": {
-            "roster_id": null,
-            "name": "Loser of KPop Travis Hunter (6) vs Welcome Home Josh (3)",
-            "seed": null
+            "roster_id": 10,
+            "name": "KPop Travis Hunter",
+            "seed": 6
           },
           "w": null,
           "mine": false
@@ -115,12 +115,12 @@
           "p": 1,
           "t1": {
             "roster_id": null,
-            "name": "Semifinal winner",
+            "name": "Winner of simonyangpp (1) vs vipkraken (4)",
             "seed": null
           },
           "t2": {
             "roster_id": null,
-            "name": "Semifinal winner",
+            "name": "Winner of jaywah (2) vs Welcome Home Josh (3)",
             "seed": null
           },
           "w": null,
@@ -131,12 +131,12 @@
           "p": 3,
           "t1": {
             "roster_id": null,
-            "name": "Semifinal loser",
+            "name": "Loser of simonyangpp (1) vs vipkraken (4)",
             "seed": null
           },
           "t2": {
             "roster_id": null,
-            "name": "Semifinal loser",
+            "name": "Loser of jaywah (2) vs Welcome Home Josh (3)",
             "seed": null
           },
           "w": null,
@@ -148,28 +148,28 @@
   "status": "playing",
   "placement": null,
   "opponent": {
-    "roster_id": 10,
-    "name": "KPop Travis Hunter",
-    "seed": 6
+    "roster_id": 11,
+    "name": "jaywah",
+    "seed": 2
   },
   "decided": false,
   "won": false,
   "if_win": {
-    "round_name": "Semifinal",
+    "round_name": "Championship",
     "weeks": [
-      16
+      17
     ],
     "opponent": {
-      "roster_id": 11,
-      "name": "jaywah",
-      "seed": 2
+      "roster_id": null,
+      "name": "Winner of simonyangpp (1) vs vipkraken (4)",
+      "seed": null
     }
   },
   "if_lose": {
-    "round_name": "5th-place game",
+    "round_name": "3rd-place game",
     "weeks": [
-      16
+      17
     ]
   },
-  "generated_at": "2026-12-23T00:20:35+00:00"
+  "generated_at": "2026-12-23T09:48:51+00:00"
 }
