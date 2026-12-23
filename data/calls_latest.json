@@ -1,0 +1,842 @@
+{
+ "season": "2026",
+ "week": 16,
+ "generated_at": "2026-12-23T21:42:55+00:00",
+ "groups": [
+  {
+   "spots": [
+    4,
+    7
+   ],
+   "ids": [
+    "7525",
+    "8228",
+    "7569",
+    "13670",
+    "12534"
+   ],
+   "best": [
+    [
+     4,
+     "7525"
+    ],
+    [
+     7,
+     "8228"
+    ]
+   ],
+   "gain": 0.52,
+   "upside": "7525",
+   "calm": "8228",
+   "locks": [
+    [
+     "2026-12-25T01:15:00+00:00",
+     [
+      "7525",
+      "7569"
+     ]
+    ],
+    [
+     "2026-12-25T18:00:00+00:00",
+     [
+      "12534"
+     ]
+    ],
+    [
+     "2026-12-27T18:00:00+00:00",
+     [
+      "8228",
+      "13670"
+     ]
+    ]
+   ]
+  },
+  {
+   "spots": [
+    6
+   ],
+   "ids": [
+    "1466",
+    "10859"
+   ],
+   "best": [
+    [
+     6,
+     "1466"
+    ]
+   ],
+   "gain": 0.0,
+   "upside": "1466",
+   "calm": "1466",
+   "locks": [
+    [
+     "2026-12-27T21:25:00+00:00",
+     [
+      "1466"
+     ]
+    ],
+    [
+     "2026-12-29T01:15:00+00:00",
+     [
+      "10859"
+     ]
+    ]
+   ]
+  }
+ ],
+ "players": {
+  "5967": {
+   "score": 16.74,
+   "dud": 8,
+   "big": 53,
+   "news": [],
+   "for": [
+    {
+     "key": "role",
+     "text": "Lead back: 78% of carries the last 4 games"
+    },
+    {
+     "key": "matchup",
+     "text": "LV allows the 8th-most points to RBs"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [],
+   "spot": 1,
+   "win": 0.6564405562424412
+  },
+  "5850": {
+   "score": 14.03,
+   "dud": 16,
+   "big": 37,
+   "news": [],
+   "for": [],
+   "against": [
+    {
+     "key": "health",
+     "text": "Finger injury, questionable, limited in practice"
+    },
+    {
+     "key": "weather",
+     "text": "Windy: 14 mph, gusts to 33"
+    }
+   ],
+   "spot": 2,
+   "win": 0.6564405562424412
+  },
+  "6801": {
+   "score": 14.64,
+   "dud": 14,
+   "big": 41,
+   "news": [],
+   "for": [
+    {
+     "key": "vegas",
+     "text": "CIN projected for 30.2 points, most this week"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Saturday"
+    }
+   ],
+   "against": [],
+   "spot": 3,
+   "win": 0.6564405562424412
+  },
+  "7569": {
+   "score": 11.72,
+   "dud": 26,
+   "big": 25,
+   "news": [],
+   "for": [
+    {
+     "key": "role",
+     "text": "On the field for 82% of snaps or more the last 4 games"
+    },
+    {
+     "key": "matchup",
+     "text": "PHI allows the 2nd-most points to WRs"
+    }
+   ],
+   "against": [
+    {
+     "key": "vegas",
+     "text": "HOU projected for 21.2 points, 10th fewest this week"
+    },
+    {
+     "key": "weather",
+     "text": "Rain likely: 0.1 in during the game"
+    }
+   ],
+   "spot": 4,
+   "win": 0.6613175469300612
+  },
+  "12501": {
+   "score": 15.04,
+   "dud": 13,
+   "big": 43,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Friday"
+    }
+   ],
+   "against": [
+    {
+     "key": "weather",
+     "text": "Windy: 14 mph, gusts to 33"
+    }
+   ],
+   "spot": 5,
+   "win": 0.6564405562424412
+  },
+  "1466": {
+   "score": 9.68,
+   "dud": 37,
+   "big": 17,
+   "news": [],
+   "for": [
+    {
+     "key": "role",
+     "text": "26% of targets the last 4 games"
+    }
+   ],
+   "against": [],
+   "spot": 6,
+   "win": 0.6564405562424412
+  },
+  "8228": {
+   "score": 11.77,
+   "dud": 25,
+   "big": 26,
+   "news": [
+    {
+     "dir": "down",
+     "key": "role",
+     "text": "Warren still played more than Dowdle last week, but the split has been narrowing.",
+     "source": "4for4",
+     "url": "https://www.4for4.com/2026/w16/fantasy-football-week-16-start-em-sit-em-every-game-previewed-hoopes-there-it",
+     "ts": "2026-12-23T16:45:00+00:00"
+    }
+   ],
+   "for": [
+    {
+     "key": "matchup",
+     "text": "CAR allows the 3rd-most points to RBs"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "role",
+     "text": "Losing work: 38% of carries last game, down from 64%"
+    },
+    {
+     "key": "vegas",
+     "text": "PIT projected for 19.8 points, 8th fewest this week"
+    }
+   ],
+   "spot": 7,
+   "win": 0.6618348051340078
+  },
+  "13324": {
+   "score": 2.53,
+   "dud": 79,
+   "big": 4,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [],
+   "spot": null,
+   "win": 0.5562314580091423
+  },
+  "9753": {
+   "score": 6.25,
+   "dud": 59,
+   "big": 8,
+   "news": [],
+   "for": [],
+   "against": [
+    {
+     "key": "role",
+     "text": "Losing work: snaps fell from 69% to 48%"
+    },
+    {
+     "key": "health",
+     "text": "Concussion injury, questionable, didn't practice"
+    },
+    {
+     "key": "split",
+     "text": "Sources split: experts 1.7, Sleeper 10.8"
+    }
+   ],
+   "spot": null,
+   "win": 0.597406130570735
+  },
+  "5045": {
+   "score": 4.04,
+   "dud": 72,
+   "big": 5,
+   "news": [],
+   "for": [
+    {
+     "key": "vegas",
+     "text": "DEN projected for 24.8 points, 9th most this week"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Friday"
+    }
+   ],
+   "against": [],
+   "spot": null,
+   "win": 0.5730445015111406
+  },
+  "11625": {
+   "score": 7.3,
+   "dud": 52,
+   "big": 11,
+   "news": [],
+   "for": [
+    {
+     "key": "matchup",
+     "text": "NE allows the 7th-most points to WRs"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "role",
+     "text": "Losing work: snaps fell from 84% to 54%"
+    },
+    {
+     "key": "vegas",
+     "text": "NYJ projected for 21.5 points, 11th fewest this week"
+    }
+   ],
+   "spot": null,
+   "win": 0.6088555067697704
+  },
+  "8150": {
+   "score": 7.88,
+   "dud": 49,
+   "big": 12,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Friday"
+    }
+   ],
+   "against": [
+    {
+     "key": "role",
+     "text": "Losing work: snaps fell from 71% to 42%"
+    },
+    {
+     "key": "vegas",
+     "text": "LAR projected for 18.5 points, 4th fewest this week"
+    },
+    {
+     "key": "matchup",
+     "text": "SEA allows the 3rd-fewest points to RBs"
+    }
+   ],
+   "spot": null,
+   "win": 0.6151403972088317
+  },
+  "9225": {
+   "score": 7.67,
+   "dud": 50,
+   "big": 11,
+   "news": [],
+   "for": [],
+   "against": [
+    {
+     "key": "vegas",
+     "text": "PHI projected for 14.2 points, fewest this week"
+    },
+    {
+     "key": "weather",
+     "text": "Rain likely: 0.1 in during the game"
+    }
+   ],
+   "spot": null,
+   "win": 0.6128682296995949
+  },
+  "12534": {
+   "score": 8.88,
+   "dud": 42,
+   "big": 15,
+   "news": [
+    {
+     "dir": "down",
+     "key": "role",
+     "text": "Swift had a clear lead in snaps and routes last week, though each back had nine carries.",
+     "source": "4for4",
+     "url": "https://www.4for4.com/2026/w16/fantasy-football-week-16-start-em-sit-em-every-game-previewed-hoopes-there-it",
+     "ts": "2026-12-23T16:45:00+00:00"
+    },
+    {
+     "dir": "up",
+     "text": "Three Green Bay defensive tackles and linebacker Edgerrin Cooper are out.",
+     "short": "GB is missing three defensive tackles and a linebacker",
+     "source": "Fantasy Life",
+     "url": "https://www.fantasylife.com/articles/fantasy/week-16-fantasy-football-rankings-upgrades-downgrades",
+     "ts": "2026-12-23T09:40:00+00:00"
+    }
+   ],
+   "for": [
+    {
+     "key": "vegas",
+     "text": "CHI projected for 26.0 points, 6th most this week"
+    },
+    {
+     "key": "matchup",
+     "text": "GB allows the 7th-most points to RBs"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Friday"
+    }
+   ],
+   "against": [
+    {
+     "key": "role",
+     "text": "Losing work: snaps fell from 82% to 38%"
+    },
+    {
+     "key": "weather",
+     "text": "Windy: 14 mph, gusts to 33"
+    },
+    {
+     "key": "split",
+     "text": "Sources split: experts 10.1, Sleeper 7.7"
+    }
+   ],
+   "spot": null,
+   "win": 0.6314643809050304
+  },
+  "13405": {
+   "score": 3.27,
+   "dud": 76,
+   "big": 4,
+   "news": [],
+   "for": [
+    {
+     "key": "snaps",
+     "text": "Playing more: 44% of snaps last game"
+    },
+    {
+     "key": "matchup",
+     "text": "LAC allows the 4th-most points to RBs"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "vegas",
+     "text": "MIA projected for 18.5 points, 3rd fewest this week"
+    }
+   ],
+   "spot": null,
+   "win": 0.5644855547004023
+  },
+  "13394": {
+   "score": 5.28,
+   "dud": 65,
+   "big": 7,
+   "news": [],
+   "for": [
+    {
+     "key": "vegas",
+     "text": "JAX projected for 29.0 points, 2nd most this week"
+    },
+    {
+     "key": "matchup",
+     "text": "DAL allows the 3rd-most points to WRs"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "role",
+     "text": "Losing work: snaps fell from 92% to 38%"
+    }
+   ],
+   "spot": null,
+   "win": 0.5867540804663898
+  },
+  "7090": {
+   "score": 1.26,
+   "dud": 84,
+   "big": 3,
+   "news": [],
+   "for": [
+    {
+     "key": "matchup",
+     "text": "DET allows the 6th-most points to WRs"
+    }
+   ],
+   "against": [
+    {
+     "key": "health",
+     "text": "Injury, questionable"
+    }
+   ],
+   "spot": null,
+   "win": 0.5420105966207157
+  },
+  "7525": {
+   "score": 12.24,
+   "dud": 23,
+   "big": 28,
+   "news": [
+    {
+     "dir": "info",
+     "text": "Tight end Dallas Goedert and receiver Darius Cooper may be out, which could mean more targets for Smith.",
+     "source": "Fantasy Life",
+     "url": "https://www.fantasylife.com/articles/fantasy/week-16-fantasy-football-rankings-upgrades-downgrades",
+     "ts": "2026-12-23T09:40:00+00:00"
+    },
+    {
+     "dir": "down",
+     "key": "qb",
+     "text": "Milton has a high-ankle sprain, so Philadelphia is expected to turn to McKee, who lost all three of his starts this season.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-week-16-injury-045401667.html",
+     "ts": "2026-12-22T05:00:00+00:00"
+    }
+   ],
+   "for": [
+    {
+     "key": "role",
+     "text": "30% of targets the last 4 games"
+    },
+    {
+     "key": "snaps",
+     "text": "Playing more: 95% of snaps last game"
+    }
+   ],
+   "against": [
+    {
+     "key": "qb",
+     "text": "New quarterback: McKee expected, Milton on IR"
+    },
+    {
+     "key": "vegas",
+     "text": "PHI projected for 14.2 points, fewest this week"
+    },
+    {
+     "key": "health",
+     "text": "Glute injury, full practice"
+    },
+    {
+     "key": "weather",
+     "text": "Rain likely: 0.1 in during the game"
+    }
+   ],
+   "spot": null,
+   "win": 0.6618348051340078
+  },
+  "11655": {
+   "score": 7.33,
+   "dud": 52,
+   "big": 11,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Monday"
+    }
+   ],
+   "against": [],
+   "spot": null,
+   "win": 0.609181301067806
+  },
+  "5022": {
+   "score": 4.9,
+   "dud": 67,
+   "big": 6,
+   "news": [],
+   "for": [],
+   "against": [
+    {
+     "key": "role",
+     "text": "Losing work: snaps fell from 89% to 15%"
+    },
+    {
+     "key": "qb",
+     "text": "New quarterback: McKee expected, Milton on IR"
+    },
+    {
+     "key": "vegas",
+     "text": "PHI projected for 14.2 points, fewest this week"
+    },
+    {
+     "key": "matchup",
+     "text": "HOU allows the 6th-fewest points to TEs"
+    },
+    {
+     "key": "health",
+     "text": "Shoulder injury, full practice"
+    },
+    {
+     "key": "weather",
+     "text": "Rain likely: 0.1 in during the game"
+    }
+   ],
+   "spot": null,
+   "win": 0.5825631730773336
+  },
+  "13670": {
+   "score": 10.42,
+   "dud": 33,
+   "big": 20,
+   "news": [
+    {
+     "dir": "down",
+     "key": "qb",
+     "text": "Slovis (abdomen) is ruled out, so rookie Carson Beck starts against New Orleans.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-week-16-injury-045401667.html",
+     "ts": "2026-12-22T05:00:00+00:00"
+    }
+   ],
+   "for": [
+    {
+     "key": "role",
+     "text": "28% of targets the last 4 games"
+    },
+    {
+     "key": "snaps",
+     "text": "Playing more: 80% of snaps last game"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "qb",
+     "text": "New quarterback: Beck expected for Slovis"
+    },
+    {
+     "key": "vegas",
+     "text": "ARI projected for 19.2 points, 7th fewest this week"
+    }
+   ],
+   "spot": null,
+   "win": 0.6477645088932088
+  },
+  "4066": {
+   "score": 4.22,
+   "dud": 71,
+   "big": 5,
+   "news": [],
+   "for": [
+    {
+     "key": "vegas",
+     "text": "DEN projected for 24.8 points, 9th most this week"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Friday"
+    }
+   ],
+   "against": [],
+   "spot": null,
+   "win": 0.5750404988809817
+  },
+  "11630": {
+   "score": 3.17,
+   "dud": 77,
+   "big": 4,
+   "news": [],
+   "for": [
+    {
+     "key": "snaps",
+     "text": "Playing more: 36% of snaps last game"
+    },
+    {
+     "key": "matchup",
+     "text": "CAR allows the 5th-most points to WRs"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "qb",
+     "text": "New quarterback: Howard expected, Rudolph out"
+    },
+    {
+     "key": "vegas",
+     "text": "PIT projected for 19.8 points, 8th fewest this week"
+    }
+   ],
+   "spot": null,
+   "win": 0.5633716946863927
+  },
+  "5872": {
+   "score": 5.51,
+   "dud": 64,
+   "big": 7,
+   "news": [],
+   "for": [],
+   "against": [
+    {
+     "key": "matchup",
+     "text": "KC allows the fewest points to WRs"
+    },
+    {
+     "key": "health",
+     "text": "Injury, questionable"
+    }
+   ],
+   "spot": null,
+   "win": 0.589285920677463
+  },
+  "10859": {
+   "score": 8.7,
+   "dud": 43,
+   "big": 14,
+   "news": [],
+   "for": [
+    {
+     "key": "role",
+     "text": "On the field for 82% of snaps or more the last 4 games"
+    },
+    {
+     "key": "vegas",
+     "text": "DET projected for 28.0 points, 3rd most this week"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Monday"
+    }
+   ],
+   "against": [],
+   "spot": null,
+   "win": 0.6461881498064084
+  },
+  "13270": {
+   "score": 1.58,
+   "dud": 83,
+   "big": 3,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Friday"
+    }
+   ],
+   "against": [
+    {
+     "key": "vegas",
+     "text": "LAR projected for 18.5 points, 4th fewest this week"
+    },
+    {
+     "key": "matchup",
+     "text": "SEA allows the 2nd-fewest points to WRs"
+    }
+   ],
+   "spot": null,
+   "win": 0.545599608189041
+  },
+  "8136": {
+   "score": 3.62,
+   "dud": 74,
+   "big": 5,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Saturday"
+    }
+   ],
+   "against": [
+    {
+     "key": "role",
+     "text": "Losing work: 0% of carries last game, down from 20%"
+    },
+    {
+     "key": "vegas",
+     "text": "WAS projected for 17.8 points, 2nd fewest this week"
+    },
+    {
+     "key": "matchup",
+     "text": "MIN allows the 6th-fewest points to RBs"
+    }
+   ],
+   "spot": null,
+   "win": 0.5683799808836478
+  },
+  "8119": {
+   "score": 6.58,
+   "dud": 57,
+   "big": 9,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "vegas",
+     "text": "ATL projected for 19.8 points, 9th fewest this week"
+    }
+   ],
+   "spot": null,
+   "win": 0.6010140238230065
+  }
+ },
+ "qbs": {
+  "ARI": {
+   "new": "Carson Beck",
+   "old": "Kedon Slovis",
+   "why": "Questionable"
+  },
+  "PIT": {
+   "new": "Will Howard",
+   "old": "Mason Rudolph",
+   "why": "Out"
+  },
+  "MIA": {
+   "new": "Malik Willis",
+   "old": "Kyle McCord",
+   "why": null
+  },
+  "PHI": {
+   "new": "Tanner McKee",
+   "old": "Joe Milton",
+   "why": "IR"
+  }
+ },
+ "news_checked": "2026-12-23T21:30:00+00:00"
+}
