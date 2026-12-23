@@ -186,6 +186,21 @@ def run_bracket(client, snap, args):
     return rep
 
 
+def add_weather(snap, schedule, saved_path):
+    """Put this week's forecast on every player card, and warn if any outdoor game has none."""
+    from .weather import game_flags
+    wx = game_flags(schedule.games, saved_path=saved_path)
+    for c in ([r["player"] for r in snap.lineup if r["player"]] + snap.bench + snap.taxi + snap.reserve
+              + [r["player"] for r in (snap.opponent or {}).get("lineup", []) if r.get("player")]):
+        c["weather"] = wx.get(c.get("team"))
+    missing = sorted({w["stadium"] for w in wx.values() if w.get("missing")})
+    snap.data_status["weather_games"] = len({w["stadium"] for w in wx.values() if w.get("detail")})
+    snap.data_status["weather_flagged"] = sorted({t for t, w in wx.items() if w.get("flags")})
+    snap.data_status["weather_sources"] = sorted({w["source"] for w in wx.values() if w.get("source")})
+    if missing:
+        warn("Weather", f"no forecast for {', '.join(missing)}")
+
+
 def run_next_week(client, snap, args, bracket, ids_text, stats_source):
     """Next week's lineup once this week's matchup is decided. Returns (snapshot, plan, consensus) or
     (None, None, None). Never fails the run."""
@@ -212,6 +227,10 @@ def run_next_week(client, snap, args, bracket, ids_text, stats_source):
             allowed = points_allowed(stats_source[0], nxt.league.get("scoring_settings") or {}, p["week"])
             for c in cards:
                 c["dvp"] = None if c.get("bye") else matchup_rank(c, allowed)
+        try:
+            add_weather(nxt, sched, Path(args.out) / "weather_next.json")
+        except Exception as e:
+            warn("Weather", f"next week's weather not updated ({e})")
         nxt.data_status["plan"] = p
         out.write_text(json.dumps(nxt.to_dict(), indent=1), encoding="utf-8")
         opp = (nxt.opponent or {}).get("team_name") or "opponent not set yet"
@@ -336,14 +355,7 @@ def main(argv=None) -> int:
     if schedule is not None:
         snap.data_status["decision_cutoff_utc"] = schedule.main_slate_utc()
         try:
-            from .weather import game_flags
-            wx = game_flags(schedule.games)
-            cards = ([r["player"] for r in snap.lineup if r["player"]] + snap.bench + snap.taxi + snap.reserve
-                     + [r["player"] for r in (snap.opponent or {}).get("lineup", []) if r.get("player")])
-            for c in cards:
-                c["weather"] = wx.get(c.get("team"))
-            snap.data_status["weather_games"] = len({w["stadium"] for w in wx.values() if w.get("stadium")})
-            snap.data_status["weather_flagged"] = sorted({t for t, w in wx.items() if w.get("flags")})
+            add_weather(snap, schedule, Path(args.out) / "weather_latest.json")
         except Exception as e:
             warn('Weather', f"weather flags not updated ({e})")
     usage = {}

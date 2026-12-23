@@ -303,21 +303,33 @@ def _practice_note(snap: dict) -> str:
 
 
 def _weather_note(snap: dict) -> str:
-    """One line per flagged game that involves your players or your opponent's starters."""
-    games = {}
+    """One line per flagged game that involves your players or your opponent's starters. With no flags, one quiet
+    line, so clear weather never looks the same as a forecast that didn't load."""
+    games, checked, missing = {}, {}, set()
     mine = [r["player"] for r in snap["lineup"] if r.get("player")] + list(snap.get("bench") or [])
     theirs = [r["player"] for r in (snap.get("opponent") or {}).get("lineup", []) if r.get("player")]
     for who, cards in (("you", mine), ("opp", theirs)):
         for c in cards:
             wx = c.get("weather") or {}
+            if wx.get("missing"):
+                missing.add(wx["stadium"])
+            elif wx.get("detail"):
+                checked[wx["stadium"]] = wx.get("as_of")
             if not wx.get("flags"):
                 continue
             key = wx.get("stadium") or c.get("team")
             g = games.setdefault(key, {"wx": wx, "game": " ".join(x for x in (c.get("team"), c.get("opponent")) if x),
                                        "you": [], "opp": []})
             g[who].append(c["name"])
-    if not games:
+    if not games and not checked and not missing:
         return ""
+    gap = f'No forecast for {escape(", ".join(sorted(missing)))}. ' if missing else ""
+    if not games:
+        text = (f'Clear for the {len(checked)} outdoor game{"s" if len(checked) != 1 else ""} your matchup is in.'
+                if checked else "")
+        when = f'forecast {pt(min(checked.values()), "%a %-I:%M %p")}' if checked else "didn't load"
+        return (f'<div class="card"><div class="row"><span class="label">Weather</span><span class="sub small">{when}</span></div>'
+                f'<div class="sub" style="margin-top:6px">{gap}{text}</div></div>')
     lines = []
     for g in games.values():
         wx = g["wx"]
@@ -331,11 +343,12 @@ def _weather_note(snap: dict) -> str:
                      f'<b>{escape(", ".join(wx["flags"]))} <span class="sub">· {escape(g["game"])}</span></b>'
                      f'<span class="body small">{escape(wx.get("detail") or "")} · {escape(wx.get("stadium") or "")}.{roof}</span>'
                      f'<span class="sub small">{"; ".join(who)}</span></span></div>')
-    as_of = pt(next(iter(games.values()))["wx"].get("as_of"), "%a %-I:%M %p")
+    as_of = pt(min(g["wx"].get("as_of") or "" for g in games.values()), "%a %-I:%M %p")
+    sources = " and ".join(sorted({g["wx"].get("source") or "Open-Meteo" for g in games.values()}))
     return ('<div class="card"><div class="row"><span class="label">Weather</span>'
             f'<span class="sub small">forecast {as_of}</span></div><div class="wxs">{"".join(lines)}'
-            '</div><p class="foot" style="margin:6px 0 0">Context only: Vegas totals already reflect most weather, so Score '
-            'isn\'t changed. Kickoff plus 3 hours at the stadium (Open-Meteo). Outline = flag, filled = strong.</p></div>')
+            f'</div><p class="foot" style="margin:6px 0 0">{gap}Context only: Vegas totals already reflect most weather, so Score '
+            f'isn\'t changed. Kickoff plus 3 hours at the stadium ({sources}). Outline = flag, filled = strong.</p></div>')
 
 
 def _report_card(grades: list[dict]) -> str:
@@ -518,7 +531,7 @@ DATA_IMPACT = {
     "Player IDs": "Score uses Sleeper projections only; usage stats off",
     "Usage stats": "player pages and roster trends not updated",
     "Practice reports": "no practice tags this run",
-    "Weather": "no weather flags this run",
+    "Weather": "some or all forecasts missing, so weather flags may be incomplete",
     "Vegas lines": "no Vegas numbers this run",
     "Matchup ranks": "no matchup ranks this run",
     "Snap counts": "no snap share this run",

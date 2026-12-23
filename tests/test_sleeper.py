@@ -8,7 +8,7 @@ import tempfile
 import unittest
 import io
 from unittest import mock
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from sitstart.projections import normalize, score_stats
@@ -1351,6 +1351,55 @@ class WeatherFlagTests(unittest.TestCase):
         self.assertTrue(wx["XXX"]["unknown"])
         self.assertEqual(len(calls), 1)
 
+    GAME = {"BUF": {"game_id": "g1", "kickoff_utc": "2026-12-06T18:00:00+00:00", "stadium_id": "BOS00", "roof": "outdoors"},
+            "MIA": {"game_id": "g2", "kickoff_utc": "2026-12-06T18:00:00+00:00", "stadium_id": "MIA00", "roof": "outdoors"},
+            "LV": {"game_id": "g3", "kickoff_utc": "2026-12-06T21:05:00+00:00", "stadium_id": "NEW99", "roof": "dome"}}
+
+    @staticmethod
+    def nws(url):
+        if "open-meteo" in url:
+            raise OSError("HTTP Error 429: Too Many Requests")
+        if "/points/" in url:
+            return {"properties": {"forecastGridData": "https://api.weather.gov/gridpoints/BOX/1,1"}}
+        v = lambda val, t="2026-12-06T12:00:00+00:00/PT12H": {"values": [{"validTime": t, "value": val}]}
+        return {"properties": {"windSpeed": v(27.4), "windGust": v(50.0), "temperature": v(1.0),
+                               "quantitativePrecipitation": v(30.48), "snowfallAmount": v(0),
+                               "probabilityOfPrecipitation": v(90, "2026-12-06T12:00:00+00:00/P1D")}}
+
+    def test_one_request_covers_every_stadium(self):
+        from sitstart.weather import game_flags
+        urls = []
+        def fetch(url):
+            urls.append(url)
+            return [{"hourly": self.hourly(22, 35)}, {"hourly": self.hourly(5, 8)}]
+        wx = game_flags(self.GAME, datetime(2026, 12, 4, tzinfo=timezone.utc), fetch)
+        self.assertEqual(len(urls), 1)
+        self.assertEqual({t: wx[t]["flags"] for t in wx}, {"MIA": ["High wind"], "BUF": []})   # sorted by latitude; dome left out
+
+    def test_rate_limited_uses_weather_service_then_saved_then_says_so(self):
+        from sitstart.weather import game_flags
+        now = datetime(2026, 12, 4, tzinfo=timezone.utc)
+        def down(url):
+            raise OSError("HTTP Error 429: Too Many Requests")
+        with tempfile.TemporaryDirectory() as d, mock.patch("sys.stderr", io.StringIO()):
+            p = Path(d) / "weather_latest.json"
+            wx = game_flags(self.GAME, now, self.nws, p)
+            self.assertEqual(wx["BUF"]["flags"], ["Windy", "Heavy rain"])       # 17 mph, gusts 31, 0.30 in of rain
+            self.assertEqual((wx["BUF"]["temp"], wx["BUF"]["source"]), (34, "National Weather Service"))
+            later = game_flags(self.GAME, now + timedelta(hours=20), down, p)
+            self.assertEqual(later["BUF"]["flags"], ["Windy", "Heavy rain"])
+            self.assertEqual(later["BUF"]["as_of"], wx["BUF"]["as_of"])           # shown with its real time
+            old = game_flags(self.GAME, now + timedelta(hours=30), down, p)
+            self.assertEqual(old["BUF"], {"missing": True, "stadium": "Gillette Stadium"})
+
+    def test_note_tells_clear_from_missing(self):
+        from sitstart.page import _weather_note
+        snap = lambda wx: {"lineup": [{"player": {"name": "A", "team": "BUF", "weather": wx}}], "bench": [], "opponent": None}
+        clear = {"flags": [], "detail": "5 mph wind", "stadium": "Gillette Stadium", "as_of": "2026-12-04T00:00+00:00"}
+        self.assertIn("Clear for the 1 outdoor game", _weather_note(snap(clear)))
+        self.assertIn("No forecast for Gillette Stadium", _weather_note(snap({"missing": True, "stadium": "Gillette Stadium"})))
+        self.assertEqual(_weather_note(snap(None)), "")
+
     def test_lineup_note(self):
         from sitstart.page import _weather_note
         wx = {"flags": ["High wind"], "detail": "22 mph wind (gusts 35), 30°F", "stadium": "Gillette Stadium",
@@ -1753,7 +1802,7 @@ class DataCheckTests(unittest.TestCase):
         self.assertEqual(_data_check({"data_status": {}}), "")
         html = _data_check({"data_status": {"warnings": [{"source": "Weather", "detail": "x"}]}})
         self.assertIn("1 source didn't load", html)
-        self.assertIn("no weather flags", html)
+        self.assertIn("weather flags may be incomplete", html)
         html = _data_check({"data_status": {"warnings": [{"source": "Schedule", "detail": "x"}]}})
         self.assertIn("Lineup advice is affected", html)
 
