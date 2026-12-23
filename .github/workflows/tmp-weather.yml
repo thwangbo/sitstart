@@ -1,0 +1,25 @@
+name: tmp-weather-check
+on:
+  push:
+    branches: [tmp-weather-check]
+permissions:
+  contents: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: |
+          python - <<'PY'
+          from sitstart import weather as w
+          from sitstart.schedule import load_schedule
+          g = load_schedule(2026, 16, backup="data/schedule_2026.csv").games
+          def nws_only(url):
+              if "open-meteo" in url: raise OSError("skipped")
+              return w._get(url)
+          a, b = w.game_flags(g), w.game_flags(g, fetch=nws_only)
+          for t in sorted(b): print("CMP", t, b[t].get("flags"), b[t].get("detail"), b[t].get("missing"), "| OM", a.get(t, {}).get("detail"))
+          PY
