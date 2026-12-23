@@ -83,3 +83,18 @@ Settings it uses:
 - The player list (~5 MB) is cached in `.cache` for 24 hours, and the schedule for 6 hours.
 - Sleeper's projections endpoints are undocumented. The connector tries `api.sleeper.com` first, then the old `api.sleeper.app/v1` path, which started returning empty data in September 2026.
 - If the schedule can't be downloaded, the run continues with bye and lock checks turned off.
+
+## Close calls news file
+
+`data/news_latest.json` is written by a scheduled Claude task the evening before games, never by the app. The app reads it on
+every refresh and ignores anything for another week or older than 5 days.
+
+```json
+{"season": "2026", "week": 16, "checked": "<UTC ISO time>",
+ "players": {"<sleeper player_id>": [
+   {"dir": "up|down|info", "key": "qb|role|health|weather|matchup (optional)", "text": "one plain sentence",
+    "short": "optional, under 60 characters", "source": "Outlet", "url": "https://...", "ts": "<UTC ISO time published>"}]}}
+```
+
+`up` and `down` show on the comparison card; `info` only on the player's page. `key` ties the item to a concern the app already
+found, so it isn't listed twice.

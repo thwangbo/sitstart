@@ -51,6 +51,8 @@ def _status(card: dict | None, flag: str | None = None, locked: bool = False) ->
             tags.append(f'<span class="tag warn" title="Limited in practice">Ltd</span>')
         elif card.get("injury_status"):
             tags.append('<span class="tag good" title="Full practice">Full</span>')
+    if (card or {}).get("close_call") and len(tags) < 2:
+        tags.append('<span class="tag blue">Close call</span>')
     icons = ui.weather_icons((card or {}).get("weather"))
     if icons:
         tags.append(icons)
@@ -402,7 +404,8 @@ def _preview_note(snap: dict) -> str:
     return f'<div class="note quiet">{icon("clock", 20, 2.2)}<span>{" ".join(bits)}</span></div>'
 
 
-def render(snap: dict, bracket: dict | None = None, other_week: dict | None = None, preview: bool = False) -> str:
+def render(snap: dict, bracket: dict | None = None, other_week: dict | None = None, preview: bool = False,
+           calls: dict | None = None) -> str:
     """The Lineup page (lineup.html). bracket: the playoff bracket report, for seeds and the round name.
     other_week: {"week": n} adds the week switch; preview: this is next week's page."""
     ds = snap.get("data_status") or {}
@@ -438,6 +441,7 @@ def render(snap: dict, bracket: dict | None = None, other_week: dict | None = No
                     f'<span class="sub">· {pts(_totals(snap)[1])}</span></h2><span class="twisty"><span class="o">Show lineup</span>'
                     f'<span class="c">Hide</span></span></summary><div class="in">{_table(orows, "Their starters")}</div></details>')
 
+    from .closecalls_page import lineup_link
     result = None
     if other_week and not preview:
         result = other_week.get("result")
@@ -451,6 +455,7 @@ def render(snap: dict, bracket: dict | None = None, other_week: dict | None = No
 {switch}
 <div class="card">{_scoreboard(snap, br, note, result)}</div>
 {_verdict(snap.get("suggestion"))}
+{lineup_link(calls, snap)}
 {_preview_note(snap) if preview else ""}
 {_table(rows, "Starters", total)}
 {_practice_note(snap)}
@@ -538,6 +543,7 @@ DATA_IMPACT = {
     "Player detail stats": "player-page detail partly missing",
     "Player pages": "player pages not updated",
     "Report card": "report card not updated",
+    "Close calls": "close calls missing or incomplete",
     "Waivers": "Waivers tab not updated",
     "Trade targets": "Trades tab not updated",
     "KeepTradeCut": "trade values use FantasyCalc only",

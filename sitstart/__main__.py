@@ -242,6 +242,42 @@ def run_next_week(client, snap, args, bracket, ids_text, stats_source):
         return None, None, None
 
 
+def run_close_calls(client, snap, args, usage, stats_source):
+    """Bench players close to a starter, with odds, concerns and news. Never fails the run."""
+    try:
+        from .closecalls import build, load_news, qb_changes
+        qbs = {}
+        if stats_source:
+            try:
+                qbs = qb_changes(client.players(), stats_source[0], stats_source[1], int(snap.week))
+            except Exception as e:
+                warn("Close calls", f"quarterback changes not checked ({e})")
+        path = Path(args.out) / "news_latest.json"
+        news = load_news(path, snap.season, snap.week)
+        rep = build(snap.to_dict(), usage, qbs, news)
+        rep["qbs"] = qbs
+        rep["news_checked"] = json.loads(path.read_text(encoding="utf-8")).get("checked") if news else None
+        for g in rep["groups"]:
+            for i in g["spots"]:
+                snap.lineup[i]["player"]["close_call"] = True
+        (Path(args.out) / "calls_latest.json").write_text(json.dumps(rep, indent=1), encoding="utf-8")
+        print(f"\nClose calls: {len(rep['groups'])} decisions, {sum(len(g['ids']) for g in rep['groups'])} players; "
+              f"new QBs: {', '.join(sorted(qbs)) or 'none'}")
+        return rep
+    except Exception as e:
+        warn("Close calls", f"close calls not built ({e})")
+        return None
+
+
+def write_close_calls(out: Path, rep, snap_d, usage):
+    from .closecalls_page import href, render_call, render_calls
+    cards = {str(c["player_id"]): c for c in [r["player"] for r in snap_d["lineup"] if r["player"]] + snap_d["bench"]}
+    (out / "calls.html").write_text(render_calls(rep, snap_d, rep.get("news_checked")), encoding="utf-8")
+    for pid in rep["players"]:
+        (out / href(pid)).write_text(render_call(pid, rep, snap_d, usage.get(pid), rep["qbs"].get(cards[pid].get("team")),
+                                                 rep.get("news_checked"), player_page=bool(usage)), encoding="utf-8")
+
+
 def run_trades(client, snap, args, consensus=None, schedule=None, bracket=None, waiver_week=None):
     """v2 trade finder. Never fails the weekly run. Returns (trades report, waivers report, playoffs report); any may
     be None. waiver_week: (snapshot, consensus) to judge waivers on instead, once this week is decided."""
@@ -420,7 +456,10 @@ def main(argv=None) -> int:
         html_path.parent.mkdir(parents=True, exist_ok=True)
         lineup_path = html_path.parent / "lineup.html"
         nxt_d = nxt.to_dict() if nxt else None
-        lineup_path.write_text(render(snap.to_dict(), playoffs_rep, other_week=nxt_plan), encoding="utf-8")
+        calls = run_close_calls(client, snap, args, usage, stats_source)
+        if calls:
+            write_close_calls(html_path.parent, calls, snap.to_dict(), usage)
+        lineup_path.write_text(render(snap.to_dict(), playoffs_rep, other_week=nxt_plan, calls=calls), encoding="utf-8")
         if nxt_d:
             from .page import render_next
             (html_path.parent / "next.html").write_text(render_next(nxt_d, snap.week), encoding="utf-8")

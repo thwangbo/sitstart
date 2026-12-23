@@ -68,6 +68,7 @@ background:var(--okbg);color:var(--okfg)}}
 .banner svg{{flex-shrink:0}}.banner>span{{flex-grow:1;display:flex;flex-direction:column;gap:2px;min-width:0}}
 .banner b{{font-size:15px;font-weight:600}}.banner .bs{{font-size:12.5px;color:var(--oksub)}}
 .banner.ok>svg:first-child{{color:var(--good)}}
+.banner.cc-in{{background:#1C3045;color:var(--ink)}}.banner.cc-in>svg:first-child{{color:var(--blue)}}.banner.cc-in .bs{{color:#A9CBE6}}
 .banner.act{{background:var(--warnbg);color:var(--warnfg)}}.banner.act .bs{{color:var(--warnfg);opacity:.85}}
 .banner.act>svg:first-child{{color:var(--warn)}}
 .banner .moves{{font-size:14px;line-height:1.5;margin-top:2px}}

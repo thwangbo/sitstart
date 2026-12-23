@@ -2114,3 +2114,109 @@ class NextWeekTests(unittest.TestCase):
         c = {"player_id": "1", "name": "A", "score": 13.6, "injury_status": "Out"}
         self.assertEqual(team_live([{"player": c}])["proj"], 0.0)
         self.assertEqual(team_live([{"player": {**c, "live": self.F(7.2)}}])["proj"], 7.2)   # hurt during the game
+
+
+class CloseCallTests(unittest.TestCase):
+    THU, SUN = "2026-12-25T01:15:00+00:00", "2026-12-27T18:00:00+00:00"
+
+    def card(self, n, pos, score, ko=None, **k):
+        return {"player_id": n, "name": f"X {n}", "position": pos, "fantasy_positions": [pos], "team": "AAA", "score": score,
+                "proj_pts": score, "kickoff_utc": ko or self.SUN, "opponent": "vs BBB", **k}
+
+    def snap(self, bench, lineup=None):
+        lineup = lineup or [("RB", self.card("Rb1", "RB", 16)), ("WR", self.card("Wr1", "WR", 15)),
+                            ("WR", self.card("Collins", "WR", 11.7, self.THU)), ("TE", self.card("Kelce", "TE", 9.7)),
+                            ("FLEX", self.card("Warren", "RB", 11.8)), ("SUPER_FLEX", self.card("Qb", "QB", 23))]
+        return {"season": "2026", "week": 16, "generated_at": "2026-12-23T21:00:00+00:00", "me": {"team_name": "Me"},
+                "data_status": {"schedule_loaded": True}, "bench": bench,
+                "lineup": [{"slot": s, "player": c, "flag": None, "locked": bool(c.get("locked"))} for s, c in lineup],
+                "opponent": {"team_name": "Them", "lineup": [{"slot": "QB", "player": self.card("Opp", "QB", 70)}]}}
+
+    def test_groups_target_the_weakest_spots(self):
+        from sitstart.closecalls import build
+        bench = [self.card("Smith", "WR", 12.2, self.THU), self.card("Monangai", "RB", 8.9), self.card("LaPorta", "TE", 8.7),
+                 self.card("Far", "WR", 8.6), self.card("Hurt", "WR", 12.0, injury_status="Out"),
+                 self.card("Played", "WR", 12.0, locked=True), self.card("Qb2", "QB", 22)]
+        rep = build(self.snap(bench), {})
+        self.assertEqual([g["ids"] for g in rep["groups"]],
+                         [["Smith", "Warren", "Collins", "Monangai"], ["Kelce", "LaPorta"]])    # Far is 3.1 back; Hurt, Played can't
+        g = rep["groups"][0]
+        self.assertEqual((g["spots"], g["gain"]), ([2, 4], 0.5))
+        self.assertEqual({p for _, p in g["best"]}, {"Smith", "Warren"})
+        self.assertEqual(g["locks"][0], [self.THU, ["Smith", "Collins"]])
+        P = rep["players"]
+        self.assertGreater(P["Smith"]["win"], P["Monangai"]["win"])
+        self.assertAlmostEqual(P["Smith"]["win"], P["Warren"]["win"])                # same best pair
+        self.assertIn("Far", P)                                                       # can still be added by hand
+        self.assertNotIn("Hurt", P)
+        self.assertEqual(build({**self.snap(bench), "data_status": {"schedule_loaded": False}}, {})["groups"], [])
+
+    def test_odds_follow_score(self):
+        from sitstart.closecalls import odds
+        self.assertEqual(odds(12.15), (23, 27))
+        self.assertGreater(odds(8)[0], odds(9)[0])
+        self.assertLess(odds(8)[1], odds(9)[1])
+
+    def test_signals(self):
+        from sitstart.closecalls import signals
+        g = lambda w, car, tgt: {"week": w, "car_share": car, "tgt_share": tgt, "pts": 10.0}
+        keys = lambda s, side: {x["key"]: x["text"] for x in s[side]}
+        rb = signals(self.card("A", "RB", 11.8, expert_pts=14.0, dvp={"opp": "CAR", "rank": 30, "of": 32, "tier": "good", "ppg": 24, "avg": 20},
+                               vegas={"tier": "bad", "implied": 19.8, "rank": 25, "of": 32, "margin": -3}),
+                     {"games": [g(12, 65, 5), g(13, 64, 5), g(14, 62, 5), g(15, 38, 5)]}, {"new": "N Q", "old": "O Q", "why": None})
+        self.assertEqual(keys(rb, "against")["role"], "Losing work: 38% of carries last game, down from 64%")
+        self.assertEqual(keys(rb, "against")["vegas"], "AAA projected for 19.8 points, 8th fewest this week")
+        self.assertIn("split", keys(rb, "against"))
+        self.assertNotIn("qb", keys(rb, "against"))                                  # receivers only
+        self.assertEqual(keys(rb, "for")["matchup"], "CAR allows the 3rd-most points to RBs")
+        wr = signals(self.card("B", "WR", 12, practice={"status": "Full", "injury": "Glute", "rest": False},
+                               weather={"flags": ["Rain"], "wind": 10, "gust": 23, "rain": .13, "snow": 0}),
+                     {"games": [g(w, 0, 30) for w in (12, 13, 14, 15)], "snaps": {"14": 80, "15": 55}},
+                     {"new": "Tanner McKee", "old": "Joe Milton III", "why": "Doubtful"}, self.THU)
+        a = keys(wr, "against")
+        self.assertEqual(a["qb"], "New quarterback: McKee expected, Milton doubtful")
+        self.assertEqual(a["health"], "Glute injury, full practice")
+        self.assertEqual(a["role"], "Losing work: snaps fell from 80% to 55%")
+        self.assertIn("weather", a)
+        self.assertNotIn("timing", keys(wr, "for"))                                   # hurt: waiting isn't a plus
+
+    def test_qb_change(self):
+        from sitstart.closecalls import qb_changes
+        ep = ("player_id,position,posteam,week,pass_attempt\n" + "".join(f"m,QB,PHI,{w},25\n" for w in (13, 14, 15))
+              + "k,QB,PHI,15,6\n" + "".join(f"s,QB,LA,{w},30\n" for w in (13, 14, 15)))
+        q = lambda n, t, o, inj=None: {"position": "QB", "full_name": n, "team": t, "depth_chart_order": o, "injury_status": inj}
+        players = {"1": q("Joe Milton III", "PHI", 1, "Doubtful"), "2": q("Tanner McKee", "PHI", 2), "3": q("Matt S", "LAR", 1)}
+        out = qb_changes(players, ep, {"m": "1", "k": "2", "s": "3"}, 16)
+        self.assertEqual(out, {"PHI": {"new": "Tanner McKee", "old": "Joe Milton III", "why": "Doubtful"}})
+
+    def test_news_file_is_checked(self):
+        from sitstart.closecalls import load_news
+        now = datetime(2026, 12, 23, 22, tzinfo=timezone.utc)
+        it = lambda ts, **k: {"text": "t", "source": "s", "ts": ts, "dir": "down", **k}
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "n.json"
+            self.assertEqual(load_news(p, 2026, 16, now), {})
+            p.write_text(json.dumps({"season": "2026", "week": 16, "players": {
+                "1": [it("2026-12-22T00:00:00+00:00"), it("2026-12-23T00:00:00+00:00")], "2": [it("2026-12-01T00:00:00+00:00")],
+                "3": [{"text": "no source", "ts": "2026-12-23T00:00:00+00:00"}], "4": "bad"}}))
+            got = load_news(p, 2026, 16, now)
+            self.assertEqual((list(got), got["1"][0]["ts"][:10]), (["1"], "2026-12-23"))
+            self.assertEqual(load_news(p, 2026, 17, now), {})
+
+    def test_pages(self):
+        from sitstart.closecalls import build
+        from sitstart.closecalls_page import lineup_link, render_call, render_calls
+        news = {"Smith": [{"text": "New <QB>", "source": "Yahoo", "url": "javascript:x", "ts": "2026-12-23T00:00:00+00:00", "dir": "down"}]}
+        snap = self.snap([self.card("Smith", "WR", 12.2, self.THU), self.card("Far", "WR", 5)])
+        rep = build(snap, {}, {}, news)
+        html = render_calls(rep, snap)
+        for t in ("3 players for 2 spots", "Smith for Collins", "23% dud", 'href="call-Smith.html"', "New &lt;QB&gt;", "gm.calls.2026.16"):
+            self.assertIn(t, html)
+        self.assertIn('data-id="Far"', html.split('id="cc-x"')[1])                    # hidden until added
+        one = render_call("Smith", rep, snap, {"games": []})
+        self.assertIn("Beyond the projection", one)
+        self.assertNotIn("javascript:", one)
+        self.assertIn("2 close calls: WR and FLX", lineup_link(rep, snap))
+        none = build(self.snap([]), {})
+        self.assertEqual(lineup_link(none, snap), "")
+        self.assertIn("No close calls right now", render_calls(none, self.snap([])))
