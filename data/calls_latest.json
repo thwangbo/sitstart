@@ -1,7 +1,7 @@
 {
  "season": "2026",
  "week": 16,
- "generated_at": "2026-12-24T13:48:02+00:00",
+ "generated_at": "2026-12-24T19:54:28+00:00",
  "groups": [
   {
    "spots": [
@@ -9,8 +9,8 @@
     7
    ],
    "ids": [
-    "7525",
     "8228",
+    "7525",
     "7569",
     "13670",
     "9225",
@@ -26,9 +26,9 @@
      "8228"
     ]
    ],
-   "gain": 0.13,
-   "upside": "7525",
-   "calm": "8228",
+   "gain": 0.03,
+   "upside": "8228",
+   "calm": "7569",
    "locks": [
     [
      "2026-12-25T01:15:00+00:00",
@@ -108,7 +108,7 @@
    ],
    "against": [],
    "spot": 1,
-   "win": 0.6387990124922089
+   "win": 0.6421835278272847
   },
   "5850": {
    "score": 13.96,
@@ -119,15 +119,15 @@
    "against": [
     {
      "key": "health",
-     "text": "Finger injury, questionable, limited in practice"
+     "text": "Finger injury, limited in practice"
     },
     {
      "key": "weather",
-     "text": "Windy: 16 mph, gusts to 33"
+     "text": "Windy: 14 mph, gusts to 30"
     }
    ],
    "spot": 2,
-   "win": 0.6387990124922089
+   "win": 0.6421835278272847
   },
   "6801": {
    "score": 14.66,
@@ -147,14 +147,14 @@
    "against": [
     {
      "key": "weather",
-     "text": "Windy: 12 mph, gusts to 30"
+     "text": "Windy: 9 mph, gusts to 29"
     }
    ],
    "spot": 3,
-   "win": 0.6387990124922089
+   "win": 0.6421835278272847
   },
   "7569": {
-   "score": 11.25,
+   "score": 11.26,
    "dud": 28,
    "big": 23,
    "news": [
@@ -187,15 +187,15 @@
    "against": [
     {
      "key": "vegas",
-     "text": "HOU projected for 21.2 points, 10th fewest this week"
+     "text": "HOU projected for 21.0 points, 11th fewest this week"
     },
     {
      "key": "weather",
-     "text": "Windy: 12 mph, gusts to 25; Rain likely: 0.1 in during the game"
+     "text": "Rain likely: 0.2 in during the game"
     }
    ],
    "spot": 4,
-   "win": 0.6398578558142511
+   "win": 0.6421835278272847
   },
   "12501": {
    "score": 14.99,
@@ -211,11 +211,11 @@
    "against": [
     {
      "key": "weather",
-     "text": "Windy: 16 mph, gusts to 33"
+     "text": "Windy: 14 mph, gusts to 30"
     }
    ],
    "spot": 5,
-   "win": 0.6387990124922089
+   "win": 0.6421835278272847
   },
   "1466": {
    "score": 9.68,
@@ -230,12 +230,12 @@
    ],
    "against": [],
    "spot": 6,
-   "win": 0.6387990124922089
+   "win": 0.6421835278272847
   },
   "8228": {
-   "score": 11.28,
-   "dud": 28,
-   "big": 23,
+   "score": 11.84,
+   "dud": 25,
+   "big": 26,
    "news": [
     {
      "dir": "down",
@@ -264,13 +264,17 @@
     {
      "key": "vegas",
      "text": "PIT projected for 19.8 points, 8th fewest this week"
+    },
+    {
+     "key": "weather",
+     "text": "Snow likely: 0.3 in during the game"
     }
    ],
    "spot": 7,
-   "win": 0.6401753001352899
+   "win": 0.6425002586508953
   },
   "13324": {
-   "score": 2.62,
+   "score": 2.69,
    "dud": 79,
    "big": 4,
    "news": [],
@@ -282,10 +286,10 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.5439177044073304
+   "win": 0.5420105966207159
   },
   "9753": {
-   "score": 6.1,
+   "score": 6.08,
    "dud": 60,
    "big": 8,
    "news": [],
@@ -297,7 +301,7 @@
     },
     {
      "key": "vegas",
-     "text": "SEA projected for 22.0 points, 11th fewest this week"
+     "text": "SEA projected for 21.0 points, 10th fewest this week"
     },
     {
      "key": "health",
@@ -309,10 +313,10 @@
     }
    ],
    "spot": null,
-   "win": 0.582673582576182
+   "win": 0.5798008418697194
   },
   "5045": {
-   "score": 3.83,
+   "score": 3.95,
    "dud": 73,
    "big": 5,
    "news": [],
@@ -328,10 +332,10 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.5574600524836536
+   "win": 0.5561197406156202
   },
   "11625": {
-   "score": 7.26,
+   "score": 7.25,
    "dud": 53,
    "big": 10,
    "news": [],
@@ -352,11 +356,11 @@
     }
    ],
    "spot": null,
-   "win": 0.595434665165229
+   "win": 0.592692504662887
   },
   "8150": {
-   "score": 7.93,
-   "dud": 48,
+   "score": 7.86,
+   "dud": 49,
    "big": 12,
    "news": [],
    "for": [
@@ -372,7 +376,7 @@
     },
     {
      "key": "vegas",
-     "text": "LAR projected for 18.5 points, 4th fewest this week"
+     "text": "LAR projected for 17.5 points, 2nd fewest this week"
     },
     {
      "key": "matchup",
@@ -380,26 +384,26 @@
     }
    ],
    "spot": null,
-   "win": 0.6027602243679229
+   "win": 0.5993751220054881
   },
   "9225": {
-   "score": 9.26,
-   "dud": 40,
+   "score": 9.29,
+   "dud": 39,
    "big": 16,
    "news": [],
    "for": [],
    "against": [
     {
      "key": "vegas",
-     "text": "PHI projected for 14.2 points, fewest this week"
+     "text": "PHI projected for 14.5 points, fewest this week"
     },
     {
      "key": "weather",
-     "text": "Windy: 12 mph, gusts to 25; Rain likely: 0.1 in during the game"
+     "text": "Rain likely: 0.2 in during the game"
     }
    ],
    "spot": null,
-   "win": 0.6185951326990496
+   "win": 0.6152484977802424
   },
   "12534": {
    "score": 8.86,
@@ -444,7 +448,7 @@
     },
     {
      "key": "weather",
-     "text": "Windy: 16 mph, gusts to 33"
+     "text": "Windy: 14 mph, gusts to 30"
     },
     {
      "key": "split",
@@ -452,10 +456,10 @@
     }
    ],
    "spot": null,
-   "win": 0.6142752710625845
+   "win": 0.610592188220196
   },
   "13405": {
-   "score": 3.28,
+   "score": 3.27,
    "dud": 76,
    "big": 4,
    "news": [],
@@ -476,14 +480,14 @@
    "against": [
     {
      "key": "vegas",
-     "text": "MIA projected for 18.5 points, 3rd fewest this week"
+     "text": "MIA projected for 19.0 points, 5th fewest this week"
     }
    ],
    "spot": null,
-   "win": 0.5513117898386842
+   "win": 0.5485129549232401
   },
   "13394": {
-   "score": 4.86,
+   "score": 4.87,
    "dud": 68,
    "big": 6,
    "news": [],
@@ -508,10 +512,10 @@
     }
    ],
    "spot": null,
-   "win": 0.5689357944719615
+   "win": 0.5663779384953564
   },
   "7090": {
-   "score": 1.26,
+   "score": 1.31,
    "dud": 84,
    "big": 3,
    "news": [],
@@ -528,12 +532,12 @@
     }
    ],
    "spot": null,
-   "win": 0.5286361954909288
+   "win": 0.5264973980743042
   },
   "7525": {
-   "score": 11.38,
-   "dud": 27,
-   "big": 24,
+   "score": 11.29,
+   "dud": 28,
+   "big": 23,
    "news": [
     {
      "dir": "down",
@@ -569,7 +573,7 @@
     },
     {
      "key": "vegas",
-     "text": "PHI projected for 14.2 points, fewest this week"
+     "text": "PHI projected for 14.5 points, fewest this week"
     },
     {
      "key": "health",
@@ -577,11 +581,11 @@
     },
     {
      "key": "weather",
-     "text": "Windy: 12 mph, gusts to 25; Rain likely: 0.1 in during the game"
+     "text": "Rain likely: 0.2 in during the game"
     }
    ],
    "spot": null,
-   "win": 0.6401753001352899
+   "win": 0.6425002586508953
   },
   "11655": {
    "score": 7.3,
@@ -596,11 +600,11 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.5958729799305382
+   "win": 0.5932413049323051
   },
   "5022": {
-   "score": 4.95,
-   "dud": 67,
+   "score": 5.08,
+   "dud": 66,
    "big": 6,
    "news": [],
    "for": [],
@@ -615,7 +619,7 @@
     },
     {
      "key": "vegas",
-     "text": "PHI projected for 14.2 points, fewest this week"
+     "text": "PHI projected for 14.5 points, fewest this week"
     },
     {
      "key": "matchup",
@@ -627,16 +631,16 @@
     },
     {
      "key": "weather",
-     "text": "Windy: 12 mph, gusts to 25; Rain likely: 0.1 in during the game"
+     "text": "Rain likely: 0.2 in during the game"
     }
    ],
    "spot": null,
-   "win": 0.569935914249375
+   "win": 0.5687134853551894
   },
   "13670": {
-   "score": 9.79,
+   "score": 9.76,
    "dud": 36,
-   "big": 18,
+   "big": 17,
    "news": [
     {
      "dir": "down",
@@ -668,14 +672,14 @@
     },
     {
      "key": "vegas",
-     "text": "ARI projected for 19.0 points, 5th fewest this week"
+     "text": "ARI projected for 19.0 points, 4th fewest this week"
     }
    ],
    "spot": null,
-   "win": 0.6242961857330162
+   "win": 0.6262263059559782
   },
   "4066": {
-   "score": 4.09,
+   "score": 4.11,
    "dud": 72,
    "big": 5,
    "news": [],
@@ -691,10 +695,10 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.5603617863370894
+   "win": 0.5579066777767246
   },
   "11630": {
-   "score": 3.08,
+   "score": 3.04,
    "dud": 77,
    "big": 4,
    "news": [],
@@ -720,14 +724,18 @@
     {
      "key": "vegas",
      "text": "PIT projected for 19.8 points, 8th fewest this week"
+    },
+    {
+     "key": "weather",
+     "text": "Snow likely: 0.3 in during the game"
     }
    ],
    "spot": null,
-   "win": 0.5490729194093049
+   "win": 0.5459358918364955
   },
   "5872": {
-   "score": 5.5,
-   "dud": 64,
+   "score": 5.38,
+   "dud": 65,
    "big": 7,
    "news": [],
    "for": [
@@ -744,10 +752,14 @@
     {
      "key": "health",
      "text": "Shoulder injury, questionable, didn't practice"
+    },
+    {
+     "key": "split",
+     "text": "Sources split: experts 4.3, Sleeper 6.5"
     }
    ],
    "spot": null,
-   "win": 0.576037779955748
+   "win": 0.5720457976993568
   },
   "10859": {
    "score": 8.75,
@@ -770,10 +782,10 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.6289017760387485
+   "win": 0.6323172913350836
   },
   "13270": {
-   "score": 2.55,
+   "score": 2.52,
    "dud": 79,
    "big": 4,
    "news": [],
@@ -786,7 +798,7 @@
    "against": [
     {
      "key": "vegas",
-     "text": "LAR projected for 18.5 points, 4th fewest this week"
+     "text": "LAR projected for 17.5 points, 2nd fewest this week"
     },
     {
      "key": "matchup",
@@ -794,7 +806,7 @@
     }
    ],
    "spot": null,
-   "win": 0.5431325447193313
+   "win": 0.5401025211529056
   },
   "8136": {
    "score": 3.63,
@@ -814,7 +826,7 @@
     },
     {
      "key": "vegas",
-     "text": "WAS projected for 17.8 points, 2nd fewest this week"
+     "text": "WAS projected for 17.8 points, 3rd fewest this week"
     },
     {
      "key": "matchup",
@@ -822,10 +834,10 @@
     }
    ],
    "spot": null,
-   "win": 0.5552258416489161
+   "win": 0.5525424770613555
   },
   "8119": {
-   "score": 6.63,
+   "score": 6.54,
    "dud": 57,
    "big": 9,
    "news": [],
@@ -842,7 +854,7 @@
     }
    ],
    "spot": null,
-   "win": 0.5885157491849544
+   "win": 0.5848803924673621
   }
  },
  "qbs": {
