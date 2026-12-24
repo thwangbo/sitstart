@@ -1,7 +1,7 @@
 {
  "season": "2026",
  "week": 16,
- "generated_at": "2026-12-23T21:42:55+00:00",
+ "generated_at": "2026-12-24T01:46:39+00:00",
  "groups": [
   {
    "spots": [
@@ -25,7 +25,7 @@
      "8228"
     ]
    ],
-   "gain": 0.52,
+   "gain": 0.25,
    "upside": "7525",
    "calm": "8228",
    "locks": [
@@ -67,7 +67,7 @@
    ],
    "gain": 0.0,
    "upside": "1466",
-   "calm": "1466",
+   "calm": "10859",
    "locks": [
     [
      "2026-12-27T21:25:00+00:00",
@@ -106,12 +106,12 @@
    ],
    "against": [],
    "spot": 1,
-   "win": 0.6564405562424412
+   "win": 0.6438716225132967
   },
   "5850": {
-   "score": 14.03,
-   "dud": 16,
-   "big": 37,
+   "score": 14.93,
+   "dud": 13,
+   "big": 42,
    "news": [],
    "for": [],
    "against": [
@@ -121,16 +121,16 @@
     },
     {
      "key": "weather",
-     "text": "Windy: 14 mph, gusts to 33"
+     "text": "Windy: 14 mph, gusts to 31"
     }
    ],
    "spot": 2,
-   "win": 0.6564405562424412
+   "win": 0.6438716225132967
   },
   "6801": {
-   "score": 14.64,
-   "dud": 14,
-   "big": 41,
+   "score": 14.18,
+   "dud": 15,
+   "big": 38,
    "news": [],
    "for": [
     {
@@ -142,15 +142,36 @@
      "text": "Healthy, and you can wait until Saturday"
     }
    ],
-   "against": [],
+   "against": [
+    {
+     "key": "weather",
+     "text": "Windy: 10 mph, gusts to 27"
+    }
+   ],
    "spot": 3,
-   "win": 0.6564405562424412
+   "win": 0.6438716225132967
   },
   "7569": {
    "score": 11.72,
    "dud": 26,
    "big": 25,
-   "news": [],
+   "news": [
+    {
+     "dir": "up",
+     "key": "matchup",
+     "text": "Eagles cornerback Riq Woolen is out, and corners Kelee Ringo and Jonathan Jones are questionable.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/",
+     "ts": "2026-12-23T23:52:00+00:00"
+    },
+    {
+     "dir": "info",
+     "text": "Fellow Texans receiver Tank Dell is questionable with an abdomen injury.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/",
+     "ts": "2026-12-23T23:52:00+00:00"
+    }
+   ],
    "for": [
     {
      "key": "role",
@@ -172,12 +193,12 @@
     }
    ],
    "spot": 4,
-   "win": 0.6613175469300612
+   "win": 0.6459777783953309
   },
   "12501": {
-   "score": 15.04,
-   "dud": 13,
-   "big": 43,
+   "score": 14.18,
+   "dud": 15,
+   "big": 38,
    "news": [],
    "for": [
     {
@@ -188,11 +209,11 @@
    "against": [
     {
      "key": "weather",
-     "text": "Windy: 14 mph, gusts to 33"
+     "text": "Windy: 14 mph, gusts to 31"
     }
    ],
    "spot": 5,
-   "win": 0.6564405562424412
+   "win": 0.6438716225132967
   },
   "1466": {
    "score": 9.68,
@@ -205,9 +226,14 @@
      "text": "26% of targets the last 4 games"
     }
    ],
-   "against": [],
+   "against": [
+    {
+     "key": "weather",
+     "text": "Windy: 12 mph, gusts to 29"
+    }
+   ],
    "spot": 6,
-   "win": 0.6564405562424412
+   "win": 0.6438716225132967
   },
   "8228": {
    "score": 11.77,
@@ -244,10 +270,10 @@
     }
    ],
    "spot": 7,
-   "win": 0.6618348051340078
+   "win": 0.6465036232280854
   },
   "13324": {
-   "score": 2.53,
+   "score": 2.58,
    "dud": 79,
    "big": 4,
    "news": [],
@@ -259,10 +285,10 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.5562314580091423
+   "win": 0.543356893377405
   },
   "9753": {
-   "score": 6.25,
+   "score": 6.24,
    "dud": 59,
    "big": 8,
    "news": [],
@@ -282,17 +308,17 @@
     }
    ],
    "spot": null,
-   "win": 0.597406130570735
+   "win": 0.5841083098151196
   },
   "5045": {
-   "score": 4.04,
+   "score": 4.01,
    "dud": 72,
    "big": 5,
    "news": [],
    "for": [
     {
      "key": "vegas",
-     "text": "DEN projected for 24.8 points, 9th most this week"
+     "text": "DEN projected for 24.8 points, 10th most this week"
     },
     {
      "key": "timing",
@@ -301,12 +327,12 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.5730445015111406
+   "win": 0.5593576987976935
   },
   "11625": {
-   "score": 7.3,
+   "score": 7.29,
    "dud": 52,
-   "big": 11,
+   "big": 10,
    "news": [],
    "for": [
     {
@@ -325,16 +351,16 @@
     },
     {
      "key": "vegas",
-     "text": "NYJ projected for 21.5 points, 11th fewest this week"
+     "text": "NYJ projected for 22.0 points, 11th fewest this week"
     }
    ],
    "spot": null,
-   "win": 0.6088555067697704
+   "win": 0.5956538375557809
   },
   "8150": {
-   "score": 7.88,
-   "dud": 49,
-   "big": 12,
+   "score": 8.12,
+   "dud": 47,
+   "big": 13,
    "news": [],
    "for": [
     {
@@ -357,12 +383,12 @@
     }
    ],
    "spot": null,
-   "win": 0.6151403972088317
+   "win": 0.6047222391538498
   },
   "9225": {
-   "score": 7.67,
-   "dud": 50,
-   "big": 11,
+   "score": 8.53,
+   "dud": 44,
+   "big": 14,
    "news": [],
    "for": [],
    "against": [
@@ -376,11 +402,11 @@
     }
    ],
    "spot": null,
-   "win": 0.6128682296995949
+   "win": 0.609181301067806
   },
   "12534": {
-   "score": 8.88,
-   "dud": 42,
+   "score": 9.14,
+   "dud": 40,
    "big": 15,
    "news": [
     {
@@ -421,18 +447,14 @@
     },
     {
      "key": "weather",
-     "text": "Windy: 14 mph, gusts to 33"
-    },
-    {
-     "key": "split",
-     "text": "Sources split: experts 10.1, Sleeper 7.7"
+     "text": "Windy: 14 mph, gusts to 31"
     }
    ],
    "spot": null,
-   "win": 0.6314643809050304
+   "win": 0.6184873135227298
   },
   "13405": {
-   "score": 3.27,
+   "score": 3.3,
    "dud": 76,
    "big": 4,
    "news": [],
@@ -457,10 +479,10 @@
     }
    ],
    "spot": null,
-   "win": 0.5644855547004023
+   "win": 0.5514236910824628
   },
   "13394": {
-   "score": 5.28,
+   "score": 5.25,
    "dud": 65,
    "big": 7,
    "news": [],
@@ -485,7 +507,7 @@
     }
    ],
    "spot": null,
-   "win": 0.5867540804663898
+   "win": 0.5731554398266155
   },
   "7090": {
    "score": 1.26,
@@ -505,27 +527,28 @@
     }
    ],
    "spot": null,
-   "win": 0.5420105966207157
+   "win": 0.5285236472508646
   },
   "7525": {
-   "score": 12.24,
-   "dud": 23,
-   "big": 28,
+   "score": 11.97,
+   "dud": 24,
+   "big": 26,
    "news": [
-    {
-     "dir": "info",
-     "text": "Tight end Dallas Goedert and receiver Darius Cooper may be out, which could mean more targets for Smith.",
-     "source": "Fantasy Life",
-     "url": "https://www.fantasylife.com/articles/fantasy/week-16-fantasy-football-rankings-upgrades-downgrades",
-     "ts": "2026-12-23T09:40:00+00:00"
-    },
     {
      "dir": "down",
      "key": "qb",
-     "text": "Milton has a high-ankle sprain, so Philadelphia is expected to turn to McKee, who lost all three of his starts this season.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-week-16-injury-045401667.html",
-     "ts": "2026-12-22T05:00:00+00:00"
+     "text": "Tanner McKee is under center again for Philadelphia on Thursday.",
+     "source": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/devonta-smith-dallas-goedert-good-to-go-for-tnf",
+     "ts": "2026-12-23T21:31:00+00:00"
+    },
+    {
+     "dir": "up",
+     "key": "health",
+     "text": "Smith is off the final injury report after a glute issue and will play Thursday.",
+     "source": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/devonta-smith-dallas-goedert-good-to-go-for-tnf",
+     "ts": "2026-12-23T21:31:00+00:00"
     }
    ],
    "for": [
@@ -557,7 +580,7 @@
     }
    ],
    "spot": null,
-   "win": 0.6618348051340078
+   "win": 0.6465036232280854
   },
   "11655": {
    "score": 7.33,
@@ -572,11 +595,11 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.609181301067806
+   "win": 0.5960920922234967
   },
   "5022": {
-   "score": 4.9,
-   "dud": 67,
+   "score": 4.83,
+   "dud": 68,
    "big": 6,
    "news": [],
    "for": [],
@@ -607,20 +630,20 @@
     }
    ],
    "spot": null,
-   "win": 0.5825631730773336
+   "win": 0.5684911544688431
   },
   "13670": {
-   "score": 10.42,
-   "dud": 33,
-   "big": 20,
+   "score": 9.79,
+   "dud": 36,
+   "big": 18,
    "news": [
     {
      "dir": "down",
      "key": "qb",
-     "text": "Slovis (abdomen) is ruled out, so rookie Carson Beck starts against New Orleans.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-week-16-injury-045401667.html",
-     "ts": "2026-12-22T05:00:00+00:00"
+     "text": "Coach Mike LaFleur confirmed Carson Beck will start against the Saints, with Slovis (abdomen) day-to-day.",
+     "source": "Fantasy Footballers",
+     "url": "https://www.thefantasyfootballers.com/news/654521/carson-beck-locked-in-for-week-16-start/",
+     "ts": "2026-12-22T02:42:00+00:00"
     }
    ],
    "for": [
@@ -644,11 +667,11 @@
     },
     {
      "key": "vegas",
-     "text": "ARI projected for 19.2 points, 7th fewest this week"
+     "text": "ARI projected for 19.0 points, 5th fewest this week"
     }
    ],
    "spot": null,
-   "win": 0.6477645088932088
+   "win": 0.6254760767137255
   },
   "4066": {
    "score": 4.22,
@@ -658,7 +681,7 @@
    "for": [
     {
      "key": "vegas",
-     "text": "DEN projected for 24.8 points, 9th most this week"
+     "text": "DEN projected for 24.8 points, 10th most this week"
     },
     {
      "key": "timing",
@@ -667,10 +690,10 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.5750404988809817
+   "win": 0.5616999648436088
   },
   "11630": {
-   "score": 3.17,
+   "score": 3.13,
    "dud": 77,
    "big": 4,
    "news": [],
@@ -699,14 +722,19 @@
     }
    ],
    "spot": null,
-   "win": 0.5633716946863927
+   "win": 0.5495208207436079
   },
   "5872": {
-   "score": 5.51,
-   "dud": 64,
+   "score": 5.38,
+   "dud": 65,
    "big": 7,
    "news": [],
-   "for": [],
+   "for": [
+    {
+     "key": "vegas",
+     "text": "SF projected for 25.2 points, 9th most this week"
+    }
+   ],
    "against": [
     {
      "key": "matchup",
@@ -715,10 +743,18 @@
     {
      "key": "health",
      "text": "Injury, questionable"
+    },
+    {
+     "key": "weather",
+     "text": "Windy: 12 mph, gusts to 29"
+    },
+    {
+     "key": "split",
+     "text": "Sources split: experts 4.3, Sleeper 6.5"
     }
    ],
    "spot": null,
-   "win": 0.589285920677463
+   "win": 0.5745971082472087
   },
   "10859": {
    "score": 8.7,
@@ -732,7 +768,7 @@
     },
     {
      "key": "vegas",
-     "text": "DET projected for 28.0 points, 3rd most this week"
+     "text": "DET projected for 28.2 points, 3rd most this week"
     },
     {
      "key": "timing",
@@ -741,11 +777,11 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.6461881498064084
+   "win": 0.6334889777023359
   },
   "13270": {
-   "score": 1.58,
-   "dud": 83,
+   "score": 2.29,
+   "dud": 80,
    "big": 3,
    "news": [],
    "for": [
@@ -765,10 +801,10 @@
     }
    ],
    "spot": null,
-   "win": 0.545599608189041
+   "win": 0.5401025211529056
   },
   "8136": {
-   "score": 3.62,
+   "score": 3.63,
    "dud": 74,
    "big": 5,
    "news": [],
@@ -793,7 +829,7 @@
     }
    ],
    "spot": null,
-   "win": 0.5683799808836478
+   "win": 0.555114084432219
   },
   "8119": {
    "score": 6.58,
@@ -813,7 +849,7 @@
     }
    ],
    "spot": null,
-   "win": 0.6010140238230065
+   "win": 0.5878553304909013
   }
  },
  "qbs": {
@@ -838,5 +874,5 @@
    "why": "IR"
   }
  },
- "news_checked": "2026-12-23T21:30:00+00:00"
+ "news_checked": "2026-12-24T01:46:20+00:00"
 }
