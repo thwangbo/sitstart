@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:46:54+00:00",
+ "generated_at": "2026-12-24T13:48:20+00:00",
  "season": "2026",
  "week": 16,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 81
+  "value": 73
  },
  "adds": [
   {
@@ -44,13 +44,13 @@
    "age": 26,
    "injury_status": null,
    "proj": 3.8,
-   "score": 3.7,
+   "score": 3.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 46,
-   "consensus_rank": "RB60",
+   "dynasty": 42,
+   "consensus_rank": "RB58",
    "hot": null,
-   "value": 212,
+   "value": 211,
    "tier": "add",
    "bid": {
     "bid": 1,
@@ -63,18 +63,18 @@
     "teams_can_outbid": 4,
     "examples": [
      {
-      "name": "Jashaun Corbin",
-      "week": 11,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 4.0
-     },
-     {
       "name": "Khalil Herbert",
       "week": 9,
       "bid": 0,
       "runner_up": 0,
       "proj": 3.6
+     },
+     {
+      "name": "Jashaun Corbin",
+      "week": 11,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 4.0
      },
      {
       "name": "Travis Homer",
@@ -99,11 +99,11 @@
    "age": 27,
    "injury_status": null,
    "proj": 3.2,
-   "score": 3.3,
+   "score": 3.2,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 51,
-   "consensus_rank": "TE40",
+   "dynasty": 52,
+   "consensus_rank": "TE41",
    "hot": null,
    "value": 13,
    "tier": "depth",
@@ -203,13 +203,13 @@
    "age": 25,
    "injury_status": null,
    "proj": 1.5,
-   "score": 2.1,
+   "score": 2.3,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 204,
-   "consensus_rank": "WR99",
+   "dynasty": 193,
+   "consensus_rank": "WR94",
    "hot": null,
-   "value": 51,
+   "value": 48,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -248,6 +248,110 @@
    "handcuff_for": null
   },
   {
+   "player_id": "7562",
+   "name": "Tutu Atwell",
+   "pos": "WR",
+   "nfl_team": "LAR",
+   "age": 27,
+   "injury_status": null,
+   "proj": 2.2,
+   "score": 2.8,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 84,
+   "consensus_rank": "WR88",
+   "hot": null,
+   "value": 21,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.25,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Calvin Ridley",
+      "week": 5,
+      "bid": 4,
+      "runner_up": null,
+      "proj": 2.2
+     },
+     {
+      "name": "Jacob Cowing",
+      "week": 3,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 2.3
+     },
+     {
+      "name": "Darius Cooper",
+      "week": 3,
+      "bid": 1,
+      "runner_up": null,
+      "proj": 1.9
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
+   "player_id": "6853",
+   "name": "Van Jefferson",
+   "pos": "WR",
+   "nfl_team": "WAS",
+   "age": 30,
+   "injury_status": null,
+   "proj": 3.0,
+   "score": 2.6,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 0,
+   "consensus_rank": "WR109",
+   "hot": null,
+   "value": 0,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.5,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Jalen Brooks",
+      "week": 5,
+      "bid": 3,
+      "runner_up": 2,
+      "proj": 2.9
+     },
+     {
+      "name": "Treylon Burks",
+      "week": 4,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 2.8
+     },
+     {
+      "name": "Cody White",
+      "week": 4,
+      "bid": 0,
+      "runner_up": 0,
+      "proj": 2.8
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
    "player_id": "11168",
    "name": "Xavier Smith",
    "pos": "WR",
@@ -255,11 +359,11 @@
    "age": 29,
    "injury_status": null,
    "proj": 2.8,
-   "score": 2.3,
+   "score": 2.4,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "WR114",
+   "consensus_rank": "WR113",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -307,65 +411,13 @@
    "age": 32,
    "injury_status": null,
    "proj": 2.7,
-   "score": 2.7,
+   "score": 2.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 4,
-   "consensus_rank": "WR98",
+   "dynasty": 7,
+   "consensus_rank": "WR96",
    "hot": null,
-   "value": 1,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "He wouldn't start for you and has little trade value, so $1 at most. 3 of 8 similar claims drew competing bids; $2 or less was enough to beat 3 in 4 of the runners-up.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": true,
-    "contested_share": 0.38,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Cody White",
-      "week": 4,
-      "bid": 0,
-      "runner_up": 0,
-      "proj": 2.8
-     },
-     {
-      "name": "Treylon Burks",
-      "week": 4,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.8
-     },
-     {
-      "name": "Jalen Brooks",
-      "week": 5,
-      "bid": 3,
-      "runner_up": 2,
-      "proj": 2.9
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
-   "player_id": "6853",
-   "name": "Van Jefferson",
-   "pos": "WR",
-   "nfl_team": "WAS",
-   "age": 30,
-   "injury_status": null,
-   "proj": 2.7,
-   "score": 2.2,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 3,
-   "consensus_rank": "WR115",
-   "hot": null,
-   "value": 1,
+   "value": 2,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -411,11 +463,11 @@
    "age": 30,
    "injury_status": null,
    "proj": 2.0,
-   "score": 1.7,
+   "score": 1.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 58,
-   "consensus_rank": "WR123",
+   "dynasty": 56,
+   "consensus_rank": "WR118",
    "hot": null,
    "value": 14,
    "tier": "depth",
@@ -454,61 +506,9 @@
    },
    "playoff_gain": 0.0,
    "handcuff_for": null
-  },
-  {
-   "player_id": "8117",
-   "name": "Jalen Tolbert",
-   "pos": "WR",
-   "nfl_team": "MIA",
-   "age": 27,
-   "injury_status": null,
-   "proj": 2.2,
-   "score": 2.2,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 30,
-   "consensus_rank": null,
-   "hot": null,
-   "value": 8,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": false,
-    "contested_share": 0.25,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Calvin Ridley",
-      "week": 5,
-      "bid": 4,
-      "runner_up": null,
-      "proj": 2.2
-     },
-     {
-      "name": "Jacob Cowing",
-      "week": 3,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.3
-     },
-     {
-      "name": "Darius Cooper",
-      "week": 3,
-      "bid": 1,
-      "runner_up": null,
-      "proj": 1.9
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
   }
  ],
- "free_agents_checked": 62,
+ "free_agents_checked": 60,
  "playoff_weeks": [
   16,
   17
