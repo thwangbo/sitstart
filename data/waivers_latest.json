@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:02:34+00:00",
+ "generated_at": "2026-12-25T19:32:37+00:00",
  "season": "2026",
  "week": 16,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 60
+  "value": 58
  },
  "adds": [
   {
@@ -102,10 +102,10 @@
    "score": 3.4,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 58,
+   "dynasty": 59,
    "consensus_rank": "TE39",
    "hot": null,
-   "value": 14,
+   "value": 15,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -137,6 +137,58 @@
       "bid": 0,
       "runner_up": null,
       "proj": 3.0
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
+   "player_id": "13075",
+   "name": "Myles Price",
+   "pos": "WR",
+   "nfl_team": "MIN",
+   "age": 25,
+   "injury_status": null,
+   "proj": 1.6,
+   "score": 2.4,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 204,
+   "consensus_rank": "WR91",
+   "hot": null,
+   "value": 51,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.5,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Jordan Watkins",
+      "week": 3,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 1.2
+     },
+     {
+      "name": "John Metchie III",
+      "week": 7,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 1.2
+     },
+     {
+      "name": "Harrison Wallace III",
+      "week": 11,
+      "bid": 6,
+      "runner_up": 0,
+      "proj": 1.2
      }
     ]
    },
@@ -189,58 +241,6 @@
       "bid": 0,
       "runner_up": null,
       "proj": 3.8
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
-   "player_id": "13075",
-   "name": "Myles Price",
-   "pos": "WR",
-   "nfl_team": "MIN",
-   "age": 25,
-   "injury_status": null,
-   "proj": 1.5,
-   "score": 2.4,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 203,
-   "consensus_rank": "WR91",
-   "hot": null,
-   "value": 51,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": false,
-    "contested_share": 0.5,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Jordan Watkins",
-      "week": 3,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 1.2
-     },
-     {
-      "name": "John Metchie III",
-      "week": 7,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 1.2
-     },
-     {
-      "name": "Harrison Wallace III",
-      "week": 11,
-      "bid": 6,
-      "runner_up": 0,
-      "proj": 1.2
      }
     ]
    },
@@ -359,10 +359,10 @@
    "age": 27,
    "injury_status": null,
    "proj": 2.1,
-   "score": 2.8,
+   "score": 2.7,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 65,
+   "dynasty": 64,
    "consensus_rank": "WR88",
    "hot": null,
    "value": 16,
@@ -385,18 +385,18 @@
       "proj": 2.2
      },
      {
-      "name": "Jacob Cowing",
-      "week": 3,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.3
-     },
-     {
       "name": "Darius Cooper",
       "week": 3,
       "bid": 1,
       "runner_up": null,
       "proj": 1.9
+     },
+     {
+      "name": "Jacob Cowing",
+      "week": 3,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 2.3
      }
     ]
    },
@@ -469,7 +469,7 @@
    "dynasty": 58,
    "consensus_rank": "WR112",
    "hot": null,
-   "value": 15,
+   "value": 14,
    "tier": "depth",
    "bid": {
     "bid": 1,
