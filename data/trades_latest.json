@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:17:55+00:00",
+ "generated_at": "2026-12-25T22:47:59+00:00",
  "season": 2026,
  "week": 16,
  "deadline_week": 12,
@@ -131,7 +131,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2810,
+      "value": 2879,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -149,9 +149,9 @@
       "injured": false
      }
     ],
-    "total": 4450,
-    "ratio": 1.094,
-    "fit": 0.78
+    "total": 4520,
+    "ratio": 1.111,
+    "fit": 0.77
    },
    "injury_status": null
   },
@@ -187,7 +187,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2810,
+      "value": 2879,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -206,19 +206,19 @@
       "injury_status": null
      },
      {
-      "id": "2028-3-5",
-      "label": "2028 3rd (from Coke Heads)",
+      "id": "2029-3-8",
+      "label": "2029 3rd",
       "kind": "pick",
-      "value": 1011,
+      "value": 889,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 6230,
-    "ratio": 1.181,
-    "fit": 0.86
+    "total": 6177,
+    "ratio": 1.171,
+    "fit": 0.87
    },
    "shared": [
     {
@@ -230,8 +230,8 @@
      "offers": 6
     },
     {
-     "label": "2028 3rd (from Coke Heads)",
-     "offers": 3
+     "label": "2029 3rd",
+     "offers": 2
     }
    ],
    "alt_offer": null,
@@ -308,7 +308,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2810,
+      "value": 2879,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -316,29 +316,18 @@
       "injury_status": null
      },
      {
-      "id": "2029-2-8",
-      "label": "2029 2nd",
+      "id": "2028-2-8",
+      "label": "2028 2nd",
       "kind": "pick",
-      "value": 1401,
+      "value": 1641,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
-     },
-     {
-      "id": "11655",
-      "label": "Tyrone Tracy Jr.",
-      "kind": "player",
-      "value": 630,
-      "age": 27.1,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
      }
     ],
-    "total": 4840,
-    "ratio": 1.161,
+    "total": 4520,
+    "ratio": 1.084,
     "fit": 0.77
    },
    "injury_status": null
@@ -514,7 +503,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2810,
+      "value": 2879,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -522,29 +511,19 @@
       "injury_status": null
      },
      {
-      "id": "2027-3-6",
-      "label": "2027 3rd (Late) (from vipkraken)",
+      "id": "2028-2-8",
+      "label": "2028 2nd",
       "kind": "pick",
-      "value": 1074,
-      "age": null,
-      "pos": null,
-      "core": false,
-      "injured": false
-     },
-     {
-      "id": "2028-3-5",
-      "label": "2028 3rd (from Coke Heads)",
-      "kind": "pick",
-      "value": 1011,
+      "value": 1641,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 4894,
-    "ratio": 1.172,
-    "fit": 0.76
+    "total": 4520,
+    "ratio": 1.082,
+    "fit": 0.77
    },
    "injury_status": null
   },
@@ -615,6 +594,10 @@
     {
      "label": "2029 1st",
      "offers": 3
+    },
+    {
+     "label": "2029 3rd",
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -689,7 +672,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2810,
+      "value": 2879,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -697,42 +680,36 @@
       "injury_status": null
      },
      {
-      "id": "2029-1-8",
-      "label": "2029 1st",
-      "kind": "pick",
-      "value": 2293,
-      "age": null,
-      "pos": null,
+      "id": "4866",
+      "label": "Saquon Barkley",
+      "kind": "player",
+      "value": 2146,
+      "age": 29.9,
+      "pos": "RB",
       "core": false,
-      "injured": false
+      "injured": true,
+      "injury_status": "IR"
      },
      {
-      "id": "2028-3-5",
-      "label": "2028 3rd (from Coke Heads)",
-      "kind": "pick",
-      "value": 1011,
-      "age": null,
-      "pos": null,
+      "id": "9225",
+      "label": "Tank Bigsby",
+      "kind": "player",
+      "value": 1100,
+      "age": 24.3,
+      "pos": "RB",
       "core": false,
-      "injured": false
+      "injured": false,
+      "injury_status": null
      }
     ],
-    "total": 6114,
-    "ratio": 1.161,
+    "total": 6125,
+    "ratio": 1.163,
     "fit": 0.8
    },
    "shared": [
     {
      "label": "Sam LaPorta",
      "offers": 6
-    },
-    {
-     "label": "2029 1st",
-     "offers": 3
-    },
-    {
-     "label": "2028 3rd (from Coke Heads)",
-     "offers": 3
     }
    ],
    "alt_offer": null,
@@ -770,7 +747,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2810,
+      "value": 2879,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -778,29 +755,29 @@
       "injury_status": null
      },
      {
-      "id": "4866",
-      "label": "Saquon Barkley",
-      "kind": "player",
-      "value": 2146,
-      "age": 29.9,
-      "pos": "RB",
-      "core": false,
-      "injured": true,
-      "injury_status": "IR"
-     },
-     {
-      "id": "2028-3-5",
-      "label": "2028 3rd (from Coke Heads)",
+      "id": "2029-1-8",
+      "label": "2029 1st",
       "kind": "pick",
-      "value": 1011,
+      "value": 2293,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
+     },
+     {
+      "id": "11630",
+      "label": "Roman Wilson",
+      "kind": "player",
+      "value": 716,
+      "age": 25.5,
+      "pos": "WR",
+      "core": false,
+      "injured": false,
+      "injury_status": null
      }
     ],
-    "total": 5967,
-    "ratio": 1.176,
+    "total": 5888,
+    "ratio": 1.161,
     "fit": 0.8
    },
    "shared": [
@@ -809,7 +786,7 @@
      "offers": 6
     },
     {
-     "label": "2028 3rd (from Coke Heads)",
+     "label": "2029 1st",
      "offers": 3
     }
    ],
@@ -848,7 +825,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2810,
+      "value": 2879,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -856,9 +833,9 @@
       "injury_status": null
      }
     ],
-    "total": 2810,
-    "ratio": 1.099,
-    "fit": 0.91
+    "total": 2879,
+    "ratio": 1.126,
+    "fit": 0.9
    },
    "shared": [
     {
@@ -961,31 +938,31 @@
    "alt_offer": {
     "assets": [
      {
-      "id": "10859",
-      "label": "Sam LaPorta",
+      "id": "8228",
+      "label": "Jaylen Warren",
       "kind": "player",
-      "value": 2810,
-      "age": 25.9,
-      "pos": "TE",
+      "value": 2184,
+      "age": 28.1,
+      "pos": "RB",
       "core": false,
       "injured": false,
       "injury_status": null
      },
      {
-      "id": "5022",
-      "label": "Dallas Goedert",
+      "id": "11625",
+      "label": "Adonai Mitchell",
       "kind": "player",
-      "value": 742,
-      "age": 32.0,
-      "pos": "TE",
+      "value": 1410,
+      "age": 24.2,
+      "pos": "WR",
       "core": false,
       "injured": false,
       "injury_status": null
      }
     ],
-    "total": 3552,
-    "ratio": 1.09,
-    "fit": 0.86
+    "total": 3594,
+    "ratio": 1.103,
+    "fit": 0.87
    },
    "injury_status": null
   },
@@ -1021,7 +998,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2810,
+      "value": 2879,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -1040,8 +1017,8 @@
       "injury_status": null
      }
     ],
-    "total": 5218,
-    "ratio": 1.14,
+    "total": 5288,
+    "ratio": 1.155,
     "fit": 0.92
    },
    "shared": [
@@ -1104,11 +1081,11 @@
    "owner": "Brock & Roll",
    "owner_label": "contender",
    "owner_roster_id": 7,
-   "value": 2800,
+   "value": 2730,
    "redraft": 3506,
    "trend": -85,
    "fc_value": 2917,
-   "ktc_value": 2682,
+   "ktc_value": 2543,
    "disagree": false,
    "gain": 892,
    "motive": 0.2,
@@ -1127,7 +1104,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2810,
+      "value": 2879,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -1135,9 +1112,9 @@
       "injury_status": null
      }
     ],
-    "total": 2810,
-    "ratio": 1.004,
-    "fit": 0.91
+    "total": 2879,
+    "ratio": 1.055,
+    "fit": 0.9
    },
    "shared": [
     {
@@ -1159,20 +1136,20 @@
       "injury_status": null
      },
      {
-      "id": "11655",
-      "label": "Tyrone Tracy Jr.",
+      "id": "11292",
+      "label": "Tommy DeVito",
       "kind": "player",
-      "value": 630,
-      "age": 27.1,
-      "pos": "RB",
+      "value": 548,
+      "age": 28.4,
+      "pos": "QB",
       "core": false,
       "injured": false,
-      "injury_status": null
+      "injury_status": "Questionable"
      }
     ],
-    "total": 3038,
-    "ratio": 1.085,
-    "fit": 0.87
+    "total": 2956,
+    "ratio": 1.083,
+    "fit": 0.9
    },
    "injury_status": null
   }
@@ -1367,7 +1344,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2810,
+      "value": 2879,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -1386,8 +1363,8 @@
       "injury_status": "Out"
      }
     ],
-    "total": 10495,
-    "ratio": 1.182,
+    "total": 10564,
+    "ratio": 1.19,
     "fit": 0.86
    }
   },
@@ -1430,31 +1407,20 @@
       "injury_status": null
      },
      {
-      "id": "8150",
-      "label": "Kyren Williams",
+      "id": "10859",
+      "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2409,
-      "age": 26.3,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "8228",
-      "label": "Jaylen Warren",
-      "kind": "player",
-      "value": 2184,
-      "age": 28.1,
-      "pos": "RB",
+      "value": 2879,
+      "age": 25.9,
+      "pos": "TE",
       "core": false,
       "injured": false,
       "injury_status": null
      }
     ],
-    "total": 10016,
-    "ratio": 1.314,
-    "fit": 0.99
+    "total": 8301,
+    "ratio": 1.089,
+    "fit": 0.97
    }
   },
   {
@@ -1732,7 +1698,7 @@
   {
    "label": "Sam LaPorta",
    "kind": "player",
-   "value": 2809.5,
+   "value": 2879.0,
    "age": 25.9,
    "pos": "TE"
   },
