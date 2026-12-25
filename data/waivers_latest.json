@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:44:44+00:00",
+ "generated_at": "2026-12-25T00:04:48+00:00",
  "season": "2026",
  "week": 16,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -91,6 +91,58 @@
  ],
  "streamers": [],
  "rest": [
+  {
+   "player_id": "8223",
+   "name": "Velus Jones Jr.",
+   "pos": "WR",
+   "nfl_team": "SEA",
+   "age": 29,
+   "injury_status": null,
+   "proj": 4.4,
+   "score": 4.4,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 0,
+   "consensus_rank": null,
+   "hot": null,
+   "value": 0,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.5,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Tai Felton",
+      "week": 4,
+      "bid": 2,
+      "runner_up": null,
+      "proj": 4.2
+     },
+     {
+      "name": "Simi Fehoko",
+      "week": 12,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 4.0
+     },
+     {
+      "name": "Devontez Walker",
+      "week": 2,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 4.0
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
   {
    "player_id": "8127",
    "name": "Charlie Kolar",
@@ -310,7 +362,7 @@
    "score": 2.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 72,
+   "dynasty": 73,
    "consensus_rank": "WR89",
    "hot": null,
    "value": 18,
@@ -454,61 +506,9 @@
    },
    "playoff_gain": 0.0,
    "handcuff_for": null
-  },
-  {
-   "player_id": "8917",
-   "name": "KaVontae Turpin",
-   "pos": "WR",
-   "nfl_team": "DAL",
-   "age": 30,
-   "injury_status": null,
-   "proj": 2.0,
-   "score": 2.0,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 68,
-   "consensus_rank": "WR113",
-   "hot": null,
-   "value": 17,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": false,
-    "contested_share": 0.25,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Darius Cooper",
-      "week": 3,
-      "bid": 1,
-      "runner_up": null,
-      "proj": 1.9
-     },
-     {
-      "name": "Calvin Ridley",
-      "week": 5,
-      "bid": 4,
-      "runner_up": null,
-      "proj": 2.2
-     },
-     {
-      "name": "Jacob Cowing",
-      "week": 3,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.3
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
   }
  ],
- "free_agents_checked": 61,
+ "free_agents_checked": 62,
  "playoff_weeks": [
   16,
   17
