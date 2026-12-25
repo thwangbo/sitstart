@@ -1,39 +1,40 @@
 {
  "season": "2026",
  "week": 16,
- "generated_at": "2026-12-25T00:09:19+00:00",
+ "generated_at": "2026-12-25T00:39:23+00:00",
  "groups": [
   {
    "spots": [
-    4,
+    6,
     7
    ],
    "ids": [
     "8228",
-    "7569",
     "7525",
     "13670",
+    "1466",
     "9225",
-    "12534"
+    "12534",
+    "10859",
+    "8150"
    ],
    "best": [
     [
-     4,
-     "7569"
+     6,
+     "1466"
     ],
     [
      7,
      "8228"
     ]
    ],
-   "gain": 0.0,
+   "gain": 2.96,
    "upside": "8228",
-   "calm": "8228",
+   "calm": "1466",
    "locks": [
     [
      "2026-12-25T01:15:00+00:00",
      [
-      "7569",
       "7525",
       "9225"
      ]
@@ -45,32 +46,18 @@
      ]
     ],
     [
+     "2026-12-26T01:15:00+00:00",
+     [
+      "8150"
+     ]
+    ],
+    [
      "2026-12-27T18:00:00+00:00",
      [
       "8228",
       "13670"
      ]
-    ]
-   ]
-  },
-  {
-   "spots": [
-    6
-   ],
-   "ids": [
-    "1466",
-    "10859"
-   ],
-   "best": [
-    [
-     6,
-     "1466"
-    ]
-   ],
-   "gain": 0.0,
-   "upside": "1466",
-   "calm": "1466",
-   "locks": [
+    ],
     [
      "2026-12-27T21:25:00+00:00",
      [
@@ -108,7 +95,7 @@
    ],
    "against": [],
    "spot": 1,
-   "win": 0.5844392423172912
+   "win": 0.5515355882352065
   },
   "5850": {
    "score": 13.96,
@@ -127,7 +114,7 @@
     }
    ],
    "spot": 2,
-   "win": 0.5844392423172912
+   "win": 0.5515355882352065
   },
   "6801": {
    "score": 14.66,
@@ -151,7 +138,7 @@
     }
    ],
    "spot": 3,
-   "win": 0.5844392423172912
+   "win": 0.5515355882352065
   },
   "7569": {
    "score": 11.5,
@@ -188,15 +175,15 @@
    "against": [
     {
      "key": "vegas",
-     "text": "HOU projected for 20.8 points, 10th fewest this week"
+     "text": "HOU projected for 21.0 points, 11th fewest this week"
     },
     {
      "key": "weather",
-     "text": "Windy: 10 mph, gusts to 30; Rain likely: 0.3 in during the game"
+     "text": "Windy: 11 mph, gusts to 30; Rain likely: 0.2 in during the game"
     }
    ],
    "spot": 4,
-   "win": 0.5844392423172912
+   "win": 0.5515355882352065
   },
   "12501": {
    "score": 14.99,
@@ -216,7 +203,7 @@
     }
    ],
    "spot": 5,
-   "win": 0.5844392423172912
+   "win": 0.5515355882352065
   },
   "1466": {
    "score": 9.68,
@@ -227,48 +214,68 @@
     {
      "key": "role",
      "text": "26% of targets the last 4 games"
-    }
-   ],
-   "against": [],
-   "spot": 6,
-   "win": 0.5844392423172912
-  },
-  "8228": {
-   "score": 11.84,
-   "dud": 25,
-   "big": 26,
-   "news": [
-    {
-     "dir": "down",
-     "key": "role",
-     "text": "Warren still played more than Dowdle last week, but the split has been narrowing.",
-     "source": "4for4",
-     "url": "https://www.4for4.com/2026/w16/fantasy-football-week-16-start-em-sit-em-every-game-previewed-hoopes-there-it",
-     "ts": "2026-12-23T16:45:00+00:00"
-    }
-   ],
-   "for": [
-    {
-     "key": "matchup",
-     "text": "CAR allows the 3rd-most points to RBs"
     },
     {
      "key": "timing",
      "text": "Healthy, and you can wait until Sunday"
     }
    ],
+   "against": [],
+   "spot": 6,
+   "win": 0.5844392423172912
+  },
+  "12534": {
+   "score": 8.88,
+   "dud": 42,
+   "big": 15,
+   "news": [
+    {
+     "dir": "down",
+     "key": "role",
+     "text": "Swift had a clear lead in snaps and routes last week, though each back had nine carries.",
+     "source": "4for4",
+     "url": "https://www.4for4.com/2026/w16/fantasy-football-week-16-start-em-sit-em-every-game-previewed-hoopes-there-it",
+     "ts": "2026-12-23T16:45:00+00:00"
+    },
+    {
+     "dir": "up",
+     "text": "Three Green Bay defensive tackles and linebacker Edgerrin Cooper are out.",
+     "short": "GB is missing three defensive tackles and a linebacker",
+     "source": "Fantasy Life",
+     "url": "https://www.fantasylife.com/articles/fantasy/week-16-fantasy-football-rankings-upgrades-downgrades",
+     "ts": "2026-12-23T09:40:00+00:00"
+    }
+   ],
+   "for": [
+    {
+     "key": "vegas",
+     "text": "CHI projected for 25.8 points, 6th most this week"
+    },
+    {
+     "key": "matchup",
+     "text": "GB allows the 7th-most points to RBs"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Friday"
+    }
+   ],
    "against": [
     {
      "key": "role",
-     "text": "Losing work: 38% of carries last game, down from 64%"
+     "text": "Losing work: snaps fell from 82% to 38%"
     },
     {
-     "key": "vegas",
-     "text": "PIT projected for 19.8 points, 8th fewest this week"
+     "key": "weather",
+     "text": "Windy: 14 mph, gusts to 28"
+    },
+    {
+     "key": "split",
+     "text": "Sources split: experts 10.1, Sleeper 7.7"
     }
    ],
    "spot": 7,
-   "win": 0.5844392423172912
+   "win": 0.5515355882352065
   },
   "13324": {
    "score": 2.69,
@@ -310,7 +317,7 @@
    "win": 0.496050737419893
   },
   "11625": {
-   "score": 7.25,
+   "score": 7.24,
    "dud": 53,
    "big": 10,
    "news": [],
@@ -331,7 +338,44 @@
     }
    ],
    "spot": null,
-   "win": 0.5332486015003676
+   "win": 0.5331361543642179
+  },
+  "8228": {
+   "score": 11.84,
+   "dud": 25,
+   "big": 26,
+   "news": [
+    {
+     "dir": "down",
+     "key": "role",
+     "text": "Warren still played more than Dowdle last week, but the split has been narrowing.",
+     "source": "4for4",
+     "url": "https://www.4for4.com/2026/w16/fantasy-football-week-16-start-em-sit-em-every-game-previewed-hoopes-there-it",
+     "ts": "2026-12-23T16:45:00+00:00"
+    }
+   ],
+   "for": [
+    {
+     "key": "matchup",
+     "text": "CAR allows the 3rd-most points to RBs"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "role",
+     "text": "Losing work: 38% of carries last game, down from 64%"
+    },
+    {
+     "key": "vegas",
+     "text": "PIT projected for 19.8 points, 8th fewest this week"
+    }
+   ],
+   "spot": null,
+   "win": 0.5844392423172912
   },
   "8150": {
    "score": 7.83,
@@ -387,68 +431,15 @@
    "against": [
     {
      "key": "vegas",
-     "text": "PHI projected for 14.8 points, fewest this week"
+     "text": "PHI projected for 14.5 points, fewest this week"
     },
     {
      "key": "weather",
-     "text": "Windy: 10 mph, gusts to 30; Rain likely: 0.3 in during the game"
+     "text": "Windy: 11 mph, gusts to 30; Rain likely: 0.2 in during the game"
     }
    ],
    "spot": null,
    "win": 0.5556728265306633
-  },
-  "12534": {
-   "score": 8.88,
-   "dud": 42,
-   "big": 15,
-   "news": [
-    {
-     "dir": "down",
-     "key": "role",
-     "text": "Swift had a clear lead in snaps and routes last week, though each back had nine carries.",
-     "source": "4for4",
-     "url": "https://www.4for4.com/2026/w16/fantasy-football-week-16-start-em-sit-em-every-game-previewed-hoopes-there-it",
-     "ts": "2026-12-23T16:45:00+00:00"
-    },
-    {
-     "dir": "up",
-     "text": "Three Green Bay defensive tackles and linebacker Edgerrin Cooper are out.",
-     "short": "GB is missing three defensive tackles and a linebacker",
-     "source": "Fantasy Life",
-     "url": "https://www.fantasylife.com/articles/fantasy/week-16-fantasy-football-rankings-upgrades-downgrades",
-     "ts": "2026-12-23T09:40:00+00:00"
-    }
-   ],
-   "for": [
-    {
-     "key": "vegas",
-     "text": "CHI projected for 26.0 points, 6th most this week"
-    },
-    {
-     "key": "matchup",
-     "text": "GB allows the 7th-most points to RBs"
-    },
-    {
-     "key": "timing",
-     "text": "Healthy, and you can wait until Friday"
-    }
-   ],
-   "against": [
-    {
-     "key": "role",
-     "text": "Losing work: snaps fell from 82% to 38%"
-    },
-    {
-     "key": "weather",
-     "text": "Windy: 14 mph, gusts to 28"
-    },
-    {
-     "key": "split",
-     "text": "Sources split: experts 10.1, Sleeper 7.7"
-    }
-   ],
-   "spot": null,
-   "win": 0.5515355882352065
   },
   "13405": {
    "score": 3.24,
@@ -479,7 +470,7 @@
    "win": 0.4880409724773985
   },
   "13394": {
-   "score": 4.95,
+   "score": 4.94,
    "dud": 67,
    "big": 6,
    "news": [],
@@ -504,7 +495,7 @@
     }
    ],
    "spot": null,
-   "win": 0.5073340514322293
+   "win": 0.5072212322916912
   },
   "7090": {
    "score": 1.26,
@@ -565,7 +556,7 @@
     },
     {
      "key": "vegas",
-     "text": "PHI projected for 14.8 points, fewest this week"
+     "text": "PHI projected for 14.5 points, fewest this week"
     },
     {
      "key": "health",
@@ -573,11 +564,11 @@
     },
     {
      "key": "weather",
-     "text": "Windy: 10 mph, gusts to 30; Rain likely: 0.3 in during the game"
+     "text": "Windy: 11 mph, gusts to 30; Rain likely: 0.2 in during the game"
     }
    ],
    "spot": null,
-   "win": 0.5821214700670883
+   "win": 0.5783628656081687
   },
   "11655": {
    "score": 6.92,
@@ -611,7 +602,7 @@
     },
     {
      "key": "vegas",
-     "text": "PHI projected for 14.8 points, fewest this week"
+     "text": "PHI projected for 14.5 points, fewest this week"
     },
     {
      "key": "matchup",
@@ -623,7 +614,7 @@
     },
     {
      "key": "weather",
-     "text": "Windy: 10 mph, gusts to 30; Rain likely: 0.3 in during the game"
+     "text": "Windy: 11 mph, gusts to 30; Rain likely: 0.2 in during the game"
     }
    ],
    "spot": null,
@@ -668,7 +659,7 @@
     }
    ],
    "spot": null,
-   "win": 0.5651536258077843
+   "win": 0.5613654857313299
   },
   "4066": {
    "score": 4.11,
