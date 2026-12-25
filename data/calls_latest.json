@@ -1,57 +1,26 @@
 {
  "season": "2026",
  "week": 16,
- "generated_at": "2026-12-25T17:21:48+00:00",
+ "generated_at": "2026-12-25T18:02:11+00:00",
  "groups": [
   {
    "spots": [
-    6,
-    7
+    6
    ],
    "ids": [
-    "8228",
-    "13670",
     "1466",
-    "12534",
-    "10859",
-    "8150",
-    "11655",
-    "11625"
+    "10859"
    ],
    "best": [
     [
      6,
      "1466"
-    ],
-    [
-     7,
-     "8228"
     ]
    ],
-   "gain": 2.96,
-   "upside": "8228",
+   "gain": 0.0,
+   "upside": "1466",
    "calm": "1466",
    "locks": [
-    [
-     "2026-12-25T18:00:00+00:00",
-     [
-      "12534"
-     ]
-    ],
-    [
-     "2026-12-26T01:15:00+00:00",
-     [
-      "8150"
-     ]
-    ],
-    [
-     "2026-12-27T18:00:00+00:00",
-     [
-      "8228",
-      "13670",
-      "11625"
-     ]
-    ],
     [
      "2026-12-27T21:25:00+00:00",
      [
@@ -61,8 +30,7 @@
     [
      "2026-12-29T01:15:00+00:00",
      [
-      "10859",
-      "11655"
+      "10859"
      ]
     ]
    ]
@@ -90,36 +58,17 @@
    ],
    "against": [],
    "spot": 1,
-   "win": 0.4569400744636757
-  },
-  "5850": {
-   "score": 13.98,
-   "dud": 16,
-   "big": 37,
-   "news": [],
-   "for": [],
-   "against": [
-    {
-     "key": "health",
-     "text": "Finger injury, limited in practice"
-    },
-    {
-     "key": "weather",
-     "text": "Windy: 15 mph, gusts to 35"
-    }
-   ],
-   "spot": 2,
-   "win": 0.4569400744636757
+   "win": 0.4521925507298224
   },
   "6801": {
-   "score": 14.62,
-   "dud": 14,
-   "big": 40,
+   "score": 14.72,
+   "dud": 13,
+   "big": 41,
    "news": [],
    "for": [
     {
      "key": "vegas",
-     "text": "CIN projected for 30.5 points, most this week"
+     "text": "CIN projected for 31.0 points, most this week"
     },
     {
      "key": "timing",
@@ -128,22 +77,7 @@
    ],
    "against": [],
    "spot": 3,
-   "win": 0.4569400744636757
-  },
-  "12501": {
-   "score": 14.98,
-   "dud": 13,
-   "big": 43,
-   "news": [],
-   "for": [],
-   "against": [
-    {
-     "key": "weather",
-     "text": "Windy: 15 mph, gusts to 35"
-    }
-   ],
-   "spot": 5,
-   "win": 0.4569400744636757
+   "win": 0.4521925507298224
   },
   "1466": {
    "score": 9.73,
@@ -154,64 +88,11 @@
     {
      "key": "role",
      "text": "26% of targets the last 4 games"
-    },
-    {
-     "key": "timing",
-     "text": "Healthy, and you can wait until Sunday"
     }
    ],
    "against": [],
    "spot": 6,
-   "win": 0.49100725959067704
-  },
-  "12534": {
-   "score": 8.86,
-   "dud": 42,
-   "big": 15,
-   "news": [
-    {
-     "dir": "up",
-     "text": "Green Bay is without linemen Javon Hargrave and Karl Brooks and linebacker Edgerrin Cooper, all on injured reserve.",
-     "short": "GB is missing two defensive linemen and LB Cooper",
-     "source": "Packers Wire",
-     "url": "https://sports.yahoo.com/nfl/articles/packers-vs-bears-whos-whos-164554633.html",
-     "ts": "2026-12-25T16:45:00+00:00"
-    },
-    {
-     "dir": "down",
-     "key": "role",
-     "text": "Swift had a clear lead in snaps and routes last week, though each back had nine carries.",
-     "source": "4for4",
-     "url": "https://www.4for4.com/2026/w16/fantasy-football-week-16-start-em-sit-em-every-game-previewed-hoopes-there-it",
-     "ts": "2026-12-23T16:45:00+00:00"
-    }
-   ],
-   "for": [
-    {
-     "key": "vegas",
-     "text": "CHI projected for 25.5 points, 7th most this week"
-    },
-    {
-     "key": "matchup",
-     "text": "GB allows the 7th-most points to RBs"
-    }
-   ],
-   "against": [
-    {
-     "key": "role",
-     "text": "Losing work: snaps fell from 82% to 38%"
-    },
-    {
-     "key": "weather",
-     "text": "Windy: 15 mph, gusts to 35"
-    },
-    {
-     "key": "split",
-     "text": "Sources split: experts 10.1, Sleeper 7.7"
-    }
-   ],
-   "spot": 7,
-   "win": 0.4569400744636757
+   "win": 0.4521925507298224
   },
   "13324": {
    "score": 2.95,
@@ -226,10 +107,10 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.38999491315416546
+   "win": null
   },
   "5045": {
-   "score": 3.92,
+   "score": 3.94,
    "dud": 73,
    "big": 5,
    "news": [],
@@ -241,7 +122,7 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.400826149521252
+   "win": null
   },
   "11625": {
    "score": 7.23,
@@ -265,7 +146,7 @@
     }
    ],
    "spot": null,
-   "win": 0.4382836696124852
+   "win": null
   },
   "8228": {
    "score": 11.82,
@@ -302,7 +183,7 @@
     }
    ],
    "spot": null,
-   "win": 0.49100725959067704
+   "win": null
   },
   "8150": {
    "score": 7.75,
@@ -342,7 +223,7 @@
     }
    ],
    "spot": null,
-   "win": 0.4442237217613685
+   "win": null
   },
   "13405": {
    "score": 3.27,
@@ -370,7 +251,7 @@
     }
    ],
    "spot": null,
-   "win": 0.39355958384944434
+   "win": null
   },
   "13394": {
    "score": 4.88,
@@ -398,7 +279,7 @@
     }
    ],
    "spot": null,
-   "win": 0.41161725853942865
+   "win": null
   },
   "7090": {
    "score": 1.52,
@@ -418,7 +299,7 @@
     }
    ],
    "spot": null,
-   "win": 0.37417643085503616
+   "win": null
   },
   "11655": {
    "score": 7.27,
@@ -433,7 +314,7 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.4387401604727444
+   "win": null
   },
   "13670": {
    "score": 9.75,
@@ -474,10 +355,10 @@
     }
    ],
    "spot": null,
-   "win": 0.4671650732679421
+   "win": null
   },
   "4066": {
-   "score": 4.11,
+   "score": 4.13,
    "dud": 72,
    "big": 5,
    "news": [],
@@ -489,7 +370,7 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.40295649074428747
+   "win": null
   },
   "11630": {
    "score": 2.8,
@@ -521,7 +402,7 @@
     }
    ],
    "spot": null,
-   "win": 0.3883269760324457
+   "win": null
   },
   "5872": {
    "score": 5.48,
@@ -545,7 +426,7 @@
     }
    ],
    "spot": null,
-   "win": 0.41839433615853155
+   "win": null
   },
   "10859": {
    "score": 8.75,
@@ -576,7 +457,7 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.4797124707147772
+   "win": 0.4409676515794199
   },
   "13270": {
    "score": 2.52,
@@ -595,11 +476,11 @@
     }
    ],
    "spot": null,
-   "win": 0.3852187502929344
+   "win": null
   },
   "8136": {
-   "score": 3.59,
-   "dud": 75,
+   "score": 3.61,
+   "dud": 74,
    "big": 5,
    "news": [],
    "for": [
@@ -623,7 +504,7 @@
     }
    ],
    "spot": null,
-   "win": 0.3971327423579824
+   "win": null
   },
   "8119": {
    "score": 6.43,
@@ -643,7 +524,7 @@
     }
    ],
    "spot": null,
-   "win": 0.4291704930705057
+   "win": null
   }
  },
  "qbs": {
