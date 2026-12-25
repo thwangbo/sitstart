@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:46:28+00:00",
+ "generated_at": "2026-12-25T02:14:51+00:00",
  "season": 2026,
  "week": 16,
  "deadline_week": 12,
@@ -239,6 +239,10 @@
     {
      "label": "Kyren Williams",
      "offers": 4
+    },
+    {
+     "label": "2029 3rd",
+     "offers": 2
     }
    ],
    "alt_offer": null,
@@ -584,34 +588,37 @@
       "injured": false
      },
      {
-      "id": "13670",
-      "label": "Harrison Wallace III",
-      "kind": "player",
-      "value": 1286,
-      "age": 23.7,
-      "pos": "WR",
+      "id": "2029-2-8",
+      "label": "2029 2nd",
+      "kind": "pick",
+      "value": 1392,
+      "age": null,
+      "pos": null,
       "core": false,
-      "injured": false,
-      "injury_status": null
+      "injured": false
      },
      {
-      "id": "2028-3-5",
-      "label": "2028 3rd (from Coke Heads)",
+      "id": "2029-3-8",
+      "label": "2029 3rd",
       "kind": "pick",
-      "value": 1006,
+      "value": 889,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 4557,
-    "ratio": 1.179,
+    "total": 4548,
+    "ratio": 1.177,
     "fit": 1.0
    },
    "shared": [
     {
      "label": "2029 1st",
+     "offers": 2
+    },
+    {
+     "label": "2029 3rd",
      "offers": 2
     }
    ],
@@ -642,15 +649,15 @@
       "id": "2029-2-8",
       "label": "2029 2nd",
       "kind": "pick",
-      "value": 1432,
+      "value": 1392,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 5198,
-    "ratio": 1.345,
+    "total": 5158,
+    "ratio": 1.335,
     "fit": 0.75
    },
    "injury_status": null
@@ -1043,7 +1050,7 @@
       "id": "13394",
       "label": "Josh Cameron",
       "kind": "player",
-      "value": 1138,
+      "value": 1132,
       "age": 23.8,
       "pos": "WR",
       "core": false,
@@ -1051,8 +1058,8 @@
       "injury_status": null
      }
     ],
-    "total": 5274,
-    "ratio": 1.172,
+    "total": 5269,
+    "ratio": 1.17,
     "fit": 0.88
    },
    "shared": [
@@ -1079,10 +1086,10 @@
       "injury_status": null
      },
      {
-      "id": "2029-2-8",
-      "label": "2029 2nd",
+      "id": "2028-2-8",
+      "label": "2028 2nd",
       "kind": "pick",
-      "value": 1432,
+      "value": 1633,
       "age": null,
       "pos": null,
       "core": false,
@@ -1092,7 +1099,7 @@
       "id": "11625",
       "label": "Adonai Mitchell",
       "kind": "player",
-      "value": 1396,
+      "value": 1405,
       "age": 24.2,
       "pos": "WR",
       "core": false,
@@ -1100,8 +1107,8 @@
       "injury_status": null
      }
     ],
-    "total": 5232,
-    "ratio": 1.162,
+    "total": 5442,
+    "ratio": 1.209,
     "fit": 0.76
    },
    "injury_status": null
@@ -1213,11 +1220,11 @@
    "owner": "Honolulu Blues",
    "owner_label": "rebuilder",
    "owner_roster_id": 3,
-   "value": 9204,
+   "value": 8906,
    "redraft": 9095,
    "trend": 129,
    "fc_value": 9204,
-   "ktc_value": 9204,
+   "ktc_value": 8609,
    "disagree": false,
    "gain": 5088,
    "motive": 0.6,
@@ -1329,11 +1336,11 @@
    "owner": "Brock & Roll",
    "owner_label": "contender",
    "owner_roster_id": 7,
-   "value": 8609,
+   "value": 8906,
    "redraft": 7374,
    "trend": -417,
    "fc_value": 8609,
-   "ktc_value": 8609,
+   "ktc_value": 9204,
    "disagree": false,
    "gain": 4742,
    "motive": 0.2,
@@ -1360,9 +1367,9 @@
    "owner": "Honolulu Blues",
    "owner_label": "rebuilder",
    "owner_roster_id": 3,
-   "value": 9204,
+   "value": 8906,
    "fc_value": 9204,
-   "ktc_value": 9204,
+   "ktc_value": 8609,
    "disagree": false,
    "motive": 0.6,
    "why": "Honolulu Blues is rebuilding, but he's young, so expect to pay full price",
@@ -1401,20 +1408,19 @@
       "injury_status": null
      },
      {
-      "id": "8150",
-      "label": "Kyren Williams",
-      "kind": "player",
-      "value": 2404,
-      "age": 26.3,
-      "pos": "RB",
+      "id": "2029-1-8",
+      "label": "2029 1st",
+      "kind": "pick",
+      "value": 2266,
+      "age": null,
+      "pos": null,
       "core": false,
-      "injured": false,
-      "injury_status": null
+      "injured": false
      }
     ],
-    "total": 10753,
-    "ratio": 1.168,
-    "fit": 0.79
+    "total": 10615,
+    "ratio": 1.192,
+    "fit": 0.92
    }
   },
   {
@@ -1775,18 +1781,18 @@
    "pos": null
   },
   {
-   "label": "2029 2nd",
-   "kind": "pick",
-   "value": 1432.0,
-   "age": null,
-   "pos": null
-  },
-  {
    "label": "Adonai Mitchell",
    "kind": "player",
-   "value": 1395.5,
+   "value": 1405.0,
    "age": 24.2,
    "pos": "WR"
+  },
+  {
+   "label": "2029 2nd",
+   "kind": "pick",
+   "value": 1392.5,
+   "age": null,
+   "pos": null
   },
   {
    "label": "Deebo Samuel Sr.",
@@ -1805,7 +1811,7 @@
   {
    "label": "Josh Cameron",
    "kind": "player",
-   "value": 1138.0,
+   "value": 1132.5,
    "age": 23.8,
    "pos": "WR"
   },
@@ -1859,7 +1865,7 @@
    "losses": 7,
    "record_rank": 2,
    "win_now_rank": 2,
-   "dynasty_rank": 11,
+   "dynasty_rank": 12,
    "age": 27.3,
    "youth": 0.036,
    "label": "contender",
@@ -1906,7 +1912,7 @@
    "win_now_rank": 1,
    "dynasty_rank": 10,
    "age": 27.8,
-   "youth": 0.212,
+   "youth": 0.211,
    "label": "contender",
    "reasons": [
     "19-9, 4th in standings",
@@ -1926,9 +1932,9 @@
    "losses": 9,
    "record_rank": 5,
    "win_now_rank": 6,
-   "dynasty_rank": 12,
+   "dynasty_rank": 11,
    "age": 27.9,
-   "youth": 0.224,
+   "youth": 0.222,
    "label": "contender",
    "reasons": [
     "19-9, 5th in standings",
@@ -1995,9 +2001,9 @@
    "losses": 16,
    "record_rank": 8,
    "win_now_rank": 8,
-   "dynasty_rank": 7,
+   "dynasty_rank": 8,
    "age": 26.4,
-   "youth": 0.615,
+   "youth": 0.617,
    "label": "rebuilder",
    "reasons": [
     "12-16, 8th in standings",
@@ -2027,16 +2033,16 @@
    "losses": 19,
    "record_rank": 9,
    "win_now_rank": 9,
-   "dynasty_rank": 8,
+   "dynasty_rank": 7,
    "age": 24.6,
-   "youth": 0.555,
+   "youth": 0.554,
    "label": "rebuilder",
    "reasons": [
     "9-19, 9th in standings",
     "9th in win-now value",
     "has been trading for picks and young players",
     "value-weighted age 24.6",
-    "56% of value in picks and players 24 or under"
+    "55% of value in picks and players 24 or under"
    ],
    "picks": [
     "2027 1st (Early)",
