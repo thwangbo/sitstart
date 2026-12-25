@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:28:11+00:00",
+ "generated_at": "2026-12-25T20:52:40+00:00",
  "season": 2026,
  "week": 16,
  "deadline_week": 12,
@@ -176,11 +176,11 @@
    "owner": "vipkraken",
    "owner_label": "contender",
    "owner_roster_id": 6,
-   "value": 5252,
+   "value": 5308,
    "redraft": 7313,
    "trend": -22,
    "fc_value": 5393,
-   "ktc_value": 5112,
+   "ktc_value": 5224,
    "disagree": false,
    "gain": 4691,
    "motive": 0.2,
@@ -230,7 +230,7 @@
      }
     ],
     "total": 6315,
-    "ratio": 1.202,
+    "ratio": 1.19,
     "fit": 0.95
    },
    "shared": [
@@ -413,7 +413,7 @@
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 3
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -619,10 +619,6 @@
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 3
-    },
-    {
-     "label": "2029 3rd",
      "offers": 2
     }
    ],
@@ -736,6 +732,10 @@
     {
      "label": "Sam LaPorta",
      "offers": 5
+    },
+    {
+     "label": "Saquon Barkley",
+     "offers": 2
     }
    ],
    "alt_offer": null,
@@ -750,11 +750,11 @@
    "owner": "Goodbye My Lova",
    "owner_label": "middle",
    "owner_roster_id": 12,
-   "value": 5150,
+   "value": 5094,
    "redraft": 5237,
    "trend": 295,
    "fc_value": 5076,
-   "ktc_value": 5224,
+   "ktc_value": 5112,
    "disagree": false,
    "gain": 1271,
    "motive": 0.35,
@@ -781,28 +781,29 @@
       "injury_status": null
      },
      {
-      "id": "2029-1-8",
-      "label": "2029 1st",
-      "kind": "pick",
-      "value": 2288,
-      "age": null,
-      "pos": null,
+      "id": "4866",
+      "label": "Saquon Barkley",
+      "kind": "player",
+      "value": 2148,
+      "age": 29.9,
+      "pos": "RB",
       "core": false,
-      "injured": false
+      "injured": true,
+      "injury_status": "IR"
      },
      {
-      "id": "2029-3-8",
-      "label": "2029 3rd",
+      "id": "2028-3-5",
+      "label": "2028 3rd (from Coke Heads)",
       "kind": "pick",
-      "value": 902,
+      "value": 1012,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 5981,
-    "ratio": 1.161,
+    "total": 5951,
+    "ratio": 1.168,
     "fit": 0.8
    },
    "shared": [
@@ -811,16 +812,12 @@
      "offers": 5
     },
     {
-     "label": "2029 1st",
-     "offers": 3
-    },
-    {
-     "label": "2029 3rd",
+     "label": "Saquon Barkley",
      "offers": 2
     }
    ],
    "alt_offer": null,
-   "injury_status": "Questionable"
+   "injury_status": "Out"
   },
   {
    "player_id": "4217",
@@ -985,7 +982,7 @@
       "id": "13394",
       "label": "Josh Cameron",
       "kind": "player",
-      "value": 1132,
+      "value": 1135,
       "age": 23.8,
       "pos": "WR",
       "core": false,
@@ -993,7 +990,7 @@
       "injury_status": null
      }
     ],
-    "total": 3544,
+    "total": 3546,
     "ratio": 1.09,
     "fit": 0.86
    },
@@ -1335,7 +1332,7 @@
    ],
    "score": 929,
    "offer": null,
-   "injury_status": "Questionable"
+   "injury_status": "Out"
   }
  ],
  "bigger_swings": [
@@ -1770,14 +1767,14 @@
   {
    "label": "Harrison Wallace III",
    "kind": "player",
-   "value": 1319.0,
+   "value": 1320.0,
    "age": 23.7,
    "pos": "WR"
   },
   {
    "label": "Josh Cameron",
    "kind": "player",
-   "value": 1132.5,
+   "value": 1135.0,
    "age": 23.8,
    "pos": "WR"
   },
@@ -1939,7 +1936,7 @@
    "win_now_rank": 7,
    "dynasty_rank": 5,
    "age": 24.8,
-   "youth": 0.529,
+   "youth": 0.53,
    "label": "middle",
    "reasons": [
     "12-16, 7th in standings",
@@ -2054,7 +2051,7 @@
    "win_now_rank": 12,
    "dynasty_rank": 9,
    "age": 24.6,
-   "youth": 0.888,
+   "youth": 0.889,
    "label": "rebuilder",
    "reasons": [
     "4-24, 11th in standings",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:28:17+00:00",
+ "generated_at": "2026-12-25T20:52:42+00:00",
  "season": "2026",
  "week": 16,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -92,6 +92,58 @@
  "streamers": [],
  "rest": [
   {
+   "player_id": "3202",
+   "name": "Austin Hooper",
+   "pos": "TE",
+   "nfl_team": "ATL",
+   "age": 32,
+   "injury_status": null,
+   "proj": 4.2,
+   "score": 2.6,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 0,
+   "consensus_rank": "TE65",
+   "hot": null,
+   "value": 0,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.12,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "John Bates",
+      "week": 2,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.8
+     },
+     {
+      "name": "Brevyn Spann-Ford",
+      "week": 9,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.6
+     },
+     {
+      "name": "Elijah Higgins",
+      "week": 8,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.5
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
    "player_id": "8127",
    "name": "Charlie Kolar",
    "pos": "TE",
@@ -99,13 +151,13 @@
    "age": 27,
    "injury_status": null,
    "proj": 3.3,
-   "score": 3.3,
+   "score": 3.4,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 59,
+   "dynasty": 58,
    "consensus_rank": "TE40",
    "hot": null,
-   "value": 15,
+   "value": 14,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -189,6 +241,58 @@
       "bid": 6,
       "runner_up": 0,
       "proj": 1.2
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
+   "player_id": "7521",
+   "name": "Chris Blair",
+   "pos": "WR",
+   "nfl_team": "ATL",
+   "age": 29,
+   "injury_status": null,
+   "proj": 3.6,
+   "score": 3.0,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 0,
+   "consensus_rank": "WR101",
+   "hot": null,
+   "value": 0,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "He wouldn't start for you and has little trade value, so $1 at most. 4 of 8 similar claims drew competing bids; $2 or less was enough to beat 3 in 4 of the runners-up.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": true,
+    "contested_share": 0.5,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Xavier Restrepo",
+      "week": 13,
+      "bid": 69,
+      "runner_up": 0,
+      "proj": 3.6
+     },
+     {
+      "name": "Anthony Gould",
+      "week": 10,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.5
+     },
+     {
+      "name": "Reggie Virgil",
+      "week": 9,
+      "bid": 0,
+      "runner_up": 0,
+      "proj": 3.4
      }
     ]
    },
@@ -402,113 +506,9 @@
    },
    "playoff_gain": 0.0,
    "handcuff_for": null
-  },
-  {
-   "player_id": "11168",
-   "name": "Xavier Smith",
-   "pos": "WR",
-   "nfl_team": "LAR",
-   "age": 29,
-   "injury_status": null,
-   "proj": 2.7,
-   "score": 2.2,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 0,
-   "consensus_rank": "WR116",
-   "hot": null,
-   "value": 0,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "He wouldn't start for you and has little trade value, so $1 at most. 3 of 8 similar claims drew competing bids; $2 or less was enough to beat 3 in 4 of the runners-up.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": true,
-    "contested_share": 0.38,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Cody White",
-      "week": 4,
-      "bid": 0,
-      "runner_up": 0,
-      "proj": 2.8
-     },
-     {
-      "name": "Treylon Burks",
-      "week": 4,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.8
-     },
-     {
-      "name": "Jalen Brooks",
-      "week": 5,
-      "bid": 3,
-      "runner_up": 2,
-      "proj": 2.9
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
-   "player_id": "8917",
-   "name": "KaVontae Turpin",
-   "pos": "WR",
-   "nfl_team": "DAL",
-   "age": 30,
-   "injury_status": null,
-   "proj": 2.0,
-   "score": 2.0,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 58,
-   "consensus_rank": "WR112",
-   "hot": null,
-   "value": 14,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": false,
-    "contested_share": 0.25,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Darius Cooper",
-      "week": 3,
-      "bid": 1,
-      "runner_up": null,
-      "proj": 1.9
-     },
-     {
-      "name": "Calvin Ridley",
-      "week": 5,
-      "bid": 4,
-      "runner_up": null,
-      "proj": 2.2
-     },
-     {
-      "name": "Jacob Cowing",
-      "week": 3,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.3
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
   }
  ],
- "free_agents_checked": 62,
+ "free_agents_checked": 63,
  "playoff_weeks": [
   16,
   17
