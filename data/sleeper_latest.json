@@ -181,7 +181,7 @@
           "snow": 0.0,
           "precip_prob": 1,
           "temp": 29,
-          "as_of": "2026-12-25T00:47+00:00",
+          "as_of": "2026-12-25T01:19+00:00",
           "source": "Open-Meteo"
         },
         "vegas": {
@@ -398,7 +398,7 @@
           "snow": 0.0,
           "precip_prob": 1,
           "temp": 29,
-          "as_of": "2026-12-25T00:47+00:00",
+          "as_of": "2026-12-25T01:19+00:00",
           "source": "Open-Meteo"
         },
         "vegas": {
@@ -522,7 +522,7 @@
           "snow": 0.0,
           "precip_prob": 2,
           "temp": 43,
-          "as_of": "2026-12-25T00:47+00:00",
+          "as_of": "2026-12-25T01:19+00:00",
           "source": "Open-Meteo"
         },
         "vegas": {
@@ -600,7 +600,7 @@
         "opponent": "@ PHI",
         "kickoff_utc": "2026-12-25T01:15:00+00:00",
         "implied_total": 21.0,
-        "locked": false,
+        "locked": true,
         "xfp": 9.62,
         "usage_trend": -0.3,
         "stat_pts": 9.24,
@@ -625,23 +625,12 @@
         ],
         "stat_adj": -0.15,
         "score_with_stats": 9.78,
-        "weather": {
-          "flags": [
-            "Windy",
-            "Rain"
-          ],
-          "detail": "11 mph wind (gusts 30), 60\u00b0F, 0.16 in rain (100% chance)",
-          "stadium": "Lincoln Financial Field",
-          "roof": "outdoor",
-          "wind": 10.6,
-          "gust": 30.2,
-          "rain": 0.16,
-          "snow": 0.0,
-          "precip_prob": 100,
-          "temp": 60,
-          "as_of": "2026-12-25T00:47+00:00",
-          "source": "Open-Meteo"
+        "live": {
+          "pts": 0.0,
+          "final": false,
+          "left": 11.2
         },
+        "weather": null,
         "vegas": {
           "implied": 21.0,
           "total": 35.5,
@@ -691,7 +680,7 @@
         }
       },
       "empty": false,
-      "locked": false,
+      "locked": true,
       "flag": null
     },
     {
@@ -755,7 +744,7 @@
           "snow": 0.0,
           "precip_prob": 1,
           "temp": 29,
-          "as_of": "2026-12-25T00:47+00:00",
+          "as_of": "2026-12-25T01:19+00:00",
           "source": "Open-Meteo"
         },
         "vegas": {
@@ -869,7 +858,7 @@
           "snow": 0.0,
           "precip_prob": 0,
           "temp": 45,
-          "as_of": "2026-12-25T00:47+00:00",
+          "as_of": "2026-12-25T01:19+00:00",
           "source": "Open-Meteo"
         },
         "vegas": {
@@ -985,7 +974,7 @@
           "snow": 0.0,
           "precip_prob": 1,
           "temp": 29,
-          "as_of": "2026-12-25T00:47+00:00",
+          "as_of": "2026-12-25T01:19+00:00",
           "source": "Open-Meteo"
         },
         "vegas": {
@@ -1099,7 +1088,7 @@
           "snow": 0.0,
           "precip_prob": 0,
           "temp": 55,
-          "as_of": "2026-12-25T00:47+00:00",
+          "as_of": "2026-12-25T01:19+00:00",
           "source": "Open-Meteo"
         },
         "vegas": {
@@ -1193,7 +1182,7 @@
         "snow": 0.0,
         "precip_prob": 21,
         "temp": 44,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -1279,7 +1268,7 @@
         "snow": 0.0,
         "precip_prob": 9,
         "temp": 41,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -1389,7 +1378,7 @@
         "snow": 0.0,
         "precip_prob": 21,
         "temp": 44,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -1497,7 +1486,7 @@
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 55,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -1605,7 +1594,7 @@
         "snow": 0.0,
         "precip_prob": 10,
         "temp": 45,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -1713,7 +1702,7 @@
         "snow": 0.0,
         "precip_prob": 29,
         "temp": 39,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -1821,7 +1810,7 @@
         "snow": 0.0,
         "precip_prob": 9,
         "temp": 41,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -1893,7 +1882,7 @@
       "opponent": "vs HOU",
       "kickoff_utc": "2026-12-25T01:15:00+00:00",
       "implied_total": 14.5,
-      "locked": false,
+      "locked": true,
       "xfp": 3.98,
       "usage_trend": -1.9,
       "stat_pts": 3.26,
@@ -1918,23 +1907,12 @@
       ],
       "stat_adj": -0.15,
       "score_with_stats": 7.86,
-      "weather": {
-        "flags": [
-          "Windy",
-          "Rain"
-        ],
-        "detail": "11 mph wind (gusts 30), 60\u00b0F, 0.16 in rain (100% chance)",
-        "stadium": "Lincoln Financial Field",
-        "roof": "outdoor",
-        "wind": 10.6,
-        "gust": 30.2,
-        "rain": 0.16,
-        "snow": 0.0,
-        "precip_prob": 100,
-        "temp": 60,
-        "as_of": "2026-12-25T00:47+00:00",
-        "source": "Open-Meteo"
+      "live": {
+        "pts": 0.1,
+        "final": false,
+        "left": 9.0
       },
+      "weather": null,
       "vegas": {
         "implied": 14.5,
         "total": 35.5,
@@ -2004,7 +1982,7 @@
       "opponent": "@ PHI",
       "kickoff_utc": "2026-12-25T01:15:00+00:00",
       "implied_total": 21.0,
-      "locked": false,
+      "locked": true,
       "xfp": 10.05,
       "usage_trend": -1.8,
       "stat_pts": 9.65,
@@ -2029,23 +2007,12 @@
       ],
       "stat_adj": null,
       "score_with_stats": 0.0,
-      "weather": {
-        "flags": [
-          "Windy",
-          "Rain"
-        ],
-        "detail": "11 mph wind (gusts 30), 60\u00b0F, 0.16 in rain (100% chance)",
-        "stadium": "Lincoln Financial Field",
-        "roof": "outdoor",
-        "wind": 10.6,
-        "gust": 30.2,
-        "rain": 0.16,
-        "snow": 0.0,
-        "precip_prob": 100,
-        "temp": 60,
-        "as_of": "2026-12-25T00:47+00:00",
-        "source": "Open-Meteo"
+      "live": {
+        "pts": 0.0,
+        "final": false,
+        "left": 0.0
       },
+      "weather": null,
       "vegas": {
         "implied": 21.0,
         "total": 35.5,
@@ -2151,7 +2118,7 @@
         "snow": 0.0,
         "precip_prob": 20,
         "temp": 79,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -2214,11 +2181,11 @@
       "years_exp": 0,
       "injury_status": null,
       "status": "Active",
-      "proj_pts": 4.64,
+      "proj_pts": 4.65,
       "proj_pts_sleeper_half": 4.7,
       "consensus_rank": "WR70",
       "expert_pts": 5.24,
-      "score": 4.94,
+      "score": 4.95,
       "bye": false,
       "opponent": "@ DAL",
       "kickoff_utc": "2026-12-28T01:20:00+00:00",
@@ -2247,7 +2214,7 @@
         ]
       ],
       "stat_adj": 0.15,
-      "score_with_stats": 5.68,
+      "score_with_stats": 5.69,
       "weather": {
         "flags": [],
         "detail": "6 mph wind (gusts 15), 52\u00b0F",
@@ -2259,7 +2226,7 @@
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 52,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -2462,7 +2429,7 @@
         "snow": 0.0,
         "precip_prob": 10,
         "temp": 45,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -2542,7 +2509,7 @@
       "opponent": "vs HOU",
       "kickoff_utc": "2026-12-25T01:15:00+00:00",
       "implied_total": 14.5,
-      "locked": false,
+      "locked": true,
       "xfp": 9.25,
       "usage_trend": -11.8,
       "stat_pts": 7.57,
@@ -2567,23 +2534,12 @@
       ],
       "stat_adj": -0.15,
       "score_with_stats": 9.6,
-      "weather": {
-        "flags": [
-          "Windy",
-          "Rain"
-        ],
-        "detail": "11 mph wind (gusts 30), 60\u00b0F, 0.16 in rain (100% chance)",
-        "stadium": "Lincoln Financial Field",
-        "roof": "outdoor",
-        "wind": 10.6,
-        "gust": 30.2,
-        "rain": 0.16,
-        "snow": 0.0,
-        "precip_prob": 100,
-        "temp": 60,
-        "as_of": "2026-12-25T00:47+00:00",
-        "source": "Open-Meteo"
+      "live": {
+        "pts": 0.0,
+        "final": false,
+        "left": 11.0
       },
+      "weather": null,
       "vegas": {
         "implied": 14.5,
         "total": 35.5,
@@ -2598,15 +2554,7 @@
         "move_implied": -0.3,
         "flag": false
       },
-      "practice": {
-        "status": "Full",
-        "injury": "Glute",
-        "rest": false,
-        "trail": [
-          "Full"
-        ],
-        "flag": false
-      },
+      "practice": null,
       "snaps": {
         "last": 95,
         "avg": 83,
@@ -2756,7 +2704,7 @@
       "opponent": "vs HOU",
       "kickoff_utc": "2026-12-25T01:15:00+00:00",
       "implied_total": 14.5,
-      "locked": false,
+      "locked": true,
       "xfp": 3.07,
       "usage_trend": -3.7,
       "stat_pts": 2.51,
@@ -2781,23 +2729,12 @@
       ],
       "stat_adj": -0.15,
       "score_with_stats": 4.29,
-      "weather": {
-        "flags": [
-          "Windy",
-          "Rain"
-        ],
-        "detail": "11 mph wind (gusts 30), 60\u00b0F, 0.16 in rain (100% chance)",
-        "stadium": "Lincoln Financial Field",
-        "roof": "outdoor",
-        "wind": 10.6,
-        "gust": 30.2,
-        "rain": 0.16,
-        "snow": 0.0,
-        "precip_prob": 100,
-        "temp": 60,
-        "as_of": "2026-12-25T00:47+00:00",
-        "source": "Open-Meteo"
+      "live": {
+        "pts": 0.0,
+        "final": false,
+        "left": 4.9
       },
+      "weather": null,
       "vegas": {
         "implied": 14.5,
         "total": 35.5,
@@ -2812,15 +2749,7 @@
         "move_implied": -0.3,
         "flag": false
       },
-      "practice": {
-        "status": "Full",
-        "injury": "Shoulder",
-        "rest": false,
-        "trail": [
-          "Full"
-        ],
-        "flag": false
-      },
+      "practice": null,
       "snaps": {
         "last": 15,
         "avg": 66,
@@ -3006,7 +2935,7 @@
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 55,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -3078,7 +3007,7 @@
       "opponent": "vs HOU",
       "kickoff_utc": "2026-12-25T01:15:00+00:00",
       "implied_total": 14.5,
-      "locked": false,
+      "locked": true,
       "xfp": 6.69,
       "usage_trend": 0.5,
       "stat_pts": 5.47,
@@ -3103,23 +3032,12 @@
       ],
       "stat_adj": null,
       "score_with_stats": 0.0,
-      "weather": {
-        "flags": [
-          "Windy",
-          "Rain"
-        ],
-        "detail": "11 mph wind (gusts 30), 60\u00b0F, 0.16 in rain (100% chance)",
-        "stadium": "Lincoln Financial Field",
-        "roof": "outdoor",
-        "wind": 10.6,
-        "gust": 30.2,
-        "rain": 0.16,
-        "snow": 0.0,
-        "precip_prob": 100,
-        "temp": 60,
-        "as_of": "2026-12-25T00:47+00:00",
-        "source": "Open-Meteo"
+      "live": {
+        "pts": 0.0,
+        "final": false,
+        "left": 0.0
       },
+      "weather": null,
       "vegas": {
         "implied": 14.5,
         "total": 35.5,
@@ -3134,15 +3052,7 @@
         "move_implied": -0.3,
         "flag": false
       },
-      "practice": {
-        "status": "DNP",
-        "injury": "Neck",
-        "rest": false,
-        "trail": [
-          "DNP"
-        ],
-        "flag": true
-      },
+      "practice": null,
       "snaps": {
         "last": 32,
         "avg": 36,
@@ -3233,7 +3143,7 @@
         "snow": 0.0,
         "precip_prob": 29,
         "temp": 39,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -3341,7 +3251,7 @@
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 45,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -3530,7 +3440,7 @@
         "snow": 0.0,
         "precip_prob": 9,
         "temp": 41,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -3711,7 +3621,7 @@
         "snow": 0.0,
         "precip_prob": 45,
         "temp": 48,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -3800,7 +3710,7 @@
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 45,
-        "as_of": "2026-12-25T00:47+00:00",
+        "as_of": "2026-12-25T01:19+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -3905,7 +3815,7 @@
             "snow": 0.0,
             "precip_prob": 0,
             "temp": 55,
-            "as_of": "2026-12-25T00:47+00:00",
+            "as_of": "2026-12-25T01:19+00:00",
             "source": "Open-Meteo"
           },
           "vegas": {
@@ -3996,7 +3906,7 @@
             "snow": 0.0,
             "precip_prob": 9,
             "temp": 41,
-            "as_of": "2026-12-25T00:47+00:00",
+            "as_of": "2026-12-25T01:19+00:00",
             "source": "Open-Meteo"
           },
           "vegas": {
@@ -4159,7 +4069,7 @@
             "snow": 0.0,
             "precip_prob": 21,
             "temp": 44,
-            "as_of": "2026-12-25T00:47+00:00",
+            "as_of": "2026-12-25T01:19+00:00",
             "source": "Open-Meteo"
           },
           "vegas": {
@@ -4484,7 +4394,7 @@
             "snow": 0.0,
             "precip_prob": 0,
             "temp": 45,
-            "as_of": "2026-12-25T00:47+00:00",
+            "as_of": "2026-12-25T01:19+00:00",
             "source": "Open-Meteo"
           },
           "vegas": {
@@ -5189,16 +5099,14 @@
     "blend_weight": 0.5,
     "stats_players": 569,
     "decision_cutoff_utc": "2026-12-27T18:00:00+00:00",
-    "weather_games": 12,
+    "weather_games": 11,
     "weather_flagged": [
       "BAL",
       "CHI",
       "CIN",
       "CLE",
       "GB",
-      "HOU",
-      "IND",
-      "PHI"
+      "IND"
     ],
     "weather_sources": [
       "Open-Meteo"
@@ -5269,7 +5177,7 @@
         "slot": "WR",
         "player_id": "7569",
         "name": "Nico Collins",
-        "locked": false
+        "locked": true
       },
       {
         "slot": "WR",
@@ -5343,7 +5251,7 @@
         "slot": "WR",
         "player_id": "7569",
         "name": "Nico Collins",
-        "locked": false
+        "locked": true
       },
       {
         "slot": "WR",
@@ -5514,5 +5422,5 @@
       "graded": "each kickoff"
     }
   ],
-  "generated_at": "2026-12-25T00:47:17+00:00"
+  "generated_at": "2026-12-25T01:19:38+00:00"
 }

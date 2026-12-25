@@ -1,7 +1,7 @@
 {
  "season": "2026",
  "week": 16,
- "generated_at": "2026-12-25T00:47:17+00:00",
+ "generated_at": "2026-12-25T01:19:38+00:00",
  "groups": [
   {
    "spots": [
@@ -10,13 +10,13 @@
    ],
    "ids": [
     "8228",
-    "7525",
     "13670",
     "1466",
-    "9225",
     "12534",
     "10859",
-    "8150"
+    "8150",
+    "11625",
+    "11655"
    ],
    "best": [
     [
@@ -33,13 +33,6 @@
    "calm": "1466",
    "locks": [
     [
-     "2026-12-25T01:15:00+00:00",
-     [
-      "7525",
-      "9225"
-     ]
-    ],
-    [
      "2026-12-25T18:00:00+00:00",
      [
       "12534"
@@ -55,7 +48,8 @@
      "2026-12-27T18:00:00+00:00",
      [
       "8228",
-      "13670"
+      "13670",
+      "11625"
      ]
     ],
     [
@@ -67,7 +61,8 @@
     [
      "2026-12-29T01:15:00+00:00",
      [
-      "10859"
+      "10859",
+      "11655"
      ]
     ]
    ]
@@ -95,7 +90,7 @@
    ],
    "against": [],
    "spot": 1,
-   "win": 0.5515355882352065
+   "win": 0.5482039713074283
   },
   "5850": {
    "score": 13.96,
@@ -114,7 +109,7 @@
     }
    ],
    "spot": 2,
-   "win": 0.5515355882352065
+   "win": 0.5482039713074283
   },
   "6801": {
    "score": 14.66,
@@ -138,64 +133,14 @@
     }
    ],
    "spot": 3,
-   "win": 0.5515355882352065
-  },
-  "7569": {
-   "score": 11.5,
-   "dud": 27,
-   "big": 24,
-   "news": [
-    {
-     "dir": "up",
-     "text": "Fellow Texans receiver Tank Dell (abdomen) is inactive tonight.",
-     "short": "Tank Dell is inactive",
-     "source": "NBC Sports",
-     "url": "https://nbcsports.com/fantasy/football/player-news/2026-12-24/tank-dell-abdomen-leads-texans-tnf-inactives",
-     "ts": "2026-12-25T00:00:54+00:00"
-    },
-    {
-     "dir": "up",
-     "key": "matchup",
-     "text": "Eagles cornerbacks Riq Woolen and Jonathan Jones are both inactive tonight.",
-     "source": "PhillyVoice",
-     "url": "https://www.phillyvoice.com/eagles-texans-week-16-inactives-analysis/",
-     "ts": "2026-12-24T23:47:00+00:00"
-    }
-   ],
-   "for": [
-    {
-     "key": "role",
-     "text": "On the field for 82% of snaps or more the last 4 games"
-    },
-    {
-     "key": "matchup",
-     "text": "PHI allows the 2nd-most points to WRs"
-    }
-   ],
-   "against": [
-    {
-     "key": "vegas",
-     "text": "HOU projected for 21.0 points, 11th fewest this week"
-    },
-    {
-     "key": "weather",
-     "text": "Windy: 11 mph, gusts to 30; Rain likely: 0.2 in during the game"
-    }
-   ],
-   "spot": 4,
-   "win": 0.5515355882352065
+   "win": 0.5482039713074283
   },
   "12501": {
    "score": 14.99,
    "dud": 13,
    "big": 43,
    "news": [],
-   "for": [
-    {
-     "key": "timing",
-     "text": "Healthy, and you can wait until Friday"
-    }
-   ],
+   "for": [],
    "against": [
     {
      "key": "weather",
@@ -203,7 +148,7 @@
     }
    ],
    "spot": 5,
-   "win": 0.5515355882352065
+   "win": 0.5482039713074283
   },
   "1466": {
    "score": 9.68,
@@ -222,7 +167,7 @@
    ],
    "against": [],
    "spot": 6,
-   "win": 0.5844392423172912
+   "win": 0.5811714007094866
   },
   "12534": {
    "score": 8.88,
@@ -254,10 +199,6 @@
     {
      "key": "matchup",
      "text": "GB allows the 7th-most points to RBs"
-    },
-    {
-     "key": "timing",
-     "text": "Healthy, and you can wait until Friday"
     }
    ],
    "against": [
@@ -275,7 +216,7 @@
     }
    ],
    "spot": 7,
-   "win": 0.5515355882352065
+   "win": 0.5482039713074283
   },
   "13324": {
    "score": 2.69,
@@ -295,7 +236,7 @@
     }
    ],
    "spot": null,
-   "win": 0.4818393721816861
+   "win": 0.47844570520158525
   },
   "5045": {
    "score": 3.95,
@@ -306,15 +247,11 @@
     {
      "key": "vegas",
      "text": "DEN projected for 24.8 points, 10th most this week"
-    },
-    {
-     "key": "timing",
-     "text": "Healthy, and you can wait until Friday"
     }
    ],
    "against": [],
    "spot": null,
-   "win": 0.496050737419893
+   "win": 0.4926616530146694
   },
   "11625": {
    "score": 7.24,
@@ -338,7 +275,7 @@
     }
    ],
    "spot": null,
-   "win": 0.5331361543642179
+   "win": 0.5297785156042162
   },
   "8228": {
    "score": 11.84,
@@ -375,19 +312,14 @@
     }
    ],
    "spot": null,
-   "win": 0.5844392423172912
+   "win": 0.5811714007094866
   },
   "8150": {
    "score": 7.83,
    "dud": 49,
    "big": 12,
    "news": [],
-   "for": [
-    {
-     "key": "timing",
-     "text": "Healthy, and you can wait until Friday"
-    }
-   ],
+   "for": [],
    "against": [
     {
      "key": "role",
@@ -403,43 +335,7 @@
     }
    ],
    "spot": null,
-   "win": 0.53976570478732
-  },
-  "9225": {
-   "score": 9.25,
-   "dud": 40,
-   "big": 16,
-   "news": [
-    {
-     "dir": "up",
-     "text": "Texans starting linebacker Henry To'oTo'o is inactive tonight.",
-     "short": "HOU is missing a starting linebacker",
-     "source": "NBC Sports",
-     "url": "https://nbcsports.com/fantasy/football/player-news/2026-12-24/tank-dell-abdomen-leads-texans-tnf-inactives",
-     "ts": "2026-12-25T00:00:54+00:00"
-    },
-    {
-     "dir": "up",
-     "text": "Will Shipley is inactive and Saquon Barkley is on injured reserve, leaving the Eagles thin at running back.",
-     "short": "Shipley is inactive and Barkley is on IR",
-     "source": "PhillyVoice",
-     "url": "https://www.phillyvoice.com/eagles-texans-week-16-inactives-analysis/",
-     "ts": "2026-12-24T23:47:00+00:00"
-    }
-   ],
-   "for": [],
-   "against": [
-    {
-     "key": "vegas",
-     "text": "PHI projected for 14.5 points, fewest this week"
-    },
-    {
-     "key": "weather",
-     "text": "Windy: 11 mph, gusts to 30; Rain likely: 0.2 in during the game"
-    }
-   ],
-   "spot": null,
-   "win": 0.5556728265306633
+   "win": 0.5364166462097392
   },
   "13405": {
    "score": 3.24,
@@ -467,10 +363,10 @@
     }
    ],
    "spot": null,
-   "win": 0.4880409724773985
+   "win": 0.484648794430557
   },
   "13394": {
-   "score": 4.94,
+   "score": 4.95,
    "dud": 67,
    "big": 6,
    "news": [],
@@ -495,7 +391,7 @@
     }
    ],
    "spot": null,
-   "win": 0.5072212322916912
+   "win": 0.503951557920876
   },
   "7090": {
    "score": 1.26,
@@ -515,60 +411,7 @@
     }
    ],
    "spot": null,
-   "win": 0.46573949476352716
-  },
-  "7525": {
-   "score": 11.29,
-   "dud": 28,
-   "big": 23,
-   "news": [
-    {
-     "dir": "down",
-     "key": "qb",
-     "text": "Tanner McKee is under center again for Philadelphia on Thursday.",
-     "source": "NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/devonta-smith-dallas-goedert-good-to-go-for-tnf",
-     "ts": "2026-12-23T21:31:00+00:00"
-    },
-    {
-     "dir": "up",
-     "key": "health",
-     "text": "Smith is off the final injury report after a glute issue and will play Thursday.",
-     "source": "NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/devonta-smith-dallas-goedert-good-to-go-for-tnf",
-     "ts": "2026-12-23T21:31:00+00:00"
-    }
-   ],
-   "for": [
-    {
-     "key": "role",
-     "text": "30% of targets the last 4 games"
-    },
-    {
-     "key": "snaps",
-     "text": "Playing more: 95% of snaps last game"
-    }
-   ],
-   "against": [
-    {
-     "key": "qb",
-     "text": "New quarterback: McKee expected, Milton on IR"
-    },
-    {
-     "key": "vegas",
-     "text": "PHI projected for 14.5 points, fewest this week"
-    },
-    {
-     "key": "health",
-     "text": "Glute injury, full practice"
-    },
-    {
-     "key": "weather",
-     "text": "Windy: 11 mph, gusts to 30; Rain likely: 0.2 in during the game"
-    }
-   ],
-   "spot": null,
-   "win": 0.5783628656081687
+   "win": 0.46234566871583094
   },
   "11655": {
    "score": 6.92,
@@ -583,42 +426,7 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.529536498328671
-  },
-  "5022": {
-   "score": 5.05,
-   "dud": 67,
-   "big": 6,
-   "news": [],
-   "for": [],
-   "against": [
-    {
-     "key": "role",
-     "text": "Losing work: snaps fell from 89% to 15%"
-    },
-    {
-     "key": "qb",
-     "text": "New quarterback: McKee expected, Milton on IR"
-    },
-    {
-     "key": "vegas",
-     "text": "PHI projected for 14.5 points, fewest this week"
-    },
-    {
-     "key": "matchup",
-     "text": "HOU allows the 6th-fewest points to TEs"
-    },
-    {
-     "key": "health",
-     "text": "Shoulder injury, full practice"
-    },
-    {
-     "key": "weather",
-     "text": "Windy: 11 mph, gusts to 30; Rain likely: 0.2 in during the game"
-    }
-   ],
-   "spot": null,
-   "win": 0.5084622090827754
+   "win": 0.5261745763163062
   },
   "13670": {
    "score": 9.76,
@@ -659,7 +467,7 @@
     }
    ],
    "spot": null,
-   "win": 0.5613654857313299
+   "win": 0.558050602201192
   },
   "4066": {
    "score": 4.11,
@@ -670,15 +478,11 @@
     {
      "key": "vegas",
      "text": "DEN projected for 24.8 points, 10th most this week"
-    },
-    {
-     "key": "timing",
-     "text": "Healthy, and you can wait until Friday"
     }
    ],
    "against": [],
    "spot": null,
-   "win": 0.49785608990187713
+   "win": 0.4944678846989097
   },
   "11630": {
    "score": 3.04,
@@ -710,7 +514,7 @@
     }
    ],
    "spot": null,
-   "win": 0.48578543149812903
+   "win": 0.48239262028547447
   },
   "5872": {
    "score": 5.47,
@@ -738,7 +542,7 @@
     }
    ],
    "spot": null,
-   "win": 0.5131996270151346
+   "win": 0.5098215893407471
   },
   "10859": {
    "score": 8.75,
@@ -761,19 +565,14 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.574153623249879
+   "win": 0.5708634646154745
   },
   "13270": {
    "score": 2.52,
    "dud": 79,
    "big": 4,
    "news": [],
-   "for": [
-    {
-     "key": "timing",
-     "text": "Healthy, and you can wait until Friday"
-    }
-   ],
+   "for": [],
    "against": [
     {
      "key": "vegas",
@@ -785,7 +584,7 @@
     }
    ],
    "spot": null,
-   "win": 0.4799233326388127
+   "win": 0.4765293658896641
   },
   "8136": {
    "score": 3.59,
@@ -813,7 +612,7 @@
     }
    ],
    "spot": null,
-   "win": 0.49198904636013774
+   "win": 0.4885982284684569
   },
   "8119": {
    "score": 6.54,
@@ -833,7 +632,7 @@
     }
    ],
    "spot": null,
-   "win": 0.525258793743799
+   "win": 0.5218921254111933
   }
  },
  "qbs": {
