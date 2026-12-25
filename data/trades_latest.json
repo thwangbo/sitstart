@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:09:35+00:00",
+ "generated_at": "2026-12-25T17:21:56+00:00",
  "season": 2026,
  "week": 16,
  "deadline_week": 12,
@@ -129,7 +129,7 @@
    "shared": [
     {
      "label": "Kyren Williams",
-     "offers": 5
+     "offers": 6
     },
     {
      "label": "Deebo Samuel Sr.",
@@ -142,7 +142,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2796,
+      "value": 2804,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -160,8 +160,8 @@
       "injured": false
      }
     ],
-    "total": 4424,
-    "ratio": 1.092,
+    "total": 4432,
+    "ratio": 1.094,
     "fit": 0.78
    },
    "injury_status": null
@@ -198,7 +198,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2796,
+      "value": 2804,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -227,18 +227,18 @@
       "injured": false
      }
     ],
-    "total": 6098,
-    "ratio": 1.161,
+    "total": 6106,
+    "ratio": 1.163,
     "fit": 0.87
    },
    "shared": [
     {
      "label": "Sam LaPorta",
-     "offers": 6
+     "offers": 5
     },
     {
      "label": "Kyren Williams",
-     "offers": 5
+     "offers": 6
     },
     {
      "label": "2029 3rd",
@@ -316,7 +316,7 @@
    "shared": [
     {
      "label": "Kyren Williams",
-     "offers": 5
+     "offers": 6
     },
     {
      "label": "Deebo Samuel Sr.",
@@ -329,7 +329,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2796,
+      "value": 2804,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -347,8 +347,8 @@
       "injured": false
      }
     ],
-    "total": 4424,
-    "ratio": 1.082,
+    "total": 4432,
+    "ratio": 1.084,
     "fit": 0.78
    },
    "injury_status": null
@@ -418,7 +418,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2796,
+      "value": 2804,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -436,8 +436,8 @@
       "injured": false
      }
     ],
-    "total": 3860,
-    "ratio": 1.083,
+    "total": 3868,
+    "ratio": 1.085,
     "fit": 0.78
    },
    "injury_status": null
@@ -451,11 +451,11 @@
    "owner": "vipkraken",
    "owner_label": "contender",
    "owner_roster_id": 6,
-   "value": 4138,
+   "value": 4141,
    "redraft": 5565,
    "trend": 559,
    "fc_value": 4319,
-   "ktc_value": 3956,
+   "ktc_value": 3963,
    "disagree": false,
    "gain": 2943,
    "motive": 0.2,
@@ -471,12 +471,12 @@
    "offer": {
     "assets": [
      {
-      "id": "10859",
-      "label": "Sam LaPorta",
+      "id": "8150",
+      "label": "Kyren Williams",
       "kind": "player",
-      "value": 2796,
-      "age": 25.9,
-      "pos": "TE",
+      "value": 2396,
+      "age": 26.3,
+      "pos": "RB",
       "core": false,
       "injured": false,
       "injury_status": null
@@ -493,58 +493,72 @@
       "injury_status": "Questionable"
      },
      {
-      "id": "11630",
-      "label": "Roman Wilson",
+      "id": "9225",
+      "label": "Tank Bigsby",
       "kind": "player",
-      "value": 692,
-      "age": 25.5,
-      "pos": "WR",
+      "value": 1096,
+      "age": 24.3,
+      "pos": "RB",
       "core": false,
       "injured": false,
       "injury_status": null
      }
     ],
-    "total": 4822,
-    "ratio": 1.165,
-    "fit": 0.88
+    "total": 4826,
+    "ratio": 1.166,
+    "fit": 0.87
    },
    "shared": [
     {
-     "label": "Sam LaPorta",
+     "label": "Kyren Williams",
      "offers": 6
     },
     {
      "label": "Deebo Samuel Sr.",
      "offers": 6
+    },
+    {
+     "label": "Tank Bigsby",
+     "offers": 2
     }
    ],
    "alt_offer": {
     "assets": [
      {
-      "id": "8150",
-      "label": "Kyren Williams",
+      "id": "10859",
+      "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2396,
-      "age": 26.3,
-      "pos": "RB",
+      "value": 2804,
+      "age": 25.9,
+      "pos": "TE",
       "core": false,
       "injured": false,
       "injury_status": null
      },
      {
-      "id": "2029-1-8",
-      "label": "2029 1st",
+      "id": "2028-3-5",
+      "label": "2028 3rd (from Coke Heads)",
       "kind": "pick",
-      "value": 2289,
+      "value": 1012,
+      "age": null,
+      "pos": null,
+      "core": false,
+      "injured": false
+     },
+     {
+      "id": "2028-3-8",
+      "label": "2028 3rd",
+      "kind": "pick",
+      "value": 1012,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 4685,
-    "ratio": 1.132,
-    "fit": 0.75
+    "total": 4827,
+    "ratio": 1.166,
+    "fit": 0.76
    },
    "injury_status": null
   },
@@ -693,7 +707,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2796,
+      "value": 2804,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -723,14 +737,18 @@
       "injury_status": null
      }
     ],
-    "total": 6045,
-    "ratio": 1.162,
+    "total": 6053,
+    "ratio": 1.163,
     "fit": 0.8
    },
    "shared": [
     {
      "label": "Sam LaPorta",
-     "offers": 6
+     "offers": 5
+    },
+    {
+     "label": "Tank Bigsby",
+     "offers": 2
     }
    ],
    "alt_offer": null,
@@ -768,7 +786,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2796,
+      "value": 2804,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -796,14 +814,14 @@
       "injured": false
      }
     ],
-    "total": 5991,
-    "ratio": 1.161,
+    "total": 5999,
+    "ratio": 1.162,
     "fit": 0.8
    },
    "shared": [
     {
      "label": "Sam LaPorta",
-     "offers": 6
+     "offers": 5
     },
     {
      "label": "2029 1st",
@@ -849,7 +867,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2796,
+      "value": 2804,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -857,14 +875,14 @@
       "injury_status": null
      }
     ],
-    "total": 2796,
-    "ratio": 1.09,
+    "total": 2804,
+    "ratio": 1.093,
     "fit": 0.91
    },
    "shared": [
     {
      "label": "Sam LaPorta",
-     "offers": 6
+     "offers": 5
     }
    ],
    "alt_offer": {
@@ -907,11 +925,11 @@
    "owner": "KPop Travis Hunter",
    "owner_label": "contender",
    "owner_roster_id": 10,
-   "value": 3268,
+   "value": 3246,
    "redraft": 4188,
    "trend": -273,
    "fc_value": 3365,
-   "ktc_value": 3171,
+   "ktc_value": 3126,
    "disagree": false,
    "gain": 1566,
    "motive": 0.2,
@@ -950,13 +968,13 @@
      }
     ],
     "total": 3730,
-    "ratio": 1.141,
+    "ratio": 1.149,
     "fit": 0.95
    },
    "shared": [
     {
      "label": "Kyren Williams",
-     "offers": 5
+     "offers": 6
     },
     {
      "label": "Deebo Samuel Sr.",
@@ -969,7 +987,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2796,
+      "value": 2804,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -988,8 +1006,8 @@
       "injury_status": null
      }
     ],
-    "total": 3564,
-    "ratio": 1.091,
+    "total": 3572,
+    "ratio": 1.101,
     "fit": 0.86
    },
    "injury_status": null
@@ -1026,7 +1044,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2796,
+      "value": 2804,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -1056,14 +1074,14 @@
       "injury_status": null
      }
     ],
-    "total": 5446,
-    "ratio": 1.189,
+    "total": 5454,
+    "ratio": 1.19,
     "fit": 0.86
    },
    "shared": [
     {
      "label": "Sam LaPorta",
-     "offers": 6
+     "offers": 5
     },
     {
      "label": "Deebo Samuel Sr.",
@@ -1169,7 +1187,7 @@
    "shared": [
     {
      "label": "Kyren Williams",
-     "offers": 5
+     "offers": 6
     },
     {
      "label": "Deebo Samuel Sr.",
@@ -1182,7 +1200,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2796,
+      "value": 2804,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -1201,8 +1219,8 @@
       "injury_status": null
      }
     ],
-    "total": 3798,
-    "ratio": 1.112,
+    "total": 3806,
+    "ratio": 1.114,
     "fit": 0.88
    },
    "injury_status": null
@@ -1398,7 +1416,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2796,
+      "value": 2804,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -1416,8 +1434,8 @@
       "injured": false
      }
     ],
-    "total": 10638,
-    "ratio": 1.196,
+    "total": 10646,
+    "ratio": 1.197,
     "fit": 0.92
    }
   },
@@ -1529,7 +1547,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2796,
+      "value": 2804,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -1548,8 +1566,8 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 7379,
-    "ratio": 1.185,
+    "total": 7387,
+    "ratio": 1.186,
     "fit": 0.96
    }
   },
@@ -1650,7 +1668,7 @@
       "id": "7569",
       "label": "Nico Collins",
       "kind": "player",
-      "value": 3876,
+      "value": 3872,
       "age": 27.8,
       "pos": "WR",
       "core": true,
@@ -1661,7 +1679,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2796,
+      "value": 2804,
       "age": 25.9,
       "pos": "TE",
       "core": false,
@@ -1680,8 +1698,8 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 8006,
-    "ratio": 1.173,
+    "total": 8010,
+    "ratio": 1.174,
     "fit": 0.96
    }
   }
@@ -1746,7 +1764,7 @@
   {
    "label": "Sam LaPorta",
    "kind": "player",
-   "value": 2796.0,
+   "value": 2804.0,
    "age": 25.9,
    "pos": "TE"
   },
