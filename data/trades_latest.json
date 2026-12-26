@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T04:19:09+00:00",
+ "generated_at": "2026-12-26T04:49:22+00:00",
  "season": 2026,
  "week": 16,
  "deadline_week": 12,
@@ -118,11 +118,11 @@
    "shared": [
     {
      "label": "Kyren Williams",
-     "offers": 3
+     "offers": 5
     },
     {
      "label": "Jaylen Warren",
-     "offers": 6
+     "offers": 4
     }
    ],
    "alt_offer": {
@@ -164,11 +164,11 @@
    "owner": "vipkraken",
    "owner_label": "contender",
    "owner_roster_id": 6,
-   "value": 5220,
+   "value": 5243,
    "redraft": 7256,
    "trend": -54,
    "fc_value": 5361,
-   "ktc_value": 5080,
+   "ktc_value": 5125,
    "disagree": false,
    "gain": 4646,
    "motive": 0.2,
@@ -195,30 +195,30 @@
       "injury_status": null
      },
      {
-      "id": "8228",
-      "label": "Jaylen Warren",
+      "id": "8150",
+      "label": "Kyren Williams",
       "kind": "player",
-      "value": 2169,
-      "age": 28.1,
+      "value": 2404,
+      "age": 26.3,
       "pos": "RB",
       "core": false,
       "injured": false,
       "injury_status": null
      },
      {
-      "id": "2027-3-6",
-      "label": "2027 3rd (Late) (from vipkraken)",
+      "id": "2029-3-8",
+      "label": "2029 3rd",
       "kind": "pick",
-      "value": 1094,
+      "value": 900,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 6068,
-    "ratio": 1.162,
-    "fit": 0.88
+    "total": 6110,
+    "ratio": 1.165,
+    "fit": 0.87
    },
    "shared": [
     {
@@ -226,8 +226,12 @@
      "offers": 6
     },
     {
-     "label": "Jaylen Warren",
-     "offers": 6
+     "label": "Kyren Williams",
+     "offers": 5
+    },
+    {
+     "label": "2029 3rd",
+     "offers": 2
     }
    ],
    "alt_offer": null,
@@ -291,11 +295,11 @@
    "shared": [
     {
      "label": "Kyren Williams",
-     "offers": 3
+     "offers": 5
     },
     {
      "label": "Jaylen Warren",
-     "offers": 6
+     "offers": 4
     }
    ],
    "alt_offer": {
@@ -485,11 +489,11 @@
    "shared": [
     {
      "label": "Kyren Williams",
-     "offers": 3
+     "offers": 5
     },
     {
      "label": "Jaylen Warren",
-     "offers": 6
+     "offers": 4
     }
    ],
    "alt_offer": {
@@ -589,6 +593,10 @@
     {
      "label": "2029 1st",
      "offers": 3
+    },
+    {
+     "label": "2029 3rd",
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -883,7 +891,7 @@
    "redraft": 4200,
    "trend": -211,
    "fc_value": 3427,
-   "ktc_value": 3122,
+   "ktc_value": 3121,
    "disagree": false,
    "gain": 1590,
    "motive": 0.2,
@@ -897,6 +905,41 @@
    ],
    "score": 318,
    "offer": {
+    "assets": [
+     {
+      "id": "8150",
+      "label": "Kyren Williams",
+      "kind": "player",
+      "value": 2404,
+      "age": 26.3,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "13394",
+      "label": "Josh Cameron",
+      "kind": "player",
+      "value": 1132,
+      "age": 23.8,
+      "pos": "WR",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     }
+    ],
+    "total": 3536,
+    "ratio": 1.08,
+    "fit": 0.86
+   },
+   "shared": [
+    {
+     "label": "Kyren Williams",
+     "offers": 5
+    }
+   ],
+   "alt_offer": {
     "assets": [
      {
       "id": "8228",
@@ -922,42 +965,7 @@
      }
     ],
     "total": 3570,
-    "ratio": 1.09,
-    "fit": 0.87
-   },
-   "shared": [
-    {
-     "label": "Jaylen Warren",
-     "offers": 6
-    }
-   ],
-   "alt_offer": {
-    "assets": [
-     {
-      "id": "10859",
-      "label": "Sam LaPorta",
-      "kind": "player",
-      "value": 2806,
-      "age": 25.9,
-      "pos": "TE",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "3257",
-      "label": "Jacoby Brissett",
-      "kind": "player",
-      "value": 1008,
-      "age": 34.0,
-      "pos": "QB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     }
-    ],
-    "total": 3814,
-    "ratio": 1.165,
+    "ratio": 1.091,
     "fit": 0.87
    },
    "injury_status": null
@@ -1024,7 +1032,7 @@
     },
     {
      "label": "Jaylen Warren",
-     "offers": 6
+     "offers": 4
     }
    ],
    "alt_offer": {
@@ -1054,7 +1062,7 @@
       "id": "13670",
       "label": "Harrison Wallace III",
       "kind": "player",
-      "value": 1328,
+      "value": 1331,
       "age": 23.7,
       "pos": "WR",
       "core": false,
@@ -1062,8 +1070,8 @@
       "injury_status": null
      }
     ],
-    "total": 5366,
-    "ratio": 1.177,
+    "total": 5370,
+    "ratio": 1.178,
     "fit": 0.75
    },
    "injury_status": null
@@ -1157,7 +1165,7 @@
       "id": "5022",
       "label": "Dallas Goedert",
       "kind": "player",
-      "value": 724,
+      "value": 722,
       "age": 32.0,
       "pos": "TE",
       "core": false,
@@ -1165,7 +1173,7 @@
       "injury_status": null
      }
     ],
-    "total": 4136,
+    "total": 4134,
     "ratio": 1.178,
     "fit": 0.85
    },
@@ -1772,14 +1780,14 @@
   {
    "label": "Harrison Wallace III",
    "kind": "player",
-   "value": 1328.0,
+   "value": 1331.0,
    "age": 23.7,
    "pos": "WR"
   },
   {
    "label": "Josh Cameron",
    "kind": "player",
-   "value": 1130.5,
+   "value": 1132.0,
    "age": 23.8,
    "pos": "WR"
   },
@@ -1948,7 +1956,7 @@
    "win_now_rank": 7,
    "dynasty_rank": 6,
    "age": 24.8,
-   "youth": 0.53,
+   "youth": 0.529,
    "label": "middle",
    "reasons": [
     "12-16, 7th in standings",
@@ -2030,7 +2038,7 @@
    "win_now_rank": 10,
    "dynasty_rank": 2,
    "age": 24.3,
-   "youth": 0.631,
+   "youth": 0.63,
    "label": "rebuilder",
    "reasons": [
     "7-21, 10th in standings",
