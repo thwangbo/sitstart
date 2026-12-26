@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:06:23+00:00",
+ "generated_at": "2026-12-26T20:16:53+00:00",
  "season": "2026",
  "week": 16,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 54
+  "value": 53
  },
  "adds": [
   {
@@ -47,7 +47,7 @@
    "score": 3.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 56,
+   "dynasty": 55,
    "consensus_rank": "RB56",
    "hot": null,
    "value": 214,
@@ -102,10 +102,10 @@
    "score": 4.9,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 44,
-   "consensus_rank": "WR87",
+   "dynasty": 7,
+   "consensus_rank": "WR88",
    "hot": null,
-   "value": 11,
+   "value": 2,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -207,7 +207,7 @@
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "TE71",
+   "consensus_rank": "TE70",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -255,11 +255,11 @@
    "age": 32,
    "injury_status": null,
    "proj": 4.0,
-   "score": 2.6,
+   "score": 2.7,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "TE64",
+   "consensus_rank": "TE63",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -307,13 +307,13 @@
    "age": 27,
    "injury_status": null,
    "proj": 3.2,
-   "score": 3.5,
+   "score": 3.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 54,
-   "consensus_rank": "TE39",
+   "dynasty": 53,
+   "consensus_rank": "TE38",
    "hot": null,
-   "value": 14,
+   "value": 13,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -363,7 +363,7 @@
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "TE53",
+   "consensus_rank": "TE52",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -385,70 +385,18 @@
       "proj": 3.6
      },
      {
-      "name": "John Bates",
-      "week": 2,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.8
-     },
-     {
       "name": "Elijah Higgins",
       "week": 8,
       "bid": 0,
       "runner_up": null,
       "proj": 3.5
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
-   "player_id": "13075",
-   "name": "Myles Price",
-   "pos": "WR",
-   "nfl_team": "MIN",
-   "age": 25,
-   "injury_status": null,
-   "proj": 1.6,
-   "score": 2.4,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 200,
-   "consensus_rank": "WR88",
-   "hot": null,
-   "value": 50,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": false,
-    "contested_share": 0.5,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Jordan Watkins",
-      "week": 3,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 1.2
      },
      {
-      "name": "John Metchie III",
-      "week": 7,
+      "name": "John Bates",
+      "week": 2,
       "bid": 0,
       "runner_up": null,
-      "proj": 1.2
-     },
-     {
-      "name": "Harrison Wallace III",
-      "week": 11,
-      "bid": 6,
-      "runner_up": 0,
-      "proj": 1.2
+      "proj": 3.8
      }
     ]
    },
@@ -506,9 +454,61 @@
    },
    "playoff_gain": 0.0,
    "handcuff_for": null
+  },
+  {
+   "player_id": "13075",
+   "name": "Myles Price",
+   "pos": "WR",
+   "nfl_team": "MIN",
+   "age": 25,
+   "injury_status": null,
+   "proj": 1.5,
+   "score": 2.5,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 200,
+   "consensus_rank": "WR87",
+   "hot": null,
+   "value": 50,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.5,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Jordan Watkins",
+      "week": 3,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 1.2
+     },
+     {
+      "name": "John Metchie III",
+      "week": 7,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 1.2
+     },
+     {
+      "name": "Harrison Wallace III",
+      "week": 11,
+      "bid": 6,
+      "runner_up": 0,
+      "proj": 1.2
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
   }
  ],
- "free_agents_checked": 63,
+ "free_agents_checked": 65,
  "playoff_weeks": [
   16,
   17
