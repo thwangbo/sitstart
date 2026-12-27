@@ -1,7 +1,7 @@
 {
  "season": "2026",
  "week": 16,
- "generated_at": "2026-12-27T21:30:36+00:00",
+ "generated_at": "2026-12-27T21:45:39+00:00",
  "groups": [],
  "players": {
   "13394": {
@@ -13,9 +13,18 @@
     {
      "key": "vegas",
      "text": "JAX projected for 29.8 points, 2nd most this week"
+    },
+    {
+     "key": "matchup",
+     "text": "DAL allows the 3rd-most points to WRs"
     }
    ],
-   "against": [],
+   "against": [
+    {
+     "key": "role",
+     "text": "Losing work: snaps fell from 92% to 38%"
+    }
+   ],
    "spot": null,
    "win": null
   },
@@ -57,6 +66,10 @@
    ],
    "for": [
     {
+     "key": "role",
+     "text": "On the field for 82% of snaps or more the last 4 games"
+    },
+    {
      "key": "vegas",
      "text": "DET projected for 28.2 points, 4th most this week"
     },
@@ -70,6 +83,37 @@
    "win": null
   }
  },
- "qbs": {},
+ "qbs": {
+  "ARI": {
+   "new": "Carson Beck",
+   "old": "Kedon Slovis",
+   "why": "Out"
+  },
+  "PIT": {
+   "new": "Will Howard",
+   "old": "Mason Rudolph",
+   "why": "Out"
+  },
+  "ATL": {
+   "new": "Daniel Jones",
+   "old": "Andy Dalton",
+   "why": null
+  },
+  "MIA": {
+   "new": "Malik Willis",
+   "old": "Kyle McCord",
+   "why": null
+  },
+  "NYJ": {
+   "new": "Cade Klubnik",
+   "old": "Geno Smith",
+   "why": "Out"
+  },
+  "PHI": {
+   "new": "Tanner McKee",
+   "old": "Joe Milton",
+   "why": "IR"
+  }
+ },
  "news_checked": "2026-12-27T20:09:01+00:00"
 }
