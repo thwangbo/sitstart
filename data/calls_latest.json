@@ -1,7 +1,7 @@
 {
  "season": "2026",
  "week": 16,
- "generated_at": "2026-12-27T01:17:31+00:00",
+ "generated_at": "2026-12-27T01:46:06+00:00",
  "groups": [
   {
    "spots": [
@@ -54,13 +54,28 @@
    ],
    "against": [],
    "spot": 1,
-   "win": 0.13919978277023254
+   "win": 0.15774651062186384
   },
   "1466": {
    "score": 9.68,
    "dud": 37,
    "big": 17,
-   "news": [],
+   "news": [
+    {
+     "dir": "info",
+     "text": "The 49ers ruled out cornerback Deommodore Lenoir, but linebacker Fred Warner practiced fully Friday and has no injury tag.",
+     "source": "Chiefs.com",
+     "url": "https://www.chiefs.com/news/week-16-injury-report-49ers-vs-chiefs-2026",
+     "ts": "2026-12-25T22:00:00+00:00"
+    },
+    {
+     "dir": "info",
+     "text": "Chiefs center Creed Humphrey (knee) is questionable after a limited practice Friday, his first of the week.",
+     "source": "Chiefs.com",
+     "url": "https://www.chiefs.com/news/week-16-injury-report-49ers-vs-chiefs-2026",
+     "ts": "2026-12-25T22:00:00+00:00"
+    }
+   ],
    "for": [
     {
      "key": "role",
@@ -69,7 +84,7 @@
    ],
    "against": [],
    "spot": 6,
-   "win": 0.13919978277023254
+   "win": 0.15774651062186384
   },
   "13324": {
    "score": 3.05,
@@ -269,10 +284,18 @@
    "news": [
     {
      "dir": "info",
-     "text": "Lions receiver Amon-Ra St. Brown did not practice Thursday, so his status for Monday is unclear.",
+     "text": "Lions receiver Amon-Ra St. Brown is questionable for Monday after missing Thursday's practice, and his coach is unsure on him.",
      "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/lions-giants-week-16-injury-214852145.html",
-     "ts": "2026-12-24T21:48:52+00:00"
+     "url": "https://sports.yahoo.com/nfl/articles/amon-ra-st-brown-injury-212550783.html",
+     "ts": "2026-12-26T21:25:00+00:00"
+    },
+    {
+     "dir": "down",
+     "text": "Detroit ruled out offensive linemen Gio Manu (Achilles) and Blake Miller (knee) for Monday.",
+     "short": "Lions are missing two offensive linemen",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/amon-ra-st-brown-injury-212550783.html",
+     "ts": "2026-12-26T21:25:00+00:00"
     }
    ],
    "for": [
@@ -291,7 +314,7 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.13033732828076755
+   "win": 0.14805844076177038
   },
   "8119": {
    "score": 7.74,
@@ -300,6 +323,10 @@
    "news": [],
    "for": [],
    "against": [
+    {
+     "key": "qb",
+     "text": "New quarterback: Jones expected for Dalton"
+    },
     {
      "key": "vegas",
      "text": "ATL projected for 19.2 points, 7th fewest this week"
@@ -320,6 +347,11 @@
    "old": "Mason Rudolph",
    "why": "Out"
   },
+  "ATL": {
+   "new": "Daniel Jones",
+   "old": "Andy Dalton",
+   "why": null
+  },
   "MIA": {
    "new": "Malik Willis",
    "old": "Kyle McCord",
@@ -331,5 +363,5 @@
    "why": "IR"
   }
  },
- "news_checked": "2026-12-25T17:09:08+00:00"
+ "news_checked": "2026-12-27T01:45:49+00:00"
 }
