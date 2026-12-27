@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:46:43+00:00",
+ "generated_at": "2026-12-27T17:25:00+00:00",
  "season": "2026",
  "week": 16,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 72
+  "value": 74
  },
  "adds": [
   {
@@ -137,6 +137,58 @@
       "bid": 0,
       "runner_up": null,
       "proj": 7.0
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
+   "player_id": "7521",
+   "name": "Chris Blair",
+   "pos": "WR",
+   "nfl_team": "ATL",
+   "age": 29,
+   "injury_status": null,
+   "proj": 5.0,
+   "score": 3.9,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 0,
+   "consensus_rank": "WR96",
+   "hot": null,
+   "value": 0,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.5,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Myles Price",
+      "week": 10,
+      "bid": 0,
+      "runner_up": 0,
+      "proj": 5.3
+     },
+     {
+      "name": "Ashton Dulin",
+      "week": 10,
+      "bid": 2,
+      "runner_up": 0,
+      "proj": 5.3
+     },
+     {
+      "name": "Tai Felton",
+      "week": 4,
+      "bid": 2,
+      "runner_up": null,
+      "proj": 4.2
      }
     ]
    },
@@ -300,58 +352,6 @@
    "handcuff_for": null
   },
   {
-   "player_id": "3202",
-   "name": "Austin Hooper",
-   "pos": "TE",
-   "nfl_team": "ATL",
-   "age": 32,
-   "injury_status": null,
-   "proj": 4.0,
-   "score": 2.7,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 0,
-   "consensus_rank": "TE59",
-   "hot": null,
-   "value": 0,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": false,
-    "contested_share": 0.12,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "John Bates",
-      "week": 2,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.8
-     },
-     {
-      "name": "Brevyn Spann-Ford",
-      "week": 9,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.6
-     },
-     {
-      "name": "Elijah Higgins",
-      "week": 8,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.5
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
    "player_id": "6001",
    "name": "Drew Sample",
    "pos": "TE",
@@ -397,58 +397,6 @@
       "bid": 0,
       "runner_up": null,
       "proj": 3.8
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
-   "player_id": "7521",
-   "name": "Chris Blair",
-   "pos": "WR",
-   "nfl_team": "ATL",
-   "age": 29,
-   "injury_status": null,
-   "proj": 3.5,
-   "score": 3.2,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 0,
-   "consensus_rank": "WR96",
-   "hot": null,
-   "value": 0,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "He wouldn't start for you and has little trade value, so $1 at most. 4 of 8 similar claims drew competing bids; $2 or less was enough to beat 3 in 4 of the runners-up.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": true,
-    "contested_share": 0.5,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Anthony Gould",
-      "week": 10,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.5
-     },
-     {
-      "name": "Reggie Virgil",
-      "week": 9,
-      "bid": 0,
-      "runner_up": 0,
-      "proj": 3.4
-     },
-     {
-      "name": "Xavier Restrepo",
-      "week": 13,
-      "bid": 69,
-      "runner_up": 0,
-      "proj": 3.6
      }
     ]
    },
@@ -506,9 +454,61 @@
    },
    "playoff_gain": 0.0,
    "handcuff_for": null
+  },
+  {
+   "player_id": "7562",
+   "name": "Tutu Atwell",
+   "pos": "WR",
+   "nfl_team": "LAR",
+   "age": 27,
+   "injury_status": null,
+   "proj": 2.1,
+   "score": 2.7,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 113,
+   "consensus_rank": "WR89",
+   "hot": null,
+   "value": 28,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.25,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Calvin Ridley",
+      "week": 5,
+      "bid": 4,
+      "runner_up": null,
+      "proj": 2.2
+     },
+     {
+      "name": "Darius Cooper",
+      "week": 3,
+      "bid": 1,
+      "runner_up": null,
+      "proj": 1.9
+     },
+     {
+      "name": "Jacob Cowing",
+      "week": 3,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 2.3
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
   }
  ],
- "free_agents_checked": 65,
+ "free_agents_checked": 64,
  "playoff_weeks": [
   16,
   17
