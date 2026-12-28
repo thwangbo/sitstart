@@ -276,8 +276,8 @@
         "score_with_stats": 19.04,
         "live": {
           "pts": 18.0,
-          "final": false,
-          "left": 0.5
+          "final": true,
+          "left": 0.0
         },
         "weather": null,
         "vegas": {
@@ -2081,7 +2081,7 @@
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 47,
-        "as_of": "2026-12-28T00:41+00:00",
+        "as_of": "2026-12-28T00:51+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -4093,8 +4093,8 @@
           "score_with_stats": 8.33,
           "live": {
             "pts": 1.2,
-            "final": false,
-            "left": 0.2
+            "final": true,
+            "left": 0.0
           },
           "weather": null,
           "vegas": {
@@ -5168,5 +5168,5 @@
       "graded": "each kickoff"
     }
   ],
-  "generated_at": "2026-12-28T00:41:02+00:00"
+  "generated_at": "2026-12-28T00:51:05+00:00"
 }
