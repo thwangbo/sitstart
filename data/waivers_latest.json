@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:50:40+00:00",
+ "generated_at": "2026-12-29T04:20:35+00:00",
  "season": "2026",
  "week": 16,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 64
+  "value": 67
  },
  "adds": [
   {
@@ -47,10 +47,10 @@
    "score": 4.4,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 74,
+   "dynasty": 90,
    "consensus_rank": "RB53",
    "hot": null,
-   "value": 218,
+   "value": 222,
    "tier": "add",
    "bid": {
     "bid": 1,
@@ -102,10 +102,10 @@
    "score": 5.5,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 55,
+   "dynasty": 52,
    "consensus_rank": "WR78",
-   "hot": 38,
-   "value": 14,
+   "hot": 39,
+   "value": 13,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -206,10 +206,10 @@
    "score": 3.5,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 2,
+   "dynasty": 0,
    "consensus_rank": "WR99",
    "hot": null,
-   "value": 1,
+   "value": 0,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -300,6 +300,58 @@
    "handcuff_for": null
   },
   {
+   "player_id": "13075",
+   "name": "Myles Price",
+   "pos": "WR",
+   "nfl_team": "MIN",
+   "age": 25,
+   "injury_status": null,
+   "proj": 1.5,
+   "score": 2.5,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 238,
+   "consensus_rank": "WR86",
+   "hot": null,
+   "value": 60,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.5,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Jordan Watkins",
+      "week": 3,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 1.2
+     },
+     {
+      "name": "John Metchie III",
+      "week": 7,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 1.2
+     },
+     {
+      "name": "Harrison Wallace III",
+      "week": 11,
+      "bid": 6,
+      "runner_up": 0,
+      "proj": 1.2
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
    "player_id": "6001",
    "name": "Drew Sample",
    "pos": "TE",
@@ -352,58 +404,6 @@
    "handcuff_for": null
   },
   {
-   "player_id": "13075",
-   "name": "Myles Price",
-   "pos": "WR",
-   "nfl_team": "MIN",
-   "age": 25,
-   "injury_status": null,
-   "proj": 1.5,
-   "score": 2.5,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 214,
-   "consensus_rank": "WR86",
-   "hot": null,
-   "value": 54,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": false,
-    "contested_share": 0.5,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Jordan Watkins",
-      "week": 3,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 1.2
-     },
-     {
-      "name": "John Metchie III",
-      "week": 7,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 1.2
-     },
-     {
-      "name": "Harrison Wallace III",
-      "week": 11,
-      "bid": 6,
-      "runner_up": 0,
-      "proj": 1.2
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
    "player_id": "7562",
    "name": "Tutu Atwell",
    "pos": "WR",
@@ -414,7 +414,7 @@
    "score": 2.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 94,
+   "dynasty": 96,
    "consensus_rank": "WR89",
    "hot": null,
    "value": 24,
@@ -508,7 +508,7 @@
    "handcuff_for": null
   }
  ],
- "free_agents_checked": 63,
+ "free_agents_checked": 64,
  "playoff_weeks": [
   16,
   17
