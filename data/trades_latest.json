@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T02:20:17+00:00",
+ "generated_at": "2026-12-29T02:50:24+00:00",
  "season": 2026,
  "week": 16,
  "deadline_week": 12,
@@ -92,7 +92,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2334,
+      "value": 2348,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -111,8 +111,8 @@
       "injury_status": null
      }
     ],
-    "total": 4525,
-    "ratio": 1.091,
+    "total": 4539,
+    "ratio": 1.094,
     "fit": 0.97
    },
    "shared": [
@@ -198,7 +198,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2334,
+      "value": 2348,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -209,15 +209,15 @@
       "id": "2028-3-5",
       "label": "2028 3rd (from Coke Heads)",
       "kind": "pick",
-      "value": 1024,
+      "value": 1035,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 6153,
-    "ratio": 1.18,
+    "total": 6178,
+    "ratio": 1.185,
     "fit": 0.86
    },
    "shared": [
@@ -304,7 +304,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2334,
+      "value": 2348,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -315,7 +315,7 @@
       "id": "2028-2-8",
       "label": "2028 2nd",
       "kind": "pick",
-      "value": 1645,
+      "value": 1639,
       "age": null,
       "pos": null,
       "core": false,
@@ -333,8 +333,8 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 5112,
-    "ratio": 1.184,
+    "total": 5120,
+    "ratio": 1.186,
     "fit": 0.76
    },
    "injury_status": null
@@ -381,21 +381,21 @@
       "id": "2028-2-8",
       "label": "2028 2nd",
       "kind": "pick",
-      "value": 1645,
+      "value": 1639,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 3946,
-    "ratio": 1.09,
+    "total": 3940,
+    "ratio": 1.089,
     "fit": 1.0
    },
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 3
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -412,29 +412,29 @@
       "injury_status": "Out"
      },
      {
-      "id": "2029-2-8",
-      "label": "2029 2nd",
+      "id": "2027-3-6",
+      "label": "2027 3rd (Late) (from vipkraken)",
       "kind": "pick",
-      "value": 1426,
+      "value": 1099,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "2029-3-8",
-      "label": "2029 3rd",
+      "id": "2028-3-5",
+      "label": "2028 3rd (from Coke Heads)",
       "kind": "pick",
-      "value": 889,
+      "value": 1035,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 4438,
-    "ratio": 1.227,
-    "fit": 0.86
+    "total": 4257,
+    "ratio": 1.177,
+    "fit": 0.85
    },
    "injury_status": null
   },
@@ -470,7 +470,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2334,
+      "value": 2348,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -489,8 +489,8 @@
       "injury_status": null
      }
     ],
-    "total": 4525,
-    "ratio": 1.086,
+    "total": 4539,
+    "ratio": 1.09,
     "fit": 0.97
    },
    "shared": [
@@ -542,11 +542,11 @@
    "owner": "Goodbye My Lova",
    "owner_label": "middle",
    "owner_roster_id": 12,
-   "value": 5318,
+   "value": 5356,
    "redraft": 4053,
    "trend": 542,
    "fc_value": 5549,
-   "ktc_value": 5086,
+   "ktc_value": 5162,
    "disagree": false,
    "gain": 1435,
    "motive": 0.35,
@@ -573,28 +573,29 @@
       "injury_status": null
      },
      {
-      "id": "2029-1-8",
-      "label": "2029 1st",
-      "kind": "pick",
-      "value": 2300,
-      "age": null,
-      "pos": null,
+      "id": "4866",
+      "label": "Saquon Barkley",
+      "kind": "player",
+      "value": 2120,
+      "age": 29.9,
+      "pos": "RB",
       "core": false,
-      "injured": false
+      "injured": true,
+      "injury_status": "IR"
      },
      {
-      "id": "2027-3-6",
-      "label": "2027 3rd (Late) (from vipkraken)",
+      "id": "2029-2-8",
+      "label": "2029 2nd",
       "kind": "pick",
-      "value": 1099,
+      "value": 1426,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 6196,
-    "ratio": 1.165,
+    "total": 6342,
+    "ratio": 1.184,
     "fit": 0.8
    },
    "shared": [
@@ -603,8 +604,8 @@
      "offers": 7
     },
     {
-     "label": "2029 1st",
-     "offers": 3
+     "label": "Saquon Barkley",
+     "offers": 2
     }
    ],
    "alt_offer": null,
@@ -619,11 +620,11 @@
    "owner": "Goodbye My Lova",
    "owner_label": "rebuilder",
    "owner_roster_id": 4,
-   "value": 3848,
+   "value": 3799,
    "redraft": 3450,
    "trend": -83,
    "fc_value": 3754,
-   "ktc_value": 3942,
+   "ktc_value": 3844,
    "disagree": false,
    "gain": 832,
    "motive": 0.6,
@@ -652,7 +653,7 @@
       "id": "13670",
       "label": "Harrison Wallace III",
       "kind": "player",
-      "value": 1413,
+      "value": 1397,
       "age": 23.7,
       "pos": "WR",
       "core": false,
@@ -660,27 +661,28 @@
       "injury_status": null
      },
      {
-      "id": "2029-3-8",
-      "label": "2029 3rd",
-      "kind": "pick",
-      "value": 889,
-      "age": null,
-      "pos": null,
+      "id": "11630",
+      "label": "Roman Wilson",
+      "kind": "player",
+      "value": 736,
+      "age": 25.5,
+      "pos": "WR",
       "core": false,
-      "injured": false
+      "injured": false,
+      "injury_status": null
      }
     ],
-    "total": 4602,
-    "ratio": 1.196,
-    "fit": 1.0
+    "total": 4434,
+    "ratio": 1.167,
+    "fit": 0.95
    },
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 3
+     "offers": 2
     },
     {
-     "label": "2029 3rd",
+     "label": "Roman Wilson",
      "offers": 2
     }
    ],
@@ -708,18 +710,18 @@
       "injured": false
      },
      {
-      "id": "2028-3-5",
-      "label": "2028 3rd (from Coke Heads)",
+      "id": "2029-3-8",
+      "label": "2029 3rd",
       "kind": "pick",
-      "value": 1024,
+      "value": 889,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 4572,
-    "ratio": 1.188,
+    "total": 4438,
+    "ratio": 1.168,
     "fit": 0.86
    },
    "injury_status": null
@@ -780,7 +782,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2334,
+      "value": 2348,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -799,8 +801,8 @@
       "injury_status": null
      }
     ],
-    "total": 2766,
-    "ratio": 1.1,
+    "total": 2780,
+    "ratio": 1.106,
     "fit": 0.88
    },
    "injury_status": null
@@ -814,11 +816,11 @@
    "owner": "Goodbye My Lova",
    "owner_label": "middle",
    "owner_roster_id": 12,
-   "value": 4949,
+   "value": 4911,
    "redraft": 5015,
    "trend": -62,
    "fc_value": 4736,
-   "ktc_value": 5162,
+   "ktc_value": 5086,
    "disagree": false,
    "gain": 1120,
    "motive": 0.35,
@@ -848,7 +850,7 @@
       "id": "4866",
       "label": "Saquon Barkley",
       "kind": "player",
-      "value": 2122,
+      "value": 2120,
       "age": 29.9,
       "pos": "RB",
       "core": false,
@@ -866,8 +868,8 @@
       "injured": false
      }
     ],
-    "total": 5806,
-    "ratio": 1.173,
+    "total": 5804,
+    "ratio": 1.182,
     "fit": 0.8
    },
    "shared": [
@@ -876,7 +878,7 @@
      "offers": 7
     },
     {
-     "label": "2029 3rd",
+     "label": "Saquon Barkley",
      "offers": 2
     }
    ],
@@ -942,6 +944,10 @@
     {
      "label": "Sam LaPorta",
      "offers": 7
+    },
+    {
+     "label": "Roman Wilson",
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -961,7 +967,7 @@
       "id": "13670",
       "label": "Harrison Wallace III",
       "kind": "player",
-      "value": 1413,
+      "value": 1397,
       "age": 23.7,
       "pos": "WR",
       "core": false,
@@ -969,8 +975,8 @@
       "injury_status": null
      }
     ],
-    "total": 3604,
-    "ratio": 1.103,
+    "total": 3588,
+    "ratio": 1.098,
     "fit": 0.87
    },
    "injury_status": null
@@ -1046,7 +1052,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2334,
+      "value": 2348,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -1057,7 +1063,7 @@
       "id": "2028-2-8",
       "label": "2028 2nd",
       "kind": "pick",
-      "value": 1645,
+      "value": 1639,
       "age": null,
       "pos": null,
       "core": false,
@@ -1075,8 +1081,8 @@
       "injury_status": null
      }
     ],
-    "total": 5376,
-    "ratio": 1.184,
+    "total": 5384,
+    "ratio": 1.186,
     "fit": 0.75
    },
    "injury_status": null
@@ -1113,7 +1119,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2334,
+      "value": 2348,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -1132,8 +1138,8 @@
       "injury_status": null
      }
     ],
-    "total": 4525,
-    "ratio": 1.284,
+    "total": 4539,
+    "ratio": 1.288,
     "fit": 0.97
    },
    "shared": [
@@ -1433,7 +1439,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2334,
+      "value": 2348,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -1452,8 +1458,8 @@
       "injury_status": null
      }
     ],
-    "total": 7762,
-    "ratio": 1.232,
+    "total": 7776,
+    "ratio": 1.234,
     "fit": 0.98
    }
   },
@@ -1499,7 +1505,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2334,
+      "value": 2348,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -1518,9 +1524,9 @@
       "injury_status": null
      }
     ],
-    "total": 9952,
-    "ratio": 1.304,
-    "fit": 0.99
+    "total": 9966,
+    "ratio": 1.306,
+    "fit": 0.98
    }
   },
   {
@@ -1665,7 +1671,7 @@
    "pos": "RB",
    "age": 29.9,
    "nfl_team": "PHI",
-   "value": 2122,
+   "value": 2120,
    "redraft": 0,
    "ppg": 8.7,
    "deals": [],
@@ -1714,7 +1720,7 @@
   {
    "name": "Saquon Barkley",
    "status": "IR",
-   "value": 2122,
+   "value": 2120,
    "redraft": 0,
    "long_term": true
   },
@@ -1758,7 +1764,7 @@
   {
    "label": "Kyren Williams",
    "kind": "player",
-   "value": 2333.5,
+   "value": 2347.5,
    "age": 26.4,
    "pos": "RB"
   },
@@ -1786,7 +1792,7 @@
   {
    "label": "2028 2nd",
    "kind": "pick",
-   "value": 1645.0,
+   "value": 1639.0,
    "age": null,
    "pos": null
   },
@@ -1798,17 +1804,17 @@
    "pos": null
   },
   {
-   "label": "Harrison Wallace III",
-   "kind": "player",
-   "value": 1413.0,
-   "age": 23.7,
-   "pos": "WR"
-  },
-  {
    "label": "Adonai Mitchell",
    "kind": "player",
    "value": 1397.0,
    "age": 24.2,
+   "pos": "WR"
+  },
+  {
+   "label": "Harrison Wallace III",
+   "kind": "player",
+   "value": 1397.0,
+   "age": 23.7,
    "pos": "WR"
   },
   {
@@ -1821,7 +1827,7 @@
   {
    "label": "Tank Bigsby",
    "kind": "player",
-   "value": 1126.0,
+   "value": 1114.5,
    "age": 24.3,
    "pos": "RB"
   },
@@ -2065,7 +2071,7 @@
    "win_now_rank": 10,
    "dynasty_rank": 2,
    "age": 24.3,
-   "youth": 0.63,
+   "youth": 0.629,
    "label": "rebuilder",
    "reasons": [
     "7-21, 10th in standings",
