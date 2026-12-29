@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:20:24+00:00",
+ "generated_at": "2026-12-29T03:50:33+00:00",
  "season": 2026,
  "week": 16,
  "deadline_week": 12,
@@ -315,7 +315,7 @@
       "id": "2028-2-8",
       "label": "2028 2nd",
       "kind": "pick",
-      "value": 1639,
+      "value": 1645,
       "age": null,
       "pos": null,
       "core": false,
@@ -333,8 +333,8 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 5120,
-    "ratio": 1.186,
+    "total": 5126,
+    "ratio": 1.187,
     "fit": 0.76
    },
    "injury_status": null
@@ -381,21 +381,21 @@
       "id": "2028-2-8",
       "label": "2028 2nd",
       "kind": "pick",
-      "value": 1639,
+      "value": 1645,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 3940,
-    "ratio": 1.089,
+    "total": 3946,
+    "ratio": 1.09,
     "fit": 1.0
    },
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 3
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -542,11 +542,11 @@
    "owner": "Goodbye My Lova",
    "owner_label": "middle",
    "owner_roster_id": 12,
-   "value": 5318,
+   "value": 5356,
    "redraft": 4053,
    "trend": 542,
    "fc_value": 5549,
-   "ktc_value": 5086,
+   "ktc_value": 5162,
    "disagree": false,
    "gain": 1435,
    "motive": 0.35,
@@ -573,28 +573,29 @@
       "injury_status": null
      },
      {
-      "id": "2029-1-8",
-      "label": "2029 1st",
-      "kind": "pick",
-      "value": 2300,
-      "age": null,
-      "pos": null,
+      "id": "4866",
+      "label": "Saquon Barkley",
+      "kind": "player",
+      "value": 2120,
+      "age": 29.9,
+      "pos": "RB",
       "core": false,
-      "injured": false
+      "injured": true,
+      "injury_status": "IR"
      },
      {
-      "id": "2027-3-6",
-      "label": "2027 3rd (Late) (from vipkraken)",
+      "id": "2029-2-8",
+      "label": "2029 2nd",
       "kind": "pick",
-      "value": 1099,
+      "value": 1426,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 6196,
-    "ratio": 1.165,
+    "total": 6342,
+    "ratio": 1.184,
     "fit": 0.8
    },
    "shared": [
@@ -603,8 +604,8 @@
      "offers": 7
     },
     {
-     "label": "2029 1st",
-     "offers": 3
+     "label": "Saquon Barkley",
+     "offers": 2
     }
    ],
    "alt_offer": null,
@@ -678,7 +679,7 @@
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 3
+     "offers": 2
     },
     {
      "label": "Roman Wilson",
@@ -815,11 +816,11 @@
    "owner": "Goodbye My Lova",
    "owner_label": "middle",
    "owner_roster_id": 12,
-   "value": 4949,
+   "value": 4911,
    "redraft": 5015,
    "trend": -62,
    "fc_value": 4736,
-   "ktc_value": 5162,
+   "ktc_value": 5086,
    "disagree": false,
    "gain": 1120,
    "motive": 0.35,
@@ -868,13 +869,17 @@
      }
     ],
     "total": 5804,
-    "ratio": 1.173,
+    "ratio": 1.182,
     "fit": 0.8
    },
    "shared": [
     {
      "label": "Sam LaPorta",
      "offers": 7
+    },
+    {
+     "label": "Saquon Barkley",
+     "offers": 2
     }
    ],
    "alt_offer": null,
@@ -1058,7 +1063,7 @@
       "id": "2028-2-8",
       "label": "2028 2nd",
       "kind": "pick",
-      "value": 1639,
+      "value": 1645,
       "age": null,
       "pos": null,
       "core": false,
@@ -1076,8 +1081,8 @@
       "injury_status": null
      }
     ],
-    "total": 5384,
-    "ratio": 1.186,
+    "total": 5390,
+    "ratio": 1.187,
     "fit": 0.75
    },
    "injury_status": null
@@ -1218,11 +1223,11 @@
    "owner": "jaywah",
    "owner_label": "contender",
    "owner_roster_id": 11,
-   "value": 11062,
+   "value": 10796,
    "redraft": 10165,
    "trend": 344,
    "fc_value": 11062,
-   "ktc_value": 11062,
+   "ktc_value": 10530,
    "disagree": false,
    "gain": 7547,
    "motive": 0.2,
@@ -1247,11 +1252,11 @@
    "owner": "KPop Travis Hunter",
    "owner_label": "contender",
    "owner_roster_id": 10,
-   "value": 10530,
+   "value": 10796,
    "redraft": 10209,
    "trend": 218,
    "fc_value": 10530,
-   "ktc_value": 10530,
+   "ktc_value": 11062,
    "disagree": false,
    "gain": 6314,
    "motive": 0.2,
@@ -1489,7 +1494,7 @@
       "id": "6804",
       "label": "Jordan Love",
       "kind": "player",
-      "value": 5428,
+      "value": 5340,
       "age": 28.2,
       "pos": "QB",
       "core": true,
@@ -1519,8 +1524,8 @@
       "injury_status": null
      }
     ],
-    "total": 9966,
-    "ratio": 1.306,
+    "total": 9879,
+    "ratio": 1.295,
     "fit": 0.98
    }
   },
@@ -1787,7 +1792,7 @@
   {
    "label": "2028 2nd",
    "kind": "pick",
-   "value": 1639.0,
+   "value": 1645.0,
    "age": null,
    "pos": null
   },
@@ -1984,14 +1989,14 @@
    "win_now_rank": 7,
    "dynasty_rank": 6,
    "age": 24.8,
-   "youth": 0.525,
+   "youth": 0.526,
    "label": "middle",
    "reasons": [
     "12-16, 7th in standings",
     "7th in win-now value",
     "has been trading for veterans",
     "value-weighted age 24.8",
-    "52% of value in picks and players 24 or under"
+    "53% of value in picks and players 24 or under"
    ],
    "picks": [
     "2027 2nd (Early) (from Coke Heads)",
@@ -2066,7 +2071,7 @@
    "win_now_rank": 10,
    "dynasty_rank": 2,
    "age": 24.3,
-   "youth": 0.629,
+   "youth": 0.63,
    "label": "rebuilder",
    "reasons": [
     "7-21, 10th in standings",
