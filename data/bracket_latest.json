@@ -1,8 +1,8 @@
 {
-  "week": 16,
-  "round": 2,
+  "week": 17,
+  "round": 3,
   "rounds": 3,
-  "round_name": "Semifinal",
+  "round_name": "Championship",
   "my_seed": 3,
   "bracket": [
     {
@@ -66,7 +66,7 @@
             "name": "vipkraken",
             "seed": 4
           },
-          "w": null,
+          "w": 1,
           "mine": false
         },
         {
@@ -82,7 +82,7 @@
             "name": "Welcome Home Josh",
             "seed": 3
           },
-          "w": null,
+          "w": 8,
           "mine": true
         },
         {
@@ -98,7 +98,7 @@
             "name": "KPop Travis Hunter",
             "seed": 6
           },
-          "w": null,
+          "w": 10,
           "mine": false
         }
       ]
@@ -114,30 +114,30 @@
           "m": 6,
           "p": 1,
           "t1": {
-            "roster_id": null,
-            "name": "Winner of simonyangpp (1) vs vipkraken (4)",
-            "seed": null
+            "roster_id": 1,
+            "name": "simonyangpp",
+            "seed": 1
           },
           "t2": {
-            "roster_id": null,
-            "name": "Winner of jaywah (2) vs Welcome Home Josh (3)",
-            "seed": null
+            "roster_id": 8,
+            "name": "Welcome Home Josh",
+            "seed": 3
           },
           "w": null,
-          "mine": false
+          "mine": true
         },
         {
           "m": 7,
           "p": 3,
           "t1": {
-            "roster_id": null,
-            "name": "Loser of simonyangpp (1) vs vipkraken (4)",
-            "seed": null
+            "roster_id": 6,
+            "name": "vipkraken",
+            "seed": 4
           },
           "t2": {
-            "roster_id": null,
-            "name": "Loser of jaywah (2) vs Welcome Home Josh (3)",
-            "seed": null
+            "roster_id": 11,
+            "name": "jaywah",
+            "seed": 2
           },
           "w": null,
           "mine": false
@@ -146,30 +146,13 @@
     }
   ],
   "status": "playing",
-  "placement": null,
+  "placement": 1,
   "opponent": {
-    "roster_id": 11,
-    "name": "jaywah",
-    "seed": 2
+    "roster_id": 1,
+    "name": "simonyangpp",
+    "seed": 1
   },
   "decided": false,
   "won": false,
-  "if_win": {
-    "round_name": "Championship",
-    "weeks": [
-      17
-    ],
-    "opponent": {
-      "roster_id": null,
-      "name": "Winner of simonyangpp (1) vs vipkraken (4)",
-      "seed": null
-    }
-  },
-  "if_lose": {
-    "round_name": "3rd-place game",
-    "weeks": [
-      17
-    ]
-  },
-  "generated_at": "2026-12-30T01:17:02+00:00"
+  "generated_at": "2026-12-30T10:33:46+00:00"
 }

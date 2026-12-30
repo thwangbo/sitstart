@@ -1,15 +1,772 @@
 {
  "season": "2026",
- "week": 16,
- "generated_at": "2026-12-30T01:17:02+00:00",
- "groups": [],
- "players": {},
- "qbs": {
-  "ARI": {
-   "new": "Carson Beck",
-   "old": "Kedon Slovis",
-   "why": "Out"
+ "week": 17,
+ "generated_at": "2026-12-30T10:33:46+00:00",
+ "groups": [
+  {
+   "spots": [
+    1,
+    2,
+    7
+   ],
+   "ids": [
+    "5967",
+    "5850",
+    "9753",
+    "8228"
+   ],
+   "best": [
+    [
+     1,
+     "5967"
+    ],
+    [
+     2,
+     "9753"
+    ],
+    [
+     7,
+     "5850"
+    ]
+   ],
+   "gain": 0.0,
+   "upside": "5967",
+   "calm": "5850",
+   "locks": [
+    [
+     "2027-01-03T18:00:00+00:00",
+     [
+      "5967",
+      "9753",
+      "8228"
+     ]
+    ],
+    [
+     "2027-01-05T01:15:00+00:00",
+     [
+      "5850"
+     ]
+    ]
+   ]
   },
+  {
+   "spots": [
+    4
+   ],
+   "ids": [
+    "7569",
+    "7525",
+    "13670"
+   ],
+   "best": [
+    [
+     4,
+     "7569"
+    ]
+   ],
+   "gain": 0.0,
+   "upside": "7569",
+   "calm": "13670",
+   "locks": [
+    [
+     "2027-01-03T21:05:00+00:00",
+     [
+      "13670"
+     ]
+    ],
+    [
+     "2027-01-03T21:25:00+00:00",
+     [
+      "7525"
+     ]
+    ],
+    [
+     "2027-01-05T01:15:00+00:00",
+     [
+      "7569"
+     ]
+    ]
+   ]
+  },
+  {
+   "spots": [
+    6
+   ],
+   "ids": [
+    "1466",
+    "10859"
+   ],
+   "best": [
+    [
+     6,
+     "1466"
+    ]
+   ],
+   "gain": 0.0,
+   "upside": "1466",
+   "calm": "1466",
+   "locks": [
+    [
+     "2027-01-03T01:00:00+00:00",
+     [
+      "1466"
+     ]
+    ],
+    [
+     "2027-01-03T21:25:00+00:00",
+     [
+      "10859"
+     ]
+    ]
+   ]
+  }
+ ],
+ "players": {
+  "5967": {
+   "score": 13.83,
+   "dud": 16,
+   "big": 36,
+   "news": [],
+   "for": [
+    {
+     "key": "role",
+     "text": "Lead back: 83% of carries the last 4 games"
+    }
+   ],
+   "against": [
+    {
+     "key": "vegas",
+     "text": "TEN projected for 17.5 points, 4th fewest this week"
+    },
+    {
+     "key": "split",
+     "text": "Sources split: experts 14.9, Sleeper 12.8"
+    }
+   ],
+   "spot": 1,
+   "win": 0.4672012028772201
+  },
+  "9753": {
+   "score": 13.32,
+   "dud": 18,
+   "big": 33,
+   "news": [],
+   "for": [
+    {
+     "key": "vegas",
+     "text": "SEA projected for 24.5 points, 10th most this week"
+    },
+    {
+     "key": "matchup",
+     "text": "CAR allows the 5th-most points to RBs"
+    }
+   ],
+   "against": [
+    {
+     "key": "role",
+     "text": "Losing work: snaps fell from 69% to 48%"
+    },
+    {
+     "key": "health",
+     "text": "Injury, questionable"
+    }
+   ],
+   "spot": 2,
+   "win": 0.4672012028772201
+  },
+  "6801": {
+   "score": 15.08,
+   "dud": 12,
+   "big": 43,
+   "news": [],
+   "for": [
+    {
+     "key": "vegas",
+     "text": "CIN projected for 31.0 points, most this week"
+    }
+   ],
+   "against": [
+    {
+     "key": "split",
+     "text": "Sources split: experts 13.1, Sleeper 17.0"
+    }
+   ],
+   "spot": 3,
+   "win": 0.4672012028772201
+  },
+  "7569": {
+   "score": 11.16,
+   "dud": 28,
+   "big": 23,
+   "news": [],
+   "for": [
+    {
+     "key": "role",
+     "text": "On the field for 82% of snaps or more the last 4 games"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Monday"
+    }
+   ],
+   "against": [
+    {
+     "key": "vegas",
+     "text": "HOU projected for 19.0 points, 10th fewest this week"
+    },
+    {
+     "key": "weather",
+     "text": "Windy: 17 mph, gusts to 36"
+    }
+   ],
+   "spot": 4,
+   "win": 0.4672012028772201
+  },
+  "12501": {
+   "score": 14.09,
+   "dud": 16,
+   "big": 37,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Monday"
+    }
+   ],
+   "against": [
+    {
+     "key": "weather",
+     "text": "Windy: 17 mph, gusts to 36"
+    }
+   ],
+   "spot": 5,
+   "win": 0.4672012028772201
+  },
+  "1466": {
+   "score": 9.91,
+   "dud": 36,
+   "big": 18,
+   "news": [],
+   "for": [
+    {
+     "key": "role",
+     "text": "28% of targets the last 4 games"
+    },
+    {
+     "key": "vegas",
+     "text": "KC projected for 25.5 points, 7th most this week"
+    }
+   ],
+   "against": [],
+   "spot": 6,
+   "win": 0.4672012028772201
+  },
+  "5850": {
+   "score": 13.47,
+   "dud": 18,
+   "big": 34,
+   "news": [],
+   "for": [
+    {
+     "key": "role",
+     "text": "Lead back: 73% of carries the last 4 games"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Monday"
+    }
+   ],
+   "against": [
+    {
+     "key": "weather",
+     "text": "Windy: 17 mph, gusts to 36"
+    }
+   ],
+   "spot": 7,
+   "win": 0.4672012028772201
+  },
+  "13324": {
+   "score": 3.56,
+   "dud": 75,
+   "big": 5,
+   "news": [],
+   "for": [
+    {
+     "key": "matchup",
+     "text": "CIN allows the 5th-most points to TEs"
+    }
+   ],
+   "against": [],
+   "spot": null,
+   "win": 0.35845022739090626
+  },
+  "5045": {
+   "score": 4.0,
+   "dud": 72,
+   "big": 5,
+   "news": [],
+   "for": [
+    {
+     "key": "matchup",
+     "text": "NE allows the 5th-most points to WRs"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "weather",
+     "text": "Windy: 8 mph, gusts to 26"
+    }
+   ],
+   "spot": null,
+   "win": 0.3631095829422143
+  },
+  "11625": {
+   "score": 6.13,
+   "dud": 60,
+   "big": 8,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "qb",
+     "text": "New quarterback: Klubnik expected for Smith"
+    },
+    {
+     "key": "vegas",
+     "text": "NYJ projected for 16.5 points, 3rd fewest this week"
+    },
+    {
+     "key": "matchup",
+     "text": "MIN allows the 3rd-fewest points to WRs"
+    }
+   ],
+   "spot": null,
+   "win": 0.3859410995100983
+  },
+  "8228": {
+   "score": 11.2,
+   "dud": 28,
+   "big": 23,
+   "news": [],
+   "for": [],
+   "against": [
+    {
+     "key": "vegas",
+     "text": "PIT projected for 20.0 points, 11th fewest this week"
+    }
+   ],
+   "spot": null,
+   "win": 0.4434334166569593
+  },
+  "8150": {
+   "score": 8.44,
+   "dud": 45,
+   "big": 13,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "matchup",
+     "text": "TB allows the 6th-fewest points to RBs"
+    }
+   ],
+   "spot": null,
+   "win": 0.4111541353676745
+  },
+  "9225": {
+   "score": 7.41,
+   "dud": 52,
+   "big": 11,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "vegas",
+     "text": "PHI projected for 12.0 points, fewest this week"
+    },
+    {
+     "key": "matchup",
+     "text": "SF allows the 2nd-fewest points to RBs"
+    }
+   ],
+   "spot": null,
+   "win": 0.3998598375280397
+  },
+  "13405": {
+   "score": 2.55,
+   "dud": 79,
+   "big": 4,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "role",
+     "text": "Losing work: snaps fell from 44% to 16%"
+    },
+    {
+     "key": "vegas",
+     "text": "MIA projected for 13.0 points, 2nd fewest this week"
+    }
+   ],
+   "spot": null,
+   "win": 0.34783524709968605
+  },
+  "13394": {
+   "score": 4.44,
+   "dud": 70,
+   "big": 6,
+   "news": [],
+   "for": [
+    {
+     "key": "vegas",
+     "text": "JAX projected for 25.0 points, 9th most this week"
+    }
+   ],
+   "against": [
+    {
+     "key": "role",
+     "text": "Losing work: snaps fell from 38% to 11%"
+    },
+    {
+     "key": "health",
+     "text": "Neck injury, questionable, limited in practice"
+    }
+   ],
+   "spot": null,
+   "win": 0.36778928688864787
+  },
+  "7090": {
+   "score": 1.29,
+   "dud": 84,
+   "big": 3,
+   "news": [],
+   "for": [
+    {
+     "key": "vegas",
+     "text": "NYG projected for 25.0 points, 8th most this week"
+    },
+    {
+     "key": "matchup",
+     "text": "DAL allows the 3rd-most points to WRs"
+    }
+   ],
+   "against": [
+    {
+     "key": "qb",
+     "text": "New quarterback: Winston expected, McCarthy out"
+    },
+    {
+     "key": "health",
+     "text": "Injury, questionable"
+    }
+   ],
+   "spot": null,
+   "win": 0.33475898746577376
+  },
+  "7525": {
+   "score": 10.73,
+   "dud": 31,
+   "big": 21,
+   "news": [],
+   "for": [
+    {
+     "key": "role",
+     "text": "26% of targets the last 4 games"
+    }
+   ],
+   "against": [
+    {
+     "key": "qb",
+     "text": "New quarterback: McKee expected, Milton on IR"
+    },
+    {
+     "key": "vegas",
+     "text": "PHI projected for 12.0 points, fewest this week"
+    }
+   ],
+   "spot": null,
+   "win": 0.4623681182878425
+  },
+  "11655": {
+   "score": 8.98,
+   "dud": 41,
+   "big": 15,
+   "news": [],
+   "for": [
+    {
+     "key": "snaps",
+     "text": "Playing more: 60% of snaps last game"
+    },
+    {
+     "key": "vegas",
+     "text": "NYG projected for 25.0 points, 8th most this week"
+    },
+    {
+     "key": "matchup",
+     "text": "DAL allows the 2nd-most points to RBs"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "split",
+     "text": "Sources split: experts 6.3, Sleeper 11.7"
+    }
+   ],
+   "spot": null,
+   "win": 0.4171056179897212
+  },
+  "5022": {
+   "score": 5.45,
+   "dud": 64,
+   "big": 7,
+   "news": [],
+   "for": [
+    {
+     "key": "snaps",
+     "text": "Playing more: 85% of snaps last game"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "qb",
+     "text": "New quarterback: McKee expected, Milton on IR"
+    },
+    {
+     "key": "vegas",
+     "text": "PHI projected for 12.0 points, fewest this week"
+    }
+   ],
+   "spot": null,
+   "win": 0.3786048218778261
+  },
+  "13670": {
+   "score": 9.96,
+   "dud": 35,
+   "big": 18,
+   "news": [],
+   "for": [
+    {
+     "key": "role",
+     "text": "28% of targets the last 4 games"
+    },
+    {
+     "key": "snaps",
+     "text": "Playing more: 92% of snaps last game"
+    },
+    {
+     "key": "matchup",
+     "text": "LV allows the 4th-most points to WRs"
+    }
+   ],
+   "against": [],
+   "spot": null,
+   "win": 0.4537278574433312
+  },
+  "4066": {
+   "score": 4.04,
+   "dud": 72,
+   "big": 5,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "matchup",
+     "text": "NE allows the 7th-fewest points to TEs"
+    },
+    {
+     "key": "weather",
+     "text": "Windy: 8 mph, gusts to 26"
+    }
+   ],
+   "spot": null,
+   "win": 0.3635341792688708
+  },
+  "11630": {
+   "score": 3.23,
+   "dud": 76,
+   "big": 4,
+   "news": [],
+   "for": [
+    {
+     "key": "snaps",
+     "text": "Playing more: 40% of snaps last game"
+    },
+    {
+     "key": "matchup",
+     "text": "TEN allows the most points to WRs"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "qb",
+     "text": "New quarterback: Allar expected, Rudolph out"
+    },
+    {
+     "key": "vegas",
+     "text": "PIT projected for 20.0 points, 11th fewest this week"
+    }
+   ],
+   "spot": null,
+   "win": 0.35496944366941685
+  },
+  "5872": {
+   "score": 6.12,
+   "dud": 60,
+   "big": 8,
+   "news": [],
+   "for": [
+    {
+     "key": "vegas",
+     "text": "SF projected for 28.5 points, 4th most this week"
+    },
+    {
+     "key": "matchup",
+     "text": "PHI allows the 2nd-most points to WRs"
+    }
+   ],
+   "against": [
+    {
+     "key": "health",
+     "text": "Injury, questionable"
+    },
+    {
+     "key": "split",
+     "text": "Sources split: experts 4.5, Sleeper 7.7"
+    }
+   ],
+   "spot": null,
+   "win": 0.3858329097838327
+  },
+  "10859": {
+   "score": 7.9,
+   "dud": 48,
+   "big": 12,
+   "news": [],
+   "for": [
+    {
+     "key": "role",
+     "text": "On the field for 82% of snaps or more the last 4 games"
+    },
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "matchup",
+     "text": "CHI allows the 4th-fewest points to TEs"
+    },
+    {
+     "key": "weather",
+     "text": "Windy: 12 mph, gusts to 30"
+    }
+   ],
+   "spot": null,
+   "win": 0.44466240552412395
+  },
+  "13270": {
+   "score": 3.3,
+   "dud": 76,
+   "big": 4,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [],
+   "spot": null,
+   "win": 0.3557067925369391
+  },
+  "8136": {
+   "score": 3.85,
+   "dud": 73,
+   "big": 5,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Saturday"
+    }
+   ],
+   "against": [
+    {
+     "key": "vegas",
+     "text": "WAS projected for 18.5 points, 9th fewest this week"
+    },
+    {
+     "key": "matchup",
+     "text": "JAX allows the fewest points to RBs"
+    }
+   ],
+   "spot": null,
+   "win": 0.3615188484110867
+  },
+  "8119": {
+   "score": 6.25,
+   "dud": 59,
+   "big": 8,
+   "news": [],
+   "for": [
+    {
+     "key": "timing",
+     "text": "Healthy, and you can wait until Sunday"
+    }
+   ],
+   "against": [
+    {
+     "key": "matchup",
+     "text": "NO allows the 7th-fewest points to WRs"
+    }
+   ],
+   "spot": null,
+   "win": 0.3872400659659529
+  }
+ },
+ "qbs": {
   "PIT": {
    "new": "Drew Allar",
    "old": "Mason Rudolph",
@@ -20,10 +777,15 @@
    "old": "J.J. McCarthy",
    "why": "Out"
   },
+  "MIA": {
+   "new": "Kyle McCord",
+   "old": "Malik Willis",
+   "why": "IR"
+  },
   "NYJ": {
    "new": "Cade Klubnik",
    "old": "Geno Smith",
-   "why": "Out"
+   "why": "Questionable"
   },
   "PHI": {
    "new": "Tanner McKee",
@@ -31,5 +793,5 @@
    "why": "IR"
   }
  },
- "news_checked": "2026-12-27T20:09:01+00:00"
+ "news_checked": null
 }

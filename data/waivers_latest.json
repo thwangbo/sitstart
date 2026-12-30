@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:17:20+00:00",
+ "generated_at": "2026-12-30T10:34:04+00:00",
  "season": "2026",
  "week": 17,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 63
+  "value": 62
  },
  "adds": [
   {
@@ -44,13 +44,13 @@
    "age": 26,
    "injury_status": null,
    "proj": 3.2,
-   "score": 2.7,
+   "score": 3.0,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 82,
-   "consensus_rank": "RB65",
+   "dynasty": 80,
+   "consensus_rank": "RB62",
    "hot": null,
-   "value": 221,
+   "value": 220,
    "tier": "add",
    "bid": {
     "bid": 1,
@@ -99,13 +99,13 @@
    "age": 25,
    "injury_status": null,
    "proj": 3.2,
-   "score": 2.5,
+   "score": 3.2,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 229,
-   "consensus_rank": "WR115",
+   "dynasty": 234,
+   "consensus_rank": null,
    "hot": null,
-   "value": 57,
+   "value": 58,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -151,13 +151,13 @@
    "age": 26,
    "injury_status": null,
    "proj": 4.2,
-   "score": 2.9,
+   "score": 3.1,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 106,
-   "consensus_rank": "RB71",
+   "dynasty": 105,
+   "consensus_rank": "RB68",
    "hot": null,
-   "value": 27,
+   "value": 26,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -203,11 +203,11 @@
    "age": 30,
    "injury_status": null,
    "proj": 4.0,
-   "score": 2.7,
+   "score": 2.8,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 4,
-   "consensus_rank": "TE57",
+   "consensus_rank": "TE54",
    "hot": null,
    "value": 1,
    "tier": "depth",
@@ -248,6 +248,110 @@
    "handcuff_for": null
   },
   {
+   "player_id": "6918",
+   "name": "Salvon Ahmed",
+   "pos": "RB",
+   "nfl_team": "CHI",
+   "age": 28,
+   "injury_status": null,
+   "proj": 4.0,
+   "score": 3.4,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 0,
+   "consensus_rank": "RB63",
+   "hot": null,
+   "value": 0,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.12,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Jashaun Corbin",
+      "week": 11,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 4.0
+     },
+     {
+      "name": "Pierre Strong",
+      "week": 5,
+      "bid": 1,
+      "runner_up": null,
+      "proj": 4.3
+     },
+     {
+      "name": "Jaydn Ott",
+      "week": 11,
+      "bid": 5,
+      "runner_up": null,
+      "proj": 4.5
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
+   "player_id": "8127",
+   "name": "Charlie Kolar",
+   "pos": "TE",
+   "nfl_team": "LAC",
+   "age": 27,
+   "injury_status": null,
+   "proj": 2.6,
+   "score": 3.4,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 102,
+   "consensus_rank": "TE35",
+   "hot": null,
+   "value": 25,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.25,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Darnell Washington",
+      "week": 4,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 2.6
+     },
+     {
+      "name": "Sam Roush",
+      "week": 12,
+      "bid": 93,
+      "runner_up": 59,
+      "proj": 2.4
+     },
+     {
+      "name": "Tommy Tremble",
+      "week": 2,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 3.0
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
    "player_id": "7562",
    "name": "Tutu Atwell",
    "pos": "WR",
@@ -255,11 +359,11 @@
    "age": 27,
    "injury_status": null,
    "proj": 2.6,
-   "score": 2.6,
+   "score": 2.5,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 92,
-   "consensus_rank": "WR100",
+   "dynasty": 93,
+   "consensus_rank": "WR104",
    "hot": null,
    "value": 23,
    "tier": "depth",
@@ -300,110 +404,6 @@
    "handcuff_for": null
   },
   {
-   "player_id": "8127",
-   "name": "Charlie Kolar",
-   "pos": "TE",
-   "nfl_team": "LAC",
-   "age": 27,
-   "injury_status": null,
-   "proj": 2.6,
-   "score": 3.3,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 92,
-   "consensus_rank": "TE35",
-   "hot": null,
-   "value": 23,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": false,
-    "contested_share": 0.25,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Darnell Washington",
-      "week": 4,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.6
-     },
-     {
-      "name": "Sam Roush",
-      "week": 12,
-      "bid": 93,
-      "runner_up": 59,
-      "proj": 2.4
-     },
-     {
-      "name": "Tommy Tremble",
-      "week": 2,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.0
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
-   "player_id": "13200",
-   "name": "Max Hurleman",
-   "pos": "WR",
-   "nfl_team": "PIT",
-   "age": 25,
-   "injury_status": null,
-   "proj": 2.1,
-   "score": 1.7,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 62,
-   "consensus_rank": "WR119",
-   "hot": null,
-   "value": 16,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": false,
-    "contested_share": 0.25,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Darius Cooper",
-      "week": 3,
-      "bid": 1,
-      "runner_up": null,
-      "proj": 1.9
-     },
-     {
-      "name": "Calvin Ridley",
-      "week": 5,
-      "bid": 4,
-      "runner_up": null,
-      "proj": 2.2
-     },
-     {
-      "name": "Jacob Cowing",
-      "week": 3,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.3
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
    "player_id": "11168",
    "name": "Xavier Smith",
    "pos": "WR",
@@ -411,11 +411,11 @@
    "age": 29,
    "injury_status": null,
    "proj": 2.7,
-   "score": 2.3,
+   "score": 2.7,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "WR114",
+   "consensus_rank": null,
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -456,20 +456,20 @@
    "handcuff_for": null
   },
   {
-   "player_id": "8917",
-   "name": "KaVontae Turpin",
+   "player_id": "13200",
+   "name": "Max Hurleman",
    "pos": "WR",
-   "nfl_team": "DAL",
-   "age": 30,
+   "nfl_team": "PIT",
+   "age": 25,
    "injury_status": null,
    "proj": 2.1,
-   "score": 2.4,
+   "score": 2.1,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 50,
-   "consensus_rank": "WR99",
+   "dynasty": 60,
+   "consensus_rank": null,
    "hot": null,
-   "value": 13,
+   "value": 15,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -482,18 +482,18 @@
     "teams_can_outbid": 4,
     "examples": [
      {
-      "name": "Calvin Ridley",
-      "week": 5,
-      "bid": 4,
-      "runner_up": null,
-      "proj": 2.2
-     },
-     {
       "name": "Darius Cooper",
       "week": 3,
       "bid": 1,
       "runner_up": null,
       "proj": 1.9
+     },
+     {
+      "name": "Calvin Ridley",
+      "week": 5,
+      "bid": 4,
+      "runner_up": null,
+      "proj": 2.2
      },
      {
       "name": "Jacob Cowing",
@@ -508,7 +508,7 @@
    "handcuff_for": null
   }
  ],
- "free_agents_checked": 59,
+ "free_agents_checked": 63,
  "playoff_weeks": [
   17
  ],
