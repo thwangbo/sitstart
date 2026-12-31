@@ -1,7 +1,7 @@
 {
  "season": "2026",
  "week": 17,
- "generated_at": "2026-12-31T20:52:18+00:00",
+ "generated_at": "2026-12-31T23:25:44+00:00",
  "groups": [
   {
    "spots": [
@@ -31,7 +31,7 @@
    ],
    "gain": 0.0,
    "upside": "5967",
-   "calm": "8228",
+   "calm": "5967",
    "locks": [
     [
      "2027-01-03T18:00:00+00:00",
@@ -140,10 +140,10 @@
     }
    ],
    "spot": 1,
-   "win": 0.45843827687081995
+   "win": 0.4609080133125877
   },
   "9753": {
-   "score": 13.46,
+   "score": 13.51,
    "dud": 18,
    "big": 34,
    "news": [],
@@ -168,7 +168,7 @@
     }
    ],
    "spot": 2,
-   "win": 0.45843827687081995
+   "win": 0.4609080133125877
   },
   "6801": {
    "score": 14.55,
@@ -183,12 +183,12 @@
    ],
    "against": [],
    "spot": 3,
-   "win": 0.45843827687081995
+   "win": 0.4609080133125877
   },
   "7569": {
-   "score": 10.93,
+   "score": 10.79,
    "dud": 30,
-   "big": 22,
+   "big": 21,
    "news": [],
    "for": [
     {
@@ -203,20 +203,16 @@
    "against": [
     {
      "key": "vegas",
-     "text": "HOU projected for 18.5 points, 7th fewest this week"
-    },
-    {
-     "key": "weather",
-     "text": "Windy: 18 mph, gusts to 38"
+     "text": "HOU projected for 18.5 points, 8th fewest this week"
     }
    ],
    "spot": 4,
-   "win": 0.45843827687081995
+   "win": 0.4609080133125877
   },
   "12501": {
-   "score": 13.49,
+   "score": 13.29,
    "dud": 18,
-   "big": 34,
+   "big": 33,
    "news": [],
    "for": [
     {
@@ -224,17 +220,12 @@
      "text": "Healthy, and you can wait until Monday"
     }
    ],
-   "against": [
-    {
-     "key": "weather",
-     "text": "Windy: 18 mph, gusts to 38"
-    }
-   ],
+   "against": [],
    "spot": 5,
-   "win": 0.45843827687081995
+   "win": 0.4609080133125877
   },
   "1466": {
-   "score": 10.07,
+   "score": 10.09,
    "dud": 35,
    "big": 19,
    "news": [],
@@ -245,36 +236,32 @@
     },
     {
      "key": "vegas",
-     "text": "KC projected for 26.0 points, 6th most this week"
+     "text": "KC projected for 25.5 points, 6th most this week"
     }
    ],
    "against": [],
    "spot": 6,
-   "win": 0.45843827687081995
+   "win": 0.4609080133125877
   },
   "5850": {
-   "score": 13.57,
+   "score": 13.76,
    "dud": 17,
-   "big": 35,
+   "big": 36,
    "news": [],
    "for": [
     {
      "key": "role",
      "text": "Lead back: 73% of carries the last 4 games"
-    },
-    {
-     "key": "timing",
-     "text": "Healthy, and you can wait until Monday"
     }
    ],
    "against": [
     {
-     "key": "weather",
-     "text": "Windy: 18 mph, gusts to 38"
+     "key": "health",
+     "text": "Injury, questionable"
     }
    ],
    "spot": 7,
-   "win": 0.45843827687081995
+   "win": 0.4609080133125877
   },
   "13324": {
    "score": 3.53,
@@ -289,10 +276,10 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.34888109358879543
+   "win": 0.34919507198976
   },
   "5045": {
-   "score": 3.97,
+   "score": 3.91,
    "dud": 73,
    "big": 5,
    "news": [],
@@ -306,14 +293,9 @@
      "text": "Healthy, and you can wait until Sunday"
     }
    ],
-   "against": [
-    {
-     "key": "weather",
-     "text": "Windy: 7 mph, gusts to 26"
-    }
-   ],
+   "against": [],
    "spot": null,
-   "win": 0.35349637677191437
+   "win": 0.3531810039575882
   },
   "11625": {
    "score": 6.02,
@@ -337,17 +319,22 @@
     }
    ],
    "spot": null,
-   "win": 0.37527462784407095
+   "win": 0.37559650321870053
   },
   "8228": {
-   "score": 11.37,
+   "score": 11.43,
    "dud": 27,
    "big": 24,
    "news": [],
    "for": [],
-   "against": [],
+   "against": [
+    {
+     "key": "vegas",
+     "text": "PIT projected for 20.5 points, 11th fewest this week"
+    }
+   ],
    "spot": null,
-   "win": 0.4350690439910091
+   "win": 0.43763120937097466
   },
   "8150": {
    "score": 8.55,
@@ -367,11 +354,11 @@
     }
    ],
    "spot": null,
-   "win": 0.40270333082431675
+   "win": 0.4030317607417788
   },
   "9225": {
-   "score": 6.33,
-   "dud": 59,
+   "score": 6.36,
+   "dud": 58,
    "big": 9,
    "news": [],
    "for": [
@@ -383,7 +370,7 @@
    "against": [
     {
      "key": "vegas",
-     "text": "PHI projected for 12.5 points, fewest this week"
+     "text": "PHI projected for 12.0 points, fewest this week"
     },
     {
      "key": "matchup",
@@ -391,7 +378,7 @@
     }
    ],
    "spot": null,
-   "win": 0.37860482187782585
+   "win": 0.3792504268278545
   },
   "13405": {
    "score": 2.84,
@@ -415,10 +402,10 @@
     }
    ],
    "spot": null,
-   "win": 0.34168852721601684
+   "win": 0.34200007822490486
   },
   "13394": {
-   "score": 3.67,
+   "score": 3.7,
    "dud": 74,
    "big": 5,
    "news": [],
@@ -435,14 +422,14 @@
     },
     {
      "key": "health",
-     "text": "Neck injury, questionable, limited in practice"
+     "text": "Neck injury, limited in practice"
     }
    ],
    "spot": null,
-   "win": 0.3503472080511933
+   "win": 0.3509762276094992
   },
   "7090": {
-   "score": 1.32,
+   "score": 1.29,
    "dud": 84,
    "big": 3,
    "news": [],
@@ -463,14 +450,18 @@
     },
     {
      "key": "health",
-     "text": "Knee injury, full practice"
+     "text": "Knee injury, questionable, full practice"
+    },
+    {
+     "key": "weather",
+     "text": "Windy: 13 mph, gusts to 25"
     }
    ],
    "spot": null,
    "win": 0.32604836838181117
   },
   "7525": {
-   "score": 10.21,
+   "score": 10.23,
    "dud": 34,
    "big": 19,
    "news": [],
@@ -487,7 +478,7 @@
     },
     {
      "key": "vegas",
-     "text": "PHI projected for 12.5 points, fewest this week"
+     "text": "PHI projected for 12.0 points, fewest this week"
     },
     {
      "key": "health",
@@ -495,7 +486,7 @@
     }
    ],
    "spot": null,
-   "win": 0.4503672137539046
+   "win": 0.4546245990842113
   },
   "11655": {
    "score": 9.25,
@@ -520,12 +511,17 @@
      "text": "Healthy, and you can wait until Sunday"
     }
    ],
-   "against": [],
+   "against": [
+    {
+     "key": "weather",
+     "text": "Windy: 13 mph, gusts to 25"
+    }
+   ],
    "spot": null,
-   "win": 0.4103841109946263
+   "win": 0.41071407932253673
   },
   "5022": {
-   "score": 5.31,
+   "score": 5.25,
    "dud": 65,
    "big": 7,
    "news": [],
@@ -546,14 +542,14 @@
     },
     {
      "key": "vegas",
-     "text": "PHI projected for 12.5 points, fewest this week"
+     "text": "PHI projected for 12.0 points, fewest this week"
     }
    ],
    "spot": null,
-   "win": 0.36768270866491637
+   "win": 0.36736303515426894
   },
   "13670": {
-   "score": 9.65,
+   "score": 9.68,
    "dud": 37,
    "big": 17,
    "news": [],
@@ -571,14 +567,9 @@
      "text": "LV allows the 4th-most points to WRs"
     }
    ],
-   "against": [
-    {
-     "key": "vegas",
-     "text": "ARI projected for 20.5 points, 11th fewest this week"
-    }
-   ],
+   "against": [],
    "spot": null,
-   "win": 0.4441037075422062
+   "win": 0.4484644117647931
   },
   "4066": {
    "score": 4.05,
@@ -595,17 +586,13 @@
     {
      "key": "matchup",
      "text": "NE allows the 7th-fewest points to TEs"
-    },
-    {
-     "key": "weather",
-     "text": "Windy: 7 mph, gusts to 26"
     }
    ],
    "spot": null,
-   "win": 0.35433786227156516
+   "win": 0.35465360302503723
   },
   "11630": {
-   "score": 3.15,
+   "score": 3.14,
    "dud": 77,
    "big": 4,
    "news": [],
@@ -627,20 +614,24 @@
     {
      "key": "qb",
      "text": "New quarterback: Allar expected, Rudolph out"
+    },
+    {
+     "key": "vegas",
+     "text": "PIT projected for 20.5 points, 11th fewest this week"
     }
    ],
    "spot": null,
-   "win": 0.3449130519731942
+   "win": 0.3451214762079994
   },
   "5872": {
-   "score": 1.23,
-   "dud": 84,
+   "score": 1.22,
+   "dud": 85,
    "big": 3,
    "news": [],
    "for": [
     {
      "key": "vegas",
-     "text": "SF projected for 29.0 points, 3rd most this week"
+     "text": "SF projected for 28.5 points, 3rd most this week"
     },
     {
      "key": "matchup",
@@ -654,16 +645,16 @@
     },
     {
      "key": "split",
-     "text": "Sources split: experts 2.5, Sleeper 0.0"
+     "text": "Sources split: experts 2.4, Sleeper 0.0"
     }
    ],
    "spot": null,
-   "win": 0.3251314956306694
+   "win": 0.32533515389892376
   },
   "10859": {
-   "score": 7.77,
-   "dud": 49,
-   "big": 12,
+   "score": 7.71,
+   "dud": 50,
+   "big": 11,
    "news": [],
    "for": [
     {
@@ -682,14 +673,14 @@
     },
     {
      "key": "weather",
-     "text": "Windy: 12 mph, gusts to 32"
+     "text": "Windy: 16 mph, gusts to 24"
     }
    ],
    "spot": null,
-   "win": 0.4327320514517822
+   "win": 0.4342897902466133
   },
   "13270": {
-   "score": 3.29,
+   "score": 3.2,
    "dud": 76,
    "big": 4,
    "news": [],
@@ -701,7 +692,7 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.3463730064923212
+   "win": 0.34574703064258006
   },
   "8136": {
    "score": 3.45,
@@ -725,7 +716,7 @@
     }
    ],
    "spot": null,
-   "win": 0.3480443241054816
+   "win": 0.34835802622662204
   },
   "8119": {
    "score": 6.16,
@@ -749,7 +740,7 @@
     }
    ],
    "spot": null,
-   "win": 0.3767774523270136
+   "win": 0.3770997300911494
   }
  },
  "qbs": {
