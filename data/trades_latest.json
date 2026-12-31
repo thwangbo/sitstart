@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:11:57+00:00",
+ "generated_at": "2026-12-31T09:12:17+00:00",
  "season": 2026,
  "week": 17,
  "deadline_week": 12,
@@ -13,7 +13,7 @@
   "win_now_rank": 4,
   "dynasty_rank": 3,
   "age": 27.9,
-  "youth": 0.261,
+  "youth": 0.262,
   "label": "contender",
   "reasons": [
    "20-8, 3rd in standings",
@@ -33,29 +33,29 @@
   {
    "pos": "QB",
    "rank": 1,
-   "mine": 8050,
-   "league_avg": 4668,
+   "mine": 8140,
+   "league_avg": 4691,
    "need": false
   },
   {
    "pos": "RB",
    "rank": 6,
-   "mine": 3052,
-   "league_avg": 3087,
+   "mine": 3074,
+   "league_avg": 3092,
    "need": true
   },
   {
    "pos": "WR",
    "rank": 3,
-   "mine": 4712,
-   "league_avg": 3325,
+   "mine": 4725,
+   "league_avg": 3333,
    "need": false
   },
   {
    "pos": "TE",
    "rank": 5,
-   "mine": 2737,
-   "league_avg": 2851,
+   "mine": 2742,
+   "league_avg": 2860,
    "need": true
   }
  ],
@@ -69,13 +69,13 @@
    "owner": "vipkraken",
    "owner_label": "contender",
    "owner_roster_id": 6,
-   "value": 4144,
-   "redraft": 8477,
-   "trend": -271,
-   "fc_value": 4529,
-   "ktc_value": 3758,
+   "value": 4142,
+   "redraft": 8435,
+   "trend": -156,
+   "fc_value": 4556,
+   "ktc_value": 3728,
    "disagree": false,
-   "gain": 5791,
+   "gain": 5739,
    "motive": 0.2,
    "why": "vipkraken is contending, so they'll want help now in return",
    "replaces": [
@@ -85,14 +85,14 @@
    "replaces_ppg": [
     12.2
    ],
-   "score": 1158,
+   "score": 1148,
    "offer": {
     "assets": [
      {
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2776,
+      "value": 2766,
       "age": 26.0,
       "pos": "TE",
       "core": false,
@@ -103,7 +103,7 @@
       "id": "8228",
       "label": "Jaylen Warren",
       "kind": "player",
-      "value": 2164,
+      "value": 2148,
       "age": 28.2,
       "pos": "RB",
       "core": false,
@@ -111,18 +111,18 @@
       "injury_status": null
      }
     ],
-    "total": 4941,
-    "ratio": 1.192,
+    "total": 4915,
+    "ratio": 1.187,
     "fit": 0.96
    },
    "shared": [
     {
      "label": "Sam LaPorta",
-     "offers": 7
+     "offers": 6
     },
     {
      "label": "Jaylen Warren",
-     "offers": 4
+     "offers": 5
     }
    ],
    "alt_offer": {
@@ -131,7 +131,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2303,
+      "value": 2295,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -142,7 +142,7 @@
       "id": "11625",
       "label": "Adonai Mitchell",
       "kind": "player",
-      "value": 1376,
+      "value": 1357,
       "age": 24.2,
       "pos": "WR",
       "core": false,
@@ -153,7 +153,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1316,
+      "value": 1304,
       "age": 31.0,
       "pos": "WR",
       "core": false,
@@ -161,8 +161,8 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 4995,
-    "ratio": 1.205,
+    "total": 4956,
+    "ratio": 1.196,
     "fit": 0.89
    },
    "injury_status": null
@@ -176,13 +176,13 @@
    "owner": "vipkraken",
    "owner_label": "contender",
    "owner_roster_id": 6,
-   "value": 5238,
-   "redraft": 7366,
-   "trend": 53,
-   "fc_value": 5430,
-   "ktc_value": 5046,
+   "value": 5266,
+   "redraft": 7377,
+   "trend": 22,
+   "fc_value": 5467,
+   "ktc_value": 5065,
    "disagree": false,
-   "gain": 4680,
+   "gain": 4681,
    "motive": 0.2,
    "why": "vipkraken is contending, so they'll want help now in return",
    "replaces": [
@@ -199,7 +199,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2776,
+      "value": 2766,
       "age": 26.0,
       "pos": "TE",
       "core": false,
@@ -210,7 +210,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2303,
+      "value": 2295,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -221,7 +221,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1316,
+      "value": 1304,
       "age": 31.0,
       "pos": "WR",
       "core": false,
@@ -229,14 +229,14 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 6395,
-    "ratio": 1.221,
-    "fit": 0.95
+    "total": 6365,
+    "ratio": 1.209,
+    "fit": 0.96
    },
    "shared": [
     {
      "label": "Sam LaPorta",
-     "offers": 7
+     "offers": 6
     },
     {
      "label": "Kyren Williams",
@@ -244,7 +244,7 @@
     },
     {
      "label": "Deebo Samuel Sr.",
-     "offers": 2
+     "offers": 4
     }
    ],
    "alt_offer": null,
@@ -259,13 +259,13 @@
    "owner": "simonyangpp",
    "owner_label": "contender",
    "owner_roster_id": 1,
-   "value": 4359,
-   "redraft": 6749,
-   "trend": 819,
-   "fc_value": 4631,
-   "ktc_value": 4087,
+   "value": 4314,
+   "redraft": 6696,
+   "trend": 559,
+   "fc_value": 4543,
+   "ktc_value": 4084,
    "disagree": false,
-   "gain": 4063,
+   "gain": 4000,
    "motive": 0.2,
    "why": "simonyangpp is contending, so they'll want help now in return",
    "replaces": [
@@ -275,14 +275,14 @@
    "replaces_ppg": [
     12.2
    ],
-   "score": 813,
+   "score": 800,
    "offer": {
     "assets": [
      {
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2776,
+      "value": 2766,
       "age": 26.0,
       "pos": "TE",
       "core": false,
@@ -293,7 +293,7 @@
       "id": "8228",
       "label": "Jaylen Warren",
       "kind": "player",
-      "value": 2164,
+      "value": 2148,
       "age": 28.2,
       "pos": "RB",
       "core": false,
@@ -301,18 +301,18 @@
       "injury_status": null
      }
     ],
-    "total": 4941,
-    "ratio": 1.134,
+    "total": 4915,
+    "ratio": 1.139,
     "fit": 0.96
    },
    "shared": [
     {
      "label": "Sam LaPorta",
-     "offers": 7
+     "offers": 6
     },
     {
      "label": "Jaylen Warren",
-     "offers": 4
+     "offers": 5
     }
    ],
    "alt_offer": {
@@ -321,7 +321,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2303,
+      "value": 2295,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -329,30 +329,31 @@
       "injury_status": null
      },
      {
-      "id": "2028-2-8",
-      "label": "2028 2nd",
-      "kind": "pick",
-      "value": 1642,
-      "age": null,
-      "pos": null,
+      "id": "13670",
+      "label": "Harrison Wallace III",
+      "kind": "player",
+      "value": 1412,
+      "age": 23.7,
+      "pos": "WR",
       "core": false,
-      "injured": false
+      "injured": false,
+      "injury_status": null
      },
      {
-      "id": "13394",
-      "label": "Josh Cameron",
+      "id": "5872",
+      "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1138,
-      "age": 23.8,
+      "value": 1304,
+      "age": 31.0,
       "pos": "WR",
       "core": false,
       "injured": false,
       "injury_status": "Questionable"
      }
     ],
-    "total": 5083,
-    "ratio": 1.166,
-    "fit": 0.76
+    "total": 5010,
+    "ratio": 1.161,
+    "fit": 0.89
    },
    "injury_status": null
   },
@@ -365,13 +366,13 @@
    "owner": "Honolulu Blues",
    "owner_label": "rebuilder",
    "owner_roster_id": 3,
-   "value": 3650,
-   "redraft": 3887,
-   "trend": 471,
-   "fc_value": 3835,
-   "ktc_value": 3465,
+   "value": 3706,
+   "redraft": 3903,
+   "trend": 515,
+   "fc_value": 3944,
+   "ktc_value": 3467,
    "disagree": false,
-   "gain": 1150,
+   "gain": 1161,
    "motive": 0.6,
    "why": "Honolulu Blues is rebuilding, but he's young, so expect to pay full price",
    "replaces": [
@@ -381,32 +382,32 @@
    "replaces_ppg": [
     10.7
    ],
-   "score": 690,
+   "score": 697,
    "offer": {
     "assets": [
      {
       "id": "2029-1-8",
       "label": "2029 1st",
       "kind": "pick",
-      "value": 2320,
+      "value": 2342,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "2028-2-8",
-      "label": "2028 2nd",
+      "id": "2027-2-8",
+      "label": "2027 2nd (Late)",
       "kind": "pick",
-      "value": 1642,
+      "value": 1690,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 3963,
-    "ratio": 1.086,
+    "total": 4031,
+    "ratio": 1.088,
     "fit": 1.0
    },
    "shared": [
@@ -421,7 +422,7 @@
       "id": "12534",
       "label": "Kyle Monangai",
       "kind": "player",
-      "value": 2098,
+      "value": 2095,
       "age": 24.6,
       "pos": "RB",
       "core": false,
@@ -432,7 +433,7 @@
       "id": "2029-2-8",
       "label": "2029 2nd",
       "kind": "pick",
-      "value": 1425,
+      "value": 1420,
       "age": null,
       "pos": null,
       "core": false,
@@ -442,15 +443,15 @@
       "id": "2029-3-8",
       "label": "2029 3rd",
       "kind": "pick",
-      "value": 891,
+      "value": 890,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 4414,
-    "ratio": 1.209,
+    "total": 4406,
+    "ratio": 1.189,
     "fit": 0.86
    },
    "injury_status": null
@@ -464,13 +465,13 @@
    "owner": "vipkraken",
    "owner_label": "contender",
    "owner_roster_id": 6,
-   "value": 4262,
-   "redraft": 5660,
-   "trend": 248,
-   "fc_value": 4500,
-   "ktc_value": 4023,
+   "value": 4200,
+   "redraft": 5633,
+   "trend": 110,
+   "fc_value": 4437,
+   "ktc_value": 3962,
    "disagree": false,
-   "gain": 2974,
+   "gain": 2937,
    "motive": 0.2,
    "why": "vipkraken is contending, so they'll want help now in return",
    "replaces": [
@@ -480,14 +481,14 @@
    "replaces_ppg": [
     12.2
    ],
-   "score": 595,
+   "score": 587,
    "offer": {
     "assets": [
      {
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2776,
+      "value": 2766,
       "age": 26.0,
       "pos": "TE",
       "core": false,
@@ -498,7 +499,7 @@
       "id": "8228",
       "label": "Jaylen Warren",
       "kind": "player",
-      "value": 2164,
+      "value": 2148,
       "age": 28.2,
       "pos": "RB",
       "core": false,
@@ -506,18 +507,18 @@
       "injury_status": null
      }
     ],
-    "total": 4941,
-    "ratio": 1.159,
+    "total": 4915,
+    "ratio": 1.17,
     "fit": 0.96
    },
    "shared": [
     {
      "label": "Sam LaPorta",
-     "offers": 7
+     "offers": 6
     },
     {
      "label": "Jaylen Warren",
-     "offers": 4
+     "offers": 5
     }
    ],
    "alt_offer": {
@@ -526,7 +527,7 @@
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2303,
+      "value": 2295,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -537,7 +538,7 @@
       "id": "11625",
       "label": "Adonai Mitchell",
       "kind": "player",
-      "value": 1376,
+      "value": 1357,
       "age": 24.2,
       "pos": "WR",
       "core": false,
@@ -548,7 +549,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1316,
+      "value": 1304,
       "age": 31.0,
       "pos": "WR",
       "core": false,
@@ -556,88 +557,10 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 4995,
-    "ratio": 1.172,
+    "total": 4956,
+    "ratio": 1.18,
     "fit": 0.89
    },
-   "injury_status": null
-  },
-  {
-   "player_id": "12527",
-   "name": "Ashton Jeanty",
-   "pos": "RB",
-   "age": 23.1,
-   "nfl_team": "LV",
-   "owner": "Goodbye My Lova",
-   "owner_label": "middle",
-   "owner_roster_id": 12,
-   "value": 5525,
-   "redraft": 4189,
-   "trend": 813,
-   "fc_value": 5693,
-   "ktc_value": 5357,
-   "disagree": false,
-   "gain": 1503,
-   "motive": 0.35,
-   "why": "Goodbye My Lova is in the middle; he's young enough that they'll want a premium",
-   "replaces": [
-    "Josh Jacobs"
-   ],
-   "ppg": 14.5,
-   "replaces_ppg": [
-    12.2
-   ],
-   "score": 526,
-   "offer": {
-    "assets": [
-     {
-      "id": "10859",
-      "label": "Sam LaPorta",
-      "kind": "player",
-      "value": 2776,
-      "age": 26.0,
-      "pos": "TE",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "2029-1-8",
-      "label": "2029 1st",
-      "kind": "pick",
-      "value": 2320,
-      "age": null,
-      "pos": null,
-      "core": false,
-      "injured": false
-     },
-     {
-      "id": "11625",
-      "label": "Adonai Mitchell",
-      "kind": "player",
-      "value": 1376,
-      "age": 24.2,
-      "pos": "WR",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     }
-    ],
-    "total": 6474,
-    "ratio": 1.172,
-    "fit": 0.8
-   },
-   "shared": [
-    {
-     "label": "Sam LaPorta",
-     "offers": 7
-    },
-    {
-     "label": "2029 1st",
-     "offers": 3
-    }
-   ],
-   "alt_offer": null,
    "injury_status": null
   },
   {
@@ -649,13 +572,13 @@
    "owner": "Goodbye My Lova",
    "owner_label": "rebuilder",
    "owner_roster_id": 4,
-   "value": 3782,
-   "redraft": 3540,
-   "trend": -262,
-   "fc_value": 3730,
-   "ktc_value": 3835,
+   "value": 3806,
+   "redraft": 3551,
+   "trend": -197,
+   "fc_value": 3688,
+   "ktc_value": 3923,
    "disagree": false,
-   "gain": 854,
+   "gain": 855,
    "motive": 0.6,
    "why": "Goodbye My Lova is rebuilding, but he's young, so expect to pay full price",
    "replaces": [
@@ -665,14 +588,14 @@
    "replaces_ppg": [
     12.2
    ],
-   "score": 512,
+   "score": 513,
    "offer": {
     "assets": [
      {
       "id": "2029-1-8",
       "label": "2029 1st",
       "kind": "pick",
-      "value": 2320,
+      "value": 2342,
       "age": null,
       "pos": null,
       "core": false,
@@ -682,7 +605,7 @@
       "id": "2028-3-5",
       "label": "2028 3rd (from Coke Heads)",
       "kind": "pick",
-      "value": 1047,
+      "value": 1058,
       "age": null,
       "pos": null,
       "core": false,
@@ -692,15 +615,15 @@
       "id": "2028-3-8",
       "label": "2028 3rd",
       "kind": "pick",
-      "value": 1047,
+      "value": 1058,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 4414,
-    "ratio": 1.167,
+    "total": 4458,
+    "ratio": 1.172,
     "fit": 1.0
    },
    "shared": [
@@ -715,7 +638,7 @@
       "id": "12534",
       "label": "Kyle Monangai",
       "kind": "player",
-      "value": 2098,
+      "value": 2095,
       "age": 24.6,
       "pos": "RB",
       "core": false,
@@ -726,25 +649,25 @@
       "id": "2029-2-8",
       "label": "2029 2nd",
       "kind": "pick",
-      "value": 1425,
+      "value": 1420,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "2029-3-8",
-      "label": "2029 3rd",
+      "id": "2028-3-5",
+      "label": "2028 3rd (from Coke Heads)",
       "kind": "pick",
-      "value": 891,
+      "value": 1058,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 4414,
-    "ratio": 1.167,
+    "total": 4574,
+    "ratio": 1.202,
     "fit": 0.86
    },
    "injury_status": null
@@ -758,13 +681,13 @@
    "owner": "Brock & Roll",
    "owner_label": "contender",
    "owner_roster_id": 7,
-   "value": 2532,
-   "redraft": 4693,
-   "trend": 39,
-   "fc_value": 2768,
-   "ktc_value": 2297,
+   "value": 2562,
+   "redraft": 4714,
+   "trend": 73,
+   "fc_value": 2837,
+   "ktc_value": 2286,
    "disagree": false,
-   "gain": 1956,
+   "gain": 1972,
    "motive": 0.2,
    "why": "Brock & Roll is contending, so they'll want help now in return",
    "replaces": [
@@ -774,14 +697,14 @@
    "replaces_ppg": [
     10.7
    ],
-   "score": 391,
+   "score": 394,
    "offer": {
     "assets": [
      {
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2303,
+      "value": 2295,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -789,20 +712,19 @@
       "injury_status": null
      },
      {
-      "id": "5045",
-      "label": "Courtland Sutton",
-      "kind": "player",
-      "value": 454,
-      "age": 31.2,
-      "pos": "WR",
+      "id": "2029-4-8",
+      "label": "2029 4th",
+      "kind": "pick",
+      "value": 474,
+      "age": null,
+      "pos": null,
       "core": false,
-      "injured": false,
-      "injury_status": null
+      "injured": false
      }
     ],
-    "total": 2757,
-    "ratio": 1.089,
-    "fit": 0.9
+    "total": 2769,
+    "ratio": 1.081,
+    "fit": 0.89
    },
    "shared": [
     {
@@ -813,42 +735,20 @@
    "alt_offer": {
     "assets": [
      {
-      "id": "5872",
-      "label": "Deebo Samuel Sr.",
+      "id": "10859",
+      "label": "Sam LaPorta",
       "kind": "player",
-      "value": 1316,
-      "age": 31.0,
-      "pos": "WR",
-      "core": false,
-      "injured": false,
-      "injury_status": "Questionable"
-     },
-     {
-      "id": "3257",
-      "label": "Jacoby Brissett",
-      "kind": "player",
-      "value": 978,
-      "age": 34.1,
-      "pos": "QB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "5022",
-      "label": "Dallas Goedert",
-      "kind": "player",
-      "value": 686,
-      "age": 32.0,
+      "value": 2766,
+      "age": 26.0,
       "pos": "TE",
       "core": false,
       "injured": false,
       "injury_status": null
      }
     ],
-    "total": 2980,
-    "ratio": 1.177,
-    "fit": 0.85
+    "total": 2766,
+    "ratio": 1.08,
+    "fit": 0.93
    },
    "injury_status": null
   },
@@ -861,13 +761,13 @@
    "owner": "Goodbye My Lova",
    "owner_label": "middle",
    "owner_roster_id": 12,
-   "value": 4910,
-   "redraft": 5113,
-   "trend": -153,
-   "fc_value": 4694,
-   "ktc_value": 5126,
+   "value": 4893,
+   "redraft": 5138,
+   "trend": -211,
+   "fc_value": 4665,
+   "ktc_value": 5121,
    "disagree": false,
-   "gain": 1110,
+   "gain": 1045,
    "motive": 0.35,
    "why": "Goodbye My Lova is in the middle; he's young enough that they'll want a premium",
    "replaces": [
@@ -877,14 +777,14 @@
    "replaces_ppg": [
     13.8
    ],
-   "score": 388,
+   "score": 366,
    "offer": {
     "assets": [
      {
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2776,
+      "value": 2766,
       "age": 26.0,
       "pos": "TE",
       "core": false,
@@ -892,35 +792,39 @@
       "injury_status": null
      },
      {
-      "id": "4866",
-      "label": "Saquon Barkley",
-      "kind": "player",
-      "value": 2110,
-      "age": 29.9,
-      "pos": "RB",
-      "core": false,
-      "injured": true,
-      "injury_status": "IR"
-     },
-     {
-      "id": "2029-3-8",
-      "label": "2029 3rd",
+      "id": "2029-1-8",
+      "label": "2029 1st",
       "kind": "pick",
-      "value": 891,
+      "value": 2342,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
+     },
+     {
+      "id": "11292",
+      "label": "Tommy DeVito",
+      "kind": "player",
+      "value": 580,
+      "age": 28.4,
+      "pos": "QB",
+      "core": false,
+      "injured": false,
+      "injury_status": "Questionable"
      }
     ],
-    "total": 5777,
-    "ratio": 1.177,
+    "total": 5688,
+    "ratio": 1.163,
     "fit": 0.8
    },
    "shared": [
     {
      "label": "Sam LaPorta",
-     "offers": 7
+     "offers": 6
+    },
+    {
+     "label": "2029 1st",
+     "offers": 3
     }
    ],
    "alt_offer": null,
@@ -935,13 +839,13 @@
    "owner": "KPop Travis Hunter",
    "owner_label": "contender",
    "owner_roster_id": 10,
-   "value": 3215,
-   "redraft": 4408,
-   "trend": -285,
-   "fc_value": 3414,
-   "ktc_value": 3016,
+   "value": 3202,
+   "redraft": 4430,
+   "trend": -603,
+   "fc_value": 3389,
+   "ktc_value": 3014,
    "disagree": false,
-   "gain": 1722,
+   "gain": 1734,
    "motive": 0.2,
    "why": "KPop Travis Hunter is contending, so they'll want help now in return",
    "replaces": [
@@ -951,14 +855,14 @@
    "replaces_ppg": [
     12.2
    ],
-   "score": 344,
+   "score": 347,
    "offer": {
     "assets": [
      {
       "id": "8150",
       "label": "Kyren Williams",
       "kind": "player",
-      "value": 2303,
+      "value": 2295,
       "age": 26.4,
       "pos": "RB",
       "core": false,
@@ -969,7 +873,7 @@
       "id": "5872",
       "label": "Deebo Samuel Sr.",
       "kind": "player",
-      "value": 1316,
+      "value": 1304,
       "age": 31.0,
       "pos": "WR",
       "core": false,
@@ -977,8 +881,8 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 3618,
-    "ratio": 1.126,
+    "total": 3598,
+    "ratio": 1.124,
     "fit": 0.97
    },
    "shared": [
@@ -988,7 +892,7 @@
     },
     {
      "label": "Deebo Samuel Sr.",
-     "offers": 2
+     "offers": 4
     }
    ],
    "alt_offer": {
@@ -997,7 +901,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2776,
+      "value": 2766,
       "age": 26.0,
       "pos": "TE",
       "core": false,
@@ -1005,20 +909,20 @@
       "injury_status": null
      },
      {
-      "id": "11655",
-      "label": "Tyrone Tracy Jr.",
+      "id": "11630",
+      "label": "Roman Wilson",
       "kind": "player",
-      "value": 738,
-      "age": 27.1,
-      "pos": "RB",
+      "value": 723,
+      "age": 25.5,
+      "pos": "WR",
       "core": false,
       "injured": false,
       "injury_status": null
      }
     ],
-    "total": 3514,
-    "ratio": 1.093,
-    "fit": 0.87
+    "total": 3490,
+    "ratio": 1.09,
+    "fit": 0.86
    },
    "injury_status": null
   },
@@ -1031,13 +935,13 @@
    "owner": "simonyangpp",
    "owner_label": "contender",
    "owner_roster_id": 1,
-   "value": 4544,
-   "redraft": 5506,
-   "trend": 436,
-   "fc_value": 4544,
-   "ktc_value": 4544,
+   "value": 4558,
+   "redraft": 5530,
+   "trend": 416,
+   "fc_value": 4560,
+   "ktc_value": 4556,
    "disagree": false,
-   "gain": 1503,
+   "gain": 1437,
    "motive": 0.2,
    "why": "simonyangpp is contending, so they'll want help now in return",
    "replaces": [
@@ -1047,16 +951,16 @@
    "replaces_ppg": [
     13.8
    ],
-   "score": 301,
+   "score": 287,
    "offer": {
     "assets": [
      {
-      "id": "10859",
-      "label": "Sam LaPorta",
+      "id": "8150",
+      "label": "Kyren Williams",
       "kind": "player",
-      "value": 2776,
-      "age": 26.0,
-      "pos": "TE",
+      "value": 2295,
+      "age": 26.4,
+      "pos": "RB",
       "core": false,
       "injured": false,
       "injury_status": null
@@ -1065,65 +969,69 @@
       "id": "8228",
       "label": "Jaylen Warren",
       "kind": "player",
-      "value": 2164,
+      "value": 2148,
       "age": 28.2,
       "pos": "RB",
       "core": false,
       "injured": false,
       "injury_status": null
+     },
+     {
+      "id": "5872",
+      "label": "Deebo Samuel Sr.",
+      "kind": "player",
+      "value": 1304,
+      "age": 31.0,
+      "pos": "WR",
+      "core": false,
+      "injured": false,
+      "injury_status": "Questionable"
      }
     ],
-    "total": 4941,
-    "ratio": 1.087,
-    "fit": 0.96
+    "total": 5747,
+    "ratio": 1.261,
+    "fit": 0.98
    },
    "shared": [
     {
-     "label": "Sam LaPorta",
-     "offers": 7
+     "label": "Kyren Williams",
+     "offers": 4
     },
     {
      "label": "Jaylen Warren",
+     "offers": 5
+    },
+    {
+     "label": "Deebo Samuel Sr.",
      "offers": 4
     }
    ],
    "alt_offer": {
     "assets": [
      {
-      "id": "8150",
-      "label": "Kyren Williams",
+      "id": "10859",
+      "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2303,
-      "age": 26.4,
-      "pos": "RB",
+      "value": 2766,
+      "age": 26.0,
+      "pos": "TE",
       "core": false,
       "injured": false,
       "injury_status": null
      },
      {
-      "id": "2028-2-8",
-      "label": "2028 2nd",
+      "id": "2029-1-8",
+      "label": "2029 1st",
       "kind": "pick",
-      "value": 1642,
+      "value": 2342,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
-     },
-     {
-      "id": "11625",
-      "label": "Adonai Mitchell",
-      "kind": "player",
-      "value": 1376,
-      "age": 24.2,
-      "pos": "WR",
-      "core": false,
-      "injured": false,
-      "injury_status": null
      }
     ],
-    "total": 5322,
-    "ratio": 1.171,
+    "total": 5108,
+    "ratio": 1.121,
     "fit": 0.76
    },
    "injury_status": null
@@ -1137,11 +1045,11 @@
    "owner": "Brock & Roll",
    "owner_label": "contender",
    "owner_roster_id": 7,
-   "value": 1940,
-   "redraft": 3732,
-   "trend": -277,
-   "fc_value": 2094,
-   "ktc_value": 1787,
+   "value": 1912,
+   "redraft": 3742,
+   "trend": -271,
+   "fc_value": 2069,
+   "ktc_value": 1755,
    "disagree": false,
    "gain": 1046,
    "motive": 0.2,
@@ -1157,34 +1065,10 @@
    "offer": {
     "assets": [
      {
-      "id": "8150",
-      "label": "Kyren Williams",
-      "kind": "player",
-      "value": 2303,
-      "age": 26.4,
-      "pos": "RB",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     }
-    ],
-    "total": 2303,
-    "ratio": 1.187,
-    "fit": 0.95
-   },
-   "shared": [
-    {
-     "label": "Kyren Williams",
-     "offers": 4
-    }
-   ],
-   "alt_offer": {
-    "assets": [
-     {
       "id": "8228",
       "label": "Jaylen Warren",
       "kind": "player",
-      "value": 2164,
+      "value": 2148,
       "age": 28.2,
       "pos": "RB",
       "core": false,
@@ -1192,9 +1076,140 @@
       "injury_status": null
      }
     ],
-    "total": 2164,
-    "ratio": 1.116,
+    "total": 2148,
+    "ratio": 1.124,
     "fit": 1.0
+   },
+   "shared": [
+    {
+     "label": "Jaylen Warren",
+     "offers": 5
+    }
+   ],
+   "alt_offer": {
+    "assets": [
+     {
+      "id": "5872",
+      "label": "Deebo Samuel Sr.",
+      "kind": "player",
+      "value": 1304,
+      "age": 31.0,
+      "pos": "WR",
+      "core": false,
+      "injured": false,
+      "injury_status": "Questionable"
+     },
+     {
+      "id": "3257",
+      "label": "Jacoby Brissett",
+      "kind": "player",
+      "value": 956,
+      "age": 34.1,
+      "pos": "QB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     }
+    ],
+    "total": 2260,
+    "ratio": 1.182,
+    "fit": 0.9
+   },
+   "injury_status": null
+  },
+  {
+   "player_id": "11586",
+   "name": "Blake Corum",
+   "pos": "RB",
+   "age": 26.1,
+   "nfl_team": "LAR",
+   "owner": "simonyangpp",
+   "owner_label": "contender",
+   "owner_roster_id": 1,
+   "value": 3508,
+   "redraft": 3732,
+   "trend": 498,
+   "fc_value": 3508,
+   "ktc_value": 3508,
+   "disagree": false,
+   "gain": 1036,
+   "motive": 0.2,
+   "why": "simonyangpp is contending, so they'll want help now in return",
+   "replaces": [
+    "Josh Jacobs"
+   ],
+   "ppg": 13.1,
+   "replaces_ppg": [
+    12.2
+   ],
+   "score": 207,
+   "offer": {
+    "assets": [
+     {
+      "id": "10859",
+      "label": "Sam LaPorta",
+      "kind": "player",
+      "value": 2766,
+      "age": 26.0,
+      "pos": "TE",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "5872",
+      "label": "Deebo Samuel Sr.",
+      "kind": "player",
+      "value": 1304,
+      "age": 31.0,
+      "pos": "WR",
+      "core": false,
+      "injured": false,
+      "injury_status": "Questionable"
+     }
+    ],
+    "total": 4070,
+    "ratio": 1.16,
+    "fit": 0.95
+   },
+   "shared": [
+    {
+     "label": "Sam LaPorta",
+     "offers": 6
+    },
+    {
+     "label": "Deebo Samuel Sr.",
+     "offers": 4
+    }
+   ],
+   "alt_offer": {
+    "assets": [
+     {
+      "id": "8150",
+      "label": "Kyren Williams",
+      "kind": "player",
+      "value": 2295,
+      "age": 26.4,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "8228",
+      "label": "Jaylen Warren",
+      "kind": "player",
+      "value": 2148,
+      "age": 28.2,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     }
+    ],
+    "total": 4444,
+    "ratio": 1.267,
+    "fit": 0.98
    },
    "injury_status": null
   }
@@ -1209,13 +1224,13 @@
    "owner": "Honolulu Blues",
    "owner_label": "rebuilder",
    "owner_roster_id": 3,
-   "value": 9054,
-   "redraft": 9277,
-   "trend": 195,
-   "fc_value": 9054,
-   "ktc_value": 9054,
+   "value": 9076,
+   "redraft": 9268,
+   "trend": 431,
+   "fc_value": 9076,
+   "ktc_value": 9076,
    "disagree": false,
-   "gain": 5274,
+   "gain": 5175,
    "motive": 0.6,
    "why": "Honolulu Blues is rebuilding, but he's young, so expect to pay full price",
    "replaces": [
@@ -1225,7 +1240,7 @@
    "replaces_ppg": [
     13.8
    ],
-   "score": 3164,
+   "score": 3105,
    "offer": null,
    "injury_status": null
   },
@@ -1238,13 +1253,13 @@
    "owner": "jaywah",
    "owner_label": "contender",
    "owner_roster_id": 11,
-   "value": 10867,
-   "redraft": 10225,
-   "trend": 329,
-   "fc_value": 11191,
-   "ktc_value": 10543,
+   "value": 10880,
+   "redraft": 10242,
+   "trend": 314,
+   "fc_value": 11229,
+   "ktc_value": 10531,
    "disagree": false,
-   "gain": 7539,
+   "gain": 7546,
    "motive": 0.2,
    "why": "jaywah is contending, so they'll want help now in return",
    "replaces": [
@@ -1254,9 +1269,9 @@
    "replaces_ppg": [
     12.2
    ],
-   "score": 1508,
+   "score": 1509,
    "offer": null,
-   "injury_status": "Questionable"
+   "injury_status": null
   },
   {
    "player_id": "9488",
@@ -1267,13 +1282,13 @@
    "owner": "KPop Travis Hunter",
    "owner_label": "contender",
    "owner_roster_id": 10,
-   "value": 10867,
-   "redraft": 9949,
-   "trend": -31,
-   "fc_value": 10543,
-   "ktc_value": 11191,
+   "value": 10880,
+   "redraft": 9912,
+   "trend": 27,
+   "fc_value": 10531,
+   "ktc_value": 11229,
    "disagree": false,
-   "gain": 5946,
+   "gain": 5819,
    "motive": 0.2,
    "why": "KPop Travis Hunter is contending, so they'll want help now in return",
    "replaces": [
@@ -1283,7 +1298,7 @@
    "replaces_ppg": [
     13.8
    ],
-   "score": 1189,
+   "score": 1164,
    "offer": null,
    "injury_status": null
   },
@@ -1296,13 +1311,13 @@
    "owner": "jaywah",
    "owner_label": "contender",
    "owner_roster_id": 11,
-   "value": 6361,
-   "redraft": 7882,
-   "trend": 445,
-   "fc_value": 6355,
-   "ktc_value": 6367,
+   "value": 6396,
+   "redraft": 7897,
+   "trend": 499,
+   "fc_value": 6425,
+   "ktc_value": 6368,
    "disagree": false,
-   "gain": 5196,
+   "gain": 5201,
    "motive": 0.2,
    "why": "jaywah is contending, so they'll want help now in return",
    "replaces": [
@@ -1312,7 +1327,7 @@
    "replaces_ppg": [
     12.2
    ],
-   "score": 1039,
+   "score": 1040,
    "offer": null,
    "injury_status": null
   },
@@ -1325,13 +1340,13 @@
    "owner": "Brock & Roll",
    "owner_label": "contender",
    "owner_roster_id": 7,
-   "value": 8382,
-   "redraft": 7265,
-   "trend": -669,
-   "fc_value": 8382,
-   "ktc_value": 8382,
+   "value": 8374,
+   "redraft": 7227,
+   "trend": -580,
+   "fc_value": 8374,
+   "ktc_value": 8374,
    "disagree": false,
-   "gain": 4579,
+   "gain": 4531,
    "motive": 0.2,
    "why": "Brock & Roll is contending, so they'll want help now in return",
    "replaces": [
@@ -1341,7 +1356,7 @@
    "replaces_ppg": [
     12.2
    ],
-   "score": 916,
+   "score": 906,
    "offer": null,
    "injury_status": null
   }
@@ -1356,16 +1371,16 @@
    "owner": "Honolulu Blues",
    "owner_label": "rebuilder",
    "owner_roster_id": 3,
-   "value": 9054,
-   "fc_value": 9054,
-   "ktc_value": 9054,
+   "value": 9076,
+   "fc_value": 9076,
+   "ktc_value": 9076,
    "disagree": false,
    "motive": 0.6,
    "why": "Honolulu Blues is rebuilding, but he's young, so expect to pay full price",
    "ppg": 15.9,
    "injury_status": null,
-   "net_gain": 4455,
-   "score": 2673,
+   "net_gain": 4537,
+   "score": 2722,
    "gives_starter": [
     {
      "name": "Matthew Golden",
@@ -1378,7 +1393,7 @@
       "id": "12501",
       "label": "Matthew Golden",
       "kind": "player",
-      "value": 5530,
+      "value": 5565,
       "age": 23.4,
       "pos": "WR",
       "core": true,
@@ -1389,7 +1404,7 @@
       "id": "10859",
       "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2776,
+      "value": 2766,
       "age": 26.0,
       "pos": "TE",
       "core": false,
@@ -1400,16 +1415,82 @@
       "id": "2029-1-8",
       "label": "2029 1st",
       "kind": "pick",
-      "value": 2320,
+      "value": 2342,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      }
     ],
-    "total": 10626,
-    "ratio": 1.174,
+    "total": 10673,
+    "ratio": 1.176,
     "fit": 0.92
+   }
+  },
+  {
+   "player_id": "8151",
+   "name": "Kenneth Walker III",
+   "pos": "RB",
+   "age": 26.2,
+   "nfl_team": "KC",
+   "owner": "jaywah",
+   "owner_label": "contender",
+   "owner_roster_id": 11,
+   "value": 6396,
+   "fc_value": 6425,
+   "ktc_value": 6368,
+   "disagree": false,
+   "motive": 0.2,
+   "why": "jaywah is contending, so they'll want help now in return",
+   "ppg": 20.8,
+   "injury_status": null,
+   "net_gain": 3804,
+   "score": 761,
+   "gives_starter": [
+    {
+     "name": "DeVonta Smith",
+     "ppg": 13.8
+    }
+   ],
+   "offer": {
+    "assets": [
+     {
+      "id": "7525",
+      "label": "DeVonta Smith",
+      "kind": "player",
+      "value": 3240,
+      "age": 28.1,
+      "pos": "WR",
+      "core": true,
+      "injured": false,
+      "injury_status": "Questionable"
+     },
+     {
+      "id": "8150",
+      "label": "Kyren Williams",
+      "kind": "player",
+      "value": 2295,
+      "age": 26.4,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     },
+     {
+      "id": "8228",
+      "label": "Jaylen Warren",
+      "kind": "player",
+      "value": 2148,
+      "age": 28.2,
+      "pos": "RB",
+      "core": false,
+      "injured": false,
+      "injury_status": null
+     }
+    ],
+    "total": 7684,
+    "ratio": 1.201,
+    "fit": 0.99
    }
   },
   {
@@ -1421,16 +1502,16 @@
    "owner": "simonyangpp",
    "owner_label": "contender",
    "owner_roster_id": 1,
-   "value": 7643,
-   "fc_value": 7643,
-   "ktc_value": 7643,
+   "value": 7732,
+   "fc_value": 7736,
+   "ktc_value": 7727,
    "disagree": false,
    "motive": 0.2,
    "why": "simonyangpp is contending, so they'll want help now in return",
    "ppg": 22.8,
    "injury_status": null,
-   "net_gain": 3951,
-   "score": 790,
+   "net_gain": 3780,
+   "score": 756,
    "gives_starter": [
     {
      "name": "Jordan Love",
@@ -1443,7 +1524,7 @@
       "id": "6804",
       "label": "Jordan Love",
       "kind": "player",
-      "value": 5324,
+      "value": 5326,
       "age": 28.2,
       "pos": "QB",
       "core": true,
@@ -1451,31 +1532,31 @@
       "injury_status": null
      },
      {
-      "id": "8150",
-      "label": "Kyren Williams",
+      "id": "10859",
+      "label": "Sam LaPorta",
       "kind": "player",
-      "value": 2303,
-      "age": 26.4,
-      "pos": "RB",
+      "value": 2766,
+      "age": 26.0,
+      "pos": "TE",
       "core": false,
       "injured": false,
       "injury_status": null
      },
      {
-      "id": "5872",
-      "label": "Deebo Samuel Sr.",
+      "id": "3257",
+      "label": "Jacoby Brissett",
       "kind": "player",
-      "value": 1316,
-      "age": 31.0,
-      "pos": "WR",
+      "value": 956,
+      "age": 34.1,
+      "pos": "QB",
       "core": false,
       "injured": false,
-      "injury_status": "Questionable"
+      "injury_status": null
      }
     ],
-    "total": 8943,
+    "total": 9048,
     "ratio": 1.17,
-    "fit": 0.99
+    "fit": 0.95
    }
   },
   {
@@ -1487,16 +1568,16 @@
    "owner": "vipkraken",
    "owner_label": "contender",
    "owner_roster_id": 6,
-   "value": 6864,
-   "fc_value": 7017,
-   "ktc_value": 6710,
+   "value": 6778,
+   "fc_value": 6844,
+   "ktc_value": 6711,
    "disagree": false,
    "motive": 0.2,
    "why": "vipkraken is contending, so they'll want help now in return",
    "ppg": 17.1,
    "injury_status": "Questionable",
-   "net_gain": 3718,
-   "score": 744,
+   "net_gain": 3748,
+   "score": 750,
    "gives_starter": [
     {
      "name": "Matthew Golden",
@@ -1509,7 +1590,7 @@
       "id": "12501",
       "label": "Matthew Golden",
       "kind": "player",
-      "value": 5530,
+      "value": 5565,
       "age": 23.4,
       "pos": "WR",
       "core": true,
@@ -1520,7 +1601,7 @@
       "id": "8228",
       "label": "Jaylen Warren",
       "kind": "player",
-      "value": 2164,
+      "value": 2148,
       "age": 28.2,
       "pos": "RB",
       "core": false,
@@ -1528,8 +1609,8 @@
       "injury_status": null
      }
     ],
-    "total": 7694,
-    "ratio": 1.121,
+    "total": 7714,
+    "ratio": 1.138,
     "fit": 0.96
    }
   },
@@ -1542,16 +1623,16 @@
    "owner": "jaywah",
    "owner_label": "contender",
    "owner_roster_id": 11,
-   "value": 6890,
-   "fc_value": 6669,
-   "ktc_value": 7111,
+   "value": 6938,
+   "fc_value": 6797,
+   "ktc_value": 7079,
    "disagree": false,
    "motive": 0.2,
    "why": "jaywah is contending, so they'll want help now in return",
    "ppg": 15.2,
    "injury_status": null,
-   "net_gain": 3635,
-   "score": 727,
+   "net_gain": 3675,
+   "score": 735,
    "gives_starter": [
     {
      "name": "Matthew Golden",
@@ -1564,7 +1645,7 @@
       "id": "12501",
       "label": "Matthew Golden",
       "kind": "player",
-      "value": 5530,
+      "value": 5565,
       "age": 23.4,
       "pos": "WR",
       "core": true,
@@ -1575,7 +1656,7 @@
       "id": "8228",
       "label": "Jaylen Warren",
       "kind": "player",
-      "value": 2164,
+      "value": 2148,
       "age": 28.2,
       "pos": "RB",
       "core": false,
@@ -1583,64 +1664,9 @@
       "injury_status": null
      }
     ],
-    "total": 7694,
-    "ratio": 1.117,
+    "total": 7714,
+    "ratio": 1.112,
     "fit": 0.96
-   }
-  },
-  {
-   "player_id": "8151",
-   "name": "Kenneth Walker III",
-   "pos": "RB",
-   "age": 26.2,
-   "nfl_team": "KC",
-   "owner": "jaywah",
-   "owner_label": "contender",
-   "owner_roster_id": 11,
-   "value": 6361,
-   "fc_value": 6355,
-   "ktc_value": 6367,
-   "disagree": false,
-   "motive": 0.2,
-   "why": "jaywah is contending, so they'll want help now in return",
-   "ppg": 20.8,
-   "injury_status": null,
-   "net_gain": 2953,
-   "score": 591,
-   "gives_starter": [
-    {
-     "name": "Tee Higgins",
-     "ppg": 14.4
-    }
-   ],
-   "offer": {
-    "assets": [
-     {
-      "id": "6801",
-      "label": "Tee Higgins",
-      "kind": "player",
-      "value": 4255,
-      "age": 28.0,
-      "pos": "WR",
-      "core": true,
-      "injured": false,
-      "injury_status": null
-     },
-     {
-      "id": "10859",
-      "label": "Sam LaPorta",
-      "kind": "player",
-      "value": 2776,
-      "age": 26.0,
-      "pos": "TE",
-      "core": false,
-      "injured": false,
-      "injury_status": null
-     }
-    ],
-    "total": 7032,
-    "ratio": 1.105,
-    "fit": 0.97
    }
   }
  ],
@@ -1651,7 +1677,7 @@
    "pos": "RB",
    "age": 29.9,
    "nfl_team": "PHI",
-   "value": 2110,
+   "value": 2104,
    "redraft": 0,
    "ppg": 8.7,
    "deals": [],
@@ -1663,8 +1689,8 @@
    "pos": "RB",
    "age": 24.6,
    "nfl_team": "CHI",
-   "value": 2098,
-   "redraft": 1648,
+   "value": 2095,
+   "redraft": 1660,
    "ppg": 11.7,
    "deals": [],
    "injury_status": "Out"
@@ -1675,7 +1701,7 @@
    "pos": "RB",
    "age": 29.6,
    "nfl_team": "HOU",
-   "value": 1109,
+   "value": 1101,
    "redraft": 0,
    "ppg": 8.5,
    "deals": [],
@@ -1686,28 +1712,28 @@
   {
    "name": "Saquon Barkley",
    "status": "IR",
-   "value": 2110,
+   "value": 2104,
    "redraft": 0,
    "long_term": true
   },
   {
    "name": "Kyle Monangai",
    "status": "Out",
-   "value": 2098,
-   "redraft": 1648,
+   "value": 2095,
+   "redraft": 1660,
    "long_term": true
   },
   {
    "name": "David Montgomery",
    "status": "IR",
-   "value": 1109,
+   "value": 1101,
    "redraft": 0,
    "long_term": true
   },
   {
    "name": "Christian Kirk",
    "status": "IR",
-   "value": 4,
+   "value": 3,
    "redraft": 0,
    "long_term": true
   }
@@ -1716,77 +1742,77 @@
   {
    "label": "Sam LaPorta",
    "kind": "player",
-   "value": 2776.5,
+   "value": 2766.5,
    "age": 26.0,
    "pos": "TE"
   },
   {
    "label": "2029 1st",
    "kind": "pick",
-   "value": 2320.5,
+   "value": 2341.5,
    "age": null,
    "pos": null
   },
   {
    "label": "Kyren Williams",
    "kind": "player",
-   "value": 2303.0,
+   "value": 2295.0,
    "age": 26.4,
    "pos": "RB"
   },
   {
    "label": "Jaylen Warren",
    "kind": "player",
-   "value": 2164.5,
+   "value": 2148.5,
    "age": 28.2,
    "pos": "RB"
   },
   {
    "label": "2027 2nd (Late)",
    "kind": "pick",
-   "value": 1677.0,
+   "value": 1689.5,
    "age": null,
    "pos": null
   },
   {
    "label": "2028 2nd",
    "kind": "pick",
-   "value": 1642.5,
+   "value": 1636.5,
+   "age": null,
+   "pos": null
+  },
+  {
+   "label": "2029 2nd",
+   "kind": "pick",
+   "value": 1420.5,
    "age": null,
    "pos": null
   },
   {
    "label": "Harrison Wallace III",
    "kind": "player",
-   "value": 1432.5,
+   "value": 1412.0,
    "age": 23.7,
    "pos": "WR"
   },
   {
-   "label": "2029 2nd",
-   "kind": "pick",
-   "value": 1425.0,
-   "age": null,
-   "pos": null
-  },
-  {
    "label": "Adonai Mitchell",
    "kind": "player",
-   "value": 1376.5,
+   "value": 1357.0,
    "age": 24.2,
    "pos": "WR"
   },
   {
    "label": "Deebo Samuel Sr.",
    "kind": "player",
-   "value": 1315.5,
+   "value": 1303.5,
    "age": 31.0,
    "pos": "WR"
   },
   {
    "label": "Tank Bigsby",
    "kind": "player",
-   "value": 1143.5,
+   "value": 1142.5,
    "age": 24.3,
    "pos": "RB"
   },
@@ -1855,7 +1881,7 @@
    "win_now_rank": 4,
    "dynasty_rank": 3,
    "age": 27.9,
-   "youth": 0.261,
+   "youth": 0.262,
    "label": "contender",
    "reasons": [
     "20-8, 3rd in standings",
@@ -1925,7 +1951,7 @@
    "win_now_rank": 5,
    "dynasty_rank": 5,
    "age": 25.8,
-   "youth": 0.236,
+   "youth": 0.237,
    "label": "contender",
    "reasons": [
     "19-9, 6th in standings",
@@ -1948,14 +1974,14 @@
    "win_now_rank": 7,
    "dynasty_rank": 6,
    "age": 24.8,
-   "youth": 0.526,
+   "youth": 0.525,
    "label": "middle",
    "reasons": [
     "12-16, 7th in standings",
     "7th in win-now value",
     "has been trading for veterans",
     "value-weighted age 24.8",
-    "53% of value in picks and players 24 or under"
+    "52% of value in picks and players 24 or under"
    ],
    "picks": [
     "2027 2nd (Early) (from Coke Heads)",
@@ -1971,7 +1997,7 @@
    "win_now_rank": 8,
    "dynasty_rank": 7,
    "age": 26.3,
-   "youth": 0.582,
+   "youth": 0.581,
    "label": "rebuilder",
    "reasons": [
     "12-16, 8th in standings",
@@ -2003,7 +2029,7 @@
    "win_now_rank": 9,
    "dynasty_rank": 8,
    "age": 24.6,
-   "youth": 0.557,
+   "youth": 0.558,
    "label": "rebuilder",
    "reasons": [
     "9-19, 9th in standings",
@@ -2097,14 +2123,14 @@
    "record_rank": 12,
    "win_now_rank": 11,
    "dynasty_rank": 4,
-   "age": 24.2,
-   "youth": 0.896,
+   "age": 24.1,
+   "youth": 0.898,
    "label": "rebuilder",
    "reasons": [
     "2-26, 12th in standings",
     "11th in win-now value",
     "has been trading for picks and young players",
-    "value-weighted age 24.2",
+    "value-weighted age 24.1",
     "90% of value in picks and players 24 or under"
    ],
    "picks": [
@@ -2125,7 +2151,7 @@
  ],
  "trades_this_season": 26,
  "value_sources": {
-  "fantasycalc_players": 396,
+  "fantasycalc_players": 395,
   "ktc_players_mapped": 463,
   "ktc_players_unmapped": 1,
   "ktc_picks": 36,

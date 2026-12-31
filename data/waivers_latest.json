@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:12:02+00:00",
+ "generated_at": "2026-12-31T09:12:24+00:00",
  "season": "2026",
  "week": 17,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 59
+  "value": 54
  },
  "adds": [
   {
@@ -47,10 +47,10 @@
    "score": 3.1,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 91,
-   "consensus_rank": "RB61",
+   "dynasty": 84,
+   "consensus_rank": "RB62",
    "hot": null,
-   "value": 223,
+   "value": 221,
    "tier": "add",
    "bid": {
     "bid": 1,
@@ -102,10 +102,10 @@
    "score": 5.5,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 68,
-   "consensus_rank": "WR70",
-   "hot": 42,
-   "value": 17,
+   "dynasty": 62,
+   "consensus_rank": "WR67",
+   "hot": 34,
+   "value": 15,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -151,13 +151,13 @@
    "age": 25,
    "injury_status": null,
    "proj": 3.2,
-   "score": 2.5,
+   "score": 2.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 235,
-   "consensus_rank": "WR114",
+   "dynasty": 222,
+   "consensus_rank": "WR111",
    "hot": null,
-   "value": 59,
+   "value": 56,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -201,15 +201,15 @@
    "pos": "RB",
    "nfl_team": "DAL",
    "age": 26,
-   "injury_status": null,
+   "injury_status": "Questionable",
    "proj": 4.2,
    "score": 3.5,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 102,
+   "dynasty": 92,
    "consensus_rank": "RB63",
    "hot": null,
-   "value": 25,
+   "value": 23,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -234,6 +234,58 @@
       "bid": 0,
       "runner_up": null,
       "proj": 4.0
+     },
+     {
+      "name": "Jaydn Ott",
+      "week": 11,
+      "bid": 5,
+      "runner_up": null,
+      "proj": 4.5
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
+   "player_id": "6918",
+   "name": "Salvon Ahmed",
+   "pos": "RB",
+   "nfl_team": "CHI",
+   "age": 28,
+   "injury_status": null,
+   "proj": 4.2,
+   "score": 3.7,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 0,
+   "consensus_rank": "RB59",
+   "hot": null,
+   "value": 0,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.12,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Jashaun Corbin",
+      "week": 11,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 4.0
+     },
+     {
+      "name": "Pierre Strong",
+      "week": 5,
+      "bid": 1,
+      "runner_up": null,
+      "proj": 4.3
      },
      {
       "name": "Jaydn Ott",
@@ -300,58 +352,6 @@
    "handcuff_for": null
   },
   {
-   "player_id": "6918",
-   "name": "Salvon Ahmed",
-   "pos": "RB",
-   "nfl_team": "CHI",
-   "age": 28,
-   "injury_status": null,
-   "proj": 4.1,
-   "score": 3.7,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 0,
-   "consensus_rank": "RB59",
-   "hot": null,
-   "value": 0,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "Only 1 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": false,
-    "contested_share": 0.12,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Jashaun Corbin",
-      "week": 11,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 4.0
-     },
-     {
-      "name": "Pierre Strong",
-      "week": 5,
-      "bid": 1,
-      "runner_up": null,
-      "proj": 4.3
-     },
-     {
-      "name": "Jaydn Ott",
-      "week": 11,
-      "bid": 5,
-      "runner_up": null,
-      "proj": 4.5
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
    "player_id": "6001",
    "name": "Drew Sample",
    "pos": "TE",
@@ -359,11 +359,11 @@
    "age": 30,
    "injury_status": null,
    "proj": 3.9,
-   "score": 3.0,
+   "score": 3.2,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 4,
-   "consensus_rank": "TE52",
+   "dynasty": 3,
+   "consensus_rank": "TE49",
    "hot": null,
    "value": 1,
    "tier": "depth",
@@ -414,10 +414,10 @@
    "score": 3.4,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 99,
+   "dynasty": 95,
    "consensus_rank": "TE35",
    "hot": null,
-   "value": 25,
+   "value": 24,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -463,13 +463,13 @@
    "age": 27,
    "injury_status": null,
    "proj": 2.6,
-   "score": 2.5,
+   "score": 2.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 94,
-   "consensus_rank": "WR104",
+   "dynasty": 90,
+   "consensus_rank": "WR101",
    "hot": null,
-   "value": 24,
+   "value": 23,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -508,7 +508,7 @@
    "handcuff_for": null
   }
  ],
- "free_agents_checked": 61,
+ "free_agents_checked": 63,
  "playoff_weeks": [
   17
  ],
@@ -530,7 +530,7 @@
    "backup": "Emanuel Wilson",
    "team": "SEA",
    "owner": "jaywah",
-   "injury_status": null
+   "injury_status": "Questionable"
   },
   {
    "starter": "Tony Pollard",
