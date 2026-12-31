@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:12:24+00:00",
+ "generated_at": "2026-12-31T20:52:31+00:00",
  "season": "2026",
  "week": 17,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -33,7 +33,7 @@
  "drop": {
   "player_id": "7090",
   "name": "Darnell Mooney",
-  "value": 54
+  "value": 51
  },
  "adds": [
   {
@@ -47,10 +47,10 @@
    "score": 3.1,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 84,
-   "consensus_rank": "RB62",
+   "dynasty": 80,
+   "consensus_rank": "RB61",
    "hot": null,
-   "value": 221,
+   "value": 220,
    "tier": "add",
    "bid": {
     "bid": 1,
@@ -77,11 +77,11 @@
       "proj": 3.3
      },
      {
-      "name": "Khalil Herbert",
+      "name": "George Holani",
       "week": 9,
       "bid": 0,
-      "runner_up": 0,
-      "proj": 3.6
+      "runner_up": null,
+      "proj": 2.8
      }
     ]
    },
@@ -99,12 +99,12 @@
    "age": 32,
    "injury_status": null,
    "proj": 6.2,
-   "score": 5.5,
+   "score": 5.9,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 62,
-   "consensus_rank": "WR67",
-   "hot": 34,
+   "dynasty": 60,
+   "consensus_rank": "WR62",
+   "hot": 26,
    "value": 15,
    "tier": "depth",
    "bid": {
@@ -151,13 +151,13 @@
    "age": 25,
    "injury_status": null,
    "proj": 3.2,
-   "score": 2.6,
+   "score": 2.5,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 222,
+   "dynasty": 230,
    "consensus_rank": "WR111",
    "hot": null,
-   "value": 56,
+   "value": 58,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -206,10 +206,10 @@
    "score": 3.5,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 92,
+   "dynasty": 108,
    "consensus_rank": "RB63",
    "hot": null,
-   "value": 23,
+   "value": 27,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -254,12 +254,12 @@
    "nfl_team": "CHI",
    "age": 28,
    "injury_status": null,
-   "proj": 4.2,
-   "score": 3.7,
+   "proj": 4.6,
+   "score": 3.8,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
-   "consensus_rank": "RB59",
+   "consensus_rank": "RB62",
    "hot": null,
    "value": 0,
    "tier": "depth",
@@ -274,18 +274,11 @@
     "teams_can_outbid": 4,
     "examples": [
      {
-      "name": "Jashaun Corbin",
-      "week": 11,
+      "name": "Evan Hull",
+      "week": 13,
       "bid": 0,
       "runner_up": null,
-      "proj": 4.0
-     },
-     {
-      "name": "Pierre Strong",
-      "week": 5,
-      "bid": 1,
-      "runner_up": null,
-      "proj": 4.3
+      "proj": 4.6
      },
      {
       "name": "Jaydn Ott",
@@ -293,6 +286,13 @@
       "bid": 5,
       "runner_up": null,
       "proj": 4.5
+     },
+     {
+      "name": "Pierre Strong",
+      "week": 5,
+      "bid": 1,
+      "runner_up": null,
+      "proj": 4.3
      }
     ]
    },
@@ -358,14 +358,14 @@
    "nfl_team": "CIN",
    "age": 30,
    "injury_status": null,
-   "proj": 3.9,
+   "proj": 3.8,
    "score": 3.2,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 3,
+   "dynasty": 0,
    "consensus_rank": "TE49",
    "hot": null,
-   "value": 1,
+   "value": 0,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -410,14 +410,14 @@
    "nfl_team": "LAC",
    "age": 27,
    "injury_status": null,
-   "proj": 2.6,
+   "proj": 2.7,
    "score": 3.4,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 95,
-   "consensus_rank": "TE35",
+   "dynasty": 90,
+   "consensus_rank": "TE36",
    "hot": null,
-   "value": 24,
+   "value": 23,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -462,14 +462,14 @@
    "nfl_team": "LAR",
    "age": 27,
    "injury_status": null,
-   "proj": 2.6,
-   "score": 2.6,
+   "proj": 2.4,
+   "score": 2.5,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 90,
-   "consensus_rank": "WR101",
+   "dynasty": 84,
+   "consensus_rank": "WR99",
    "hot": null,
-   "value": 23,
+   "value": 21,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -482,25 +482,25 @@
     "teams_can_outbid": 4,
     "examples": [
      {
-      "name": "Cody White",
-      "week": 4,
-      "bid": 0,
-      "runner_up": 0,
-      "proj": 2.8
-     },
-     {
-      "name": "Treylon Burks",
-      "week": 4,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 2.8
-     },
-     {
       "name": "Jacob Cowing",
       "week": 3,
       "bid": 0,
       "runner_up": null,
       "proj": 2.3
+     },
+     {
+      "name": "Calvin Ridley",
+      "week": 5,
+      "bid": 4,
+      "runner_up": null,
+      "proj": 2.2
+     },
+     {
+      "name": "Cody White",
+      "week": 4,
+      "bid": 0,
+      "runner_up": 0,
+      "proj": 2.8
      }
     ]
    },
@@ -508,7 +508,7 @@
    "handcuff_for": null
   }
  ],
- "free_agents_checked": 63,
+ "free_agents_checked": 62,
  "playoff_weeks": [
   17
  ],
