@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T01:49:39+00:00",
+ "generated_at": "2027-01-01T02:19:43+00:00",
  "season": 2026,
  "week": 17,
  "deadline_week": 12,
@@ -712,7 +712,7 @@
       "id": "11292",
       "label": "Tommy DeVito",
       "kind": "player",
-      "value": 569,
+      "value": 570,
       "age": 28.4,
       "pos": "QB",
       "core": false,
@@ -721,7 +721,7 @@
      }
     ],
     "total": 2854,
-    "ratio": 1.111,
+    "ratio": 1.112,
     "fit": 0.91
    },
    "shared": [
@@ -1124,11 +1124,11 @@
    "owner": "simonyangpp",
    "owner_label": "contender",
    "owner_roster_id": 1,
-   "value": 3552,
+   "value": 3560,
    "redraft": 3744,
    "trend": 540,
    "fc_value": 3550,
-   "ktc_value": 3554,
+   "ktc_value": 3569,
    "disagree": false,
    "gain": 950,
    "motive": 0.2,
@@ -1167,7 +1167,7 @@
      }
     ],
     "total": 4064,
-    "ratio": 1.144,
+    "ratio": 1.142,
     "fit": 0.96
    },
    "shared": [
@@ -1206,7 +1206,7 @@
      }
     ],
     "total": 4411,
-    "ratio": 1.242,
+    "ratio": 1.239,
     "fit": 0.98
    },
    "injury_status": null
@@ -1280,11 +1280,11 @@
    "owner": "KPop Travis Hunter",
    "owner_label": "contender",
    "owner_roster_id": 10,
-   "value": 10870,
+   "value": 10537,
    "redraft": 9970,
    "trend": 33,
    "fc_value": 10537,
-   "ktc_value": 11202,
+   "ktc_value": 10537,
    "disagree": false,
    "gain": 5864,
    "motive": 0.2,
@@ -1577,7 +1577,7 @@
       "id": "6804",
       "label": "Jordan Love",
       "kind": "player",
-      "value": 5281,
+      "value": 5320,
       "age": 28.2,
       "pos": "QB",
       "core": true,
@@ -1599,7 +1599,7 @@
       "id": "3257",
       "label": "Jacoby Brissett",
       "kind": "player",
-      "value": 959,
+      "value": 958,
       "age": 34.1,
       "pos": "QB",
       "core": false,
@@ -1607,8 +1607,8 @@
       "injury_status": null
      }
     ],
-    "total": 8996,
-    "ratio": 1.167,
+    "total": 9034,
+    "ratio": 1.172,
     "fit": 0.96
    }
   },
@@ -1670,6 +1670,18 @@
  ],
  "injured_sells": [
   {
+   "player_id": "4866",
+   "name": "Saquon Barkley",
+   "pos": "RB",
+   "age": 29.9,
+   "nfl_team": "PHI",
+   "value": 2110,
+   "redraft": 0,
+   "ppg": 8.7,
+   "deals": [],
+   "injury_status": "IR"
+  },
+  {
    "player_id": "12534",
    "name": "Kyle Monangai",
    "pos": "RB",
@@ -1680,18 +1692,6 @@
    "ppg": 11.7,
    "deals": [],
    "injury_status": "Out"
-  },
-  {
-   "player_id": "4866",
-   "name": "Saquon Barkley",
-   "pos": "RB",
-   "age": 29.9,
-   "nfl_team": "PHI",
-   "value": 2108,
-   "redraft": 0,
-   "ppg": 8.7,
-   "deals": [],
-   "injury_status": "IR"
   },
   {
    "player_id": "5892",
@@ -1708,17 +1708,17 @@
  ],
  "injured_mine": [
   {
+   "name": "Saquon Barkley",
+   "status": "IR",
+   "value": 2110,
+   "redraft": 0,
+   "long_term": true
+  },
+  {
    "name": "Kyle Monangai",
    "status": "Out",
    "value": 2109,
    "redraft": 1672,
-   "long_term": true
-  },
-  {
-   "name": "Saquon Barkley",
-   "status": "IR",
-   "value": 2108,
-   "redraft": 0,
    "long_term": true
   },
   {
@@ -1949,7 +1949,7 @@
    "win_now_rank": 5,
    "dynasty_rank": 5,
    "age": 25.8,
-   "youth": 0.236,
+   "youth": 0.237,
    "label": "contender",
    "reasons": [
     "19-9, 6th in standings",
