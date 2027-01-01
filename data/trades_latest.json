@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:09:55+00:00",
+ "generated_at": "2027-01-01T04:40:08+00:00",
  "season": 2026,
  "week": 17,
  "deadline_week": 12,
@@ -413,11 +413,11 @@
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 2
+     "offers": 3
     },
     {
      "label": "2028 2nd",
-     "offers": 3
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -623,11 +623,11 @@
    "shared": [
     {
      "label": "2029 1st",
-     "offers": 2
+     "offers": 3
     },
     {
      "label": "2028 2nd",
-     "offers": 3
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -713,7 +713,7 @@
       "id": "11292",
       "label": "Tommy DeVito",
       "kind": "player",
-      "value": 572,
+      "value": 568,
       "age": 28.4,
       "pos": "QB",
       "core": false,
@@ -721,14 +721,18 @@
       "injury_status": "Questionable"
      }
     ],
-    "total": 2855,
-    "ratio": 1.109,
+    "total": 2852,
+    "ratio": 1.108,
     "fit": 0.9
    },
    "shared": [
     {
      "label": "Kyren Williams",
      "offers": 4
+    },
+    {
+     "label": "Tommy DeVito",
+     "offers": 2
     }
    ],
    "alt_offer": {
@@ -791,28 +795,28 @@
       "injury_status": null
      },
      {
-      "id": "2028-2-8",
-      "label": "2028 2nd",
+      "id": "2029-1-8",
+      "label": "2029 1st",
       "kind": "pick",
-      "value": 1642,
+      "value": 2400,
       "age": null,
       "pos": null,
       "core": false,
       "injured": false
      },
      {
-      "id": "11625",
-      "label": "Adonai Mitchell",
+      "id": "11292",
+      "label": "Tommy DeVito",
       "kind": "player",
-      "value": 1328,
-      "age": 24.2,
-      "pos": "WR",
+      "value": 568,
+      "age": 28.4,
+      "pos": "QB",
       "core": false,
       "injured": false,
-      "injury_status": null
+      "injury_status": "Questionable"
      }
     ],
-    "total": 5728,
+    "total": 5726,
     "ratio": 1.169,
     "fit": 0.8
    },
@@ -822,8 +826,12 @@
      "offers": 6
     },
     {
-     "label": "2028 2nd",
+     "label": "2029 1st",
      "offers": 3
+    },
+    {
+     "label": "Tommy DeVito",
+     "offers": 2
     }
    ],
    "alt_offer": null,
@@ -911,7 +919,7 @@
       "id": "5022",
       "label": "Dallas Goedert",
       "kind": "player",
-      "value": 684,
+      "value": 663,
       "age": 32.0,
       "pos": "TE",
       "core": false,
@@ -919,8 +927,8 @@
       "injury_status": null
      }
     ],
-    "total": 3442,
-    "ratio": 1.091,
+    "total": 3421,
+    "ratio": 1.085,
     "fit": 0.89
    },
    "injury_status": null
@@ -1673,7 +1681,7 @@
    "pos": "RB",
    "age": 29.9,
    "nfl_team": "PHI",
-   "value": 2108,
+   "value": 2109,
    "redraft": 0,
    "ppg": 8.7,
    "deals": [],
@@ -1708,7 +1716,7 @@
   {
    "name": "Saquon Barkley",
    "status": "IR",
-   "value": 2108,
+   "value": 2109,
    "redraft": 0,
    "long_term": true
   },
@@ -1808,7 +1816,7 @@
   {
    "label": "Josh Cameron",
    "kind": "player",
-   "value": 1143.0,
+   "value": 1140.0,
    "age": 23.8,
    "pos": "WR"
   },
