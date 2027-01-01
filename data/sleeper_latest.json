@@ -170,16 +170,16 @@
         "score_with_stats": 29.37,
         "weather": {
           "flags": [],
-          "detail": "11 mph wind (gusts 11), 73\u00b0F",
+          "detail": "11 mph wind (gusts 10), 73\u00b0F",
           "stadium": "Hard Rock Stadium",
           "roof": "outdoor",
           "wind": 10.6,
-          "gust": 11.2,
+          "gust": 10.5,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 1,
           "temp": 73,
-          "as_of": "2027-01-01T01:19+00:00",
+          "as_of": "2027-01-01T01:49+00:00",
           "source": "Open-Meteo"
         },
         "vegas": {
@@ -284,16 +284,16 @@
         "score_with_stats": 16.05,
         "weather": {
           "flags": [],
-          "detail": "8 mph wind (gusts 22), 52\u00b0F",
+          "detail": "8 mph wind (gusts 24), 52\u00b0F",
           "stadium": "Nissan Stadium",
           "roof": "outdoor",
           "wind": 7.7,
-          "gust": 22.4,
+          "gust": 23.5,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 12,
           "temp": 52,
-          "as_of": "2027-01-01T01:19+00:00",
+          "as_of": "2027-01-01T01:49+00:00",
           "source": "Open-Meteo"
         },
         "vegas": {
@@ -402,12 +402,12 @@
           "stadium": "Bank of America Stadium",
           "roof": "outdoor",
           "wind": 4.4,
-          "gust": 6.9,
+          "gust": 7.2,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 0,
           "temp": 48,
-          "as_of": "2027-01-01T01:19+00:00",
+          "as_of": "2027-01-01T01:49+00:00",
           "source": "Open-Meteo"
         },
         "vegas": {
@@ -519,9 +519,9 @@
         "stat_adj": -0.15,
         "score_with_stats": 12.37,
         "live": {
-          "pts": 0.0,
+          "pts": 4.4,
           "final": false,
-          "left": 14.2
+          "left": 12.0
         },
         "weather": null,
         "vegas": {
@@ -632,19 +632,19 @@
           "stadium": "Lambeau Field",
           "roof": "outdoor",
           "wind": 17.8,
-          "gust": 37.8,
+          "gust": 38.0,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 36,
           "temp": 47,
-          "as_of": "2027-01-01T01:19+00:00",
+          "as_of": "2027-01-01T01:49+00:00",
           "source": "Open-Meteo"
         },
         "vegas": {
           "implied": 18.5,
           "total": 40.5,
           "margin": -3.5,
-          "rank": 25,
+          "rank": 26,
           "of": 32,
           "tier": "bad",
           "first_total": 41.5,
@@ -748,12 +748,12 @@
           "stadium": "Lambeau Field",
           "roof": "outdoor",
           "wind": 17.8,
-          "gust": 37.8,
+          "gust": 38.0,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 36,
           "temp": 47,
-          "as_of": "2027-01-01T01:19+00:00",
+          "as_of": "2027-01-01T01:49+00:00",
           "source": "Open-Meteo"
         },
         "vegas": {
@@ -830,12 +830,12 @@
         "bye": false,
         "opponent": "@ LAC",
         "kickoff_utc": "2027-01-03T01:00:00+00:00",
-        "implied_total": 25.5,
+        "implied_total": 26.0,
         "locked": false,
         "xfp": 11.85,
         "usage_trend": 0.1,
-        "stat_pts": 12.81,
-        "matchup": 1.081,
+        "stat_pts": 12.95,
+        "matchup": 1.093,
         "xfp_recent": [
           [
             16,
@@ -858,8 +858,8 @@
         "score_with_stats": 11.6,
         "weather": null,
         "vegas": {
-          "implied": 25.5,
-          "total": 43.5,
+          "implied": 26.0,
+          "total": 44.5,
           "margin": 7.5,
           "rank": 6,
           "of": 32,
@@ -867,8 +867,8 @@
           "first_total": 43.5,
           "first_implied": 25.5,
           "first_seen": "2026-12-30T10:33+00:00",
-          "move_total": 0.0,
-          "move_implied": 0.0,
+          "move_total": 1.0,
+          "move_implied": 0.5,
           "flag": false
         },
         "practice": null,
@@ -965,12 +965,12 @@
           "stadium": "Lambeau Field",
           "roof": "outdoor",
           "wind": 17.8,
-          "gust": 37.8,
+          "gust": 38.0,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 36,
           "temp": 47,
-          "as_of": "2027-01-01T01:19+00:00",
+          "as_of": "2027-01-01T01:49+00:00",
           "source": "Open-Meteo"
         },
         "vegas": {
@@ -1081,12 +1081,12 @@
           "stadium": "Lambeau Field",
           "roof": "outdoor",
           "wind": 17.8,
-          "gust": 37.8,
+          "gust": 38.0,
           "rain": 0.0,
           "snow": 0.0,
           "precip_prob": 36,
           "temp": 47,
-          "as_of": "2027-01-01T01:19+00:00",
+          "as_of": "2027-01-01T01:49+00:00",
           "source": "Open-Meteo"
         },
         "vegas": {
@@ -1170,7 +1170,7 @@
       "live": {
         "pts": 0.0,
         "final": false,
-        "left": 3.5
+        "left": 2.9
       },
       "weather": null,
       "vegas": {
@@ -1246,9 +1246,9 @@
       "stat_adj": -0.068,
       "score_with_stats": 13.96,
       "live": {
-        "pts": 0.0,
+        "pts": 1.72,
         "final": false,
-        "left": 14.6
+        "left": 12.3
       },
       "weather": null,
       "vegas": {
@@ -1346,19 +1346,17 @@
       "stat_adj": 0.15,
       "score_with_stats": 4.51,
       "weather": {
-        "flags": [
-          "Windy"
-        ],
-        "detail": "5 mph wind (gusts 26), 29\u00b0F",
+        "flags": [],
+        "detail": "5 mph wind (gusts 22), 29\u00b0F",
         "stadium": "Gillette Stadium",
         "roof": "outdoor",
         "wind": 4.9,
-        "gust": 25.5,
+        "gust": 21.5,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 29,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -1457,16 +1455,16 @@
       "score_with_stats": 5.37,
       "weather": {
         "flags": [],
-        "detail": "12 mph wind (gusts 19), 43\u00b0F",
+        "detail": "12 mph wind (gusts 20), 43\u00b0F",
         "stadium": "MetLife Stadium",
         "roof": "outdoor",
         "wind": 11.7,
-        "gust": 18.8,
+        "gust": 19.5,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 43,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -1565,16 +1563,16 @@
       "score_with_stats": 9.66,
       "weather": {
         "flags": [],
-        "detail": "8 mph wind (gusts 22), 52\u00b0F",
+        "detail": "8 mph wind (gusts 24), 52\u00b0F",
         "stadium": "Nissan Stadium",
         "roof": "outdoor",
         "wind": 7.7,
-        "gust": 22.4,
+        "gust": 23.5,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 12,
         "temp": 52,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -1682,7 +1680,7 @@
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 69,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -1753,12 +1751,12 @@
       "bye": false,
       "opponent": "@ SF",
       "kickoff_utc": "2027-01-03T21:25:00+00:00",
-      "implied_total": 12.0,
+      "implied_total": 11.5,
       "locked": false,
       "xfp": 5.17,
       "usage_trend": -1.2,
-      "stat_pts": 4.0,
-      "matchup": 0.774,
+      "stat_pts": 3.94,
+      "matchup": 0.762,
       "xfp_recent": [
         [
           16,
@@ -1781,21 +1779,21 @@
       "score_with_stats": 5.48,
       "weather": {
         "flags": [],
-        "detail": "6 mph wind (gusts 21), 52\u00b0F",
+        "detail": "6 mph wind (gusts 11), 52\u00b0F",
         "stadium": "Levi's Stadium",
         "roof": "outdoor",
         "wind": 6.0,
-        "gust": 21.3,
+        "gust": 10.7,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 64,
         "temp": 52,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
-        "implied": 12.0,
-        "total": 39.5,
+        "implied": 11.5,
+        "total": 38.5,
         "margin": -15.5,
         "rank": 32,
         "of": 32,
@@ -1803,8 +1801,8 @@
         "first_total": 40.5,
         "first_implied": 12.0,
         "first_seen": "2026-12-30T10:33+00:00",
-        "move_total": -1.0,
-        "move_implied": 0.0,
+        "move_total": -2.0,
+        "move_implied": -0.5,
         "flag": false
       },
       "practice": null,
@@ -1895,19 +1893,19 @@
         "stadium": "Lambeau Field",
         "roof": "outdoor",
         "wind": 17.8,
-        "gust": 37.8,
+        "gust": 38.0,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 36,
         "temp": 47,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
         "implied": 18.5,
         "total": 40.5,
         "margin": -3.5,
-        "rank": 25,
+        "rank": 26,
         "of": 32,
         "tier": "bad",
         "first_total": 41.5,
@@ -2001,16 +1999,16 @@
         "flags": [
           "Windy"
         ],
-        "detail": "11 mph wind (gusts 32), 43\u00b0F",
+        "detail": "11 mph wind (gusts 33), 43\u00b0F",
         "stadium": "Soldier Field",
         "roof": "outdoor",
         "wind": 11.3,
-        "gust": 32.4,
+        "gust": 33.1,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 1,
         "temp": 43,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -2117,16 +2115,16 @@
       "score_with_stats": 3.24,
       "weather": {
         "flags": [],
-        "detail": "11 mph wind (gusts 11), 73\u00b0F",
+        "detail": "11 mph wind (gusts 10), 73\u00b0F",
         "stadium": "Hard Rock Stadium",
         "roof": "outdoor",
         "wind": 10.6,
-        "gust": 11.2,
+        "gust": 10.5,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 1,
         "temp": 73,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -2225,16 +2223,16 @@
       "score_with_stats": 4.29,
       "weather": {
         "flags": [],
-        "detail": "5 mph wind (gusts 8), 65\u00b0F",
+        "detail": "5 mph wind (gusts 7), 65\u00b0F",
         "stadium": "EverBank Stadium",
         "roof": "outdoor",
         "wind": 4.6,
-        "gust": 7.6,
+        "gust": 6.9,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 65,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -2341,16 +2339,16 @@
       "score_with_stats": 1.48,
       "weather": {
         "flags": [],
-        "detail": "12 mph wind (gusts 22), 64\u00b0F",
+        "detail": "12 mph wind (gusts 23), 64\u00b0F",
         "stadium": "AT&T Stadium",
         "roof": "retractable",
         "wind": 11.7,
-        "gust": 21.7,
+        "gust": 22.8,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 86,
         "temp": 64,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -2456,19 +2454,17 @@
       "stat_adj": -0.15,
       "score_with_stats": 11.23,
       "weather": {
-        "flags": [
-          "Windy"
-        ],
-        "detail": "5 mph wind (gusts 26), 29\u00b0F",
+        "flags": [],
+        "detail": "5 mph wind (gusts 22), 29\u00b0F",
         "stadium": "Gillette Stadium",
         "roof": "outdoor",
         "wind": 4.9,
-        "gust": 25.5,
+        "gust": 21.5,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 29,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -2547,12 +2543,12 @@
       "bye": false,
       "opponent": "@ SF",
       "kickoff_utc": "2027-01-03T21:25:00+00:00",
-      "implied_total": 12.0,
+      "implied_total": 11.5,
       "locked": false,
       "xfp": 7.88,
       "usage_trend": -0.6,
-      "stat_pts": 6.1,
-      "matchup": 0.774,
+      "stat_pts": 6.0,
+      "matchup": 0.762,
       "xfp_recent": [
         [
           16,
@@ -2575,21 +2571,21 @@
       "score_with_stats": 8.64,
       "weather": {
         "flags": [],
-        "detail": "6 mph wind (gusts 21), 52\u00b0F",
+        "detail": "6 mph wind (gusts 11), 52\u00b0F",
         "stadium": "Levi's Stadium",
         "roof": "outdoor",
         "wind": 6.0,
-        "gust": 21.3,
+        "gust": 10.7,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 64,
         "temp": 52,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
-        "implied": 12.0,
-        "total": 39.5,
+        "implied": 11.5,
+        "total": 38.5,
         "margin": -15.5,
         "rank": 32,
         "of": 32,
@@ -2597,8 +2593,8 @@
         "first_total": 40.5,
         "first_implied": 12.0,
         "first_seen": "2026-12-30T10:33+00:00",
-        "move_total": -1.0,
-        "move_implied": 0.0,
+        "move_total": -2.0,
+        "move_implied": -0.5,
         "flag": false
       },
       "practice": {
@@ -2691,16 +2687,16 @@
       "score_with_stats": 7.86,
       "weather": {
         "flags": [],
-        "detail": "12 mph wind (gusts 22), 64\u00b0F",
+        "detail": "12 mph wind (gusts 23), 64\u00b0F",
         "stadium": "AT&T Stadium",
         "roof": "retractable",
         "wind": 11.7,
-        "gust": 21.7,
+        "gust": 22.8,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 86,
         "temp": 64,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -2771,12 +2767,12 @@
       "bye": false,
       "opponent": "@ SF",
       "kickoff_utc": "2027-01-03T21:25:00+00:00",
-      "implied_total": 12.0,
+      "implied_total": 11.5,
       "locked": false,
       "xfp": 2.73,
       "usage_trend": -1.3,
-      "stat_pts": 2.11,
-      "matchup": 0.774,
+      "stat_pts": 2.08,
+      "matchup": 0.762,
       "xfp_recent": [
         [
           16,
@@ -2799,21 +2795,21 @@
       "score_with_stats": 4.43,
       "weather": {
         "flags": [],
-        "detail": "6 mph wind (gusts 21), 52\u00b0F",
+        "detail": "6 mph wind (gusts 11), 52\u00b0F",
         "stadium": "Levi's Stadium",
         "roof": "outdoor",
         "wind": 6.0,
-        "gust": 21.3,
+        "gust": 10.7,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 64,
         "temp": 52,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
-        "implied": 12.0,
-        "total": 39.5,
+        "implied": 11.5,
+        "total": 38.5,
         "margin": -15.5,
         "rank": 32,
         "of": 32,
@@ -2821,8 +2817,8 @@
         "first_total": 40.5,
         "first_implied": 12.0,
         "first_seen": "2026-12-30T10:33+00:00",
-        "move_total": -1.0,
-        "move_implied": 0.0,
+        "move_total": -2.0,
+        "move_implied": -0.5,
         "flag": false
       },
       "practice": null,
@@ -2907,16 +2903,16 @@
       "score_with_stats": 9.78,
       "weather": {
         "flags": [],
-        "detail": "3 mph wind (gusts 6), 58\u00b0F",
+        "detail": "3 mph wind (gusts 4), 58\u00b0F",
         "stadium": "State Farm Stadium",
         "roof": "retractable",
         "wind": 3.1,
-        "gust": 5.8,
+        "gust": 3.8,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 58,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -3014,19 +3010,17 @@
       "stat_adj": 0.15,
       "score_with_stats": 4.66,
       "weather": {
-        "flags": [
-          "Windy"
-        ],
-        "detail": "5 mph wind (gusts 26), 29\u00b0F",
+        "flags": [],
+        "detail": "5 mph wind (gusts 22), 29\u00b0F",
         "stadium": "Gillette Stadium",
         "roof": "outdoor",
         "wind": 4.9,
-        "gust": 25.5,
+        "gust": 21.5,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 29,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -3097,12 +3091,12 @@
       "bye": false,
       "opponent": "@ SF",
       "kickoff_utc": "2027-01-03T21:25:00+00:00",
-      "implied_total": 12.0,
+      "implied_total": 11.5,
       "locked": false,
       "xfp": 6.69,
       "usage_trend": 0.5,
-      "stat_pts": 5.18,
-      "matchup": 0.774,
+      "stat_pts": 5.1,
+      "matchup": 0.762,
       "xfp_recent": [
         [
           15,
@@ -3125,21 +3119,21 @@
       "score_with_stats": 0.0,
       "weather": {
         "flags": [],
-        "detail": "6 mph wind (gusts 21), 52\u00b0F",
+        "detail": "6 mph wind (gusts 11), 52\u00b0F",
         "stadium": "Levi's Stadium",
         "roof": "outdoor",
         "wind": 6.0,
-        "gust": 21.3,
+        "gust": 10.7,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 64,
         "temp": 52,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
-        "implied": 12.0,
-        "total": 39.5,
+        "implied": 11.5,
+        "total": 38.5,
         "margin": -15.5,
         "rank": 32,
         "of": 32,
@@ -3147,8 +3141,8 @@
         "first_total": 40.5,
         "first_implied": 12.0,
         "first_seen": "2026-12-30T10:33+00:00",
-        "move_total": -1.0,
-        "move_implied": 0.0,
+        "move_total": -2.0,
+        "move_implied": -0.5,
         "flag": false
       },
       "practice": null,
@@ -3233,16 +3227,16 @@
       "score_with_stats": 2.67,
       "weather": {
         "flags": [],
-        "detail": "8 mph wind (gusts 22), 52\u00b0F",
+        "detail": "8 mph wind (gusts 24), 52\u00b0F",
         "stadium": "Nissan Stadium",
         "roof": "outdoor",
         "wind": 7.7,
-        "gust": 22.4,
+        "gust": 23.5,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 12,
         "temp": 52,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -3313,12 +3307,12 @@
       "bye": false,
       "opponent": "vs PHI",
       "kickoff_utc": "2027-01-03T21:25:00+00:00",
-      "implied_total": 27.5,
+      "implied_total": 27.0,
       "locked": false,
       "xfp": 9.01,
       "usage_trend": 0.3,
-      "stat_pts": 10.15,
-      "matchup": 1.127,
+      "stat_pts": 10.05,
+      "matchup": 1.115,
       "xfp_recent": [
         [
           15,
@@ -3341,21 +3335,21 @@
       "score_with_stats": 1.4,
       "weather": {
         "flags": [],
-        "detail": "6 mph wind (gusts 21), 52\u00b0F",
+        "detail": "6 mph wind (gusts 11), 52\u00b0F",
         "stadium": "Levi's Stadium",
         "roof": "outdoor",
         "wind": 6.0,
-        "gust": 21.3,
+        "gust": 10.7,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 64,
         "temp": 52,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
-        "implied": 27.5,
-        "total": 39.5,
+        "implied": 27.0,
+        "total": 38.5,
         "margin": 15.5,
         "rank": 5,
         "of": 32,
@@ -3363,8 +3357,8 @@
         "first_total": 40.5,
         "first_implied": 28.5,
         "first_seen": "2026-12-30T10:33+00:00",
-        "move_total": -1.0,
-        "move_implied": -1.0,
+        "move_total": -2.0,
+        "move_implied": -1.5,
         "flag": false
       },
       "practice": {
@@ -3459,16 +3453,16 @@
         "flags": [
           "Windy"
         ],
-        "detail": "11 mph wind (gusts 32), 43\u00b0F",
+        "detail": "11 mph wind (gusts 33), 43\u00b0F",
         "stadium": "Soldier Field",
         "roof": "outdoor",
         "wind": 11.3,
-        "gust": 32.4,
+        "gust": 33.1,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 1,
         "temp": 43,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -3554,7 +3548,7 @@
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 69,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -3631,16 +3625,16 @@
       "score_with_stats": 2.93,
       "weather": {
         "flags": [],
-        "detail": "5 mph wind (gusts 8), 65\u00b0F",
+        "detail": "5 mph wind (gusts 7), 65\u00b0F",
         "stadium": "EverBank Stadium",
         "roof": "outdoor",
         "wind": 4.6,
-        "gust": 7.6,
+        "gust": 6.9,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 0,
         "temp": 65,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -3739,16 +3733,16 @@
       "score_with_stats": 7.08,
       "weather": {
         "flags": [],
-        "detail": "10 mph wind (gusts 15), 52\u00b0F",
+        "detail": "10 mph wind (gusts 14), 52\u00b0F",
         "stadium": "Mercedes-Benz Stadium",
         "roof": "retractable",
         "wind": 9.8,
-        "gust": 15.0,
+        "gust": 14.3,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 1,
         "temp": 52,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
@@ -3822,27 +3816,27 @@
       "bye": false,
       "opponent": "vs PHI",
       "kickoff_utc": "2027-01-03T21:25:00+00:00",
-      "implied_total": 27.5,
+      "implied_total": 27.0,
       "locked": false,
       "stat_adj": null,
       "score_with_stats": 0.0,
       "weather": {
         "flags": [],
-        "detail": "6 mph wind (gusts 21), 52\u00b0F",
+        "detail": "6 mph wind (gusts 11), 52\u00b0F",
         "stadium": "Levi's Stadium",
         "roof": "outdoor",
         "wind": 6.0,
-        "gust": 21.3,
+        "gust": 10.7,
         "rain": 0.0,
         "snow": 0.0,
         "precip_prob": 64,
         "temp": 52,
-        "as_of": "2027-01-01T01:19+00:00",
+        "as_of": "2027-01-01T01:49+00:00",
         "source": "Open-Meteo"
       },
       "vegas": {
-        "implied": 27.5,
-        "total": 39.5,
+        "implied": 27.0,
+        "total": 38.5,
         "margin": 15.5,
         "rank": 5,
         "of": 32,
@@ -3850,8 +3844,8 @@
         "first_total": 40.5,
         "first_implied": 28.5,
         "first_seen": "2026-12-30T10:33+00:00",
-        "move_total": -1.0,
-        "move_implied": -1.0,
+        "move_total": -2.0,
+        "move_implied": -1.5,
         "flag": false
       },
       "practice": null,
@@ -3932,9 +3926,9 @@
           "stat_adj": 0.081,
           "score_with_stats": 27.25,
           "live": {
-            "pts": 0.0,
+            "pts": 6.76,
             "final": false,
-            "left": 24.6
+            "left": 20.7
           },
           "weather": null,
           "vegas": {
@@ -4020,12 +4014,12 @@
             "stadium": "Bank of America Stadium",
             "roof": "outdoor",
             "wind": 4.4,
-            "gust": 6.9,
+            "gust": 7.2,
             "rain": 0.0,
             "snow": 0.0,
             "precip_prob": 0,
             "temp": 48,
-            "as_of": "2027-01-01T01:19+00:00",
+            "as_of": "2027-01-01T01:49+00:00",
             "source": "Open-Meteo"
           },
           "vegas": {
@@ -4124,14 +4118,14 @@
             "snow": 0.0,
             "precip_prob": 0,
             "temp": 69,
-            "as_of": "2027-01-01T01:19+00:00",
+            "as_of": "2027-01-01T01:49+00:00",
             "source": "Open-Meteo"
           },
           "vegas": {
             "implied": 18.5,
             "total": 40.5,
             "margin": -3.5,
-            "rank": 24,
+            "rank": 25,
             "of": 32,
             "tier": "bad",
             "first_total": 40.5,
@@ -4204,12 +4198,12 @@
             "stadium": "Lambeau Field",
             "roof": "outdoor",
             "wind": 17.8,
-            "gust": 37.8,
+            "gust": 38.0,
             "rain": 0.0,
             "snow": 0.0,
             "precip_prob": 36,
             "temp": 47,
-            "as_of": "2027-01-01T01:19+00:00",
+            "as_of": "2027-01-01T01:49+00:00",
             "source": "Open-Meteo"
           },
           "vegas": {
@@ -4291,16 +4285,16 @@
           "score_with_stats": 13.16,
           "weather": {
             "flags": [],
-            "detail": "11 mph wind (gusts 11), 73\u00b0F",
+            "detail": "11 mph wind (gusts 10), 73\u00b0F",
             "stadium": "Hard Rock Stadium",
             "roof": "outdoor",
             "wind": 10.6,
-            "gust": 11.2,
+            "gust": 10.5,
             "rain": 0.0,
             "snow": 0.0,
             "precip_prob": 1,
             "temp": 73,
-            "as_of": "2027-01-01T01:19+00:00",
+            "as_of": "2027-01-01T01:49+00:00",
             "source": "Open-Meteo"
           },
           "vegas": {
@@ -4390,16 +4384,16 @@
           "score_with_stats": 11.83,
           "weather": {
             "flags": [],
-            "detail": "10 mph wind (gusts 15), 52\u00b0F",
+            "detail": "10 mph wind (gusts 14), 52\u00b0F",
             "stadium": "Mercedes-Benz Stadium",
             "roof": "retractable",
             "wind": 9.8,
-            "gust": 15.0,
+            "gust": 14.3,
             "rain": 0.0,
             "snow": 0.0,
             "precip_prob": 1,
             "temp": 52,
-            "as_of": "2027-01-01T01:19+00:00",
+            "as_of": "2027-01-01T01:49+00:00",
             "source": "Open-Meteo"
           },
           "vegas": {
@@ -4481,16 +4475,16 @@
           "score_with_stats": 11.73,
           "weather": {
             "flags": [],
-            "detail": "3 mph wind (gusts 6), 58\u00b0F",
+            "detail": "3 mph wind (gusts 4), 58\u00b0F",
             "stadium": "State Farm Stadium",
             "roof": "retractable",
             "wind": 3.1,
-            "gust": 5.8,
+            "gust": 3.8,
             "rain": 0.0,
             "snow": 0.0,
             "precip_prob": 0,
             "temp": 58,
-            "as_of": "2027-01-01T01:19+00:00",
+            "as_of": "2027-01-01T01:49+00:00",
             "source": "Open-Meteo"
           },
           "vegas": {
@@ -4589,7 +4583,7 @@
             "snow": 0.0,
             "precip_prob": 0,
             "temp": 69,
-            "as_of": "2027-01-01T01:19+00:00",
+            "as_of": "2027-01-01T01:49+00:00",
             "source": "Open-Meteo"
           },
           "vegas": {
@@ -4671,16 +4665,16 @@
           "score_with_stats": 17.97,
           "weather": {
             "flags": [],
-            "detail": "5 mph wind (gusts 9), 43\u00b0F",
+            "detail": "5 mph wind (gusts 10), 43\u00b0F",
             "stadium": "Huntington Bank Field",
             "roof": "outdoor",
             "wind": 5.4,
-            "gust": 9.4,
+            "gust": 10.1,
             "rain": 0.0,
             "snow": 0.0,
             "precip_prob": 0,
             "temp": 43,
-            "as_of": "2027-01-01T01:19+00:00",
+            "as_of": "2027-01-01T01:49+00:00",
             "source": "Open-Meteo"
           },
           "vegas": {
@@ -5310,11 +5304,9 @@
     "weather_games": 14,
     "weather_flagged": [
       "CHI",
-      "DEN",
       "DET",
       "GB",
-      "HOU",
-      "NE"
+      "HOU"
     ],
     "weather_sources": [
       "Open-Meteo"
@@ -5626,5 +5618,5 @@
       "graded": "each kickoff"
     }
   ],
-  "generated_at": "2027-01-01T01:19:21+00:00"
+  "generated_at": "2027-01-01T01:49:30+00:00"
 }
