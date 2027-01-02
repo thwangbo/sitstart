@@ -1,7 +1,7 @@
 {
  "season": "2026",
  "week": 17,
- "generated_at": "2027-01-01T21:38:45+00:00",
+ "generated_at": "2027-01-02T01:46:11+00:00",
  "groups": [
   {
    "spots": [
@@ -11,8 +11,8 @@
    ],
    "ids": [
     "5967",
-    "5850",
     "9753",
+    "5850",
     "8228"
    ],
    "best": [
@@ -116,7 +116,7 @@
  ],
  "players": {
   "5967": {
-   "score": 14.23,
+   "score": 14.22,
    "dud": 15,
    "big": 38,
    "news": [],
@@ -133,12 +133,12 @@
     }
    ],
    "spot": 1,
-   "win": 0.40534838148356767
+   "win": 0.3982444528348054
   },
   "9753": {
-   "score": 13.73,
-   "dud": 17,
-   "big": 35,
+   "score": 13.87,
+   "dud": 16,
+   "big": 36,
    "news": [],
    "for": [
     {
@@ -161,10 +161,10 @@
     }
    ],
    "spot": 2,
-   "win": 0.40534838148356767
+   "win": 0.3982444528348054
   },
   "7569": {
-   "score": 10.72,
+   "score": 10.75,
    "dud": 31,
    "big": 21,
    "news": [],
@@ -189,10 +189,10 @@
     }
    ],
    "spot": 4,
-   "win": 0.40534838148356767
+   "win": 0.3982444528348054
   },
   "12501": {
-   "score": 13.21,
+   "score": 13.25,
    "dud": 19,
    "big": 33,
    "news": [],
@@ -209,13 +209,30 @@
     }
    ],
    "spot": 5,
-   "win": 0.40534838148356767
+   "win": 0.3982444528348054
   },
   "1466": {
    "score": 10.47,
    "dud": 32,
    "big": 20,
-   "news": [],
+   "news": [
+    {
+     "dir": "up",
+     "text": "Chiefs receiver Xavier Worthy (shoulder) is out Saturday after missing practice all week.",
+     "short": "Chiefs WR Xavier Worthy is out",
+     "source": "A to Z Sports",
+     "url": "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-final-injury-report-week-17-chargers/",
+     "ts": "2026-12-31T20:57:14+00:00"
+    },
+    {
+     "dir": "up",
+     "text": "Chargers linebacker Daiyan Henley (knee) is out Saturday after missing practice all week.",
+     "short": "Chargers LB Daiyan Henley is out",
+     "source": "Chargers.com",
+     "url": "https://www.chargers.com/news/chiefs-injury-report-week-17-2026",
+     "ts": "2026-12-31T20:10:00+00:00"
+    }
+   ],
    "for": [
     {
      "key": "role",
@@ -228,10 +245,10 @@
    ],
    "against": [],
    "spot": 6,
-   "win": 0.40534838148356767
+   "win": 0.3982444528348054
   },
   "5850": {
-   "score": 13.88,
+   "score": 13.82,
    "dud": 16,
    "big": 36,
    "news": [],
@@ -252,10 +269,10 @@
     }
    ],
    "spot": 7,
-   "win": 0.40534838148356767
+   "win": 0.3982444528348054
   },
   "5045": {
-   "score": 4.01,
+   "score": 4.0,
    "dud": 72,
    "big": 5,
    "news": [],
@@ -272,11 +289,11 @@
    "against": [
     {
      "key": "weather",
-     "text": "Windy: 8 mph, gusts to 25"
+     "text": "Windy: 10 mph, gusts to 27"
     }
    ],
    "spot": null,
-   "win": 0.2934952849912582
+   "win": 0.2877176384885677
   },
   "11625": {
    "score": 6.11,
@@ -300,7 +317,7 @@
     }
    ],
    "spot": null,
-   "win": 0.3161658725148112
+   "win": 0.3103021244228098
   },
   "8228": {
    "score": 11.35,
@@ -315,10 +332,10 @@
     }
    ],
    "spot": null,
-   "win": 0.37729068308347663
+   "win": 0.3692862850474791
   },
   "8150": {
-   "score": 8.55,
+   "score": 8.56,
    "dud": 44,
    "big": 14,
    "news": [],
@@ -335,10 +352,10 @@
     }
    ],
    "spot": null,
-   "win": 0.3433601143478825
+   "win": 0.3374103100091698
   },
   "9225": {
-   "score": 6.5,
+   "score": 6.48,
    "dud": 58,
    "big": 9,
    "news": [],
@@ -359,10 +376,10 @@
     }
    ],
    "spot": null,
-   "win": 0.3204536449737797
+   "win": 0.3143376298709213
   },
   "13405": {
-   "score": 2.87,
+   "score": 2.95,
    "dud": 78,
    "big": 4,
    "news": [],
@@ -379,11 +396,11 @@
     },
     {
      "key": "vegas",
-     "text": "MIA projected for 14.0 points, 2nd fewest this week"
+     "text": "MIA projected for 14.5 points, 2nd fewest this week"
     }
    ],
    "spot": null,
-   "win": 0.2815003477066991
+   "win": 0.2767653103540707
   },
   "13394": {
    "score": 4.9,
@@ -407,7 +424,7 @@
     }
    ],
    "spot": null,
-   "win": 0.30301507169619346
+   "win": 0.2972594040081697
   },
   "7090": {
    "score": 1.32,
@@ -427,19 +444,15 @@
    "against": [
     {
      "key": "qb",
-     "text": "New quarterback: Winston expected, McCarthy out"
+     "text": "New quarterback: Winston expected, McCarthy on IR"
     },
     {
      "key": "health",
-     "text": "Knee injury, questionable, limited in practice"
-    },
-    {
-     "key": "weather",
-     "text": "Windy: 13 mph, gusts to 31"
+     "text": "Knee injury, limited in practice"
     }
    ],
    "spot": null,
-   "win": 0.2655672394328828
+   "win": 0.2601641635958265
   },
   "11655": {
    "score": 9.24,
@@ -464,14 +477,9 @@
      "text": "Healthy, and you can wait until Sunday"
     }
    ],
-   "against": [
-    {
-     "key": "weather",
-     "text": "Windy: 13 mph, gusts to 31"
-    }
-   ],
+   "against": [],
    "spot": null,
-   "win": 0.3512006604690583
+   "win": 0.34508734756527204
   },
   "5022": {
    "score": 5.16,
@@ -499,7 +507,7 @@
     }
    ],
    "spot": null,
-   "win": 0.3058209941267855
+   "win": 0.3000415930843604
   },
   "13670": {
    "score": 9.49,
@@ -522,7 +530,7 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.39078146026678995
+   "win": 0.3833956296911872
   },
   "4066": {
    "score": 3.94,
@@ -542,11 +550,11 @@
     },
     {
      "key": "weather",
-     "text": "Windy: 8 mph, gusts to 25"
+     "text": "Windy: 10 mph, gusts to 27"
     }
    ],
    "spot": null,
-   "win": 0.2927522277575615
+   "win": 0.2870865101458797
   },
   "11630": {
    "score": 3.09,
@@ -578,41 +586,29 @@
     }
    ],
    "spot": null,
-   "win": 0.28379732256010604
-  },
-  "5872": {
-   "score": 1.19,
-   "dud": 85,
-   "big": 3,
-   "news": [],
-   "for": [
-    {
-     "key": "vegas",
-     "text": "SF projected for 27.0 points, 5th most this week"
-    },
-    {
-     "key": "matchup",
-     "text": "PHI allows the 2nd-most points to WRs"
-    }
-   ],
-   "against": [
-    {
-     "key": "health",
-     "text": "Shoulder injury, questionable, didn't practice"
-    },
-    {
-     "key": "split",
-     "text": "Sources split: experts 2.4, Sleeper 0.0"
-    }
-   ],
-   "spot": null,
-   "win": 0.2642512727637476
+   "win": 0.2782141707900245
   },
   "10859": {
-   "score": 7.78,
+   "score": 7.75,
    "dud": 49,
    "big": 12,
-   "news": [],
+   "news": [
+    {
+     "dir": "down",
+     "text": "Detroit ruled out offensive linemen Kelvin Beachum, Chris Hubbard and Giovanni Manu for Sunday.",
+     "short": "Lions are missing three offensive linemen",
+     "source": "DetroitLions.com",
+     "url": "https://www.detroitlions.com/news/lions-at-bears-injury-report-jan-1-gibbs-branch-miller",
+     "ts": "2027-01-01T20:50:00+00:00"
+    },
+    {
+     "dir": "info",
+     "text": "Lions receiver Amon-Ra St. Brown (ribs) practiced fully all week and has no injury designation for Sunday.",
+     "source": "DetroitLions.com",
+     "url": "https://www.detroitlions.com/news/lions-at-bears-injury-report-jan-1-gibbs-branch-miller",
+     "ts": "2027-01-01T20:50:00+00:00"
+    }
+   ],
    "for": [
     {
      "key": "role",
@@ -634,7 +630,7 @@
     }
    ],
    "spot": null,
-   "win": 0.37367738753226964
+   "win": 0.3663911357040165
   },
   "13270": {
    "score": 3.2,
@@ -649,10 +645,10 @@
    ],
    "against": [],
    "spot": null,
-   "win": 0.2849490433553712
+   "win": 0.2793550574356156
   },
   "8136": {
-   "score": 3.41,
+   "score": 3.45,
    "dud": 75,
    "big": 4,
    "news": [],
@@ -668,7 +664,7 @@
     }
    ],
    "spot": null,
-   "win": 0.2871537269415396
+   "win": 0.28195610115763714
   },
   "8119": {
    "score": 6.2,
@@ -692,7 +688,7 @@
     }
    ],
    "spot": null,
-   "win": 0.3171532818987156
+   "win": 0.31128174061969194
   }
  },
  "qbs": {
@@ -709,7 +705,7 @@
   "NYG": {
    "new": "Jameis Winston",
    "old": "J.J. McCarthy",
-   "why": "Out"
+   "why": "IR"
   },
   "MIA": {
    "new": "Kyle McCord",
@@ -722,5 +718,5 @@
    "why": "IR"
   }
  },
- "news_checked": null
+ "news_checked": "2027-01-02T01:45:46+00:00"
 }

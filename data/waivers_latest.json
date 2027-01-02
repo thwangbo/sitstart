@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:38:59+00:00",
+ "generated_at": "2027-01-02T01:46:25+00:00",
  "season": "2026",
  "week": 17,
  "league_name": "11 Beginners and 1 Pro Dynasty League",
@@ -102,10 +102,10 @@
    "score": 6.3,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 67,
+   "dynasty": 101,
    "consensus_rank": "WR62",
-   "hot": 11,
-   "value": 17,
+   "hot": 10,
+   "value": 25,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -151,10 +151,10 @@
    "age": 30,
    "injury_status": null,
    "proj": 5.1,
-   "score": 4.4,
+   "score": 4.6,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 110,
+   "dynasty": 111,
    "consensus_rank": "WR82",
    "hot": null,
    "value": 28,
@@ -201,12 +201,12 @@
    "pos": "RB",
    "nfl_team": "DAL",
    "age": 26,
-   "injury_status": "Questionable",
+   "injury_status": null,
    "proj": 4.9,
    "score": 3.9,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 92,
+   "dynasty": 90,
    "consensus_rank": "RB63",
    "hot": null,
    "value": 23,
@@ -248,6 +248,58 @@
    "handcuff_for": null
   },
   {
+   "player_id": "11377",
+   "name": "Tyrell Shavers",
+   "pos": "WR",
+   "nfl_team": "BUF",
+   "age": 27,
+   "injury_status": null,
+   "proj": 5.4,
+   "score": 2.8,
+   "week_gain": 0.0,
+   "ros_gain": 0,
+   "dynasty": 4,
+   "consensus_rank": "WR148",
+   "hot": null,
+   "value": 1,
+   "tier": "depth",
+   "bid": {
+    "bid": 1,
+    "aggressive": 1,
+    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
+    "capped": false,
+    "cap": 29,
+    "value_capped": false,
+    "contested_share": 0.5,
+    "teams_can_outbid": 4,
+    "examples": [
+     {
+      "name": "Ashton Dulin",
+      "week": 10,
+      "bid": 2,
+      "runner_up": 0,
+      "proj": 5.3
+     },
+     {
+      "name": "Myles Price",
+      "week": 10,
+      "bid": 0,
+      "runner_up": 0,
+      "proj": 5.3
+     },
+     {
+      "name": "Brycen Tremayne",
+      "week": 4,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 6.2
+     }
+    ]
+   },
+   "playoff_gain": 0.0,
+   "handcuff_for": null
+  },
+  {
    "player_id": "13075",
    "name": "Myles Price",
    "pos": "WR",
@@ -258,10 +310,10 @@
    "score": 2.5,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 216,
+   "dynasty": 210,
    "consensus_rank": "WR111",
    "hot": null,
-   "value": 54,
+   "value": 53,
    "tier": "depth",
    "bid": {
     "bid": 1,
@@ -300,51 +352,51 @@
    "handcuff_for": null
   },
   {
-   "player_id": "11377",
-   "name": "Tyrell Shavers",
-   "pos": "WR",
-   "nfl_team": "BUF",
+   "player_id": "11574",
+   "name": "Dylan Laube",
+   "pos": "RB",
+   "nfl_team": "LV",
    "age": 27,
    "injury_status": null,
-   "proj": 5.0,
-   "score": 2.6,
+   "proj": 4.8,
+   "score": 2.8,
    "week_gain": 0.0,
    "ros_gain": 0,
-   "dynasty": 1,
-   "consensus_rank": "WR148",
+   "dynasty": 6,
+   "consensus_rank": "RB78",
    "hot": null,
-   "value": 0,
+   "value": 1,
    "tier": "depth",
    "bid": {
     "bid": 1,
     "aggressive": 1,
-    "reason": "4 of 8 similar claims drew competing bids; most runners-up bid $0, so $1 should win.",
+    "reason": "Only 2 of 8 similar claims drew a competing bid. $1 beats every $0 bid, whatever your waiver order.",
     "capped": false,
     "cap": 29,
     "value_capped": false,
-    "contested_share": 0.5,
+    "contested_share": 0.25,
     "teams_can_outbid": 4,
     "examples": [
      {
-      "name": "Myles Price",
-      "week": 10,
+      "name": "Evan Hull",
+      "week": 13,
       "bid": 0,
-      "runner_up": 0,
-      "proj": 5.3
-     },
-     {
-      "name": "Ashton Dulin",
-      "week": 10,
-      "bid": 2,
-      "runner_up": 0,
-      "proj": 5.3
-     },
-     {
-      "name": "Tai Felton",
-      "week": 4,
-      "bid": 2,
       "runner_up": null,
-      "proj": 4.2
+      "proj": 4.6
+     },
+     {
+      "name": "Jaydn Ott",
+      "week": 11,
+      "bid": 5,
+      "runner_up": null,
+      "proj": 4.5
+     },
+     {
+      "name": "George Holani",
+      "week": 6,
+      "bid": 0,
+      "runner_up": null,
+      "proj": 5.2
      }
     ]
    },
@@ -359,7 +411,7 @@
    "age": 28,
    "injury_status": null,
    "proj": 4.6,
-   "score": 3.7,
+   "score": 3.8,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
@@ -411,7 +463,7 @@
    "age": 30,
    "injury_status": null,
    "proj": 3.8,
-   "score": 3.0,
+   "score": 3.1,
    "week_gain": 0.0,
    "ros_gain": 0,
    "dynasty": 0,
@@ -449,58 +501,6 @@
       "bid": 0,
       "runner_up": null,
       "proj": 3.5
-     }
-    ]
-   },
-   "playoff_gain": 0.0,
-   "handcuff_for": null
-  },
-  {
-   "player_id": "7596",
-   "name": "Elijah Moore",
-   "pos": "WR",
-   "nfl_team": "PHI",
-   "age": 26,
-   "injury_status": null,
-   "proj": 3.7,
-   "score": 2.7,
-   "week_gain": 0.0,
-   "ros_gain": 0,
-   "dynasty": 2,
-   "consensus_rank": "WR114",
-   "hot": null,
-   "value": 0,
-   "tier": "depth",
-   "bid": {
-    "bid": 1,
-    "aggressive": 1,
-    "reason": "He wouldn't start for you and has little trade value, so $1 at most. 4 of 8 similar claims drew competing bids; $2 or less was enough to beat 3 in 4 of the runners-up.",
-    "capped": false,
-    "cap": 29,
-    "value_capped": true,
-    "contested_share": 0.5,
-    "teams_can_outbid": 4,
-    "examples": [
-     {
-      "name": "Xavier Restrepo",
-      "week": 13,
-      "bid": 69,
-      "runner_up": 0,
-      "proj": 3.6
-     },
-     {
-      "name": "Anthony Gould",
-      "week": 10,
-      "bid": 0,
-      "runner_up": null,
-      "proj": 3.5
-     },
-     {
-      "name": "Reggie Virgil",
-      "week": 9,
-      "bid": 0,
-      "runner_up": 0,
-      "proj": 3.4
      }
     ]
    },
